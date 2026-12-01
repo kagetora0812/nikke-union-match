@@ -2867,71 +2867,23 @@ async function loadRecruitments() {
     "commander"
   ) {
 
-    const minSlv =
-      Number(
-        $("#slvFilter")
-          ?.value ||
-        0
-      );
+    const slvFilter = $("#slvFilter")?.value || "";
+    const minSlv = Number(slvFilter);
 
+    // サイト登録・X自動収集で同じSLV範囲を使用する。
+    const matchesSlv = item => {
+      if (!slvFilter) return true;
+      const slv = Number(item.slv);
+      const known = Number.isInteger(slv) && slv > 0;
+      if (slvFilter === "unknown") return !known;
+      if (!known) return false;
+      return slv >= minSlv && slv <= (minSlv === 1000 ? 1200 : minSlv + 99);
+    };
 
-    let filtered =
-      [
-        ...commanders
-      ];
-
-
-    if (
-      minSlv >
-      0
-    ) {
-
-      filtered =
-        filtered.filter(
-          item => {
-
-            const slv =
-              Number(
-                item.slv
-              );
-
-
-            if (
-              minSlv ===
-              1000
-            ) {
-
-              return (
-
-                slv >=
-                1000
-
-                &&
-
-                slv <=
-                1200
-
-              );
-
-            }
-
-
-            return (
-
-              slv >=
-              minSlv
-
-              &&
-
-              slv <=
-              minSlv + 99
-
-            );
-
-          }
-        );
-
-    }
+    const filtered = slvFilter === "unknown"
+      ? []
+      : commanders.filter(matchesSlv);
+    const filteredX = xCollectedCandidates.filter(matchesSlv);
 
 
     filtered.sort(
@@ -2953,7 +2905,7 @@ async function loadRecruitments() {
       filtered.length ===
       0
       &&
-      xCollectedCandidates.length ===
+      filteredX.length ===
       0
     ) {
 
@@ -3092,10 +3044,10 @@ ${deadlineBadge}</div>
 
     // UNION MATCHへ直接登録してくれた指揮官を最優先。
     // X自動収集カードは、その後ろの第2グループとして表示する。
-    if (xCollectedCandidates.length) {
+    if (filteredX.length) {
       list.insertAdjacentHTML(
         "beforeend",
-        xCollectedCandidates
+        filteredX
           .map(
             buildXCollectedCard
           )
