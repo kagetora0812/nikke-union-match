@@ -13,7 +13,7 @@ const slots=[{tier:0,a:40,y:8},{tier:2,a:91,y:-4},{tier:0,a:143,y:0},{tier:1,a:1
 const rad=d=>d*Math.PI/180;let angle=0,target=0;
 const cards=groups.map((g,i)=>{const b=document.createElement('button');b.className='card-hit';b.type='button';b.setAttribute('aria-label',g[1]);b.onclick=()=>{if(!suppressClick)choose(i)};ring.append(b);return b});
 const dots=groups.map((g,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',g[1]);b.onclick=()=>selectCard(i,detailMode);$('dots').append(b);return b});
-function data(){if(!snapshot)return null;if(mode!=='TOTAL')return snapshot.months.find(d=>d.id===mode)||null;const a=$('from').value,b=$('to').value;return a===b?snapshot.months.find(d=>d.id===a):snapshot.ranges[a+':'+b]||null}
+function data(){if(!snapshot)return null;if(mode!=='TOTAL')return snapshot.months.find(d=>d.id===mode)||null;const [a,b]=fullPeriod();return !a||!b?null:a.id===b.id?a:snapshot.ranges[a.id+':'+b.id]||null}
 function value(i){const d=data();return fmt(d?[d.sum,d.sum,d.avg,d.n,d.conditionN,d.battleN,d.watchN][i]:null)}
 const TW=768,TH=324,margin=14,CW=740,CH=296;
 function rr(c,x,y,w,h,r){c.beginPath();if(c.roundRect)c.roundRect(x,y,w,h,r);else{c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}}
@@ -127,7 +127,7 @@ const names=['レイド準備期間','ハード攻略・終了期間','報酬配
 const guide=['公式Xでの開催発表から、レイド初日（ノーマル攻略日）まで','レイド2日目（ハード攻略）から、報酬配布前日まで','報酬配布日（月曜日）から7日間','報酬配布週の翌日から、次回レイドの開催発表まで'];
 const empty='<p class="empty">集計データなし</p>';
 const monthLabel=id=>id.replace(/^(\d{4})-(\d{2})$/,(_,y,m)=>`${y}年${Number(m)}月`);
-function periodLabel(){if(!mode)return '—';if(mode==='TOTAL')return `TOTAL / ${monthLabel($('from').value)} ～ ${monthLabel($('to').value)}`;const m=snapshot?.months.find(d=>d.id===mode);return monthLabel(mode)+(m?` ／ 第${m.raid}回ユニオンレイド`:'')}
+function periodLabel(){if(!mode)return '—';if(mode==='TOTAL')return `TOTAL / ${rangeMonthLabel(...fullPeriod())}`;const m=snapshot?.months.find(d=>d.id===mode);return monthLabel(mode)+(m?` ／ 第${m.raid}回ユニオンレイド`:'')}
 function detail(d){if(!d)return empty;const n=d.n,known=d.known,meta=`保存済み募集 ${fmt(d.saved)}件を対象に集計。Xアカウント名ベースの重複除外。取得実績とは集計対象が異なります。`;
 switch(index){case 0:return section('MARKET OVERVIEW',metrics([['募集指揮官数',fmt(n),'名'],['前月からの再募集',fmt(d.previous),d.previous==null?'':'名'],['新規観測',fmt(d.fresh),d.fresh==null?'':'名'],['平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">${meta} 新規観測は新規プレイヤーを意味しません。募集数は移籍成立数ではありません。</p>`;
 case 1:return chart([['レイド準備期間'],['ハード攻略・','終了期間'],['報酬配布・','移籍可能'],['レイド後']],d.counts,d.dates||[])+`<section class="guide"><h2>PHASE GUIDE <span>フェーズ説明</span></h2><dl>${names.map((n,i)=>`<div class="guide-row"><dt>${n}</dt><dd>${guide[i]}</dd></div>`).join('')}</dl></section><p class="hint">ADMIN取得実績。${d.partial?'集計途中。— は未取得。':''}</p>`;
@@ -148,41 +148,36 @@ function dateLabel(a,b=a){
   const start=periodDates(a),end=periodDates(b);
   return start.start&&end.end?`${start.start} ～ ${end.end}${end.partial?'（集計中）':''}`:'期間データなし';
 }
-function currentRange(){return ['from','to'].map(id=>snapshot?.months.find(m=>m.id===$(id).value))}
+function fullPeriod(){const ms=[...(snapshot?.months||[])].sort((a,b)=>a.id.localeCompare(b.id));return [ms[0],ms.at(-1)]}
 function rangeMonthLabel(a,b){return !a||!b?'—':a.id===b.id?monthLabel(a.id):`${monthLabel(a.id)} ～ ${a.id.slice(0,4)===b.id.slice(0,4)?Number(b.id.slice(5))+'月':monthLabel(b.id)}`}
 function refresh(){
   cardData();layout();render();
-  const m=snapshot?.months.find(d=>d.id===mode),[a,b]=currentRange(),total=mode==='TOTAL';
+  const m=snapshot?.months.find(d=>d.id===mode),[a,b]=fullPeriod(),total=mode==='TOTAL';
   $('periods').querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.period===mode)));
   $('periodTitle').textContent=total?'TOTAL':m?monthLabel(m.id):'—';
   $('periodRaid').textContent=total?rangeMonthLabel(a,b):m?.raid?`第${m.raid}回ユニオンレイド`:'';
   $('periodDates').textContent=total?dateLabel(a,b):m?dateLabel(m):'';
-  $('rangeDates').textContent=dateLabel(a,b);
   $('periodToggle').setAttribute('aria-label',`集計期間を選択：${$('periodTitle').textContent} ${$('periodRaid').textContent} ${$('periodDates').textContent}`);
-  $('range').hidden=!total;
   const totalOption=$('periods').querySelector('[data-period="TOTAL"]');
   if(totalOption){totalOption.querySelector('.option-sub').textContent=rangeMonthLabel(a,b);totalOption.querySelector('.option-dates').textContent=dateLabel(a,b)}
 }
 function setupPeriods(){
-  const from=$('from').value,to=$('to').value,ms=[...snapshot.months].sort((a,b)=>b.id.localeCompare(a.id));
-  const latest=ms[0].id,earliest=ms.at(-1).id;
+  const ms=[...snapshot.months].sort((a,b)=>b.id.localeCompare(a.id));
+  const latest=ms[0].id;
   if(mode!=='TOTAL'&&!ms.some(m=>m.id===mode))mode=latest;
   $('periods').replaceChildren(...[{id:'TOTAL'},...ms].map(m=>{
     const b=document.createElement('button');b.type='button';b.className='period-option';b.dataset.period=m.id;
     const title=document.createElement('span'),sub=document.createElement('small'),dates=document.createElement('small');
     title.textContent=m.id==='TOTAL'?'TOTAL':monthLabel(m.id);sub.className='option-sub';dates.className='option-dates';
     sub.textContent=m.raid?`第${m.raid}回ユニオンレイド`:'';dates.textContent=m.id==='TOTAL'?'':dateLabel(m);b.append(title,sub,dates);
-    b.onclick=()=>{mode=m.id;refresh();togglePeriod(m.id==='TOTAL')};return b;
+    b.onclick=()=>{mode=m.id;refresh();togglePeriod(false)};return b;
   }));
-  for(const id of ['from','to'])$(id).replaceChildren(...ms.map(m=>new Option(monthLabel(m.id),m.id)));
-  $('from').value=ms.some(m=>m.id===from)?from:earliest;$('to').value=ms.some(m=>m.id===to)?to:latest;refresh();
+  refresh();
 }
 function togglePeriod(open){$('periodPanel').hidden=!open;$('periodToggle').setAttribute('aria-expanded',String(open))}
 $('periodToggle').onclick=()=>togglePeriod($('periodPanel').hidden);
-$('periodClose').onclick=()=>togglePeriod(false);$('rangeApply').onclick=()=>togglePeriod(false);
+$('periodClose').onclick=()=>togglePeriod(false);
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.period-menu'))togglePeriod(false)});
-$('from').onchange=()=>{if($('from').value>$('to').value)$('to').value=$('from').value;refresh()};
-$('to').onchange=()=>{if($('to').value<$('from').value)$('from').value=$('to').value;refresh()};
 async function loadData(){if(rotating)return;try{const r=await fetch('data.json',{cache:'no-cache'});if(!r.ok)throw Error('data');const next=await r.json();if(next.version!==1||!Array.isArray(next.months)||!next.months.length)throw Error('schema');const changed=JSON.stringify(next)!==JSON.stringify(snapshot);snapshot=next;if(changed)setupPeriods();$('snapshot').textContent=`集計 ${snapshot.asOf} 時点`;$('status').textContent='' }catch(e){$('status').textContent=snapshot?'集計更新に失敗（前回値を表示）':'集計データを読み込めません'}}
 let character=null,playing=false,paused=reduce,rotating=false,watchdog=0,token=0,playAttempt=0;const idle=$('idle'),action=$('action');
 const characterBox=document.querySelector('.character'),characterCanvas=$('characterCanvas');
@@ -301,7 +296,6 @@ $('motion').onclick=()=>{
   $('motion').textContent=paused?'▶':'Ⅱ';$('motion').setAttribute('aria-label',paused?'再生を再開':'再生を停止');
 };
 let lastWheel=0;stage.addEventListener('wheel',e=>{if(e.target.closest('.detail-wrap .card')&&Math.abs(e.deltaY)>Math.abs(e.deltaX)&&e.target.closest('.card').scrollHeight>e.target.closest('.card').clientHeight)return;e.preventDefault();if(performance.now()-lastWheel<230)return;lastWheel=performance.now();const d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX;if(d)browse(d>0?1:-1)},{passive:false});
-$('prev').onclick=()=>browse(-1);$('next').onclick=()=>browse(1);
 stage.addEventListener('pointerdown',e=>{
   if(e.button!==0||e.target.closest('#closeCard'))return;
   drag={x:e.clientX,y:e.clientY,id:e.pointerId,card:e.target.closest('.detail-wrap .card')};
