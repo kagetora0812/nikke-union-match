@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "asOf": "2026-12-02",
+  "months": [
+    {
+      "id": "2026-11",
+      "raid": 46,
+      "partial": false,
+      "counts": [
+        149,
+        110,
+        64,
+        101
+      ],
+      "dates": [
+        "10/24～10/30",
+        "10/31～11/8",
+        "11/9～11/15",
+        "11/16～11/27"
+      ],
+      "sum": 424,
+      "saved": 340,
+      "n": 314,
+      "fresh": 309,
+      "previous": 5,
+      "known": 17,
+      "avg": 584.9,
+      "median": 703,
+      "min": 8,
+      "max": 861,
+      "distribution": [
+        [
+          "700～799",
+          7
+        ],
+        [
+          "その他のLV帯",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "2026-12",
+      "raid": 47,
+      "partial": true,
+      "counts": [
+        33,
+        null,
+        null,
+        null
+      ],
+      "dates": [
+        "11/27～12/4",
+        "未集計",
+        "未集計",
+        "未集計"
+      ],
+      "sum": 33,
+      "saved": 32,
+      "n": 31,
+      "fresh": null,
+      "previous": null,
+      "known": 3,
+      "avg": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "distribution": null
+    }
+  ],
+  "ranges": {
+    "2026-11:2026-12": {
+      "id": "2026-11:2026-12",
+      "partial": true,
+      "counts": [
+        182,
+        110,
+        64,
+        101
+      ],
+      "dates": [],
+      "sum": 457,
+      "saved": 372,
+      "n": 344,
+      "fresh": 339,
+      "previous": null,
+      "known": 20,
+      "avg": 622,
+      "median": 716.5,
+      "min": 8,
+      "max": 950,
+      "distribution": [
+        [
+          "700～799",
+          7
+        ],
+        [
+          "その他のLV帯",
+          13
+        ]
+      ]
+    }
+  },
+  "live": false
+}
