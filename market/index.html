@@ -12,10 +12,10 @@
     <link rel="stylesheet" href="../subpage-nav.css?v=20261121-visual-align-v2">
     <link rel="stylesheet" href="../shared/navigation.css?v=20261121-nav-transparency-v1">
     <link rel="stylesheet" href="../push-notifications/notification-ui.css?v=20261121-visual-align-v2">
-    <link rel="stylesheet" href="market.css?v=20261202-3">
+    <link rel="stylesheet" href="market.css?v=20261202-7">
     <script defer src="charts.js">
     </script>
-    <script defer src="market.js?v=20261202-3">
+    <script defer src="market.js?v=20261202-9">
     </script>
   </head>
   <body class="um-market-page">
@@ -28,6 +28,7 @@
         <canvas id="backCanvas" class="card-layer back" aria-hidden="true">
         </canvas>
         <div class="character">
+          <canvas id="characterCanvas" hidden aria-hidden="true"></canvas>
           <video id="idle" muted autoplay loop playsinline preload="auto" aria-label="キャラクター待機モーション">
           </video>
           <video id="action" class="inactive" muted playsinline preload="none" aria-hidden="true">
@@ -50,8 +51,8 @@
           </svg>
           <span class="period-readout">
             <span id="periodTitle">—</span>
-            <small id="periodRaid" hidden>
-            </small>
+            <small id="periodRaid"></small>
+            <small id="periodDates"></small>
           </span>
         </button>
         <div id="periodPanel" class="period-panel" hidden>
@@ -59,13 +60,15 @@
           </div>
           <div id="periods">
           </div>
-        </div>
-        <div class="range" id="range" hidden>
-          <select id="from" aria-label="開始月">
-          </select>
-          <span>～</span>
-          <select id="to" aria-label="終了月">
-          </select>
+          <div class="range" id="range" hidden>
+            <div class="range-fields">
+              <label>開始月<select id="from" aria-label="開始月"></select></label>
+              <span aria-hidden="true">～</span>
+              <label>終了月<select id="to" aria-label="終了月"></select></label>
+            </div>
+            <p id="rangeDates" class="range-dates"></p>
+            <button type="button" id="rangeApply">閉じる</button>
+          </div>
         </div>
       </div>
       <div id="status" class="status" role="status">
