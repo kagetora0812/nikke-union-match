@@ -117,6 +117,31 @@ box-shadow:0 24px 48px rgba(42,48,54,.13),0 6px 16px rgba(38,47,54,.06),inset 0 
 
 .figure img.figure-pending{opacity:.55;filter:grayscale(.3)}
 
+.cr-about,.cr-connect{display:contents}
+@media (min-width:901px) and (pointer:fine){
+ html:not(.tablet-device) .plate-body{display:grid;grid-template-columns:minmax(0,65fr) minmax(0,35fr);column-gap:26px;padding:34px 42px 28px;align-items:start}
+ html:not(.tablet-device) .plate-body>.profile,html:not(.tablet-device) .plate-body>.cr-rule{grid-column:1/-1}
+ html:not(.tablet-device) .profile{gap:20px;padding-right:44px}
+ html:not(.tablet-device) .identity h2,html:not(.tablet-device) .scene.is-recruit .identity h2{font-size:clamp(24px,2.35vw,32px)}
+ html:not(.tablet-device) .identity .role{font-size:13px;font-weight:600}
+ html:not(.tablet-device) .cr-rule{margin:22px 0 20px}
+ html:not(.tablet-device) .cr-about{display:flex;flex-direction:column;min-width:0}
+ html:not(.tablet-device) .cr-connect{display:flex;flex-direction:column;min-width:0;align-self:stretch;border-left:1px solid rgba(158,170,179,.35);padding-left:24px;gap:14px}
+ html:not(.tablet-device) .cr-label,html:not(.tablet-device) .cr-footer-label{font-size:15px;font-weight:600;letter-spacing:.06em;line-height:1.4}
+ html:not(.tablet-device) .cr-label{margin-bottom:12px}
+ html:not(.tablet-device) .cr-description,html:not(.tablet-device) .scene.is-recruit .cr-description,html:not(.tablet-device) .scene.has-many-links .cr-description{font-size:15px;font-weight:500;line-height:1.8;max-height:clamp(55px,calc(100vh - 320px),230px)}
+ html:not(.tablet-device) .cr-footer{order:-1;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:12px;margin:0}
+ html:not(.tablet-device) .cr-footer-label{gap:7px;flex-basis:auto}
+ html:not(.tablet-device) .cr-footer-label b{font-size:13px;font-weight:600}
+ html:not(.tablet-device) .cr-footer .socials{justify-content:flex-start;width:100%;gap:12px}
+ html:not(.tablet-device) .cr-links-extra{margin:0;flex-direction:column;align-items:flex-start}
+ html:not(.tablet-device) .cr-links-extra a{font-size:13px;min-height:38px;padding:8px 12px;max-width:100%;overflow-wrap:anywhere}
+}
+@media (min-width:901px) and (pointer:fine) and (max-height:680px){
+ html:not(.tablet-device) .plate-body{padding-top:20px;padding-bottom:20px}
+ html:not(.tablet-device) .cr-rule{margin:14px 0 12px}
+ html:not(.tablet-device) .cr-description,html:not(.tablet-device) .scene.is-recruit .cr-description,html:not(.tablet-device) .scene.has-many-links .cr-description{max-height:clamp(40px,calc(100vh - 320px),170px)}
+}
 </style></head><body class="um-creators-page">
 <div id="umSharedNavigation" data-um-nav-root="./"></div>
 <script src="./shared/navigation.js?v=20261203-nav-single-source-v2"></script>
@@ -191,7 +216,7 @@ function makeCard(d,i){
     safeLink(d.union_match_video_url)?`<a href="${esc(safeLink(d.union_match_video_url))}" target="_blank" rel="noopener noreferrer">UNION MATCH 紹介動画</a>`:'',
     safeLink(d.union_match_x_url)?`<a href="${esc(safeLink(d.union_match_x_url))}" target="_blank" rel="noopener noreferrer">UNION MATCH 紹介投稿</a>`:''
   ].filter(Boolean).join('');
- el.innerHTML=`<div class="composition"><div class="figure">${image}</div><section class="plate" aria-label="${esc(d.creator_name)} の紹介"><div class="plate-body"><div class="profile">${d.recruit?'':`<span class="avatar-shell">${avatar}</span>`}<div class="identity"><h2>${esc(d.creator_name)}</h2>${role}</div></div><div class="cr-rule"></div><div class="cr-label">ABOUT</div><div class="cr-description" tabindex="0">${esc(desc)}</div>${extra?`<div class="cr-links-extra">${extra}</div>`:''}<div class="cr-footer"><div class="cr-footer-label"><span>CONNECT</span><b>${d.recruit?'掲載についてお問い合わせ':'公式リンク'}</b></div><div class="socials">${socials}</div></div></div><button class="close" type="button" aria-label="カードを閉じる">${ICON_CLOSE}</button></section><div class="caption"><span class="caption-kicker">${d.recruit?'CREATORS WANTED':'FEATURED CREATOR'}</span><strong>${esc(d.creator_name)}</strong></div></div>`;
+ el.innerHTML=`<div class="composition"><div class="figure">${image}</div><section class="plate" aria-label="${esc(d.creator_name)} の紹介"><div class="plate-body"><div class="profile">${d.recruit?'':`<span class="avatar-shell">${avatar}</span>`}<div class="identity"><h2>${esc(d.creator_name)}</h2>${role}</div></div><div class="cr-rule"></div><div class="cr-about"><div class="cr-label">ABOUT</div><div class="cr-description" tabindex="0">${esc(desc)}</div></div><div class="cr-connect">${extra?`<div class="cr-links-extra">${extra}</div>`:''}<div class="cr-footer"><div class="cr-footer-label"><span>CONNECT</span><b>${d.recruit?'掲載についてお問い合わせ':'公式リンク'}</b></div><div class="socials">${socials}</div></div></div></div><button class="close" type="button" aria-label="カードを閉じる">${ICON_CLOSE}</button></section><div class="caption"><span class="caption-kicker">${d.recruit?'CREATORS WANTED':'FEATURED CREATOR'}</span><strong>${esc(d.creator_name)}</strong></div></div>`;
  const closeBtn=el.querySelector('.close');closeBtn.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();close()});
  el.addEventListener('click',e=>{if(performance.now()<skipClick||e.target.closest('a,button,.cr-description'))return;if(i!==current){go(i);return}if(!expanded)open();});
  el.addEventListener('keydown',e=>{if(e.target!==el)return;if(e.key==='Enter'||e.key===' '){e.preventDefault();if(i!==current)go(i);else if(!expanded)open()}});
