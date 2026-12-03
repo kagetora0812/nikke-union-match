@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "months": [
     {
       "id": "2026-11",
@@ -44,7 +44,7 @@
       "raid": 47,
       "partial": true,
       "counts": [
-        40,
+        45,
         null,
         null,
         null
@@ -55,30 +55,40 @@
         "未集計",
         "未集計"
       ],
-      "sum": 40,
-      "saved": 39,
-      "n": 38,
-      "fresh": 37,
+      "sum": 45,
+      "saved": 44,
+      "n": 42,
+      "fresh": 41,
       "previous": 1,
-      "known": 3,
-      "avg": null,
-      "median": null,
-      "min": null,
-      "max": null,
-      "distribution": null,
+      "known": 7,
+      "avg": 597,
+      "median": 640,
+      "min": 191,
+      "max": 950,
+      "distribution": [
+        [
+          "その他のLV帯",
+          7
+        ]
+      ],
       "begin": null,
-      "returning": null,
-      "mercenaryN": null,
-      "membership": null,
+      "returning": 0,
+      "mercenaryN": 0,
+      "membership": [
+        [
+          "不明",
+          5
+        ]
+      ],
       "conditions": null,
       "conditionN": null,
-      "raidDamageN": null,
-      "singleDamageN": null,
+      "raidDamageN": 0,
+      "singleDamageN": 0,
       "powerN": null,
-      "soloN": null,
+      "soloN": 0,
       "battleN": null,
-      "watchN": null,
-      "classified": 0,
+      "watchN": 0,
+      "classified": 5,
       "changePercent": null
     }
   ],
@@ -87,45 +97,50 @@
       "id": "2026-11:2026-12",
       "partial": true,
       "counts": [
-        189,
+        194,
         110,
         64,
         101
       ],
       "dates": [],
-      "sum": 464,
-      "saved": 379,
-      "n": 351,
-      "fresh": 346,
+      "sum": 469,
+      "saved": 384,
+      "n": 355,
+      "fresh": 350,
       "previous": null,
-      "known": 18,
-      "avg": 646.9,
-      "median": 743.5,
+      "known": 22,
+      "avg": 605.7,
+      "median": 716.5,
       "min": 8,
       "max": 950,
       "distribution": [
         [
           "700～799",
-          7
+          8
         ],
         [
           "その他のLV帯",
-          11
+          14
         ]
       ],
       "begin": null,
-      "returning": null,
-      "mercenaryN": null,
-      "membership": null,
+      "returning": 0,
+      "mercenaryN": 0,
+      "membership": [
+        [
+          "不明",
+          5
+        ]
+      ],
       "conditions": null,
       "conditionN": null,
-      "raidDamageN": null,
-      "singleDamageN": null,
+      "raidDamageN": 0,
+      "singleDamageN": 0,
       "powerN": null,
-      "soloN": null,
+      "soloN": 0,
       "battleN": null,
-      "watchN": null,
-      "classified": 0,
+      "watchN": 0,
+      "classified": 5,
       "changePercent": null
     }
   },
