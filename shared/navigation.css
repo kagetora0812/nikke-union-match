@@ -67,7 +67,9 @@ body.menu-open .um-shared-menu-toggle span:nth-child(3) { transform:translateY(-
 .um-shared-backdrop[hidden] { display:none!important; }
 .um-shared-drawer {
   position:fixed; top:var(--index-header-height); right:0; bottom:0; z-index:1200;
-  box-sizing:border-box; width:min(86vw,340px); height:auto; padding:12px;
+  --um-drawer-width:min(86vw,340px); --um-drawer-row-height:52px;
+  --um-drawer-text-size:14px; --um-drawer-heading-size:12px; --um-drawer-note-size:10px;
+  box-sizing:border-box; width:var(--um-drawer-width); height:auto; padding:12px;
   overflow-x:hidden; overflow-y:auto; background:rgba(13,16,22,.82); color:#fff;
   border:0; box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none;
   transform:translateX(105%); transition:transform .24s ease;
@@ -76,7 +78,7 @@ body.menu-open .um-shared-drawer { transform:translateX(0); }
 .um-shared-drawer-head {
   display:flex; align-items:center; justify-content:space-between;
   box-sizing:border-box; min-height:48px; padding:0 6px 10px;
-  color:#1ab0f1; font:800 12px "Teko",sans-serif; letter-spacing:.16em;
+  color:#1ab0f1; font:800 var(--um-drawer-heading-size) "Teko",sans-serif; letter-spacing:.16em;
 }
 .um-shared-drawer-head button {
   width:38px; height:38px; padding:0; background:transparent; border:0;
@@ -84,11 +86,11 @@ body.menu-open .um-shared-drawer { transform:translateX(0); }
 }
 .um-shared-drawer > :is(a,button) {
   display:flex; align-items:center; box-sizing:border-box; flex:0 0 auto;
-  width:calc(100% - 28px); min-height:52px; height:52px;
+  width:calc(100% - 28px); min-height:var(--um-drawer-row-height); height:var(--um-drawer-row-height);
   margin:0 14px; padding:0; color:#fff; background:transparent;
   border:0; border-bottom:1px solid rgba(255,255,255,.10);
   border-radius:0; text-align:left; text-decoration:none;
-  font:500 14px/1.35 "Noto Sans JP",sans-serif; cursor:pointer;
+  font:500 var(--um-drawer-text-size)/1.35 "Noto Sans JP",sans-serif; cursor:pointer;
   transition:background-color .18s ease,color .18s ease;
   -webkit-tap-highlight-color:transparent;
 }
@@ -97,10 +99,18 @@ body.menu-open .um-shared-drawer { transform:translateX(0); }
 .um-shared-disclaimer {
   box-sizing:border-box; margin:0 14px 8px; padding:12px 0 0;
   border-top:1px solid rgba(255,255,255,.10); color:rgba(255,255,255,.48);
-  font:700 10px/1.7 "Noto Sans JP",sans-serif; letter-spacing:.01em;
+  font:700 var(--um-drawer-note-size)/1.7 "Noto Sans JP",sans-serif; letter-spacing:.01em;
 }
 @media (hover:hover) and (pointer:fine) {
   .um-shared-drawer > :is(a,button):hover { background:rgba(255,255,255,.065); color:#fff; }
+}
+
+/* Match MARKET's desktop-only device rule; physical tablets keep their existing drawer. */
+@media (min-width:901px) and (pointer:fine) {
+  html:not(.tablet-device) .um-shared-drawer {
+    --um-drawer-width:min(86vw,400px); --um-drawer-row-height:56px;
+    --um-drawer-text-size:16px; --um-drawer-heading-size:15px; --um-drawer-note-size:11px;
+  }
 }
 
 /* Four footer cells, 1366px and below, including resized PC browser windows. */
@@ -147,8 +157,7 @@ body.form-keyboard-open .um-index-footer { visibility:hidden!important; pointer-
   .um-shared-menu-toggle { flex-basis:34px; width:34px; height:34px; }
   .um-shared-menu-toggle span { width:24px; }
   .um-shared-header .um-notification-bell { right:58px; }
-  .um-shared-drawer { width:min(94vw,440px); }
-  .um-shared-drawer > :is(a,button) { min-height:48px; height:48px; }
+  .um-shared-drawer { --um-drawer-width:min(94vw,440px); --um-drawer-row-height:48px; }
 }
 @media (max-width:360px) {
   .um-shared-menu-toggle { flex-basis:32px; width:32px; height:32px; }

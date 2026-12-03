@@ -23,13 +23,9 @@
   const brand = isIndex
     ? `<button id="videoTopSwitch" class="um-shared-brand" type="button" aria-label="動画トップへ戻る" title="TOP">${logo}</button>`
     : `<a class="um-shared-brand" href="${href('index.html#videoHero')}" aria-label="UNION MATCH TOPへ戻る">${logo}</a>`;
-  const navActions = isIndex
-    ? [['top','ホーム'],['commander','指揮官を見る'],['union','ユニオンを見る'],['register','募集登録'],['manage','PASS管理']]
-      .map(([action,label]) => `<button type="button" data-menu-action="${action}">${label}</button>`).join('')
-    : [['index.html#videoHero','ホーム'],['index.html?view=commander#listPage','指揮官を見る'],
-       ['index.html?view=union#listPage','ユニオンを見る'],['index.html#registerPage','募集登録'],
-       ['index.html#managePage','PASS管理']]
-      .map(([path,label]) => `<a href="${href(path)}">${label}</a>`).join('');
+  const menuAction = (action,path,label) => isIndex
+    ? `<button type="button" data-menu-action="${action}">${label}</button>`
+    : `<a href="${href(path)}">${label}</a>`;
   const item = (type,attr,icon,label) => `<${type} class="um-footer-item" ${attr}>${icon}<span>${label}</span></${type}>`;
   const footer = isIndex
     ? item('button','type="button" data-um-home',icons[0],'ホーム')
@@ -50,9 +46,14 @@
     <div id="siteMenuBackdrop" class="um-shared-backdrop" hidden></div>
     <aside id="siteMenuDrawer" class="um-shared-drawer" aria-hidden="true">
       <div class="um-shared-drawer-head"><span>MENU</span><button id="siteMenuClose" type="button" aria-label="メニューを閉じる">×</button></div>
-      ${navActions}
-      <button type="button" class="um-notification-menu-entry" data-um-notification-open>プッシュ通知設定</button>
+      ${menuAction('top','index.html#videoHero','ホーム')}
+      ${menuAction('commander','index.html?view=commander#listPage','指揮官を見る')}
+      ${menuAction('union','index.html?view=union#listPage','ユニオンを見る')}
       <a href="${href('html/union-list.html')}">ユニオンリスト</a>
+      <a href="${href('market/')}">指揮官募集の統計</a>
+      ${menuAction('register','index.html#registerPage','募集登録')}
+      ${menuAction('manage','index.html#managePage','PASS管理')}
+      <button type="button" class="um-notification-menu-entry" data-um-notification-open>プッシュ通知設定</button>
       <a href="${href(isIndex ? 'bot.html?um_source=index' : 'bot.html')}">Discord BOT</a>
       <a href="${href('creators.html')}">応援クリエイター</a>
       <div class="um-shared-disclaimer">このサイトはSHIFT UPが提供する「勝利の女神：NIKKE」の公式サイトではありません。<br>ファンサイトです。</div>
