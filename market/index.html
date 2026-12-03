@@ -7,21 +7,20 @@
     <meta name="theme-color" content="#080b12">
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <script>(()=>{const ua=navigator.userAgent||"",platform=navigator.platform||"";if(/iPad/i.test(ua)||(platform==="MacIntel"&&navigator.maxTouchPoints>1)||(/Android/i.test(ua)&&!/Mobile/i.test(ua)))document.documentElement.classList.add("tablet-device")})();</script>
     <title>UNION MARKET | UNION MATCH</title>
     <link rel="stylesheet" href="../subpage-nav.css?v=20261121-visual-align-v2">
-    <link rel="stylesheet" href="../shared/navigation.css?v=20261121-nav-transparency-v1">
+    <link rel="stylesheet" href="../shared/navigation.css?v=20261203-nav-single-source-v2">
     <link rel="stylesheet" href="../push-notifications/notification-ui.css?v=20261121-visual-align-v2">
-    <link rel="stylesheet" href="market.css?v=20261203-6">
-    <script defer src="charts.js">
+    <link rel="stylesheet" href="market.css?v=20261203-7">
+    <script defer src="charts.js?v=20261203-7">
     </script>
-    <script defer src="market.js?v=20261203-6">
+    <script defer src="market.js?v=20261203-7">
     </script>
   </head>
   <body class="um-market-page">
     <div id="umSharedNavigation" data-um-nav-root="../">
     </div>
-    <script src="../shared/navigation.js?v=20261120-shared-nav-v1">
+    <script src="../shared/navigation.js?v=20261203-nav-single-source-v2">
     </script>
     <main id="marketMain" aria-label="UNION MARKET">
       <section id="stage" class="stage" aria-label="縦横にスワイプしてデータカードを切替">
@@ -39,6 +38,7 @@
         <div class="detail-wrap" id="details" hidden>
           <article class="card" id="card" aria-live="polite">
           </article>
+          <svg id="detailTrace" class="detail-trace" aria-hidden="true" hidden><rect x="1.5" y="1.5" pathLength="100"/></svg>
         </div>
       </section>
       <div class="period-menu">

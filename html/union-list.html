@@ -7,7 +7,7 @@
   <title>NIKKE UNION MATCH - ユニオンリスト</title>
   <meta name="description" content="NIKKE UNION MATCHを現在利用中のユニオン一覧です。募集中のユニオンは募集記事から応募できます。">
 
-  <link rel="stylesheet" href="../style.css?v=20261120-menu-single-handler-v1">
+  <link rel="stylesheet" href="../style.css?v=20261203-nav-single-source-v2">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Teko:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;600;700;800;900&display=swap">
   <style>
     body {
@@ -321,7 +321,7 @@
 
     }
 
-    @media screen and (max-width: 1366px) {
+    @media screen and (max-width: 1366px), screen and (pointer:coarse) {
       /*
         Smartphone / Tablet:
         browser viewport itself is locked.
@@ -363,7 +363,7 @@
         min-height: 0 !important;
         max-height: none !important;
         margin: 0 auto !important;
-        padding: calc(30px + var(--index-header-height)) 18px calc(60px + var(--um-nav-bar-height) + env(safe-area-inset-bottom)) !important;
+        padding: calc(30px + var(--index-header-height)) 18px calc(60px + var(--um-nav-footer-space)) !important;
         background: #f2f5f7 !important;
         overflow-x: hidden !important;
         overflow-y: auto !important;
@@ -407,7 +407,7 @@
 
 
       body > main.union-list-page {
-        padding: calc(14px + var(--index-header-height)) 8px calc(40px + var(--um-nav-bar-height) + env(safe-area-inset-bottom)) !important;
+        padding: calc(14px + var(--index-header-height)) 8px calc(40px + var(--um-nav-footer-space)) !important;
       }
 
       
@@ -440,13 +440,13 @@
     }
   </style>
   <link rel="stylesheet" href="../subpage-nav.css?v=20261121-visual-align-v2">
-  <link rel="stylesheet" href="../shared/navigation.css?v=20261121-nav-transparency-v1">
+  <link rel="stylesheet" href="../shared/navigation.css?v=20261203-nav-single-source-v2">
 <link rel="stylesheet" href="../push-notifications/notification-ui.css?v=20261121-visual-align-v2">
 </head>
 
 <body class="um-union-list-page">
   <div id="umSharedNavigation" data-um-nav-root="../"></div>
-  <script src="../shared/navigation.js?v=20261120-shared-nav-v1"></script>
+  <script src="../shared/navigation.js?v=20261203-nav-single-source-v2"></script>
 
   <main class="union-list-page">
 

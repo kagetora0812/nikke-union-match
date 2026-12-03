@@ -342,7 +342,7 @@ body {
    The page-root color is black for the iOS Home Screen status bar;
    an independent light underlay preserves the existing translucent header
    and guide canvas. No shared navigation rules are changed. */
-@media (max-width:1366px) {
+@media (max-width:1366px), (pointer:coarse) {
   html:has(body.um-guide-page),
   body.um-guide-page {
     height:100%;
@@ -368,7 +368,7 @@ body {
     z-index:1;
     top:var(--index-header-height);
     right:0;
-    bottom:calc(var(--um-nav-bar-height) + env(safe-area-inset-bottom));
+    bottom:var(--um-nav-footer-space);
     left:0;
     height:auto;
     min-height:0;

@@ -1,12 +1,12 @@
 /* Shared navigation — the only public header / hamburger / drawer / footer stylesheet. */
-:root { --index-header-height:64px; --um-nav-bar-height:68px; --um-nav-surface:rgba(5,7,10,.72); }
+:root { --index-header-height:64px; --um-nav-bar-height:68px; --um-nav-footer-space:0px; --um-nav-surface:rgba(5,7,10,.72); }
 @media (max-width:600px) { :root { --index-header-height:58px; } }
 
 /* Preserve each page's existing content scroll model. */
 body:is(.um-creators-page,.um-union-list-page,.um-guide-page) { padding-top:var(--index-header-height); }
-@media (max-width:1366px) {
-  body:is(.um-creators-page,.um-union-list-page,.um-guide-page) { padding-bottom:calc(var(--um-nav-bar-height) + env(safe-area-inset-bottom)); }
-}
+@media (max-width:1366px) { :root { --um-nav-footer-space:calc(var(--um-nav-bar-height) + env(safe-area-inset-bottom)); } }
+html.tablet-device { --um-nav-footer-space:calc(var(--um-nav-bar-height) + env(safe-area-inset-bottom)); }
+body:is(.um-creators-page,.um-union-list-page,.um-guide-page) { padding-bottom:var(--um-nav-footer-space); }
 /* INDEX previously reserved a sticky header row at tablet/browser widths.
    Keep exactly that layout space while the shared header remains fixed. */
 @media (min-width:601px) and (max-width:1024px) {
@@ -112,7 +112,7 @@ body.menu-open .um-shared-drawer { transform:translateX(0); }
 html.tablet-device .um-shared-footer { display:flex; }
 .um-shared-footer {
   position:fixed; left:0; right:0; bottom:0; z-index:220;
-  box-sizing:border-box; width:100%; height:calc(var(--um-nav-bar-height) + env(safe-area-inset-bottom));
+  box-sizing:border-box; width:100%; height:var(--um-nav-footer-space);
   padding:0 0 env(safe-area-inset-bottom); align-items:stretch; justify-content:space-between;
   border:0; border-top:1px solid rgba(255,255,255,.12);
   background:var(--um-nav-surface); box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none;

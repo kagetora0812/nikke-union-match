@@ -1,6 +1,6 @@
 "use strict";
 const $=id=>document.getElementById(id);
-const groups=[['X RECRUITMENT','X募集投稿数','取得した募集投稿数'],['RECRUITMENT TIMELINE','募集投稿時期の推移','取得した募集投稿数'],['SYNCHRO LEVEL','シンクロレベル分布','平均シンクロLV'],['MEMBERSHIP TYPE','加入希望タイプ','募集指揮官数'],['UNION PREFERENCES','希望するユニオン条件','条件記載あり'],['BATTLE RECORDS','戦闘・レイド実績','戦闘情報あり'],['INTERESTING POSTS','面白募集投稿','該当指揮官数']];
+const groups=[['X RECRUITMENT','X募集投稿数','取得した募集総数'],['RECRUITMENT TIMELINE','募集投稿時期の推移','取得した募集総数'],['SYNCHRO LEVEL','シンクロレベル分布','平均シンクロLV'],['MEMBERSHIP TYPE','加入希望タイプ','募集指揮官総数'],['UNION PREFERENCES','希望するユニオン条件','条件記載の総数'],['COMBAT DATA DISCLOSURE','戦力情報の開示状況','戦力情報の記載総数'],['INTERESTING POSTS','面白募集投稿','該当指揮官総数']];
 const labels=groups.map(g=>g.slice(0,2));
 const icons=[['M11 50V45Q11 34 24 34T37 45V50','M40 36Q53 36 53 47V50','M24 28A8 8 0 1 0 24 12A8 8 0 1 0 24 28','M43 28A7 7 0 1 0 43 14'],['M10 52V43M23 52V35M36 52V27M49 52V17M9 33Q31 29 51 9M39 9H51V21'],['M11 22L32 11L53 22L32 33Z','M11 32L32 43L53 32','M11 42L32 53L53 42'],['M11 31A21 21 0 0 1 48 17L53 22','M53 10V22H41','M53 33A21 21 0 0 1 16 47L11 42','M11 54V42H23'],['M10 15H54M10 32H54M10 49H54','M22 10V20M43 27V37M27 44V54'],['M8 32H20L26 15L36 48L43 32H56'],['M32 8L39 24L56 26L43 38L46 55L32 47L18 55L21 38L8 26L25 24Z']];
 
@@ -17,13 +17,12 @@ function data(){if(!snapshot)return null;if(mode!=='TOTAL')return snapshot.month
 function value(i){const d=data();return fmt(d?[d.sum,d.sum,d.avg,d.n,d.conditionN,d.battleN,d.watchN][i]:null)}
 const TW=768,TH=324,margin=14,CW=740,CH=296;
 function rr(c,x,y,w,h,r){c.beginPath();if(c.roundRect)c.roundRect(x,y,w,h,r);else{c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}}
-function texture(i,selected=false){const c=document.createElement('canvas');c.width=TW;c.height=TH;const x=c.getContext('2d'),unused=false;x.translate(margin,margin);
+function texture(i){const c=document.createElement('canvas');c.width=TW;c.height=TH;const x=c.getContext('2d');x.translate(margin,margin);
  // Simple Card 05: clear tile, restrained white edge and a subdued gray brand.
  const ink='#193c53',muted='#435965',edge='rgba(255,255,255,.96)';
  x.save();rr(x,1,2,CW-2,CH-2,28);x.shadowColor='rgba(65,85,100,.16)';x.shadowBlur=14;x.shadowOffsetY=5;x.fillStyle='rgba(210,220,226,.36)';x.fill();x.restore();
  rr(x,1,1,CW-2,CH-2,28);const glass=x.createLinearGradient(0,0,CW,CH);glass.addColorStop(0,'rgba(240,245,248,.28)');glass.addColorStop(.5,'rgba(255,255,255,.12)');glass.addColorStop(1,'rgba(218,229,235,.27)');x.fillStyle=glass;x.fill();x.lineWidth=2.6;x.strokeStyle=edge;x.shadowColor='rgba(255,255,255,.36)';x.shadowBlur=7;x.stroke();x.shadowBlur=0;
  rr(x,3.5,3.5,CW-7,CH-7,25);x.strokeStyle='rgba(112,137,151,.17)';x.lineWidth=1;x.stroke();
- if(selected){rr(x,1,1,CW-2,CH-2,28);x.strokeStyle='rgba(210,244,255,.88)';x.lineWidth=2;x.stroke()}
  // Icon window retains its clear, contrasting material; no diffuse blur on the symbol.
  const tx=42,ty=118,ts=131;rr(x,tx,ty,ts,ts,23.5);const tile=x.createLinearGradient(tx,ty,tx+ts,ty+ts);tile.addColorStop(0,'rgba(255,255,255,.68)');tile.addColorStop(1,'rgba(255,255,255,.31)');x.fillStyle=tile;x.fill();x.strokeStyle='rgba(255,255,255,.96)';x.lineWidth=1.4;x.stroke();
  x.save();x.translate(tx+ts*.12,ty+ts*.12);x.scale(ts*.76/64,ts*.76/64);x.strokeStyle='#344955';x.lineWidth=4.5;x.lineCap='round';x.lineJoin='round';x.shadowColor='rgba(255,255,255,.32)';x.shadowBlur=1;for(const path of icons[i])x.stroke(new Path2D(path));x.restore();
@@ -35,8 +34,8 @@ function texture(i,selected=false){const c=document.createElement('canvas');c.wi
 function makeEdgeReflection(){
   const c=document.createElement('canvas');c.width=TW;c.height=TH;const x=c.getContext('2d');
   x.translate(margin,margin);const g=x.createLinearGradient(0,0,66,66);
-  g.addColorStop(0,'rgba(113,204,223,.48)');g.addColorStop(.45,'rgba(113,204,223,.42)');g.addColorStop(1,'rgba(113,204,223,0)');
-  x.strokeStyle=g;x.lineWidth=3;x.lineCap='round';x.beginPath();x.moveTo(1.5,72);x.lineTo(1.5,29.5);x.arcTo(1.5,1.5,29.5,1.5,28);x.lineTo(86,1.5);x.stroke();
+  g.addColorStop(0,'rgba(113,204,223,.82)');g.addColorStop(.45,'rgba(113,204,223,.72)');g.addColorStop(1,'rgba(113,204,223,0)');
+  x.strokeStyle=g;x.lineWidth=4;x.lineCap='round';x.beginPath();x.moveTo(1.5,72);x.lineTo(1.5,29.5);x.arcTo(1.5,1.5,29.5,1.5,28);x.lineTo(86,1.5);x.stroke();
   return c;
 }
 const edgeReflection=makeEdgeReflection(),rightReflection=document.createElement('canvas');
@@ -90,7 +89,7 @@ function layout(){
       if(part.length<2)return;
       const vertices=[];for(const c of part)for(const [q,v] of [[c.top,0],[c.bottom,1]])vertices.push((q.x/w*2-1)*q.k,(1-q.y/h*2)*q.k,q.k,c.u,v);
       const depth=Math.cos((part[0].theta+part.at(-1).theta)/2);
-      const side=Math.sin(a)*(flip?-1:1),strength=(isFront?.18:.055)+(isFront?.42:.10)*Math.abs(side);
+      const side=Math.sin(a)*(flip?-1:1),strength=(isFront?.36:.11)+(isFront?.46:.16)*Math.abs(side);
        items.push({i,z:depth,front:isFront,lightLeft:strength*(1-side)*.5,lightRight:strength*(1+side)*.5,opacity:isFront?1:(mobile?.78+.10*(1+depth):.48+.14*(1+z)),vertices,cols:part});
     };
     if(!mobile){add(cols,front);continue;}
@@ -116,20 +115,37 @@ function animate(onSettled){
   };
   tick();
 }
+// A single cyan trace travels around the opened card, independently of its scroll content.
+const detailTrace=$('detailTrace'),tracePath=detailTrace.querySelector('rect');
+let traceAnimation=null;
+function stopDetailTrace(){if(traceAnimation){traceAnimation.cancel();traceAnimation=null}detailTrace.hidden=true}
+function startDetailTrace(){
+  stopDetailTrace();if(reduce||!tracePath.animate)return;
+  const wrap=$('details').getBoundingClientRect(),card=$('card'),r=card.getBoundingClientRect();
+  if(!r.width||!r.height)return;
+  const radius=parseFloat(getComputedStyle(card).borderTopLeftRadius)||28;
+  Object.assign(detailTrace.style,{left:(r.left-wrap.left)+'px',top:(r.top-wrap.top)+'px',width:r.width+'px',height:r.height+'px'});
+  tracePath.setAttribute('width',Math.max(0,r.width-3));tracePath.setAttribute('height',Math.max(0,r.height-3));tracePath.setAttribute('rx',Math.max(0,radius-1.5));
+  detailTrace.hidden=false;
+  const animation=tracePath.animate([{strokeDashoffset:'0',opacity:0},{opacity:1,offset:.10},{opacity:1,offset:.86},{strokeDashoffset:'-100',opacity:0}],{duration:1500,easing:'linear',fill:'forwards'});
+  traceAnimation=animation;
+  animation.onfinish=()=>{if(traceAnimation===animation)stopDetailTrace()};
+}
+new ResizeObserver(()=>{if(traceAnimation)stopDetailTrace()}).observe(stage);
 function closeCard(){
   // Keep the current angle and compact selection; do not re-open on the next swipe.
   detailMode=false;
-  $('details').hidden=true;
+  stopDetailTrace();$('details').hidden=true;
   layout();updateDots();
 }
 function selectCard(i,expand){
   rotating=true;
   detailMode=expand;
   index=(i%N+N)%N;
-  $('details').hidden=true;
+  stopDetailTrace();$('details').hidden=true;
   target=nearest(rad(slots[index].a),angle);
   updateDots();
-  animate(()=>{if(detailMode){render();$('details').hidden=false}rotating=false});
+  animate(()=>{if(detailMode){render();$('details').hidden=false;startDetailTrace()}rotating=false});
 }
 function choose(i){selectCard(i,true)}
 function browse(delta){selectCard(index<0?(delta>0?0:N-1):index+delta,detailMode)}
@@ -139,13 +155,13 @@ const guide=['公式Xでの開催発表から、レイド初日（ノーマル�
 const empty='<p class="empty">集計データなし</p>';
 const monthLabel=id=>id.replace(/^(\d{4})-(\d{2})$/,(_,y,m)=>`${y}年${Number(m)}月`);
 function periodLabel(){if(!mode)return '—';if(mode==='TOTAL')return `TOTAL / ${rangeMonthLabel(...fullPeriod())}`;const m=snapshot?.months.find(d=>d.id===mode);return monthLabel(mode)+(m?` ／ 第${m.raid}回ユニオンレイド`:'')}
-function detail(d){if(!d)return empty;const n=d.n,known=d.known,meta=`保存済み募集 ${fmt(d.saved)}件を対象に集計。Xアカウント名ベースの重複除外。取得実績とは集計対象が異なります。`;
-switch(index){case 0:return section('X募集投稿の内訳',metrics([['募集指揮官数',fmt(n),'名'],['前月からの再募集',fmt(d.previous),d.previous==null?'':'名'],['新規観測',fmt(d.fresh),d.fresh==null?'':'名'],['平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">${meta} 新規観測は新規プレイヤーを意味しません。募集数は移籍成立数ではありません。</p>`;
-case 1:return chart([['レイド準備期間'],['ハード攻略・','終了期間'],['報酬配布・','移籍可能'],['レイド後']],d.counts,d.dates||[])+`<section class="guide"><h2>PHASE GUIDE <span>フェーズ説明</span></h2><dl>${names.map((n,i)=>`<div class="guide-row"><dt>${n}</dt><dd>${guide[i]}</dd></div>`).join('')}</dl></section><p class="hint">ADMIN取得実績。${d.partial?'集計途中。— は未取得。':''}</p>`;
+function detail(d){if(!d)return empty;const n=d.n,known=d.known,meta=`保存された募集投稿${fmt(d.saved)}件をもとに、同じXアカウントの重複を除いて集計しています。`;
+switch(index){case 0:return section('X募集投稿の内訳',metrics([['募集指揮官数',fmt(n),'名'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名'],[mode==='TOTAL'?'集計期間内の初回募集':'今月初めて募集を確認した指揮官',fmt(d.fresh),d.fresh==null?'':'名'],['平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">${meta}</p>`;
+case 1:return chart([['レイド準備'],['ハード攻略'],['報酬配布'],['レイド後']],d.counts,d.dates||[])+`<section class="guide"><h2>PHASE GUIDE <span>フェーズ説明</span></h2><dl>${names.map((n,i)=>`<div class="guide-row"><dt>${n}</dt><dd>${guide[i]}</dd></div>`).join('')}</dl></section>`;
 case 2:return section('SYNCHRO LEVEL DISTRIBUTION',(d.distribution?.length?chart(d.distribution.map(r=>[r[0]]),d.distribution.map(r=>r[1])):empty)+metrics([['最低LV',fmt(d.min)],['中央値',fmt(d.median)],['最高LV',fmt(d.max)],['有効集計人数',fmt(known),'名',`保存済み指揮官 ${fmt(n)}名中`]]))+`<p class="hint">確認できたSLVのみ集計。少数の区分は統合または非表示。</p>`;
-case 3:return section('指揮官の募集状況',metrics([['新規観測',fmt(d.fresh),d.fresh==null?'':'名'],['前月からの再募集',fmt(d.previous),d.previous==null?'':'名'],['初心者（自己申告）',fmt(d.begin),''],['復帰勢（自己申告）',fmt(d.returning),'']]))+section('加入希望形態',d.membership?.length?hbars(d.membership.map(r=>r[0]),d.membership.map(r=>r[1])):empty);
+case 3:return section('指揮官の募集状況',metrics([[mode==='TOTAL'?'集計期間内の初回募集':'今月初めて募集を確認した指揮官',fmt(d.fresh),d.fresh==null?'':'名'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名'],['初心者（自己申告）',fmt(d.begin),''],['復帰勢（自己申告）',fmt(d.returning),'']]))+section('加入希望の内訳',d.membership?.length?hbars(d.membership.map(r=>r[0]),d.membership.map(r=>r[1])):empty);
 case 4:return section('観測された希望条件',d.conditions?.length?hbars(d.conditions.map(r=>r[0]),d.conditions.map(r=>r[1])):empty);
-case 5:return section('戦闘情報の記載状況',metrics([['ユニオンレイド総ダメージ',fmt(d.raidDamageN)],['1凸ダメージ',fmt(d.singleDamageN)],['戦闘力',fmt(d.powerN)],['ソロレイド戦績',fmt(d.soloN)]]))+empty;
+case 5:return section('開示された戦力情報の内訳',metrics([['ユニオンレイド総ダメージ',fmt(d.raidDamageN)],['1凸ダメージ',fmt(d.singleDamageN)],['戦闘力',fmt(d.powerN)],['ソロレイド戦績',fmt(d.soloN)]]))+empty;
 case 6:return section('面白募集投稿',empty);}}
 function render(){if(index<0||!detailMode)return;const d=data(),g=groups[index];$('card').innerHTML=`<button type="button" id="closeCard" class="close" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="card-top"><div class="brand">${periodLabel()}${d?.partial?'（集計途中）':''}</div><div class="count">${String(index+1).padStart(2,'0')} / 07</div></div><div class="data"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 64 64">${icons[index].map(p=>`<path d="${p}"/>`).join('')}</svg></div><div class="labels"><div class="en">${g[0]}</div><div class="ja">${g[1]}</div></div><div class="total"><div class="number">${value(index)}${d&&value(index)!=='—'?(index<2?'<small>件</small>':index===3?'<small>名</small>':''):''}</div><div class="total-label">${g[2]}</div></div></div>${detail(d)}<div class="foot"><span>UNION MARKET</span><span>${snapshot?.asOf||''}</span></div>`;$('closeCard').onclick=closeCard;$('card').scrollTop=0}
 // Use the recorded ADMIN phase labels; for an open period end at the snapshot date.

@@ -3651,11 +3651,7 @@ html body .slv .slv-label {
 }
 
 
-/* Index header height is shared by the hero, scroll viewport and drawer. */
-:root { --index-header-height: 64px; }
-@media screen and (max-width: 600px) {
-  :root { --index-header-height: 58px; }
-}
+/* Header height is defined by shared/navigation.css. */
 
 /* =========================================================
    v15 VIDEO TOP / HEADER / MOBILE+TABLET NAV

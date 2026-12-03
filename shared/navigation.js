@@ -1,6 +1,10 @@
 /* Public-site navigation: a single template and one menu state controller. */
 (() => {
   'use strict';
+  // Physical tablets keep the shared footer in both orientations.
+  const ua = navigator.userAgent || '', platform = navigator.platform || '';
+  const tablet = /iPad/i.test(ua) || (platform === 'MacIntel' && navigator.maxTouchPoints > 1) || (/Android/i.test(ua) && !/Mobile/i.test(ua));
+  document.documentElement.classList.toggle('tablet-device', tablet);
   const host = document.getElementById('umSharedNavigation');
   if (!host || host.dataset.umNavReady === 'true') return;
   host.dataset.umNavReady = 'true';
