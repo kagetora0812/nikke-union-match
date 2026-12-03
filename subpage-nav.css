@@ -30,3 +30,8 @@ html:has(body.um-guide-page){scrollbar-gutter:stable}
 @media (max-width:1024px) { :root { --um-form-top-gap: 34px; } }
 html.tablet-device { --um-form-top-gap: 34px; }
 @media (max-width:600px) { :root { --um-form-title-size: 21px; } }
+
+/* Shared MARKET / CREATOR expanded-card width for phones and physical tablets. */
+@media(max-width:1024px) { :root { --um-showcase-card-width:min(760px,80vw); } }
+html.tablet-device { --um-showcase-card-width:min(760px,80vw); }
+@media(max-width:600px) { :root,html.tablet-device { --um-showcase-card-width:90vw; } }
