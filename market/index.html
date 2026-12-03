@@ -12,10 +12,10 @@
     <link rel="stylesheet" href="../subpage-nav.css?v=20261121-visual-align-v2">
     <link rel="stylesheet" href="../shared/navigation.css?v=20261121-nav-transparency-v1">
     <link rel="stylesheet" href="../push-notifications/notification-ui.css?v=20261121-visual-align-v2">
-    <link rel="stylesheet" href="market.css?v=20261203-5">
+    <link rel="stylesheet" href="market.css?v=20261203-6">
     <script defer src="charts.js">
     </script>
-    <script defer src="market.js?v=20261203-5">
+    <script defer src="market.js?v=20261203-6">
     </script>
   </head>
   <body class="um-market-page">
@@ -29,9 +29,7 @@
         </canvas>
         <div class="character">
           <canvas id="characterCanvas" hidden aria-hidden="true"></canvas>
-          <video id="idle" muted autoplay loop playsinline preload="auto" aria-label="キャラクター待機モーション">
-          </video>
-          <video id="action" class="inactive" muted playsinline preload="none" aria-hidden="true">
+          <video id="idle" muted autoplay loop playsinline preload="auto" aria-label="キャラクターループモーション">
           </video>
         </div>
         <canvas id="frontCanvas" class="card-layer front" aria-hidden="true">

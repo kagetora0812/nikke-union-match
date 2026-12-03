@@ -123,13 +123,13 @@ function closeCard(){
   layout();updateDots();
 }
 function selectCard(i,expand){
-  beginRotation();
+  rotating=true;
   detailMode=expand;
   index=(i%N+N)%N;
   $('details').hidden=true;
   target=nearest(rad(slots[index].a),angle);
   updateDots();
-  animate(()=>{if(detailMode){render();$('details').hidden=false}endRotation()});
+  animate(()=>{if(detailMode){render();$('details').hidden=false}rotating=false});
 }
 function choose(i){selectCard(i,true)}
 function browse(delta){selectCard(index<0?(delta>0?0:N-1):index+delta,detailMode)}
@@ -190,18 +190,18 @@ $('periodToggle').onclick=()=>togglePeriod($('periodPanel').hidden);
 $('periodClose').onclick=()=>togglePeriod(false);
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.period-menu'))togglePeriod(false)});
 async function loadData(){if(rotating)return;try{const r=await fetch('data.json',{cache:'no-cache'});if(!r.ok)throw Error('data');const next=await r.json();if(next.version!==1||!Array.isArray(next.months)||!next.months.length)throw Error('schema');const changed=JSON.stringify(next)!==JSON.stringify(snapshot);snapshot=next;if(changed)setupPeriods();$('snapshot').textContent=`集計 ${snapshot.asOf} 時点`;$('status').textContent='' }catch(e){$('status').textContent=snapshot?'集計更新に失敗（前回値を表示）':'集計データを読み込めません'}}
-let character=null,playing=false,paused=reduce,rotating=false,watchdog=0,token=0,playAttempt=0;const idle=$('idle'),action=$('action');
+let character=null,paused=reduce,rotating=false;const idle=$('idle');
 const characterBox=document.querySelector('.character'),characterCanvas=$('characterCanvas');
 const appleMobile=/iPad|iPhone|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-let packed=false,packedDraw=null,packedFrame=0,packedLast=null,packedTime=-1;
+let packedDraw=null,packedTime=-1;
 function transform(v,t){t=t||{scale:1,x:0,y:0};v.style.transform=`translate(${t.x*100}%,${t.y*100}%) scale(${t.scale})`}
 function fitCharacter(){
   if(!character)return;
   const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;
-  const bounds=kind=>{const b=character[kind+'Bounds']||[0,0,1,1],t=character[kind+'Transform']||{scale:1,x:0,y:0};return [.5+(b[0]-.5)*t.scale+t.x,1+(b[1]-1)*t.scale+t.y,.5+(b[2]-.5)*t.scale+t.x,1+(b[3]-1)*t.scale+t.y]};
-  const a=bounds('idle'),b=character.action?bounds('action'):a,top=Math.min(a[1],b[1]),bottom=Math.max(a[3],b[3]);
+  const b=character.idleBounds||[0,0,1,1],t=character.idleTransform||{scale:1,x:0,y:0};
+  const a=[.5+(b[0]-.5)*t.scale+t.x,1+(b[1]-1)*t.scale+t.y,.5+(b[2]-.5)*t.scale+t.x,1+(b[3]-1)*t.scale+t.y],top=a[1],bottom=a[3];
   const marginTop=Math.max(14,h*.035),marginBottom=Math.max(56,h*.085),usable=Math.max(1,h-marginTop-marginBottom);
-  const size=Math.min(usable/Math.max(.1,bottom-top),w*(w<600?2.0:1.1),character.action?Infinity:w*.98/Math.max(.1,a[2]-a[0]));
+  const size=Math.min(usable/Math.max(.1,bottom-top),w*(w<600?2.0:1.1),w*.98/Math.max(.1,a[2]-a[0]));
   characterBox.style.width=size+'px';characterBox.style.height=size+'px';characterBox.style.top=(marginTop+(usable-(bottom-top)*size)/2-top*size)+'px';
   characterBox.style.left=(w/2-(a[0]+a[2]-1)*size/2)+'px';
 }
@@ -219,94 +219,29 @@ function initPacked(size=1024){
   c.width=c.height=512;const ctx=c.getContext('2d'),tmp=document.createElement('canvas');tmp.width=1024;tmp.height=512;const t=tmp.getContext('2d',{willReadFrequently:true});
   return v=>{t.drawImage(v,0,0,1024,512);const rgb=t.getImageData(0,0,512,512),alpha=t.getImageData(512,0,512,512);for(let i=0;i<rgb.data.length;i+=4)rgb.data[i+3]=alpha.data[i];ctx.putImageData(rgb,0,0)};
 }
-function paintPacked(){if(!packedDraw)return;const v=idle.classList.contains('inactive')?action:idle;if(v.readyState<2)return;if(v===packedLast&&v.currentTime===packedTime)return;try{packedDraw(v);transform(characterCanvas,v===idle?character.idleTransform:character.actionTransform);packedLast=v;packedTime=v.currentTime}catch(e){console.warn('Packed video draw',e)}}
-function packedTick(){packedFrame=requestAnimationFrame(packedTick);if(!document.hidden)paintPacked()}
-function safePlay(v){if(!paused&&!playing&&!document.hidden&&v.src){v.muted=true;v.playsInline=true;v.play().catch(()=>{})}}
-document.addEventListener('pointerdown',()=>{if(playing&&action.paused&&!paused&&!document.hidden)resumeAction();else if(!playing&&idle.paused)safePlay(idle)},{passive:true});
-function characterVideoPath(c,kind){
-  if(packed&&c[kind+'IOS'])return c[kind+'IOS'];
-  const compact=document.documentElement.classList.contains('tablet-device') || matchMedia('(pointer: coarse), (max-width: 900px)').matches;
-  return !compact && c[kind+'HQ'] ? c[kind+'HQ'] : c[kind];
-}
+function paintPacked(){if(!packedDraw||idle.readyState<2||idle.currentTime===packedTime)return;try{packedDraw(idle);packedTime=idle.currentTime}catch(e){console.warn('Packed video draw',e)}}
+function packedTick(){requestAnimationFrame(packedTick);if(!document.hidden)paintPacked()}
+function safePlay(){if(!paused&&!document.hidden&&idle.src){idle.muted=true;idle.playsInline=true;idle.play().catch(()=>{})}}
+document.addEventListener('pointerdown',()=>{if(idle.paused)safePlay()},{passive:true});
 async function loadCharacter(){
   try{
-    const r=await fetch('characters/characters.json?v=20261203-5',{cache:'no-cache'});if(!r.ok)throw Error('characters');const cs=await r.json();if(!Array.isArray(cs)||!cs.length)throw Error('characters empty');const key='um-market-last-character';let last=null;
+    const r=await fetch('characters/characters.json?v=20261203-6',{cache:'no-cache'});if(!r.ok)throw Error('characters');const cs=await r.json();if(!Array.isArray(cs)||!cs.length)throw Error('characters empty');const key='um-market-last-character';let last=null;
     try{last=localStorage.getItem(key)}catch{}
     if(!last){try{last=sessionStorage.getItem(key)}catch{}}
     const available=cs.length>1?cs.filter(c=>c.id!==last):cs;
     character=available[Math.floor(Math.random()*available.length)];
     try{localStorage.setItem(key,character.id)}catch{}
     try{sessionStorage.setItem(key,character.id)}catch{}
-    packed=appleMobile&&!!character.idleIOS&&(!character.action||!!character.actionIOS);
-    if(packed){packedDraw=initPacked(character.idleIOSSize||1024);characterBox.classList.add('packed');characterCanvas.hidden=false;packedTick()}
-    const idlePath=characterVideoPath(character,'idle'),actionPath=characterVideoPath(character,'action');transform(idle,character.idleTransform);transform(action,character.actionTransform);fitCharacter();new ResizeObserver(fitCharacter).observe(stage);
-    idle.addEventListener('loadeddata',()=>{paintPacked();if(actionPath){action.preload='auto';action.src='characters/'+actionPath+'?v=20261203-5';action.load()}},{once:true});idle.src='characters/'+idlePath+'?v=20261203-5';safePlay(idle);
+    const packed=appleMobile&&!!character.idleIOS;
+    if(packed){packedDraw=initPacked(character.idleIOSSize||1024);characterBox.classList.add('packed');characterCanvas.hidden=false;transform(characterCanvas,character.idleTransform);packedTick()}
+    const idlePath=packed?character.idleIOS:character.idle;
+    transform(idle,character.idleTransform);fitCharacter();new ResizeObserver(fitCharacter).observe(stage);
+    idle.addEventListener('loadeddata',paintPacked,{once:true});
+    idle.src='characters/'+idlePath+'?v=20261203-6';safePlay();
   }catch(e){console.warn(e)}
 }
-// One action is an independent playback session. Rotation never stops or rewinds it.
-function finishAction(repeat=false){
-  if(!playing)return;
-  token++;playAttempt++;clearTimeout(watchdog);playing=false;
-  // Only a natural completion can repeat, and only while the cylinder is moving.
-  // Keep the action visible across the loop; never flash the idle video in between.
-  if(repeat&&rotating&&playAction())return;
-  action.pause();action.classList.add('inactive');idle.classList.remove('inactive');paintPacked();safePlay(idle);
-}
-// Recover only after a genuine playback failure (no progress for 20 seconds).
-// A transient stalled/waiting event or a long clip is not a reason to truncate it.
-function watchAction(){
-  clearTimeout(watchdog);
-  if(!playing||paused||document.hidden)return;
-  const t=token,position=action.currentTime;
-  watchdog=setTimeout(()=>{
-    if(t!==token||!playing||paused||document.hidden)return;
-    if(action.ended){finishAction(true);return}
-    if(action.currentTime<=position+.001){console.warn('Action playback made no progress');finishAction();return}
-    watchAction();
-  },20000);
-}
-function pauseMotion(){
-  playAttempt++;clearTimeout(watchdog);idle.pause();action.pause();
-}
-function resumeMotion(){
-  if(paused||document.hidden)return;
-  if(playing)resumeAction();else if(!playAction())safePlay(idle);
-}
-function showAction(){
-  if(!playing||paused||document.hidden)return;
-  action.classList.remove('inactive');idle.classList.add('inactive');idle.pause();paintPacked();
-}
-async function resumeAction(){
-  if(!playing||paused||document.hidden)return;
-  const t=token,attempt=++playAttempt;
-  watchAction();
-  try{
-    await action.play();
-    if(t===token&&attempt===playAttempt)showAction();
-  }catch(e){
-    if(t===token&&attempt===playAttempt&&!paused&&!document.hidden){console.warn('Action playback failed',e);finishAction()}
-  }
-}
-action.onended=()=>finishAction(true);
-action.onerror=()=>finishAction();
-action.onplaying=showAction;
-action.addEventListener('canplay',()=>{if(rotating&&!playing)playAction()});
-function beginRotation(){
-  rotating=true;
-  // Start immediately, not after settling. Existing playback is never interrupted.
-  playAction();
-}
-function endRotation(){
-  rotating=false;
-  if(!playing)safePlay(idle);
-}
-function playAction(){
-  if(paused||!rotating||playing||document.hidden||!character?.action||!action.src||action.readyState<2||action.error)return false;
-  try{action.currentTime=0}catch(e){console.warn('Action seek failed',e);return false}
-  token++;playing=true;
-  resumeAction();
-  return true;
-}
+function pauseMotion(){idle.pause()}
+function resumeMotion(){safePlay()}
 $('motion').onclick=()=>{
   paused=!paused;
   if(paused){pauseMotion()}else resumeMotion();
