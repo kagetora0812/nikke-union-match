@@ -219,11 +219,11 @@ function characterVideoPath(c,kind){
 }
 async function loadCharacter(){
   try{
-    const r=await fetch('characters/characters.json?v=20261203-3',{cache:'no-cache'});if(!r.ok)throw Error('characters');const cs=await r.json();if(!Array.isArray(cs)||!cs.length)throw Error('characters empty');character=cs[Math.floor(Math.random()*cs.length)];
+    const r=await fetch('characters/characters.json?v=20261203-4',{cache:'no-cache'});if(!r.ok)throw Error('characters');const cs=await r.json();if(!Array.isArray(cs)||!cs.length)throw Error('characters empty');character=cs[Math.floor(Math.random()*cs.length)];
     packed=appleMobile&&!!character.idleIOS&&(!character.action||!!character.actionIOS);
     if(packed){packedDraw=initPacked(character.idleIOSSize||1024);characterBox.classList.add('packed');characterCanvas.hidden=false;packedTick()}
     const idlePath=characterVideoPath(character,'idle'),actionPath=characterVideoPath(character,'action');transform(idle,character.idleTransform);transform(action,character.actionTransform);fitCharacter();new ResizeObserver(fitCharacter).observe(stage);
-    idle.addEventListener('loadeddata',()=>{paintPacked();if(actionPath){action.preload='auto';action.src='characters/'+actionPath+'?v=20261203-3';action.load()}},{once:true});idle.src='characters/'+idlePath+'?v=20261203-3';safePlay(idle);
+    idle.addEventListener('loadeddata',()=>{paintPacked();if(actionPath){action.preload='auto';action.src='characters/'+actionPath+'?v=20261203-4';action.load()}},{once:true});idle.src='characters/'+idlePath+'?v=20261203-4';safePlay(idle);
   }catch(e){console.warn(e)}
 }
 // One action is an independent playback session. Rotation never stops or rewinds it.
