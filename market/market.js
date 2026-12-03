@@ -118,7 +118,7 @@ function animate(onSettled){
 // A single cyan trace travels around the opened card, independently of its scroll content.
 const detailTrace=$('detailTrace'),tracePath=detailTrace.querySelector('rect');
 let traceAnimation=null;
-function stopDetailTrace(){if(traceAnimation){traceAnimation.cancel();traceAnimation=null}detailTrace.hidden=true}
+function stopDetailTrace(){if(traceAnimation){traceAnimation.cancel();traceAnimation=null}detailTrace.setAttribute('hidden','')}
 function startDetailTrace(){
   stopDetailTrace();if(reduce||!tracePath.animate)return;
   const wrap=$('details').getBoundingClientRect(),card=$('card'),r=card.getBoundingClientRect();
@@ -126,7 +126,7 @@ function startDetailTrace(){
   const radius=parseFloat(getComputedStyle(card).borderTopLeftRadius)||28;
   Object.assign(detailTrace.style,{left:(r.left-wrap.left)+'px',top:(r.top-wrap.top)+'px',width:r.width+'px',height:r.height+'px'});
   tracePath.setAttribute('width',Math.max(0,r.width-3));tracePath.setAttribute('height',Math.max(0,r.height-3));tracePath.setAttribute('rx',Math.max(0,radius-1.5));
-  detailTrace.hidden=false;
+  detailTrace.removeAttribute('hidden');
   const animation=tracePath.animate([{strokeDashoffset:'0',opacity:0},{opacity:1,offset:.10},{opacity:1,offset:.86},{strokeDashoffset:'-100',opacity:0}],{duration:1500,easing:'linear',fill:'forwards'});
   traceAnimation=animation;
   animation.onfinish=()=>{if(traceAnimation===animation)stopDetailTrace()};
