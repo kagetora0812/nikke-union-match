@@ -179,7 +179,7 @@ function makeCard(d,i){
  const art=safeUrl(d.gallery_image_url)||safeUrl(d.icon_url);const pending=!safeUrl(d.gallery_image_url);
  const offset=Number(d.gallery_offset_x??50);el.dataset.figureX=String(Number.isFinite(offset)?Math.max(0,Math.min(100,offset))/100:.5);
  const face=faceReferences[d.recruit?'recruitment':d.id];
- if(face&&art.length===face.length){el.dataset.faceX=face.x;el.dataset.faceWidth=face.width;el.dataset.faceHeight=face.height;el.dataset.footY=face.foot}
+ if(face&&art.length===face.length){el.dataset.faceX=face.x;el.dataset.faceWidth=face.width;el.dataset.faceHeight=face.height;el.dataset.footY=face.foot;el.dataset.faceScale=face.scale??1}
  const image=art?`<img src="${esc(art)}" class="${pending?'figure-pending':''}" draggable="false" alt="" loading="${i<2?'eager':'lazy'}">`:'';
  const avatar=safeUrl(d.icon_url)?`<img class="avatar" src="${esc(safeUrl(d.icon_url))}" alt="" draggable="false">`:`<span class="avatar-fallback" aria-hidden="true">${d.recruit?'✦':'C'}</span>`;
  const customLinksCount=Array.isArray(d.extra_links)?d.extra_links.length:0;
@@ -201,8 +201,8 @@ function delta(i){let d=(i-current+nodes.length)%nodes.length;if(d>nodes.length/
 // Fit the visible artwork, rather than its transparent source canvas, to the MARKET stage.
 // Approximate landmarks for the current public artworks. Recalibrate when artwork changes.
 const faceReferences={
- '9d0dda72-5a6c-4f1a-bd51-006f2830a31b':{length:113707,x:.472,width:.172,height:.129,foot:.990},
- '219904a7-4c30-430b-9d44-582c834fb093':{length:262687,x:.422,width:.100,height:.110,foot:.973},
+ '9d0dda72-5a6c-4f1a-bd51-006f2830a31b':{length:113707,x:.472,width:.172,height:.129,foot:.990,scale:1.09},
+ '219904a7-4c30-430b-9d44-582c834fb093':{length:262687,x:.422,width:.100,height:.110,foot:.973,scale:1.04},
  recruitment:{length:368359,x:.510,width:.109,height:.102,foot:.995}
 };
 const figureBounds=new WeakMap();
@@ -232,22 +232,22 @@ function figureInfo(el){
  const faceX=Number(el.dataset.faceX),foot=Number(el.dataset.footY),faceHeight=Number(el.dataset.faceHeight)||0;
  const measured=!pending&&faceWidth>0&&faceHeight>0&&Number.isFinite(faceX)&&Number.isFinite(foot);
  // Equalize the geometric mean of face width and height without stretching the art.
- const faceSize=measured?Math.sqrt(ratio*faceWidth*faceHeight):0;
- return {img,b,ratio,pending,measured,faceWidth,faceSize,faceX,foot:measured?Math.max(b[1]+.01,Math.min(b[3],foot)):b[3]};
+ const faceSize=measured?Math.sqrt(ratio*faceWidth*faceHeight):0,faceScale=measured?(Number(el.dataset.faceScale)||1):1;
+ return {img,b,ratio,pending,measured,faceWidth,faceSize,faceScale,faceX,foot:measured?Math.max(b[1]+.01,Math.min(b[3],foot)):b[3]};
 }
 function faceTarget(w,h,infos){
  const {usable,floor}=stageSpace(h);
  // Tallest relative figure determines common face scale; horizontal clipping is intentional.
  const limits=infos.filter(g=>g?.measured).map(g=>{
   const above=Math.max(.01,g.foot-g.b[1]),below=Math.max(0,g.b[3]-g.foot);
-  return Math.min(usable*.94/above,below>0?Math.max(1,h-floor-50)/below:Infinity)*g.faceSize;
+  return Math.min(Math.min(usable*.94,usable/g.faceScale)/above,below>0?Math.max(1,h-floor-50)/(below*Math.max(1,g.faceScale)):Infinity)*g.faceSize;
  });
  return Math.min(w*.82,...limits);
 }
 function figureGeometry(w,h,sw,sh,info,target,offset){
- const {b,ratio,pending,measured,faceWidth,faceSize,faceX,foot}=info;
+ const {b,ratio,pending,measured,faceWidth,faceSize,faceScale,faceX,foot}=info;
  const bw=Math.max(.01,b[2]-b[0]),bh=Math.max(.01,b[3]-b[1]),{floor,usable}=stageSpace(h);
- const height=measured?target/faceSize:pending?Math.min(usable*.52/bh,w*.54/(ratio*bw)):usable/bh;
+ const height=measured?target/faceSize*faceScale:pending?Math.min(usable*.52/bh,w*.54/(ratio*bw)):usable/bh;
  const width=height*ratio,visibleWidth=width*bw;
  const anchor=measured?faceX:(b[0]+b[2])/2;
  const half=measured?width*faceWidth/2:Math.min(w*.45,visibleWidth/2),limit=Math.max(0,w/2-half-4),desired=(offset-.5)*sw;
