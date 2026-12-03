@@ -201,8 +201,8 @@ function delta(i){let d=(i-current+nodes.length)%nodes.length;if(d>nodes.length/
 // Fit the visible artwork, rather than its transparent source canvas, to the MARKET stage.
 // Approximate landmarks for the current public artworks. Recalibrate when artwork changes.
 const faceReferences={
- '9d0dda72-5a6c-4f1a-bd51-006f2830a31b':{length:113707,x:.469,width:.161,foot:.990},
- '219904a7-4c30-430b-9d44-582c834fb093':{length:262687,x:.422,width:.106,foot:.973},
+ '9d0dda72-5a6c-4f1a-bd51-006f2830a31b':{length:113707,x:.472,width:.151,foot:.990},
+ '219904a7-4c30-430b-9d44-582c834fb093':{length:262687,x:.422,width:.098,foot:.973},
  recruitment:{length:368359,x:.510,width:.104,foot:.995}
 };
 const figureBounds=new WeakMap();
@@ -238,7 +238,7 @@ function faceTarget(w,h,infos){
  // Tallest relative figure determines common face scale; horizontal clipping is intentional.
  const limits=infos.filter(g=>g?.measured).map(g=>{
   const above=Math.max(.01,g.foot-g.b[1]),below=Math.max(0,g.b[3]-g.foot);
-  return Math.min(usable/above,below>0?Math.max(1,h-floor-50)/below:Infinity)*g.ratio*g.faceWidth;
+  return Math.min(usable*.94/above,below>0?Math.max(1,h-floor-50)/below:Infinity)*g.ratio*g.faceWidth;
  });
  return Math.min(w*.82,...limits);
 }
@@ -250,20 +250,30 @@ function figureGeometry(w,h,sw,sh,info,target,offset){
  const anchor=measured?faceX:(b[0]+b[2])/2;
  const half=measured?target/2:Math.min(w*.45,visibleWidth/2),limit=Math.max(0,w/2-half-4),desired=(offset-.5)*sw;
  const center=sw/2+Math.max(-limit,Math.min(limit,desired));
- return {width,height,left:center-width*anchor,top:(sh-h)/2+floor-height*foot,faceCenter:center};
+ const left=center-width*anchor;
+ return {width,height,left,top:(sh-h)/2+floor-height*foot,itemLeft:left+width*b[0],itemRight:left+width*b[2]};
 }
 function fitFigure(el,w,h,sw,sh,info,target){
- if(!info)return {faceCenter:sw/2};
+ if(!info)return {itemLeft:sw*.3,itemRight:sw*.7};
  const g=figureGeometry(w,h,sw,sh,info,target,Number(el.dataset.figureX));
  Object.assign(info.img.style,{width:g.width+'px',height:g.height+'px',left:g.left+'px',top:g.top+'px'});
  return g;
 }
+// Restore the original edge-peeking positions and diagonal carousel movement.
+function waitingScale(w,tablet){return w<=600?.63:tablet||w<=1024?.74:.78}
+function waitingPosition(w,h,sw,sh,g,d,tablet){
+ const mob=w<=600,tab=tablet||w<=1024,scale=waitingScale(w,tablet);
+ const charPeek=mob?48:tab?122:Math.min(295,Math.max(225,w*.17));
+ const peek=Math.min(charPeek,Math.max(0,g.itemRight-g.itemLeft)*scale*.82);
+ const center=d===-1?peek-(g.itemRight-sw/2)*scale:w-peek-(g.itemLeft-sw/2)*scale;
+ return {scale,tx:center-w/2,ty:(d===-1?-.43:.43)*sh*(1-scale)};
+}
 function position(){if(!nodes.length)return;const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;
- const sh=nodes[0].offsetHeight,sw=nodes[0].offsetWidth,scale=.80,sideX=Math.min(240,w*.18);
- const infos=nodes.map(figureInfo),target=faceTarget(w,h,infos),{floor}=stageSpace(h);
- nodes.forEach((el,i)=>{const d=delta(i),visible=Math.abs(d)<=1;let tx=0,ty=0;
+ const sh=nodes[0].offsetHeight,sw=nodes[0].offsetWidth,tablet=document.documentElement.classList.contains('tablet-device');
+ const infos=nodes.map(figureInfo),target=faceTarget(w,h,infos);
+ nodes.forEach((el,i)=>{const d=delta(i),visible=Math.abs(d)<=1;let tx=0,ty=0,scale=1;
   const g=fitFigure(el,w,h,sw,sh,infos[i],target);
-  if(Math.abs(d)===1){const center=(d===-1?sideX:w-sideX)-(g.faceCenter-sw/2)*scale;tx=center-w/2;ty=(floor-h/2)*(1-scale)}else if(d!==0){tx=Math.sign(d)*(w+sw)}
+  if(Math.abs(d)===1){({tx,ty,scale}=waitingPosition(w,h,sw,sh,g,d,tablet))}else if(d!==0){tx=Math.sign(d)*(w+sw);scale=waitingScale(w,tablet)}
   el.dataset.slot=visible?String(d):'hidden';el.classList.toggle('is-open',d===0&&expanded);
   el.style.setProperty('--tx',tx.toFixed(1)+'px');el.style.setProperty('--ty',ty.toFixed(1)+'px');el.style.setProperty('--scale',d===0?'1':scale);el.style.setProperty('--a',visible?(d===0?'1':'.93'):'0');el.style.setProperty('--z',d===0?'30':'3');el.tabIndex=visible&&d===0?0:-1;el.setAttribute('aria-hidden',visible?'false':'true');el.setAttribute('aria-expanded',String(d===0&&expanded));
  });}
