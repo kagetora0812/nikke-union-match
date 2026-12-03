@@ -44,7 +44,7 @@
       "raid": 47,
       "partial": true,
       "counts": [
-        33,
+        40,
         null,
         null,
         null
@@ -55,17 +55,31 @@
         "未集計",
         "未集計"
       ],
-      "sum": 33,
-      "saved": 32,
-      "n": 31,
-      "fresh": null,
-      "previous": null,
+      "sum": 40,
+      "saved": 39,
+      "n": 38,
+      "fresh": 37,
+      "previous": 1,
       "known": 3,
       "avg": null,
       "median": null,
       "min": null,
       "max": null,
-      "distribution": null
+      "distribution": null,
+      "begin": null,
+      "returning": null,
+      "mercenaryN": null,
+      "membership": null,
+      "conditions": null,
+      "conditionN": null,
+      "raidDamageN": null,
+      "singleDamageN": null,
+      "powerN": null,
+      "soloN": null,
+      "battleN": null,
+      "watchN": null,
+      "classified": 0,
+      "changePercent": null
     }
   ],
   "ranges": {
@@ -73,20 +87,20 @@
       "id": "2026-11:2026-12",
       "partial": true,
       "counts": [
-        182,
+        189,
         110,
         64,
         101
       ],
       "dates": [],
-      "sum": 457,
-      "saved": 372,
-      "n": 344,
-      "fresh": 339,
+      "sum": 464,
+      "saved": 379,
+      "n": 351,
+      "fresh": 346,
       "previous": null,
-      "known": 20,
-      "avg": 622,
-      "median": 716.5,
+      "known": 18,
+      "avg": 646.9,
+      "median": 743.5,
       "min": 8,
       "max": 950,
       "distribution": [
@@ -96,9 +110,23 @@
         ],
         [
           "その他のLV帯",
-          13
+          11
         ]
-      ]
+      ],
+      "begin": null,
+      "returning": null,
+      "mercenaryN": null,
+      "membership": null,
+      "conditions": null,
+      "conditionN": null,
+      "raidDamageN": null,
+      "singleDamageN": null,
+      "powerN": null,
+      "soloN": null,
+      "battleN": null,
+      "watchN": null,
+      "classified": 0,
+      "changePercent": null
     }
   },
   "live": false
