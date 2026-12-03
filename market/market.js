@@ -155,10 +155,10 @@ const guide=['公式Xでの開催発表から、レイド初日（ノーマル�
 const empty='<p class="empty">集計データなし</p>';
 const monthLabel=id=>id.replace(/^(\d{4})-(\d{2})$/,(_,y,m)=>`${y}年${Number(m)}月`);
 function periodLabel(){if(!mode)return '—';if(mode==='TOTAL')return `TOTAL / ${rangeMonthLabel(...fullPeriod())}`;const m=snapshot?.months.find(d=>d.id===mode);return monthLabel(mode)+(m?` ／ 第${m.raid}回ユニオンレイド`:'')}
-function detail(d){if(!d)return empty;const n=d.n,known=d.known,meta=`保存された募集投稿${fmt(d.saved)}件をもとに、同じXアカウントの重複を除いて集計しています。`;
+function detail(d){if(!d)return empty;const n=d.n,known=d.known,meta=`集計対象の募集投稿${fmt(d.saved)}件をもとに、同じXアカウントの重複を除いて集計しています。`;
 switch(index){case 0:return section('X募集投稿の内訳',metrics([['募集指揮官数',fmt(n),'名'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名'],[mode==='TOTAL'?'集計期間内の初回募集':'今月初めて募集を確認した指揮官',fmt(d.fresh),d.fresh==null?'':'名'],['平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">${meta}</p>`;
 case 1:return chart([['レイド準備'],['ハード攻略'],['報酬配布'],['レイド後']],d.counts,d.dates||[])+`<section class="guide"><h2>PHASE GUIDE <span>フェーズ説明</span></h2><dl>${names.map((n,i)=>`<div class="guide-row"><dt>${n}</dt><dd>${guide[i]}</dd></div>`).join('')}</dl></section>`;
-case 2:return section('SYNCHRO LEVEL DISTRIBUTION',(d.distribution?.length?chart(d.distribution.map(r=>[r[0]]),d.distribution.map(r=>r[1])):empty)+metrics([['最低LV',fmt(d.min)],['中央値',fmt(d.median)],['最高LV',fmt(d.max)],['有効集計人数',fmt(known),'名',`保存済み指揮官 ${fmt(n)}名中`]]))+`<p class="hint">確認できたSLVのみ集計。少数の区分は統合または非表示。</p>`;
+case 2:return section('SYNCHRO LEVEL DISTRIBUTION',(d.distribution?.length?chart(d.distribution.map(r=>[r[0]]),d.distribution.map(r=>r[1])):empty)+metrics([['最低LV',fmt(d.min)],['中央値',fmt(d.median)],['最高LV',fmt(d.max)],['SLV確認人数',fmt(known),'名',`集計対象：${fmt(n)}名`]]))+`<p class="hint">確認できたSLVのみ集計。少数の区分は統合または非表示。</p>`;
 case 3:return section('指揮官の募集状況',metrics([[mode==='TOTAL'?'集計期間内の初回募集':'今月初めて募集を確認した指揮官',fmt(d.fresh),d.fresh==null?'':'名'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名'],['初心者（自己申告）',fmt(d.begin),''],['復帰勢（自己申告）',fmt(d.returning),'']]))+section('加入希望の内訳',d.membership?.length?hbars(d.membership.map(r=>r[0]),d.membership.map(r=>r[1])):empty);
 case 4:return section('観測された希望条件',d.conditions?.length?hbars(d.conditions.map(r=>r[0]),d.conditions.map(r=>r[1])):empty);
 case 5:return section('開示された戦力情報の内訳',metrics([['ユニオンレイド総ダメージ',fmt(d.raidDamageN)],['1凸ダメージ',fmt(d.singleDamageN)],['戦闘力',fmt(d.powerN)],['ソロレイド戦績',fmt(d.soloN)]]))+empty;
