@@ -23,15 +23,14 @@ button,a{font:inherit}button{cursor:pointer}
 .gallery-backdrop{position:fixed;inset:0;z-index:0;background:#f2f5f7;pointer-events:none}
 .gallery{position:fixed;top:var(--index-header-height);right:0;left:0;bottom:var(--um-nav-footer-space);z-index:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;background:radial-gradient(ellipse 70% 60% at 52% 45%,rgba(246,251,253,.8),#fff 78%)}
 
-.scene{--tx:0px;--ty:0px;--scale:1;--a:0;position:absolute;top:50%;left:50%;width:min(850px,86vw);height:min(730px,calc(100% - 18px));transform:translate3d(calc(-50% + var(--tx)),calc(-50% + var(--ty)),0) scale(var(--scale));opacity:var(--a);z-index:var(--z,1);pointer-events:none;isolation:isolate;contain:layout style;transition:transform 890ms var(--ease),opacity 480ms ease}
+.scene{--tx:0px;--ty:0px;--scale:1;--a:0;position:absolute;top:50%;left:50%;width:min(850px,86vw);height:100%;transform:translate3d(calc(-50% + var(--tx)),calc(-50% + var(--ty)),0) scale(var(--scale));opacity:var(--a);z-index:var(--z,1);pointer-events:none;isolation:isolate;contain:layout style;transition:transform 890ms var(--ease),opacity 480ms ease}
 .scene[data-slot="0"],.scene[data-slot="-1"],.scene[data-slot="1"]{pointer-events:auto}
 .scene[data-slot="0"]{cursor:pointer}.scene.is-open{cursor:default}
 .scene:focus{outline:none}.scene:focus-visible .caption strong{text-decoration:underline;text-decoration-color:rgba(66,132,171,.6);text-underline-offset:3px}
 .composition{position:absolute;inset:0;transform:perspective(1400px) rotateX(var(--tiltX,0deg)) rotateY(var(--tiltY,0deg));transform-origin:50% 50%;transition:transform 270ms ease-out;transform-style:preserve-3d}
 .figure{position:absolute;z-index:1;inset:0;pointer-events:none;display:flex;align-items:flex-end;justify-content:center}
-.figure img{position:absolute;display:block;height:80%;width:auto;max-width:none;bottom:23%;left:50%;transform:translateX(-50%) scale(var(--figureZoom,1));transform-origin:center bottom;object-fit:contain;object-position:center bottom;transition:transform 770ms var(--ease),filter 500ms ease,opacity 450ms ease;filter:none;opacity:1}
-.scene[data-slot="0"] .figure img{--figureZoom:.97;filter:drop-shadow(0 12px 14px rgba(27,38,45,.10))}
-.scene[data-slot="-1"] .figure img,.scene[data-slot="1"] .figure img{--figureZoom:1}
+.figure img{position:absolute;display:block;max-width:none;object-fit:contain;transition:filter 500ms ease,opacity 450ms ease;filter:none;opacity:1}
+.scene[data-slot="0"] .figure img{filter:drop-shadow(0 12px 14px rgba(27,38,45,.10))}
 .scene.is-open .figure img{opacity:.36;filter:saturate(.82)}
 /* A single neutral crystal slab, with light on the material, not a blue glow. */
 .plate{position:absolute;isolation:isolate;z-index:3;left:50%;top:49%;width:min(506px,62%);max-height:calc(100% - 30px);transform:translate(-50%,-50%) scale(.96);border:1px solid rgba(164,172,180,.48);border-radius:26px;overflow:hidden;pointer-events:none;opacity:0;visibility:hidden;
@@ -76,23 +75,17 @@ box-shadow:0 24px 48px rgba(42,48,54,.13),0 6px 16px rgba(38,47,54,.06),inset 0 
 .scene.has-many-links .socials{justify-content:flex-end;width:100%}
 @media(prefers-reduced-motion:reduce){.scene.is-open .plate::after{animation:none}}
 /* Closed presentation: figure and name only; no duplicated footer icon or SNS. */
-.caption{position:absolute;z-index:2;left:0;bottom:1.4%;width:100%;text-align:center;display:flex;justify-content:center;align-items:center;pointer-events:none;opacity:1;transition:opacity 260ms ease}
+.caption{position:absolute;z-index:2;left:0;bottom:14px;min-height:40px;width:100%;text-align:center;display:flex;justify-content:center;align-items:center;pointer-events:none;opacity:1;transition:opacity 260ms ease}
 .caption strong{display:block;color:#222428;font:700 17px/1.5 "Zen Maru Gothic","Noto Sans JP",sans-serif;text-wrap:balance;overflow-wrap:anywhere;max-width:min(440px,86vw)}
-.caption-kicker{position:absolute;bottom:calc(100% + 3px);left:0;width:100%;color:#94999d;font:600 11px/1 "Teko",sans-serif;letter-spacing:.05em;white-space:nowrap}
+.caption-kicker{position:absolute;bottom:calc(50% + 15px);left:0;width:100%;color:#94999d;font:600 11px/1 "Teko",sans-serif;letter-spacing:.05em;white-space:nowrap}
 .scene:not([data-slot="0"]) .caption,.scene.is-open .caption{opacity:0;visibility:hidden}
-.figure img{height:85%;bottom:21%;left:var(--fig-left,50%)}
-.scene[data-slot="0"] .figure img{--figureZoom:.97}
 @media(max-width:1024px){
- .scene{width:90vw;height:min(680px,calc(100% - 14px))}
- .figure img{height:83%;bottom:22%}
+ .scene{width:90vw}
  .plate{width:min(490px,72%);max-height:calc(100% - 24px)}
- .caption{bottom:1.6%}
 }
 @media(max-width:600px){
- .scene{width:94vw;height:min(560px,calc(100% - 12px))}
- .figure img{height:79%;bottom:24%}
- .scene[data-slot="0"] .figure img{--figureZoom:.95}
- .caption{bottom:1.4%}
+ .scene{width:94vw}
+ .caption{bottom:15px}
  .caption strong{font-size:15px}
  .plate{width:min(410px,88%);top:49%;max-height:calc(100% - 18px);border-radius:23px}
  .plate-body{padding:22px 19px 19px}
@@ -109,9 +102,6 @@ box-shadow:0 24px 48px rgba(42,48,54,.13),0 6px 16px rgba(38,47,54,.06),inset 0 
 }
 @media(max-width:360px){.plate-body{padding:19px 14px}.profile{grid-template-columns:62px minmax(0,1fr);gap:10px}.avatar-shell{width:62px;height:62px}.identity h2{font-size:17px}.cr-footer-label b{font-size:9px}.socials{gap:8px}}
 @media(max-height:680px){
- .scene{height:calc(100% - 10px)}
- .figure img{height:78%;bottom:23%}
- .caption{bottom:1%}
  .plate{max-height:calc(100% - 12px)}
  .plate-body{padding-top:17px;padding-bottom:16px}
  .cr-rule{margin:12px 0 10px}
@@ -119,16 +109,13 @@ box-shadow:0 24px 48px rgba(42,48,54,.13),0 6px 16px rgba(38,47,54,.06),inset 0 
  .cr-footer{margin-top:10px}
 }
 @media(orientation:landscape) and (min-width:601px) and (max-height:860px){
- .scene{height:min(720px,calc(100% - 14px))}
- .figure img{height:82%;bottom:21%}
- .caption{bottom:1.5%}
  .plate{max-height:calc(100% - 15px)}
  .cr-description{max-height:clamp(40px,19vh,140px)}
 }
 @media(prefers-reduced-motion:reduce){.scene,.composition,.plate,.figure img,.caption{transition-duration:.01ms!important}}
 
 
-.figure img.figure-pending{height:52%;opacity:.55;filter:grayscale(.3);bottom:37%}
+.figure img.figure-pending{opacity:.55;filter:grayscale(.3)}
 
 </style></head><body class="um-creators-page">
 <div id="umSharedNavigation" data-um-nav-root="./"></div>
@@ -190,7 +177,7 @@ function socialMarkup(item){const links=[];const yu=safeLink(item.youtube_url),x
 function makeCard(d,i){
  const el=document.createElement('article');el.className='scene'+(d.recruit?' is-recruit':'');el.dataset.index=i;el.dataset.slot='hidden';el.setAttribute('aria-label',d.creator_name+' 詳細カード');el.tabIndex=-1;
  const art=safeUrl(d.gallery_image_url)||safeUrl(d.icon_url);const pending=!safeUrl(d.gallery_image_url);
- el.style.setProperty('--fig-left',`${Math.max(0,Math.min(100,Number(d.gallery_offset_x??50)))}%`);
+ const offset=Number(d.gallery_offset_x??50);el.dataset.figureX=String(Number.isFinite(offset)?Math.max(0,Math.min(100,offset))/100:.5);
  const image=art?`<img src="${esc(art)}" class="${pending?'figure-pending':''}" draggable="false" alt="" loading="${i<2?'eager':'lazy'}">`:'';
  const avatar=safeUrl(d.icon_url)?`<img class="avatar" src="${esc(safeUrl(d.icon_url))}" alt="" draggable="false">`:`<span class="avatar-fallback" aria-hidden="true">${d.recruit?'✦':'C'}</span>`;
  const customLinksCount=Array.isArray(d.extra_links)?d.extra_links.length:0;
@@ -209,9 +196,44 @@ function makeCard(d,i){
  el.addEventListener('pointerleave',()=>{if(i===current)resetTilt()});return el;
 }
 function delta(i){let d=(i-current+nodes.length)%nodes.length;if(d>nodes.length/2)d-=nodes.length;return d}
-function position(){if(!nodes.length)return;const w=stage.clientWidth,sh=nodes[0].offsetHeight,sw=nodes[0].offsetWidth,mob=w<=600,tab=w<=1024,scale=mob?.63:tab?.74:.78;const charPeek=mob?48:tab?122:Math.min(295,Math.max(225,w*.17));
+// Fit the visible artwork, rather than its transparent source canvas, to the MARKET stage.
+const figureBounds=new WeakMap();
+function visibleBounds(img){
+ if(figureBounds.has(img))return figureBounds.get(img);
+ let b=[0,0,1,1];
+ if(!img.naturalWidth||!img.naturalHeight)return b;
+ try{
+  const canvas=document.createElement('canvas'),f=Math.min(1,512/Math.max(img.naturalWidth,img.naturalHeight));
+  const w=canvas.width=Math.max(1,Math.round(img.naturalWidth*f)),h=canvas.height=Math.max(1,Math.round(img.naturalHeight*f));
+  const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(img,0,0,w,h);
+  const pixels=ctx.getImageData(0,0,w,h).data;let x0=w,y0=h,x1=-1,y1=-1;
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++)if(pixels[(y*w+x)*4+3]>12){x0=Math.min(x0,x);y0=Math.min(y0,y);x1=Math.max(x1,x);y1=Math.max(y1,y)}
+  if(x1>=x0&&y1>=y0)b=[Math.max(0,x0-1)/w,Math.max(0,y0-1)/h,Math.min(w,x1+2)/w,Math.min(h,y1+2)/h];
+ }catch{} // External images without pixel access retain their natural rectangular bounds.
+ figureBounds.set(img,b);return b;
+}
+function figureGeometry(w,h,sw,sh,ratio,b,offset,pending){
+ const bw=Math.max(.01,b[2]-b[0]),bh=Math.max(.01,b[3]-b[1]);
+ const top=Math.max(14,h*.035),bottom=Math.max(64,h*.085),usable=Math.max(1,h-top-bottom);
+ const height=Math.min((pending?usable*.52:usable)/bh,w*(pending?.54:.98)/(ratio*bw));
+ const width=height*ratio,visibleWidth=width*bw,visibleHeight=height*bh;
+ const desired=(offset-.5)*sw;
+ const center=sw/2+Math.max(-(w-visibleWidth)/2,Math.min((w-visibleWidth)/2,desired));
+ const left=center-width*(b[0]+b[2])/2,y=(sh-h)/2+top+(usable-visibleHeight)/2-height*b[1];
+ return {width,height,left,top:y,itemLeft:left+width*b[0],itemRight:left+width*b[2]};
+}
+function fitFigure(el,w,h,sw,sh){
+ const img=el.querySelector('.figure img');
+ if(!img?.naturalWidth||!img.naturalHeight)return {itemLeft:sw*.3,itemRight:sw*.7};
+ const g=figureGeometry(w,h,sw,sh,img.naturalWidth/img.naturalHeight,visibleBounds(img),Number(el.dataset.figureX),img.classList.contains('figure-pending'));
+ Object.assign(img.style,{width:g.width+'px',height:g.height+'px',left:g.left+'px',top:g.top+'px'});
+ return g;
+}
+function position(){if(!nodes.length)return;const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;
+ const sh=nodes[0].offsetHeight,sw=nodes[0].offsetWidth,scale=.80,charPeek=Math.min(295,Math.max(54,w*.23));
  nodes.forEach((el,i)=>{const d=delta(i),visible=Math.abs(d)<=1;let tx=0,ty=0;
-  if(Math.abs(d)===1){const img=el.querySelector('.figure img');const itemLeft=img?img.offsetLeft-img.offsetWidth*.39:sw*.3;const itemRight=itemLeft+(img?img.offsetWidth:sw*.4);const center=d===-1?charPeek-(itemRight-sw/2)*scale:w-charPeek-(itemLeft-sw/2)*scale;tx=center-w/2;ty=(d===-1?-.43:.43)*sh*(1-scale)}else if(d!==0){tx=Math.sign(d)*(w+sw)}
+  const g=fitFigure(el,w,h,sw,sh);
+  if(Math.abs(d)===1){const peek=Math.min(charPeek,(g.itemRight-g.itemLeft)*scale*.82),center=d===-1?peek-(g.itemRight-sw/2)*scale:w-peek-(g.itemLeft-sw/2)*scale;tx=center-w/2;ty=(d===-1?-.43:.43)*sh*(1-scale)}else if(d!==0){tx=Math.sign(d)*(w+sw)}
   el.dataset.slot=visible?String(d):'hidden';el.classList.toggle('is-open',d===0&&expanded);
   el.style.setProperty('--tx',tx.toFixed(1)+'px');el.style.setProperty('--ty',ty.toFixed(1)+'px');el.style.setProperty('--scale',d===0?'1':scale);el.style.setProperty('--a',visible?(d===0?'1':'.93'):'0');el.style.setProperty('--z',d===0?'30':'3');el.tabIndex=visible&&d===0?0:-1;el.setAttribute('aria-hidden',visible?'false':'true');el.setAttribute('aria-expanded',String(d===0&&expanded));
  });}
@@ -238,7 +260,7 @@ stage.addEventListener('touchmove',e=>{if(!touchStart||!touchStart.sc)return;con
 stage.addEventListener('touchcancel',()=>{touchStart=null},{passive:true});
 stage.addEventListener('touchend',e=>{if(!touchStart||!e.changedTouches.length)return;const t=touchStart;touchStart=null;if(t.handled)return;const dx=e.changedTouches[0].clientX-t.x,dy=e.changedTouches[0].clientY-t.y;if(t.sc&&Math.abs(dy)>Math.abs(dx)&&t.sc.scrollHeight>t.sc.clientHeight)return;const primary=Math.abs(dx)>Math.abs(dy)?dx:dy;if(Math.abs(primary)<43)return;skipClick=performance.now()+420;go(current+(primary<0?1:-1))},{passive:true});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close();else if(e.key==='ArrowLeft'||e.key==='ArrowUp')go(current-1);else if(e.key==='ArrowRight'||e.key==='ArrowDown')go(current+1)});
-window.addEventListener('resize',position);document.addEventListener('visibilitychange',startAuto);
+new ResizeObserver(position).observe(stage);document.addEventListener('visibilitychange',startAuto);
 load();
 
 </script>
