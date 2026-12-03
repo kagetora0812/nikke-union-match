@@ -2,70 +2,30 @@
   {
     "id": "anis",
     "name": "アニス",
-    "idle": "anis/idle.webm",
-    "action": "anis/action.webm",
-    "idleTransform": {
-      "scale": 1,
-      "x": 0,
-      "y": 0
-    },
-    "actionTransform": {
-      "scale": 1.17,
-      "x": -0.065,
-      "y": 0
-    },
-    "idleSeconds": 5.167,
-    "actionSeconds": 3.278,
-    "idleHQ": "anis/idle-hq.webm",
-    "actionHQ": "anis/action-hq.webm",
+    "idle": "anis/loop-hq.webm",
+    "idleIOS": "anis/loop-ios.mp4",
+    "idleIOSSize": 1920,
     "idleBounds": [
-      0.2890625,
-      0.0,
-      0.7109375,
-      1.0
+      0.2938,
+      0.0062,
+      0.7125,
+      1
     ],
-    "idleIOS": "anis/idle-ios.mp4",
-    "actionBounds": [
-      0.2421875,
-      0.0,
-      0.75,
-      1.0
-    ],
-    "actionIOS": "anis/action-ios.mp4"
+    "idleSeconds": 2.667
   },
   {
     "id": "cinderella",
     "name": "シンデレラ",
-    "idle": "cinderella/idle.webm",
-    "action": "cinderella/action.webm",
-    "idleTransform": {
-      "scale": 1,
-      "x": 0,
-      "y": 0
-    },
-    "actionTransform": {
-      "scale": 1,
-      "x": 0,
-      "y": 0
-    },
-    "idleSeconds": 5.112,
-    "actionSeconds": 7.278,
-    "idleHQ": "cinderella/idle-hq.webm",
-    "actionHQ": "cinderella/action-hq.webm",
+    "idle": "cinderella/loop-hq.webm",
+    "idleIOS": "cinderella/loop-ios.mp4",
+    "idleIOSSize": 1920,
     "idleBounds": [
-      0.1796875,
-      0.0390625,
-      0.828125,
-      1.0
+      0,
+      0.0438,
+      0.94,
+      0.9
     ],
-    "idleIOS": "cinderella/idle-ios.mp4",
-    "actionBounds": [
-      0.1796875,
-      0.03125,
-      0.828125,
-      1.0
-    ],
-    "actionIOS": "cinderella/action-ios.mp4"
+    "idleSeconds": 8.75
   },
   {
     "id": "crust",
@@ -83,21 +43,21 @@
       "y": 0
     },
     "idleSeconds": 3.556,
-    "actionSeconds": 6.0,
+    "actionSeconds": 6,
     "idleHQ": "crust/idle-hq.webm",
     "actionHQ": "crust/action-hq.webm",
     "idleBounds": [
       0.171875,
-      0.0,
+      0,
       0.828125,
-      1.0
+      1
     ],
     "idleIOS": "crust/idle-ios.mp4",
     "actionBounds": [
       0.171875,
-      0.0,
+      0,
       0.890625,
-      1.0
+      1
     ],
     "actionIOS": "crust/action-ios.mp4"
   },
@@ -122,16 +82,16 @@
     "actionHQ": "dorothy/action-hq.webm",
     "idleBounds": [
       0.1875,
-      0.0,
+      0,
       0.8125,
-      1.0
+      1
     ],
     "idleIOS": "dorothy/idle-ios.mp4",
     "actionBounds": [
       0.25,
       0.2734375,
       0.8828125,
-      1.0
+      1
     ],
     "actionIOS": "dorothy/action-ios.mp4"
   },
@@ -150,19 +110,19 @@
       "x": 0.115,
       "y": 0
     },
-    "idleSeconds": 5.0,
+    "idleSeconds": 5,
     "actionSeconds": 4.778,
     "idleHQ": "helm/idle-hq.webm",
     "actionHQ": "helm/action-hq.webm",
     "idleBounds": [
       0.296875,
-      0.0,
+      0,
       0.703125,
-      1.0
+      1
     ],
     "idleIOS": "helm/idle-ios.mp4",
     "actionBounds": [
-      0.0,
+      0,
       0.0859375,
       0.78125,
       0.9921875
@@ -190,16 +150,16 @@
     "actionHQ": "jackal/action-hq.webm",
     "idleBounds": [
       0.1796875,
-      0.0,
+      0,
       0.8203125,
-      1.0
+      1
     ],
     "idleIOS": "jackal/idle-ios.mp4",
     "actionBounds": [
       0.109375,
-      0.0,
+      0,
       0.890625,
-      1.0
+      1
     ],
     "actionIOS": "jackal/action-ios.mp4"
   },
@@ -224,14 +184,14 @@
     "actionHQ": "leona/action-hq.webm",
     "idleBounds": [
       0.140625,
-      0.0,
+      0,
       0.859375,
       0.9921875
     ],
     "idleIOS": "leona/idle-ios.mp4",
     "actionBounds": [
       0.140625,
-      0.0,
+      0,
       0.859375,
       0.9921875
     ],
@@ -253,21 +213,21 @@
       "y": 0
     },
     "idleSeconds": 6.445,
-    "actionSeconds": 6.0,
+    "actionSeconds": 6,
     "idleHQ": "mekami/idle-hq.webm",
     "actionHQ": "mekami/action-hq.webm",
     "idleBounds": [
       0.2734375,
-      0.0,
+      0,
       0.71875,
-      1.0
+      1
     ],
     "idleIOS": "mekami/idle-ios.mp4",
     "actionBounds": [
       0.328125,
-      0.0,
+      0,
       0.8359375,
-      1.0
+      1
     ],
     "actionIOS": "mekami/action-ios.mp4"
   }

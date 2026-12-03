@@ -188,20 +188,20 @@ function fitCharacter(){
   if(!character)return;
   const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;
   const bounds=kind=>{const b=character[kind+'Bounds']||[0,0,1,1],t=character[kind+'Transform']||{scale:1,x:0,y:0};return [.5+(b[0]-.5)*t.scale+t.x,1+(b[1]-1)*t.scale+t.y,.5+(b[2]-.5)*t.scale+t.x,1+(b[3]-1)*t.scale+t.y]};
-  const a=bounds('idle'),b=bounds('action'),top=Math.min(a[1],b[1]),bottom=Math.max(a[3],b[3]);
+  const a=bounds('idle'),b=character.action?bounds('action'):a,top=Math.min(a[1],b[1]),bottom=Math.max(a[3],b[3]);
   const marginTop=Math.max(14,h*.035),marginBottom=Math.max(56,h*.085),usable=Math.max(1,h-marginTop-marginBottom);
-  const size=Math.min(usable/Math.max(.1,bottom-top),w*(w<600?2.0:1.1));
+  const size=Math.min(usable/Math.max(.1,bottom-top),w*(w<600?2.0:1.1),character.action?Infinity:w*.98/Math.max(.1,a[2]-a[0]));
   characterBox.style.width=size+'px';characterBox.style.height=size+'px';characterBox.style.top=(marginTop+(usable-(bottom-top)*size)/2-top*size)+'px';
   characterBox.style.left=(w/2-(a[0]+a[2]-1)*size/2)+'px';
 }
 // iOS does not reliably composite VP9 alpha. Reconstruct alpha from one hardware-decodable H.264 frame.
-function initPacked(){
-  const c=characterCanvas;c.width=c.height=1024;
+function initPacked(size=1024){
+  const c=characterCanvas;c.width=c.height=size;
   let gl;try{gl=c.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,preserveDrawingBuffer:true})}catch{}
   if(gl){
     const compile=(type,src)=>{const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));return sh};
-    const p=gl.createProgram();gl.attachShader(p,compile(gl.VERTEX_SHADER,'attribute vec2 pos;varying vec2 uv;void main(){gl_Position=vec4(pos,0.,1.);uv=vec2((pos.x+1.)*.5,(1.-pos.y)*.5);}'));gl.attachShader(p,compile(gl.FRAGMENT_SHADER,'precision highp float;uniform sampler2D frame;varying vec2 uv;void main(){vec2 q=vec2((uv.x*1023.+.5)/2048.,uv.y);vec3 rgb=texture2D(frame,q).rgb;float a=clamp((texture2D(frame,q+vec2(.5,0.)).r-.008)/.984,0.,1.);gl_FragColor=vec4(rgb*a,a);}'));gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));gl.useProgram(p);
-    const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);const a=gl.getAttribLocation(p,'pos');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);const tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);for(const k of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.LINEAR);for(const k of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);gl.viewport(0,0,1024,1024);
+    const p=gl.createProgram();gl.attachShader(p,compile(gl.VERTEX_SHADER,'attribute vec2 pos;varying vec2 uv;void main(){gl_Position=vec4(pos,0.,1.);uv=vec2((pos.x+1.)*.5,(1.-pos.y)*.5);}'));gl.attachShader(p,compile(gl.FRAGMENT_SHADER,'precision highp float;uniform sampler2D frame;varying vec2 uv;void main(){vec2 q=vec2((uv.x*'+(size-1)+'.+.5)/'+(size*2)+ '.,uv.y);vec3 rgb=texture2D(frame,q).rgb;float a=clamp((texture2D(frame,q+vec2(.5,0.)).r-.008)/.984,0.,1.);gl_FragColor=vec4(rgb*a,a);}'));gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));gl.useProgram(p);
+    const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);const a=gl.getAttribLocation(p,'pos');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);const tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);for(const k of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.LINEAR);for(const k of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);gl.viewport(0,0,size,size);
     return v=>{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,v);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)};
   }
   // Lower resolution fallback if WebGL is unavailable; no black video surface.
@@ -219,11 +219,11 @@ function characterVideoPath(c,kind){
 }
 async function loadCharacter(){
   try{
-    const r=await fetch('characters/characters.json?v=20261202-6',{cache:'no-cache'});if(!r.ok)throw Error('characters');const cs=await r.json();if(!Array.isArray(cs)||!cs.length)throw Error('characters empty');character=cs[Math.floor(Math.random()*cs.length)];
-    packed=appleMobile&&!!character.idleIOS&&!!character.actionIOS;
-    if(packed){packedDraw=initPacked();characterBox.classList.add('packed');characterCanvas.hidden=false;packedTick()}
+    const r=await fetch('characters/characters.json?v=20261203-3',{cache:'no-cache'});if(!r.ok)throw Error('characters');const cs=await r.json();if(!Array.isArray(cs)||!cs.length)throw Error('characters empty');character=cs[Math.floor(Math.random()*cs.length)];
+    packed=appleMobile&&!!character.idleIOS&&(!character.action||!!character.actionIOS);
+    if(packed){packedDraw=initPacked(character.idleIOSSize||1024);characterBox.classList.add('packed');characterCanvas.hidden=false;packedTick()}
     const idlePath=characterVideoPath(character,'idle'),actionPath=characterVideoPath(character,'action');transform(idle,character.idleTransform);transform(action,character.actionTransform);fitCharacter();new ResizeObserver(fitCharacter).observe(stage);
-    idle.addEventListener('loadeddata',()=>{paintPacked();if(actionPath){action.preload='auto';action.src='characters/'+actionPath+'?v=20261202-6';action.load()}},{once:true});idle.src='characters/'+idlePath+'?v=20261202-6';safePlay(idle);
+    idle.addEventListener('loadeddata',()=>{paintPacked();if(actionPath){action.preload='auto';action.src='characters/'+actionPath+'?v=20261203-3';action.load()}},{once:true});idle.src='characters/'+idlePath+'?v=20261203-3';safePlay(idle);
   }catch(e){console.warn(e)}
 }
 // One action is an independent playback session. Rotation never stops or rewinds it.
