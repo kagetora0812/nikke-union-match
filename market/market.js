@@ -263,16 +263,23 @@ $('motion').onclick=()=>{
   if(paused){pauseMotion()}else resumeMotion();
   $('motion').textContent=paused?'▶':'Ⅱ';$('motion').setAttribute('aria-label',paused?'再生を再開':'再生を停止');
 };
-let lastWheel=0;stage.addEventListener('wheel',e=>{if(e.target.closest('.detail-wrap .card')&&Math.abs(e.deltaY)>Math.abs(e.deltaX)&&e.target.closest('.card').scrollHeight>e.target.closest('.card').clientHeight)return;e.preventDefault();if(performance.now()-lastWheel<230)return;lastWheel=performance.now();const d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX;if(d)browse(d>0?1:-1)},{passive:false});
+const pageZoomed=()=> (window.visualViewport?.scale||1)>1.01;
+const syncPageZoom=()=>document.documentElement.classList.toggle('page-pinch-zoomed',pageZoomed());
+window.visualViewport?.addEventListener('resize',syncPageZoom,{passive:true});
+syncPageZoom();
+let lastWheel=0;stage.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey||pageZoomed())return;if(e.target.closest('.detail-wrap .card')&&Math.abs(e.deltaY)>Math.abs(e.deltaX)&&e.target.closest('.card').scrollHeight>e.target.closest('.card').clientHeight)return;e.preventDefault();if(performance.now()-lastWheel<230)return;lastWheel=performance.now();const d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX;if(d)browse(d>0?1:-1)},{passive:false});
 stage.addEventListener('pointerdown',e=>{
+  if(e.pointerType==='touch'&&(!e.isPrimary||pageZoomed())){drag=null;return}
   if(e.button!==0||e.target.closest('#closeCard'))return;
   drag={x:e.clientX,y:e.clientY,id:e.pointerId,card:e.target.closest('.detail-wrap .card')};
 });
 stage.addEventListener('pointermove',e=>{
+  if(e.pointerType==='touch'&&pageZoomed()){drag=null;return}
   if(!drag||drag.id!==e.pointerId||drag.card)return;
   if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>12){try{stage.setPointerCapture(e.pointerId)}catch{}}
 });
 stage.addEventListener('pointerup',e=>{
+  if(e.pointerType==='touch'&&pageZoomed()){drag=null;return}
   if(!drag||drag.id!==e.pointerId)return;
   const d=drag;drag=null;const dx=e.clientX-d.x,dy=e.clientY-d.y;
   if(d.card&&Math.abs(dy)>Math.abs(dx)&&d.card.scrollHeight>d.card.clientHeight)return;
