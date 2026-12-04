@@ -179,6 +179,16 @@
     "costumeAudit_bunny24": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/may-30-patch-notes/"
+    },
+    "officialOldTales": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "note": "2024年10月31日公式日本語プレスリリース本文確認"
+    },
+    "patchOldTales": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/october-31-update-patch-notes/",
+      "note": "本文確認。日本語公式発表にない協同作戦・日程を補完"
     }
   },
   "entries": [
@@ -2947,11 +2957,14 @@
       "startRule": "after_maintenance",
       "endAt": null,
       "sources": [
-        "archiveChronology"
+        "archiveChronology",
+        "officialOldTales"
       ],
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "assetStatus": "pending",
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "datePrecision": "exact",
+      "notes": "告知本文で確認。"
     },
     {
       "id": "2024-1031-archive-18",
@@ -2966,11 +2979,14 @@
       "startRule": "after_maintenance",
       "endAt": null,
       "sources": [
-        "archiveChronology"
+        "archiveChronology",
+        "officialOldTales"
       ],
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "assetStatus": "pending",
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "datePrecision": "exact",
+      "notes": "告知本文で確認。"
     },
     {
       "id": "2024-1031-audit-031",
@@ -2982,11 +2998,15 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "officialOldTales"
       ],
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "notes": "告知本文で確認。"
     },
     {
       "id": "2024-1031-audit-032",
@@ -2998,11 +3018,15 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "officialOldTales"
       ],
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "notes": "告知本文で確認。"
     },
     {
       "id": "2024-1031-seed-65",
@@ -3014,14 +3038,60 @@
       "sources": [
         "timeline",
         "game8Events",
-        "archiveChronology"
+        "archiveChronology",
+        "officialOldTales"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2024-11-21T04:59+09:00",
+      "endAt": "2024-11-21T04:59:59+09:00",
       "assetStatus": "pending",
       "anniversaryYear": 2,
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "notes": "告知本文で確認。",
+      "related": [
+        {
+          "name": "STORY I",
+          "kind": "event_story_part",
+          "date": "2024-10-31",
+          "startRule": "after_maintenance",
+          "endAt": "2024-11-21T04:59:59+09:00",
+          "sources": [
+            "patchOldTales"
+          ]
+        },
+        {
+          "name": "STORY II",
+          "kind": "event_story_part",
+          "date": "2024-11-07",
+          "startAt": "2024-11-07T05:00:00+09:00",
+          "endAt": "2024-11-21T04:59:59+09:00",
+          "sources": [
+            "patchOldTales"
+          ]
+        },
+        {
+          "name": "2ND ANNIVERSARY",
+          "kind": "login_reward",
+          "date": "2024-10-31",
+          "startRule": "after_maintenance",
+          "endAt": "2024-11-21T04:59:59+09:00",
+          "sources": [
+            "officialOldTales"
+          ]
+        },
+        {
+          "name": "14 Days Login：IN THE MIRROR",
+          "kind": "login_reward",
+          "date": "2024-10-31",
+          "startRule": "after_maintenance",
+          "endAt": "2024-11-21T04:59:59+09:00",
+          "sources": [
+            "officialOldTales"
+          ]
+        }
+      ]
     },
     {
       "id": "2024-1031-seed-66",
@@ -3031,12 +3101,16 @@
       "subtype": "main_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "officialOldTales"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "notes": "告知本文で確認。"
     },
     {
       "id": "2024-1031-seed-67",
@@ -3046,28 +3120,40 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "officialOldTales"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-11-21T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup",
+      "datePrecision": "exact",
+      "notes": "告知本文で確認。"
     },
     {
       "id": "2024-1031-seed-68",
       "date": "2024-10-31",
       "name": "ラプンツェル：ピュアグレイス",
       "category": "NIKKE",
-      "subtype": "event_reward",
+      "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "officialOldTales"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-11-21T04:59:59+09:00",
       "assetStatus": "pending",
-      "acquisition": "event_reward"
+      "acquisition": "event_reward",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "event_acquisition",
+      "datePrecision": "exact",
+      "notes": "告知本文で確認。"
     },
     {
       "id": "2024-1031-seed-69",
@@ -3077,115 +3163,146 @@
       "subtype": "minigame_hub",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "officialOldTales"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "notes": "告知本文で確認。"
     },
     {
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-11-21T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2024-1031-supplement-7",
       "date": "2024-10-31",
       "name": "IN THE MIRROR",
       "category": "EVENT",
       "subtype": "event_minigame",
       "sources": [
-        "miniWiki"
+        "miniWiki",
+        "officialOldTales"
       ],
       "parentEventName": "OLD TALES",
       "displayStatus": "undecided",
-      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
-    },
-    {
-      "id": "2024-costume-window-1031-23",
-      "date": "2024-10-31",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-10-31",
-        "to": "2024-11-21"
-      },
-      "name": "シンデレラ：ガラスのプリンセス",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
-      "id": "2024-costume-window-1031-24",
-      "date": "2024-10-31",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-10-31",
-        "to": "2024-11-21"
-      },
-      "name": "D：キラーワイフ：シークレットパーティークリーナー",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知本文で確認。",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
     },
     {
       "id": "2024-costume-window-1031-25",
       "date": "2024-10-31",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-10-31",
-        "to": "2024-11-21"
-      },
+      "datePrecision": "exact",
       "name": "イサベル：ハネムーンパーティー",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "officialOldTales"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-11-21T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知本文で確認。",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass"
     },
     {
       "id": "2024-costume-window-1031-26",
       "date": "2024-10-31",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-10-31",
-        "to": "2024-11-21"
-      },
+      "datePrecision": "exact",
       "name": "紅蓮：ブラックシャドウ：ロンギングフラワー",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "officialOldTales"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2024-11-21T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "告知本文で確認。",
+      "startRule": "after_maintenance",
+      "endKind": "costume_gacha"
+    },
+    {
+      "id": "20241031-solo-oldtales-1",
+      "date": "2024-10-31",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2024-10-31T12:00:00+09:00",
+      "endAt": "2024-11-07T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "officialOldTales"
+      ]
+    },
+    {
+      "id": "20241031-system_update-oldtales-4",
+      "date": "2024-10-31",
+      "name": "交換ショップ実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "verification": "date_supported",
+      "sources": [
+        "officialOldTales"
+      ],
+      "startRule": "after_maintenance",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "20241031-system_update-oldtales-5",
+      "date": "2024-10-31",
+      "name": "トライブタワー上限拡張（750→850階・企業650→750階）",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "patchOldTales"
+      ],
+      "startRule": "after_maintenance",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-costume-window-1031-24",
+      "date": "2024-11-01",
+      "datePrecision": "exact",
+      "name": "D：キラーワイフ：シークレットパーティークリーナー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "officialOldTales"
+      ],
+      "verification": "date_supported",
+      "startAt": "2024-11-01T00:00:00+09:00",
+      "endAt": "2024-11-30T23:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "告知本文で確認。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2024-1107-seed-70",
@@ -3195,12 +3312,36 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "officialOldTales"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2024-11-07T05:00:00+09:00",
+      "endAt": "2024-11-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "datePrecision": "exact",
+      "notes": "告知本文で確認。"
+    },
+    {
+      "id": "2024-costume-window-1031-23",
+      "date": "2024-11-07",
+      "datePrecision": "exact",
+      "name": "シンデレラ：ガラスのプリンセス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "officialOldTales"
+      ],
+      "verification": "date_supported",
+      "startAt": "2024-11-07T05:00:00+09:00",
+      "endAt": "2024-11-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "告知本文で確認。",
+      "endKind": "costume_gacha"
     },
     {
       "id": "2024-1108-solo-patch",
@@ -3212,11 +3353,44 @@
       "startAt": "2024-11-08T12:00:00+09:00",
       "endAt": null,
       "sources": [
-        "verifiedPatch_nov7"
+        "verifiedPatch_nov7",
+        "officialOldTales"
       ],
       "assetStatus": "pending",
+      "verification": "conflicting_source",
+      "notes": "2周年公式告知は10月31日開始。11月8日候補が別開催・延期・誤記のいずれかは未確認。",
+      "publishable": false
+    },
+    {
+      "id": "20241108-coop-oldtales-2",
+      "date": "2024-11-08",
+      "name": "ランドイーター P.S.I.D.",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2024-11-08T12:00:00+09:00",
+      "endAt": "2024-11-10T23:59:59+09:00",
+      "assetStatus": "pending",
       "verification": "single_contemporary_source",
-      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+      "sources": [
+        "patchOldTales"
+      ]
+    },
+    {
+      "id": "20241119-system_update-oldtales-3",
+      "date": "2024-11-19",
+      "name": "シミュレーションルーム：オーバークロック（シーズン2）",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": "2024-11-19T05:00:00+09:00",
+      "endAt": "2025-02-11T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "officialOldTales"
+      ],
+      "displayStatus": "undecided"
     },
     {
       "id": "2024-1121-archive-19",
