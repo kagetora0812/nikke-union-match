@@ -13,12 +13,12 @@ function slvChart(d){
  const exact=new Map();for(const row of d.distribution||[]){const m=/^(1|[1-9][0-9]*00)～([0-9]+)$/.exec(row[0]);const lo=m?Number(m[1])===1?0:Number(m[1]):row[0]==='1200'?1200:null;if(lo!==null&&lo<=1200&&Number.isSafeInteger(row[1])&&row[1]>=0)exact.set(lo,row[1]);}
  const exactN=[...exact.values()].reduce((a,b)=>a+b,0),complete=exactN===known,minimum=new Map();if(!complete){for(const v of [d.min,d.max])if(valid(v)&&!exact.has(band(v)))minimum.set(band(v),1);}
  const missing=Math.max(0,known-exactN-[...minimum.values()].reduce((a,b)=>a+b,0));
- const last=Math.max(900,valid(d.max)?band(d.max):0,...exact.keys());const bins=Array.from({length:last/100+1},(_,i)=>{const lo=i*100;const outside=valid(d.min)&&valid(d.max)&&(lo<band(d.min)||lo>band(d.max));return {lo,v:exact.has(lo)?exact.get(lo):minimum.has(lo)?minimum.get(lo):complete||outside?0:null,lower:minimum.has(lo)}});
- const peak=Math.max(1,...bins.map(b=>b.v??0)),step=Math.max(1,Math.ceil(peak/4)),max=step*4,unknown=n-known,share=n?unknown/n:0;
- const left=32,right=500,top=24,base=160,width=(right-left)/bins.length,bw=Math.min(32,width*.64);
+ const bins=[...new Set([...exact.keys(),...minimum.keys()])].sort((a,b)=>a-b).map(lo=>({lo,v:exact.get(lo)??minimum.get(lo),lower:minimum.has(lo)})).filter(b=>b.v>0);
+ const peak=Math.max(1,...bins.map(b=>b.v)),step=Math.max(1,Math.ceil(peak/4)),max=step*4,unknown=n-known,share=n?unknown/n:0;
+ const left=32,right=500,top=24,base=160,width=(right-left)/Math.max(1,bins.length),bw=Math.min(32,width*.64);
  let s='<svg class="chart slv-chart" viewBox="0 0 640 218" role="img" aria-label="シンクロLV分布・確認'+known+'名・未確認'+unknown+'名">';
  for(let i=0;i<=4;i++){const y=base-(base-top)*i/4;s+='<line class="gridline" x1="'+left+'" x2="'+right+'" y1="'+y+'" y2="'+y+'"/><text x="24" y="'+(y+4)+'" text-anchor="end">'+step*i+'</text>';}
- for(let i=0;i<bins.length;i++){const b=bins[i],x=left+width*(i+.5),h=(base-top)*(b.v??0)/max;const label=b.v===null?'—':b.lower?b.v+'+':String(b.v);s+='<rect class="bar" x="'+(x-bw/2)+'" y="'+(base-h)+'" width="'+bw+'" height="'+h+'" rx="2"/><text class="slv-value" x="'+x+'" y="'+(base-h-7)+'" text-anchor="middle">'+label+'</text><text class="slv-band" x="'+x+'" y="179" text-anchor="middle">'+(b.lo||1)+(b.lo===1200?'':'～')+'</text>';}
+ for(let i=0;i<bins.length;i++){const b=bins[i],x=left+width*(i+.5),h=(base-top)*b.v/max;const label=b.lower?b.v+'+':String(b.v);s+='<rect class="bar" x="'+(x-bw/2)+'" y="'+(base-h)+'" width="'+bw+'" height="'+h+'" rx="2"/><text class="slv-value" x="'+x+'" y="'+(base-h-7)+'" text-anchor="middle">'+label+'</text><text class="slv-band" x="'+x+'" y="179" text-anchor="middle">'+(b.lo||1)+(b.lo===1200?'':'～')+'</text>';}
  const h=(base-top)*share;s+='<line class="slv-divider" x1="515" x2="515" y1="17" y2="200"/><rect class="slv-unknown" x="548" y="'+(base-h)+'" width="50" height="'+h+'" rx="3"/><text class="slv-value" x="573" y="'+Math.max(15,base-h-7)+'" text-anchor="middle">'+fmt(unknown)+'</text><text class="slv-band" x="573" y="179" text-anchor="middle">未確認</text><text x="573" y="195" text-anchor="middle">'+(n?(share*100).toFixed(1)+'%':'—')+'</text><text x="573" y="211" text-anchor="middle">割合尺度</text></svg>';
  return s+(!complete?'<p class="hint">当時のLV帯内訳が未確定：'+fmt(missing)+'名'+(minimum.size?'（＋は最低人数）':'')+'</p>':'');
 }
