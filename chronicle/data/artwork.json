@@ -1388,6 +1388,304 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0620-seed-35": {
+      "name": "CLAY, MORE!",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/197/84968-197-957bca2d913761c9ebefd97dd834abef-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000197.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0515-archive-8": {
+      "name": "CLAY, MORE!（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/197/84968-197-957bca2d913761c9ebefd97dd834abef-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000197.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-0620-seed-36": {
+      "name": "クレイ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/197/84968-197-9b50849738489cdb172e9402c31cc468-685x1218.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000197.000084968.html",
+      "crop": [
+        0.44,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0516-seed-29": {
+      "name": "D.ARK HERO",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/193/84968-193-9f88abcc79a90436e102cdcf1669c870-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000193.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1205-archive-20": {
+      "name": "D.ARK HERO（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/193/84968-193-9f88abcc79a90436e102cdcf1669c870-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000193.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-0516-seed-30": {
+      "name": "トロニー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/193/84968-193-6529b5ecbe248afdd3b77cfd6f6b9765-692x1231.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000193.000084968.html",
+      "crop": [
+        0.52,
+        0.33
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0704-seed-37": {
+      "name": "BEAUTY FULL SHOT",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-8efbf9949ec931e9a12e74b4b56a1427-1375x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0717-archive-11": {
+      "name": "BEAUTY FULL SHOT（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-8efbf9949ec931e9a12e74b4b56a1427-1375x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-0704-seed-39": {
+      "name": "サクラ：ブルーム・イン・サマー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-aba2bf0b33e78b4e69e45215ce1d8848-926x1646.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.49,
+        0.32
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "20260611-rerun-roster-audit-9": {
+      "name": "サクラ：ブルーム・イン・サマー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-aba2bf0b33e78b4e69e45215ce1d8848-926x1646.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.49,
+        0.32
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2024-0711-seed-42": {
+      "name": "ロザンナ：シックオーシャン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-c8669cc368acf3c633003cd328797613-817x1453.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.64,
+        0.26
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "20260611-rerun-roster-audit-10": {
+      "name": "ロザンナ：シックオーシャン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-c8669cc368acf3c633003cd328797613-817x1453.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.64,
+        0.26
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2023-0615-seed-17": {
+      "name": "メアリー：ベイゴッデス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-edfa7b06e4fcca7a5103ea0026e38e63-750x1333.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.58,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0704-seed-40": {
+      "name": "メアリー：ベイゴッデス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-edfa7b06e4fcca7a5103ea0026e38e63-750x1333.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.58,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0904-audit-038": {
+      "name": "メアリー：ベイゴッデス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-edfa7b06e4fcca7a5103ea0026e38e63-750x1333.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.58,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "20260611-rerun-roster-audit-7": {
+      "name": "メアリー：ベイゴッデス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-edfa7b06e4fcca7a5103ea0026e38e63-750x1333.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.58,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2023-0622-seed-18": {
+      "name": "ネオン：ブルーオーシャン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-b3290e03091f60b7385c36216090ffce-806x1433.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0704-seed-41": {
+      "name": "ネオン：ブルーオーシャン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-b3290e03091f60b7385c36216090ffce-806x1433.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0904-audit-039": {
+      "name": "ネオン：ブルーオーシャン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-b3290e03091f60b7385c36216090ffce-806x1433.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "20260611-rerun-roster-audit-8": {
+      "name": "ネオン：ブルーオーシャン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-b3290e03091f60b7385c36216090ffce-806x1433.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2024-0704-audit-008": {
+      "name": "バイパー：シャイン・オブ・ラブ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-74a4c04a56a3b603f89fab5b6b45efbf-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.78,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0704-audit-009": {
+      "name": "ギルティ：ディスビリーフウェーブ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-0f4c3d5d1a0d082694f2fd7c33fc0e9a-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.85,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "20260702-costume_rerun-costumeaudit-4": {
+      "name": "ギルティ：ディスビリーフウェーブ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-0f4c3d5d1a0d082694f2fd7c33fc0e9a-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.85,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2024-0704-audit-010": {
+      "name": "マスト：マスト・ザ・ダイバー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-6820d4fe8dcc26c284bf0a2dfb416689-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.78,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0704-audit-011": {
+      "name": "アンカー：アンカー・ザ・ダイバー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-3966a16e38674e82773504e1a4fa521c-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.81,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0704-seed-38": {
+      "name": "Aegis The Diver",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-3e63372da7e7c17ee48112671cd068fc-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
