@@ -209,6 +209,18 @@
     "oct17Patch": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/october-17-patch-notes/"
+    },
+    "newyear24Patch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/patch-notes-december-28/"
+    },
+    "newyear24JP": {
+      "kind": "contemporary_media",
+      "url": "https://www.famitsu.com/news/202312/25329370.html"
+    },
+    "newyear24Prydwen": {
+      "kind": "patch_note_republication",
+      "url": "https://blog.prydwen.gg/2023/12/25/nikke-scarlet-modernia-banners/"
     }
   },
   "entries": [
@@ -241,6 +253,66 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2024-0101-costume-move-008",
+      "date": "2024-01-01",
+      "name": "ノイズ：クラシックディーバ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2024-01-01T00:00:00+09:00",
+      "endAt": "2024-01-18T23:59:59+09:00",
+      "endKind": "costume_gacha",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newyear24Patch",
+        "newyear24JP",
+        "newyear24Prydwen"
+      ],
+      "notes": "12月28日更新告知と実際の販売開始日を区別して移動。"
+    },
+    {
+      "id": "2024-0101-costume-move-009",
+      "date": "2024-01-01",
+      "name": "ギロチン：ダークトレーサー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2024-01-01T00:00:00+09:00",
+      "endAt": "2024-01-31T23:59:59+09:00",
+      "endKind": "mission_pass",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newyear24Patch",
+        "newyear24JP",
+        "newyear24Prydwen"
+      ],
+      "notes": "12月28日更新告知と実際の販売開始日を区別して移動。"
+    },
+    {
+      "id": "2024-0101-costume-move-010",
+      "date": "2024-01-01",
+      "name": "リター：キュートサンフラワー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2024-01-01T00:00:00+09:00",
+      "endAt": "2024-01-18T04:59:59+09:00",
+      "endKind": "event_pass",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newyear24Patch",
+        "newyear24JP",
+        "newyear24Prydwen"
+      ],
+      "notes": "12月28日更新告知と実際の販売開始日を区別して移動。"
     },
     {
       "id": "2024-0104-solo-supp",
