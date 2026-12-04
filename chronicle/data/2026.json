@@ -179,6 +179,10 @@
     "audit_unionHub": {
       "kind": "secondary",
       "url": "https://nikkehub.com/ja/raids/archive?kind=union"
+    },
+    "matis26": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKEPROJECT-MATIS-"
     }
   },
   "entries": [
@@ -1743,9 +1747,9 @@
     {
       "anniversary": false,
       "startAt": "2026-07-31T05:00:00+09:00",
-      "endAt": "2026-08-06T04:59+09:00",
+      "endAt": "2026-08-06T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "id": "2026-0731-union-43",
       "date": "2026-07-31",
       "name": "第43回 ユニオンレイド",
@@ -1754,7 +1758,8 @@
       "season": 43,
       "sources": [
         "raid2026",
-        "raid2026ko"
+        "raid2026ko",
+        "matis26"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
