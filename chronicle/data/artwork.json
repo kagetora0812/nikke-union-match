@@ -442,6 +442,116 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-1029-seed-37": {
+      "name": "MARIA-n",
+      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/11/020318-99c08aaa/01%EF%BC%86Cover.jpg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=65e8f78b10c85433be3dfd84af0e58051f545aa2069388a0428cd137906d3357&w=600",
+      "source": "https://press.levelinfinite.com/ja-JP/NIKKE4MARIA-n-",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "existing_preview_reference_not_rechecked",
+      "usage": "rights_not_confirmed"
+    },
+    "2026-1029-seed-38": {
+      "name": "マリアン：クイーン",
+      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/11/020318-99c08aaa/02.jpg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=5141a077af1475472d5592a24ce9d2b2b6d051317d0f524219f622d6e1a6915f&w=600",
+      "source": "https://press.levelinfinite.com/ja-JP/NIKKE4MARIA-n-",
+      "crop": [
+        0.55,
+        0.24
+      ],
+      "status": "existing_preview_reference_not_rechecked",
+      "usage": "rights_not_confirmed"
+    },
+    "2026-1105-seed-40": {
+      "name": "紅蓮：神殺",
+      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/11/020318-99c08aaa/05.jpg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=a1178846625b50f77a280dd2f4b6484c3671ad9339fb32a05b00147b02a5f860&w=600",
+      "source": "https://press.levelinfinite.com/ja-JP/NIKKE4MARIA-n-",
+      "crop": [
+        0.69,
+        0.34
+      ],
+      "status": "existing_preview_reference_not_rechecked",
+      "usage": "rights_not_confirmed"
+    },
+    "2026-1029-seed-39": {
+      "name": "ラプンツェル：サンクチュアリ",
+      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/11/020318-99c08aaa/10.jpg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=afa1144073fa366996a1df14e66671fad74d67575684544647b79532c1206882&w=600",
+      "source": "https://press.levelinfinite.com/ja-JP/NIKKE4MARIA-n-",
+      "crop": [
+        0.5,
+        0.26
+      ],
+      "status": "existing_preview_reference_not_rechecked",
+      "usage": "rights_not_confirmed"
+    },
+    "2026-1119-seed-41": {
+      "name": "SKY ON THE ROCK",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/149/145037-149-7c9029f4e98d3a6f07f72e2bbf30f6b8-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000149.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "existing_preview_reference_not_rechecked",
+      "usage": "rights_not_confirmed"
+    },
+    "2026-1119-seed-42": {
+      "name": "スカイ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/149/145037-149-f73adf2e93be685d7e1feb582fb137c1-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000149.000145037.html",
+      "crop": [
+        0.59,
+        0.33
+      ],
+      "status": "existing_preview_reference_not_rechecked",
+      "usage": "rights_not_confirmed"
+    },
+    "2026-1203-seed-46": {
+      "name": "A.C.P.U.! HO HO HOLD IT!",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/150/145037-150-8c4782379ae84bc29c0529bf74da5c40-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000150.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "existing_preview_reference_not_rechecked",
+      "usage": "rights_not_confirmed"
+    },
+    "2026-1203-seed-47": {
+      "name": "ブレッディ：サンタシュトーレン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/150/145037-150-8be94267593ea656cb698a8a40c7926d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000150.000145037.html",
+      "crop": [
+        0.78,
+        0.19
+      ],
+      "status": "existing_preview_reference_not_rechecked",
+      "usage": "rights_not_confirmed"
+    },
+    "2026-1210-seed-59": {
+      "name": "キリ：ブラインドルドルフ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/150/145037-150-f7ada22a0d5c6992b39ecb420e990bb7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000150.000145037.html",
+      "crop": [
+        0.55,
+        0.3
+      ],
+      "status": "existing_preview_reference_not_rechecked",
+      "usage": "rights_not_confirmed"
+    },
+    "2026-1203-seed-50": {
+      "name": "ロザンナ：ヴェイルド・ピオニー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/150/145037-150-bd368df4f864e4653da3872165a04f80-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000150.000145037.html",
+      "crop": [
+        0.82,
+        0.18
+      ],
+      "status": "existing_preview_reference_not_rechecked",
+      "usage": "rights_not_confirmed"
     }
   }
 }
