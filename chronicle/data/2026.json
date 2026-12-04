@@ -324,6 +324,10 @@
     "audit26_nov19": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/november-19-patch-notes/"
+    },
+    "audit26_starpart2": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKE35STAR-ANISPART"
     }
   },
   "entries": [
@@ -1609,18 +1613,42 @@
     },
     {
       "anniversary": false,
-      "startAt": null,
-      "endAt": null,
+      "startAt": "2026-04-30T05:00:00+09:00",
+      "endAt": "2026-05-21T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2026-0430-supplement-3",
       "date": "2026-04-30",
       "name": "アニス：スター：スターライト",
       "category": "NIKKE",
       "subtype": "new_costume",
       "sources": [
-        "star2"
-      ]
+        "star2",
+        "audit26_starpart2",
+        "audit26_apr23"
+      ],
+      "datePrecision": "exact",
+      "endKind": "costume_gacha"
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-04-30T05:00:00+09:00",
+      "endAt": "2026-05-21T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2026-0430-costume-tt-star",
+      "date": "2026-04-30",
+      "name": "アニス：スター：T.T. STAR",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "sources": [
+        "star2",
+        "audit26_starpart2",
+        "audit26_apr23"
+      ],
+      "datePrecision": "exact",
+      "endKind": "costume_gacha",
+      "notes": "TWINKLE STARの同時収録衣装。"
     },
     {
       "id": "2026-0508-coop-supp",
