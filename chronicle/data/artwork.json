@@ -653,6 +653,231 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2022-1208-miracle-snow": {
+      "name": "MIRACLE SNOW",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-d5e4a5a08e5a17db49eb4db8d5e7d6d5-1452x817.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000066.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1123-archive-5": {
+      "name": "MIRACLE SNOW（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-d5e4a5a08e5a17db49eb4db8d5e7d6d5-1452x817.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000066.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2022-1208-rupee-winter-shopper": {
+      "name": "ルピー：ウィンターショッパー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-3b992a6e1e70646461ca27529545a0ed-560x995.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000066.000084968.html",
+      "crop": [
+        0.6,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1207-seed-50": {
+      "name": "ルピー：ウィンターショッパー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-3b992a6e1e70646461ca27529545a0ed-560x995.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000066.000084968.html",
+      "crop": [
+        0.6,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "初回実装の公式キャラクター画像。"
+    },
+    "2022-1208-neve": {
+      "name": "ネヴェ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-11e95231171c2a2d0673888136b5584a-542x964.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000066.000084968.html",
+      "crop": [
+        0.56,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2022-1229-brand-new-year": {
+      "name": "BRAND NEW YEAR",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/70/84968-70-a7a3df6ef36feab19b02234e355a652f-1247x701.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000070.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0425-archive-7": {
+      "name": "BRAND NEW YEAR（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/70/84968-70-a7a3df6ef36feab19b02234e355a652f-1247x701.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000070.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0101-modernia": {
+      "name": "モダニア",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/70/84968-70-7ef0d686d866aab70e403d0c3718a834-1248x699.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000070.000084968.html",
+      "crop": [
+        0.55,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2022-1124-hightech-toy": {
+      "name": "HIGHTECH TOY",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/63/84968-63-d737377057f6995aa041ca8b108b1d3b-1254x706.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000063.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0516-archive-8": {
+      "name": "HIGHTECH TOY（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/63/84968-63-d737377057f6995aa041ca8b108b1d3b-1254x706.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000063.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0824-seed-28": {
+      "name": "First Affection",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/121/84968-121-0a3bbcc0bcc07bfb3ac3452bf6a0d1a9-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000121.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1031-archive-18": {
+      "name": "First Affection（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/121/84968-121-0a3bbcc0bcc07bfb3ac3452bf6a0d1a9-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000121.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0824-seed-29": {
+      "name": "モダニア：ファースト・アフェクション",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/121/84968-121-361de8c96da43d42b045c575b66aee13-1080x1920.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000121.000084968.html",
+      "crop": [
+        0.49,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0222-makima": {
+      "name": "マキマ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/82/84968-82-bfa5b2bd5285c408e05bdf83df4fc187-665x1182.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000082.000084968.html",
+      "crop": [
+        0.53,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0222-power": {
+      "name": "パワー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/82/84968-82-c8769ba70332ca69d5ed8489fa04da8d-675x1200.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000082.000084968.html",
+      "crop": [
+        0.53,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0222-himeno": {
+      "name": "姫野",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/82/84968-82-95b171f752ac15dd5460a48eaebd75d9-704x1252.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000082.000084968.html",
+      "crop": [
+        0.46,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0222-bullet-x-chainsaw": {
+      "name": "BULLET X CHAINSAW",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/84/84968-84-737e62799ac7bb361adcc40850526f24-534x949.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000084.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0302-makima-coat-off": {
+      "name": "マキマ：コートオフ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/84/84968-84-ccb7833d997e88557b13e1c26f7a9c68-1920x1080.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000084.000084968.html",
+      "crop": [
+        0.22,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1123-seed-46": {
+      "name": "ALONE SURVIVOR",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/146/84968-146-1cd3733facda9a671c5db101c9a4e1da-1346x757.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000146.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1123-seed-47": {
+      "name": "トーブ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/146/84968-146-4a71bd78931cbdf2e3619292aef1a30e-671x1194.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000146.000084968.html",
+      "crop": [
+        0.8,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
