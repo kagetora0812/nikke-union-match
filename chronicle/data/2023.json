@@ -228,6 +228,18 @@
     "nierJP": {
       "kind": "contemporary_media",
       "url": "https://www.famitsu.com/news/202308/28314816.html"
+    },
+    "dec7Patch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/december-7-2023-update-patch-notes/"
+    },
+    "dec13Prydwen": {
+      "kind": "patch_note_republication",
+      "url": "https://blog.prydwen.gg/2023/12/13/nikke-update-on-december-13/"
+    },
+    "soloPostponement": {
+      "kind": "media_with_official_post",
+      "url": "https://mega-nikke.com/archives/%E3%80%90%E5%8B%9D%E5%88%A9%E3%81%AE%E5%A5%B3%E7%A5%9E%EF%BC%9Anikke%E3%80%91%E6%9C%AC%E6%97%A512-8%E9%96%8B%E5%82%AC%E3%81%AE%E3%82%BD%E3%83%AD%E3%83%AC%E3%82%A4%E3%83%89%E3%81%8C%E5%BB%B6%E6%9C%9F.html"
     }
   },
   "entries": [
@@ -3074,22 +3086,6 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
-      "id": "2023-1208-solo-media-audit",
-      "date": "2023-12-08",
-      "name": "ソロレイド",
-      "category": "RAID",
-      "subtype": "solo",
-      "anniversary": false,
-      "startAt": "2023-12-08T12:00:00+09:00",
-      "endAt": "2023-12-15T04:59+09:00",
-      "sources": [
-        "audit_dec23"
-      ],
-      "verification": "single_contemporary_source",
-      "assetStatus": "pending",
-      "notes": "当時記事の告知日時。終了は分精度。"
-    },
-    {
       "id": "2023-1214-seed-52",
       "date": "2023-12-14",
       "name": "ミカ：スノーバディ",
@@ -3113,14 +3109,21 @@
       "anniversary": false,
       "sources": [
         "raidSupplement_dec13",
-        "audit_dec23"
+        "audit_dec23",
+        "dec7Patch",
+        "dec13Prydwen",
+        "soloPostponement"
       ],
       "assetStatus": "pending",
       "startAt": "2023-12-14T12:00:00+09:00",
-      "endAt": "2023-12-21T04:59+09:00",
-      "verification": "conflicting_source",
-      "notes": "当時の12月7日アップデート記事の開催日（ソロ12月8日・ユニオン12月22日）と不一致。旧候補として隔離し追加開催か誤記か確認する。",
-      "publishable": false
+      "endAt": "2023-12-21T04:59:59+09:00",
+      "verification": "date_supported",
+      "notes": "12月8日予定は延期。12月13日更新告知の新日程を採用。",
+      "originalPlannedDate": "2023-12-08",
+      "announcedOriginalPeriod": {
+        "startAt": "2023-12-08T12:00:00+09:00",
+        "endAt": "2023-12-15T04:59+09:00"
+      }
     },
     {
       "id": "2023-1215-coop-media-audit",
@@ -3131,22 +3134,6 @@
       "anniversary": false,
       "startAt": "2023-12-15T12:00:00+09:00",
       "endAt": "2023-12-17T23:59+09:00",
-      "sources": [
-        "audit_dec23"
-      ],
-      "verification": "single_contemporary_source",
-      "assetStatus": "pending",
-      "notes": "当時記事の告知日時。終了は分精度。"
-    },
-    {
-      "id": "2023-1222-union-media-audit",
-      "date": "2023-12-22",
-      "name": "ユニオンレイド",
-      "category": "RAID",
-      "subtype": "union",
-      "anniversary": false,
-      "startAt": "2023-12-22T12:00:00+09:00",
-      "endAt": "2023-12-28T04:59+09:00",
       "sources": [
         "audit_dec23"
       ],
@@ -3267,14 +3254,21 @@
       "anniversary": false,
       "sources": [
         "raidSupplement_dec13",
-        "audit_dec23"
+        "audit_dec23",
+        "dec7Patch",
+        "dec13Prydwen",
+        "raidSupplement_dec28"
       ],
       "assetStatus": "pending",
       "startAt": "2023-12-29T12:00:00+09:00",
-      "endAt": "2024-01-04T04:59+09:00",
-      "verification": "conflicting_source",
-      "notes": "当時の12月7日アップデート記事の開催日（ソロ12月8日・ユニオン12月22日）と不一致。旧候補として隔離し追加開催か誤記か確認する。",
-      "publishable": false
+      "endAt": "2024-01-04T04:59:59+09:00",
+      "verification": "date_supported",
+      "notes": "12月7日の当初告知と異なり、12月13日・28日の後続告知で12月29日開始を確認。実開催の独立記録は未確認。",
+      "originalPlannedDate": "2023-12-22",
+      "announcedOriginalPeriod": {
+        "startAt": "2023-12-22T12:00:00+09:00",
+        "endAt": "2023-12-28T04:59+09:00"
+      }
     }
   ],
   "reviewQueue": [
