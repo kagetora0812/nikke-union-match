@@ -147,6 +147,18 @@
     "audit_soloHub": {
       "kind": "secondary",
       "url": "https://nikkehub.com/ja/raids/archive?kind=solo"
+    },
+    "eva25": {
+      "kind": "official_collaboration_partner",
+      "url": "https://www.eva-info.jp/23300"
+    },
+    "seasons25": {
+      "kind": "community",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14319519964"
+    },
+    "sep25": {
+      "kind": "player_record",
+      "url": "https://ore-game.com/nikke/post/unionraid-20250905/"
     }
   },
   "entries": [
@@ -655,11 +667,12 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "eva25"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-03-13T04:59:59+09:00",
       "assetStatus": "pending"
     },
     {
@@ -696,6 +709,24 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "20250220-rerun-dec04-8",
+      "date": "2025-02-20",
+      "name": "葛城ミサト",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-03-13T04:59:59+09:00",
+      "assetStatus": "pending",
+      "acquisition": "event_shop",
+      "endKind": "event_shop",
+      "startRule": "after_maintenance",
+      "verification": "date_supported",
+      "sources": [
+        "eva25"
+      ]
+    },
+    {
       "id": "2025-0221-union-supp",
       "date": "2025-02-21",
       "name": "ユニオンレイド",
@@ -710,6 +741,21 @@
       "endAt": "2025-02-27T04:59+09:00",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
+      "id": "20250221-coop-dec04-1",
+      "date": "2025-02-21",
+      "name": "ゲートキーパー I",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2025-02-21T12:00:00+09:00",
+      "endAt": "2025-02-23T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "eva25"
+      ]
     },
     {
       "id": "2025-0227-seed-13",
@@ -757,6 +803,21 @@
       "assetStatus": "pending"
     },
     {
+      "id": "20250228-coop-dec04-2",
+      "date": "2025-02-28",
+      "name": "ゲートキーパー II",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2025-02-28T12:00:00+09:00",
+      "endAt": "2025-03-02T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "eva25"
+      ]
+    },
+    {
       "id": "2025-0306-solo-supp",
       "date": "2025-03-06",
       "name": "ソロレイド",
@@ -771,6 +832,21 @@
       "endAt": "2025-03-13T04:59+09:00",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
+      "id": "20250307-coop-dec04-3",
+      "date": "2025-03-07",
+      "name": "ゲートキーパー III",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2025-03-07T12:00:00+09:00",
+      "endAt": "2025-03-09T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "eva25"
+      ]
     },
     {
       "id": "2025-0313-archive-3",
@@ -1472,6 +1548,23 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "20250530-union-dec04-4",
+      "date": "2025-05-30",
+      "name": "第29回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2025-05-30T05:00:00+09:00",
+      "endAt": "2025-06-05T04:59+09:00",
+      "assetStatus": "pending",
+      "season": 29,
+      "notes": "コミュニティ回答の開催日候補。公式告知確認待ち。",
+      "verification": "single_secondary_source",
+      "sources": [
+        "seasons25"
+      ]
+    },
+    {
       "id": "2025-0612-audit-026",
       "date": "2025-06-12",
       "name": "協同作戦の通常・挑戦モード追加",
@@ -1889,6 +1982,23 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "20250711-union-dec04-5",
+      "date": "2025-07-11",
+      "name": "第30回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2025-07-11T05:00:00+09:00",
+      "endAt": "2025-07-17T04:59+09:00",
+      "assetStatus": "pending",
+      "season": 30,
+      "notes": "コミュニティ回答の開催日候補。公式告知確認待ち。",
+      "verification": "single_secondary_source",
+      "sources": [
+        "seasons25"
+      ]
+    },
+    {
       "id": "2025-0717-archive-11",
       "date": "2025-07-17",
       "name": "BEAUTY FULL SHOT（アーカイブ追加）",
@@ -2180,6 +2290,23 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "20250808-union-dec04-6",
+      "date": "2025-08-08",
+      "name": "第31回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2025-08-08T05:00:00+09:00",
+      "endAt": "2025-08-14T04:59+09:00",
+      "assetStatus": "pending",
+      "season": 31,
+      "notes": "コミュニティ回答の開催日候補。公式告知確認待ち。",
+      "verification": "single_secondary_source",
+      "sources": [
+        "seasons25"
+      ]
+    },
+    {
       "anniversary": false,
       "startAt": null,
       "endAt": "2025-09-04T04:59:59+09:00",
@@ -2394,6 +2521,22 @@
         "official": "2025-09-23T23:59:59+09:00",
         "source": "coinsOfficial"
       }
+    },
+    {
+      "id": "20250905-union-dec04-7",
+      "date": "2025-09-05",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "プレイヤーの参加記録で開始日を確認。終了・回数・時刻は未確認。",
+      "verification": "single_secondary_source",
+      "sources": [
+        "sep25"
+      ]
     },
     {
       "id": "2025-0911-audit-033",
