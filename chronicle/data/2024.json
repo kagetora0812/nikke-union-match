@@ -197,6 +197,18 @@
     "clayPatch": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/june-20-2024-update-patch-notes/"
+    },
+    "solo19Cancellation": {
+      "kind": "media_with_official_post",
+      "url": "https://dengekionline.com/article/202411/23031"
+    },
+    "solo19Reopen": {
+      "kind": "media_with_official_post",
+      "url": "https://dengekionline.com/article/202411/23996"
+    },
+    "oct17Patch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/october-17-patch-notes/"
     }
   },
   "entries": [
@@ -2964,10 +2976,11 @@
       "subtype": "union",
       "sources": [
         "gapAudit_oct24",
-        "gapAudit_oct24jp"
+        "gapAudit_oct24jp",
+        "oct17Patch"
       ],
       "publishable": false,
-      "notes": "英語パッチ転載は10月18日〜23日、日本語プレスは10月25日〜27日（協同作戦と同じ期間）と記載。公式開催実績を確認するまで候補扱い。",
+      "notes": "英語パッチノート転載2件は10月18日〜23日。日本語プレスは協同作戦と同じ10月25日〜27日を記載。実開催の独立資料は未確認のため保留。",
       "alternativePeriod": {
         "startAt": "2024-10-25T12:00:00+09:00",
         "endAt": "2024-10-27T23:59:59+09:00",
@@ -3284,16 +3297,49 @@
     {
       "id": "20241031-solo-oldtales-1",
       "date": "2024-10-31",
-      "name": "ソロレイド",
+      "name": "第19回 ソロレイド（ベヒモス）",
       "category": "RAID",
       "subtype": "solo",
       "anniversary": false,
       "startAt": "2024-10-31T12:00:00+09:00",
-      "endAt": "2024-11-07T04:59:59+09:00",
+      "endAt": "2024-11-17T04:59:59+09:00",
       "assetStatus": "pending",
       "verification": "date_supported",
       "sources": [
-        "officialOldTales"
+        "officialOldTales",
+        "verifiedPatch_nov7",
+        "solo19Cancellation",
+        "solo19Reopen"
+      ],
+      "announcedEndAt": "2024-11-07T04:59:59+09:00",
+      "notes": "同一シーズンが11月1日に中止、11月8日に再開、11月12日18時に一時閉鎖、11月13日12時に再開。延長後の告知終了は11月17日5時。",
+      "related": [
+        {
+          "name": "中止",
+          "kind": "raid_interruption",
+          "date": "2024-11-01",
+          "startAt": "2024-11-01T22:00:00+09:00"
+        },
+        {
+          "name": "再開",
+          "kind": "raid_reopen",
+          "date": "2024-11-08",
+          "startAt": "2024-11-08T12:00:00+09:00"
+        },
+        {
+          "name": "一時閉鎖",
+          "kind": "raid_interruption",
+          "date": "2024-11-12",
+          "startAt": "2024-11-12T18:00:00+09:00",
+          "endAt": "2024-11-13T12:00:00+09:00"
+        },
+        {
+          "name": "再開・延長",
+          "kind": "raid_reopen",
+          "date": "2024-11-13",
+          "startAt": "2024-11-13T12:00:00+09:00",
+          "endAt": "2024-11-17T04:59:59+09:00"
+        }
       ]
     },
     {
@@ -3387,24 +3433,6 @@
       "assetStatus": "pending",
       "notes": "告知本文で確認。",
       "endKind": "costume_gacha"
-    },
-    {
-      "id": "2024-1108-solo-patch",
-      "date": "2024-11-08",
-      "name": "ソロレイド",
-      "category": "RAID",
-      "subtype": "solo",
-      "anniversary": false,
-      "startAt": "2024-11-08T12:00:00+09:00",
-      "endAt": null,
-      "sources": [
-        "verifiedPatch_nov7",
-        "officialOldTales"
-      ],
-      "assetStatus": "pending",
-      "verification": "conflicting_source",
-      "notes": "2周年公式告知は10月31日開始。11月8日候補が別開催・延期・誤記のいずれかは未確認。",
-      "publishable": false
     },
     {
       "id": "20241108-coop-oldtales-2",
