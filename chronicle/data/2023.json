@@ -126,6 +126,18 @@
     "miniWiki": {
       "kind": "community",
       "url": "https://wikiwiki.jp/kedama-ketsu/minigame"
+    },
+    "raidSupplement_april": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/update-on-april-27/"
+    },
+    "raidSupplement_dec13": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/december-13-2023-patch-notes/"
+    },
+    "raidSupplement_dec28": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/patch-notes-december-28/"
     }
   },
   "entries": [
@@ -1030,6 +1042,22 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "2023-0428-union-supp",
+      "date": "2023-04-28",
+      "name": "第4回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_april"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2023-04-28T12:00:00+09:00",
+      "endAt": "2023-05-04T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
       "id": "2023-0511-seed-10",
       "date": "2023-05-11",
       "name": "第1回 ソロレイド",
@@ -1037,12 +1065,14 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "raidSupplement_april"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "single_contemporary_source",
+      "startAt": "2023-05-11T12:00:00+09:00",
+      "endAt": "2023-05-18T04:59+09:00",
+      "assetStatus": "pending",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
       "id": "2023-0518-seed-11",
@@ -1765,6 +1795,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-1214-solo-supp",
+      "date": "2023-12-14",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_dec13"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2023-12-14T12:00:00+09:00",
+      "endAt": "2023-12-21T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
       "id": "2023-1228-seed-53",
       "date": "2023-12-28",
       "name": "NEW YEAR, NEW SWORD",
@@ -1779,6 +1825,38 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1229-coop-supp",
+      "date": "2023-12-29",
+      "name": "アルトアイゼン",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_dec28"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2023-12-29T12:00:00+09:00",
+      "endAt": "2023-12-31T23:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-1229-union-supp",
+      "date": "2023-12-29",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_dec13"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2023-12-29T12:00:00+09:00",
+      "endAt": "2024-01-04T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     }
   ],
   "reviewQueue": [
