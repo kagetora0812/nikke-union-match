@@ -138,6 +138,10 @@
     "raidSupplement_dec28": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/patch-notes-december-28/"
+    },
+    "costumeHistory": {
+      "kind": "community",
+      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
     }
   },
   "entries": [
@@ -1042,6 +1046,48 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "2023-costume-window-0427-1",
+      "date": "2023-04-27",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-04-27",
+        "to": "2023-05-18"
+      },
+      "name": "アリス：スイートホーム",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2023-costume-window-0427-2",
+      "date": "2023-04-27",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-04-27",
+        "to": "2023-05-18"
+      },
+      "name": "バイパー：トキシックラビット",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
       "id": "2023-0428-union-supp",
       "date": "2023-04-28",
       "name": "第4回 ユニオンレイド",
@@ -1106,6 +1152,27 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-costume-window-0518-3",
+      "date": "2023-05-18",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-05-18",
+        "to": "2023-06-01"
+      },
+      "name": "ルピー：ラグジュアリーラビット",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
       "id": "2023-0525-seed-13",
       "date": "2023-05-25",
       "name": "ノワール",
@@ -1152,6 +1219,48 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-costume-window-0601-4",
+      "date": "2023-06-01",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-06-01",
+        "to": "2023-06-15"
+      },
+      "name": "サクラ：黒夜密行",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2023-costume-window-0601-5",
+      "date": "2023-06-01",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-06-01",
+        "to": "2023-06-15"
+      },
+      "name": "エマ：オフィスセラピー",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
       "id": "2023-0615-seed-16",
       "date": "2023-06-15",
       "name": "BLUEWATER ISLAND",
@@ -1181,6 +1290,48 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2023-costume-window-0615-6",
+      "date": "2023-06-15",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-06-15",
+        "to": "2023-07-06"
+      },
+      "name": "ペッパー：オーシャンビタミン",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2023-costume-window-0615-7",
+      "date": "2023-06-15",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-06-15",
+        "to": "2023-07-06"
+      },
+      "name": "プリム：レイジーサマー",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
       "id": "2023-0622-seed-18",
@@ -1229,6 +1380,48 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-costume-window-0706-8",
+      "date": "2023-07-06",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-07-06",
+        "to": "2023-07-20"
+      },
+      "name": "ドレイク：ヴィランレーサー",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2023-costume-window-0706-9",
+      "date": "2023-07-06",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-07-06",
+        "to": "2023-07-20"
+      },
+      "name": "ラピ：クラシックバカンス",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
       "id": "2023-0720-seed-21",
       "date": "2023-07-20",
       "name": "GOLDEN SHIP",
@@ -1273,6 +1466,27 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2023-costume-window-0720-10",
+      "date": "2023-07-20",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-07-20",
+        "to": "2023-08-03"
+      },
+      "name": "ヤン：サンライズマーケット",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
       "id": "2023-0803-seed-24",
@@ -1338,6 +1552,48 @@
       "parentEventName": "SEA, YOU, AGAIN",
       "displayStatus": "undecided",
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+    },
+    {
+      "id": "2023-costume-window-0803-11",
+      "date": "2023-08-03",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-08-03",
+        "to": "2023-08-24"
+      },
+      "name": "リター：フィッシュガード",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2023-costume-window-0803-12",
+      "date": "2023-08-03",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-08-03",
+        "to": "2023-08-24"
+      },
+      "name": "マスト：パイレーツハート",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
       "id": "2023-0810-seed-27",
@@ -1451,6 +1707,90 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "2023-costume-window-0901-13",
+      "date": "2023-09-01",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-09-01",
+        "to": "2023-09-28"
+      },
+      "name": "2B：中破状態",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2023-costume-window-0901-14",
+      "date": "2023-09-01",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-09-01",
+        "to": "2023-09-28"
+      },
+      "name": "2B：ヨルハ制式装束・壱",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2023-costume-window-0901-15",
+      "date": "2023-09-01",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-09-01",
+        "to": "2023-09-28"
+      },
+      "name": "A2：中破状態",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2023-costume-window-0901-16",
+      "date": "2023-09-01",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-09-01",
+        "to": "2023-09-28"
+      },
+      "name": "A2：ヨルハ制式装束・試作",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
       "id": "2023-0908-seed-33",
       "date": "2023-09-08",
       "name": "A2",
@@ -1510,6 +1850,27 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2023-costume-window-0921-17",
+      "date": "2023-09-21",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2023-09-21",
+        "to": "2023-10-05"
+      },
+      "name": "ノベル：ディテクティブナース",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
       "id": "2023-1005-seed-37",
