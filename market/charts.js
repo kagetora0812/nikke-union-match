@@ -41,7 +41,8 @@ function membershipStack(d){
 // Card 05: conditionDetails contains independent aggregate [label, count] pairs per category.
 function conditionBreakdown(d){
  const groups=[
- ['rank','希望ランク・順位'],
+ ['top_rank','明確な上位希望'],
+ ['rank','希望ランク帯'],
  ['raid_goal','レイド目標'],
  ['attack_management','凸管理'],
  ['attack_time','凸時間'],
@@ -62,8 +63,7 @@ function conditionBreakdown(d){
    if(!Array.isArray(values))return '';
    const rows=values.filter(r=>Array.isArray(r)&&typeof r[0]==='string'&&r[0].trim()&&Number.isSafeInteger(r[1])&&r[1]>0&&(!Number.isSafeInteger(d.n)||r[1]<=d.n));
    if(!rows.length)return '';
-   const peak=Math.max(...rows.map(r=>r[1]));
-   return '<div class="preference-group"><div class="preference-head"><b>'+title+'</b></div><div class="preference-values">'+rows.map(([label,n])=>'<div class="preference-value"><span>'+escapeLabel(label)+'</span><b>'+fmt(n)+'名</b><div class="preference-track"><i style="width:'+(100*n/peak)+'%"></i></div></div>').join('')+'</div></div>';
+   return '<div class="preference-group"><div class="preference-head"><b>'+title+'</b></div><div class="preference-values">'+rows.map(([label,n])=>'<div class="preference-value"><span>'+escapeLabel(label)+'</span><b>'+fmt(n)+'名</b></div>').join('')+'</div></div>';
  }).filter(Boolean);
  return blocks.length?'<div class="preference-grid">'+blocks.join('')+'</div>':'<p class="empty">'+(groups.every(([key])=>Array.isArray(details?.[key]))?'該当する希望条件なし':'集計中')+'</p>';
 }
