@@ -171,6 +171,14 @@
     "fourOfficial": {
       "kind": "official",
       "url": "https://press.levelinfinite.com/ja-JP/NIKKE4MARIA-n-"
+    },
+    "audit_soloHub": {
+      "kind": "secondary",
+      "url": "https://nikkehub.com/ja/raids/archive?kind=solo"
+    },
+    "audit_unionHub": {
+      "kind": "secondary",
+      "url": "https://nikkehub.com/ja/raids/archive?kind=union"
     }
   },
   "entries": [
@@ -229,13 +237,16 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "raidSupplement_archive"
+        "raidSupplement_archive",
+        "audit_soloHub"
       ],
       "assetStatus": "pending",
       "startAt": "2026-01-08T12:00:00+09:00",
       "endAt": "2026-01-15T04:59+09:00",
       "verification": "single_secondary_source",
-      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。",
+      "season": 33,
+      "boss": "オンリーワン"
     },
     {
       "id": "2026-0115-archive-1",
@@ -549,13 +560,16 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "raidSupplement_archive"
+        "raidSupplement_archive",
+        "audit_soloHub"
       ],
       "assetStatus": "pending",
       "startAt": "2026-02-19T12:00:00+09:00",
       "endAt": "2026-02-26T04:59+09:00",
       "verification": "single_secondary_source",
-      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。",
+      "season": 34,
+      "boss": "アルトルイア"
     },
     {
       "id": "2026-0220-coop-supp",
@@ -843,7 +857,8 @@
       "boss": "クリスタルチャンバー",
       "sources": [
         "raid2026",
-        "raid2026ko"
+        "raid2026ko",
+        "audit_soloHub"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
@@ -1150,13 +1165,16 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "raidSupplement_archive"
+        "raidSupplement_archive",
+        "audit_soloHub"
       ],
       "assetStatus": "pending",
       "startAt": "2026-04-30T12:00:00+09:00",
       "endAt": "2026-05-07T04:59+09:00",
       "verification": "single_secondary_source",
-      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。",
+      "season": 36,
+      "boss": "エゴビスタ"
     },
     {
       "anniversary": false,
@@ -1340,7 +1358,8 @@
       "boss": "ウルトラ",
       "sources": [
         "raid2026",
-        "raid2026ko"
+        "raid2026ko",
+        "audit_soloHub"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
@@ -1446,10 +1465,12 @@
         "raid2026",
         "raid2026ko",
         "verifiedPatch_jul2",
-        "verifiedPatch_jun11"
+        "verifiedPatch_jun11",
+        "audit_soloHub"
       ],
       "notes": "不具合による中断あり。6月18日の初回開始と7月3日の再開を分ける。初回の中断日時は未確認。",
-      "bossSourceLabel": "Annihilio"
+      "bossSourceLabel": "Annihilio",
+      "boss": "アニヒリオ"
     },
     {
       "id": "2026-0619-coop-supp",
@@ -1609,13 +1630,16 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "raidSupplement_archive"
+        "raidSupplement_archive",
+        "audit_soloHub"
       ],
       "assetStatus": "pending",
       "startAt": "2026-07-16T12:00:00+09:00",
       "endAt": "2026-07-23T04:59+09:00",
       "verification": "single_secondary_source",
-      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。",
+      "season": 39,
+      "boss": "アイランドイーター"
     },
     {
       "id": "2026-0717-coop-supp",
@@ -1827,10 +1851,12 @@
       "season": 40,
       "sources": [
         "raid2026",
-        "raid2026ko"
+        "raid2026ko",
+        "audit_soloHub"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。 正式日本語名未確定。",
-      "bossSourceLabel": "사치스러운 거미"
+      "bossSourceLabel": "사치스러운 거미",
+      "boss": "ラグジュリアス・スパイダー"
     },
     {
       "anniversary": false,
@@ -1994,10 +2020,12 @@
       "season": 41,
       "sources": [
         "raid2026",
-        "raid2026ko"
+        "raid2026ko",
+        "audit_soloHub"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。 正式日本語名未確定。",
-      "bossSourceLabel": "リバーレリオ ボディ"
+      "bossSourceLabel": "リバーレリオ ボディ",
+      "boss": "リバーレリオ・ボディ"
     },
     {
       "anniversary": false,
@@ -2095,9 +2123,16 @@
       "season": 45,
       "sources": [
         "raid2026",
-        "raid2026ko"
+        "raid2026ko",
+        "audit_unionHub"
       ],
-      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。 ボス名区切りと全件は公式告知にて要確認。",
+      "bossesSourceCandidates": [
+        "ドリアンフィンガーズ",
+        "クリスタルチャンバーリビルド",
+        "バルカンR",
+        "クラーケン"
+      ]
     },
     {
       "id": "2026-1015-solo-supp",
@@ -2107,13 +2142,16 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "raidSupplement_archive"
+        "raidSupplement_archive",
+        "audit_soloHub"
       ],
       "assetStatus": "pending",
       "startAt": "2026-10-15T12:00:00+09:00",
       "endAt": "2026-10-22T04:59+09:00",
       "verification": "single_secondary_source",
-      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。",
+      "season": 42,
+      "boss": "アルトルイア"
     },
     {
       "id": "2026-1023-coop-supp",
@@ -2336,9 +2374,17 @@
       "season": 46,
       "sources": [
         "raid2026",
-        "raid2026ko"
+        "raid2026ko",
+        "audit_unionHub"
       ],
-      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。 ボス名区切りと全件は公式告知にて要確認。",
+      "bossesSourceCandidates": [
+        "オベリスク",
+        "クリスタルアーマー",
+        "アルトアイゼンリビルド",
+        "ビッグアームズ",
+        "ブラックスミス"
+      ]
     },
     {
       "id": "2026-1101-audit-009",
@@ -2404,7 +2450,8 @@
       "boss": "勝利の女神",
       "sources": [
         "raid2026",
-        "raid2026ko"
+        "raid2026ko",
+        "audit_soloHub"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
@@ -2697,13 +2744,22 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "audit_unionHub"
       ],
       "verification": "needs_primary_verification",
       "startAt": "2026-12-04T05:00:00+09:00",
       "endAt": "2026-12-10T04:59+09:00",
       "assetStatus": "pending",
-      "season": 47
+      "season": 47,
+      "bossesSourceCandidates": [
+        "シニスター",
+        "ヘビーメタル",
+        "マザーホエールリビルド",
+        "スプーキー",
+        "モダニア"
+      ],
+      "notes": " ボス名区切りと全件は公式告知にて要確認。"
     },
     {
       "id": "2026-1204-seed-57",
@@ -2773,7 +2829,8 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "audit_soloHub"
       ],
       "verification": "needs_primary_verification",
       "startAt": "2026-12-10T12:00:00+09:00",
