@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "region": "JP",
+  "timezone": "Asia/Tokyo",
+  "year": 2023,
+  "coverage": {
+    "status": "partial",
+    "months": {
+      "01": "partial"
+    },
+    "note": "1月の初回調査。月全体の完全性と画像は未確認。現行HTMLには未接続。"
+  },
+  "sources": {
+    "dec29": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000070.000084968.html"
+    },
+    "dec29detail": {
+      "kind": "media_with_official_post",
+      "url": "https://www.famitsu.com/news/202212/26288014.html"
+    },
+    "jan12": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000073.000084968.html",
+      "note": "本文冒頭に2022年と誤記。掲載日・募集日・曜日・当時報道から2023年と確認。"
+    },
+    "jan12detail": {
+      "kind": "media",
+      "url": "https://dengekionline.com/articles/167184/"
+    },
+    "jan12report": {
+      "kind": "media",
+      "url": "https://www.4gamer.net/games/456/G045622/20230112004/"
+    },
+    "janUnion": {
+      "kind": "media_with_official_post",
+      "url": "https://www.famitsu.com/news/202301/19289887.html"
+    },
+    "timeline": {
+      "kind": "community",
+      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
+    }
+  },
+  "entries": [
+    {
+      "id": "2023-0101-modernia",
+      "date": "2023-01-01",
+      "name": "モダニア",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-01-01T00:00:00+09:00",
+      "endAt": "2023-01-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0101-helm-chandelier-light",
+      "date": "2023-01-01",
+      "name": "ヘルム：シャンデリアライト",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-01-01T00:00:00+09:00",
+      "endAt": "2023-01-19T04:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "new_year_pass"
+    },
+    {
+      "id": "2023-0101-sugar-call-me-hard-boiled",
+      "date": "2023-01-01",
+      "name": "シュガー：コールミー・ハードボイルド",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-01-01T00:00:00+09:00",
+      "endAt": "2023-01-31T23:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "2023-0106-coop-land-eater",
+      "date": "2023-01-06",
+      "name": "ランドイーター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-01-06T12:00:00+09:00",
+      "endAt": "2023-01-08T23:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0112-d-outsiders",
+      "date": "2023-01-12",
+      "name": "D-OUTSIDERS",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail",
+        "jan12report"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-01-25T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2023-0112-chapters19-20",
+      "date": "2023-01-12",
+      "name": "メインストーリー CHAPTER 19・20",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "sources": [
+        "jan12detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "chapters": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "2023-0112-jackal",
+      "date": "2023-01-12",
+      "name": "ジャッカル",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-01-25T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0112-guilty",
+      "date": "2023-01-12",
+      "name": "ギルティ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail",
+        "timeline"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "liberation",
+      "notes": "解放システム開始日。個々の指揮官の獲得日は異なる。"
+    },
+    {
+      "id": "2023-0112-sin",
+      "date": "2023-01-12",
+      "name": "シン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail",
+        "timeline"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "liberation",
+      "notes": "解放システム開始日。個々の指揮官の獲得日は異なる。"
+    },
+    {
+      "id": "2023-0112-quency",
+      "date": "2023-01-12",
+      "name": "クエンシー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail",
+        "timeline"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "liberation",
+      "notes": "解放システム開始日。個々の指揮官の獲得日は異なる。"
+    },
+    {
+      "id": "2023-0119-viper",
+      "date": "2023-01-19",
+      "name": "バイパー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "jan12",
+        "jan12detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-01-19T05:00:00+09:00",
+      "endAt": "2023-01-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2023-0120-coop-nihilister",
+      "date": "2023-01-20",
+      "name": "ニヒリスター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "jan12detail"
+      ],
+      "verification": "single_contemporary_source",
+      "startAt": "2023-01-20T12:00:00+09:00",
+      "endAt": "2023-01-22T23:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0127-union-01",
+      "date": "2023-01-27",
+      "name": "第1回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "janUnion",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": "2023-01-27T12:00:00+09:00",
+      "endAt": "2023-02-03T04:59+09:00",
+      "assetStatus": "pending",
+      "season": 1,
+      "notes": "公式デベロッパーノートの当時報道と年表で照合。開催終了の実績およびボス一覧は要確認。"
+    }
+  ],
+  "reviewQueue": [
+    {
+      "topic": "1月の追加開催・復刻・衣装の掲載漏れ",
+      "reason": "主要告知の照合済み。追加告知と開催実績の再照合が必要。",
+      "sources": [
+        "timeline",
+        "jan12detail"
+      ]
+    },
+    {
+      "topic": "ユニオンレイド第1回のボス一覧と実績",
+      "reason": "開始・終了の告知と年表は確認。結果およびボス個別情報は未収集。",
+      "sources": [
+        "janUnion",
+        "timeline"
+      ]
+    },
+    {
+      "topic": "解放システム・ロストセクターの追加",
+      "reason": "1月12日実装。システム情報の表示範囲は後で確定。",
+      "sources": [
+        "jan12",
+        "jan12detail"
+      ]
+    },
+    {
+      "topic": "画像素材",
+      "reason": "利用条件、正式な画像の選定は未確認。",
+      "sources": [
+        "jan12",
+        "dec29"
+      ]
+    }
+  ]
+}
