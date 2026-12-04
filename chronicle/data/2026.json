@@ -228,6 +228,22 @@
     "costumeAudit_half26": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/april-23-update-patchnotes/"
+    },
+    "newYearOfficial": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000098.000145037.html"
+    },
+    "newYearPatch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/december-30-update-patch-notes/"
+    },
+    "christmas26Patch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/december-3-patch-notes/"
+    },
+    "christmas26Detail": {
+      "kind": "contemporary_media",
+      "url": "https://article.yahoo.co.jp/detail/2ca2537f09b63f0b33e8c6d5a6aff6103ff0fbeb"
     }
   },
   "entries": [
@@ -239,12 +255,144 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "newYearOfficial",
+        "newYearPatch"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2026-01-01T00:00:00+09:00",
+      "endAt": "2026-01-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2026-0101-winter-audit-1",
+      "date": "2026-01-01",
+      "name": "ラピ：レッドフード",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": "2026-01-01T00:00:00+09:00",
+      "endAt": "2026-01-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newYearOfficial",
+        "newYearPatch"
+      ],
+      "endKind": "pickup",
+      "rarity": "SSR"
+    },
+    {
+      "id": "2026-0101-winter-audit-2",
+      "date": "2026-01-01",
+      "name": "アリス：メルヘンドリーム",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-01-01T00:00:00+09:00",
+      "endAt": "2026-01-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newYearOfficial",
+        "newYearPatch"
+      ],
+      "endKind": "costume_gacha"
+    },
+    {
+      "id": "2026-0101-winter-audit-3",
+      "date": "2026-01-01",
+      "name": "クエンシー：エスケープクイーン：マスカレードスワン",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-01-01T00:00:00+09:00",
+      "endAt": "2026-01-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newYearOfficial",
+        "newYearPatch"
+      ],
+      "endKind": "event_pass"
+    },
+    {
+      "id": "2026-0101-winter-audit-4",
+      "date": "2026-01-01",
+      "name": "エマ：タクティカルアップ：シークレットセラピー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-01-01T00:00:00+09:00",
+      "endAt": "2026-01-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newYearOfficial",
+        "newYearPatch"
+      ],
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "2026-0101-winter-audit-5",
+      "date": "2026-01-01",
+      "name": "ヘルム：シャンデリアライト",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": "2026-01-01T00:00:00+09:00",
+      "endAt": "2026-01-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newYearOfficial",
+        "newYearPatch"
+      ],
+      "endKind": "shop_rerun"
+    },
+    {
+      "id": "2026-0101-winter-audit-6",
+      "date": "2026-01-01",
+      "name": "ギロチン：ダークトレーサー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": "2026-01-01T00:00:00+09:00",
+      "endAt": "2026-01-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newYearOfficial",
+        "newYearPatch"
+      ],
+      "endKind": "shop_rerun"
+    },
+    {
+      "id": "2026-0101-winter-audit-7",
+      "date": "2026-01-01",
+      "name": "マクスウェル：メカニックホワイト",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": "2026-01-01T00:00:00+09:00",
+      "endAt": "2026-01-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newYearOfficial",
+        "newYearPatch"
+      ],
+      "endKind": "shop_rerun"
     },
     {
       "id": "2026-0102-coop-supp",
@@ -254,7 +402,8 @@
       "subtype": "coop",
       "anniversary": false,
       "sources": [
-        "raidSupplement_archive"
+        "raidSupplement_archive",
+        "newYearPatch"
       ],
       "assetStatus": "pending",
       "startAt": "2026-01-02T12:00:00+09:00",
@@ -270,7 +419,8 @@
       "subtype": "union",
       "anniversary": false,
       "sources": [
-        "raidSupplement_archive"
+        "raidSupplement_archive",
+        "newYearPatch"
       ],
       "assetStatus": "pending",
       "startAt": "2026-01-02T05:00:00+09:00",
@@ -287,7 +437,8 @@
       "anniversary": false,
       "sources": [
         "raidSupplement_archive",
-        "audit_soloHub"
+        "audit_soloHub",
+        "newYearPatch"
       ],
       "assetStatus": "pending",
       "startAt": "2026-01-08T12:00:00+09:00",
@@ -3081,12 +3232,16 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-12-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1203-seed-47",
@@ -3099,13 +3254,17 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
       "verification": "date_supported",
       "startAt": null,
       "endAt": "2026-12-24T04:59:59+09:00",
       "assetStatus": "pending",
-      "endKind": "pickup"
+      "endKind": "pickup",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1203-seed-48",
@@ -3118,12 +3277,17 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-12-24T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1203-seed-49",
@@ -3136,12 +3300,17 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-12-24T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1203-seed-50",
@@ -3154,12 +3323,17 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-12-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "costume_gacha",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1203-seed-51",
@@ -3172,12 +3346,17 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-12-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1203-seed-52",
@@ -3190,12 +3369,17 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-12-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1203-seed-53",
@@ -3208,12 +3392,17 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-12-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1203-seed-54",
@@ -3226,12 +3415,17 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-12-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1203-seed-55",
@@ -3244,13 +3438,72 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-12-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "displayStatus": "undecided",
+      "startRule": "after_maintenance",
+      "parentEventName": "A.C.P.U.! HO HO HOLD IT!",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2026-1203-winter-audit-8",
+      "date": "2026-12-03",
+      "name": "BLANK TICKET（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "displayStatus": "undecided"
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "christmas26Patch"
+      ],
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2026-1203-winter-audit-9",
+      "date": "2026-12-03",
+      "name": "CHRISTMAS VILLAGE MAP",
+      "category": "EVENT",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-12-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "dec3",
+        "christmas26Patch",
+        "christmas26Detail"
+      ],
+      "startRule": "after_maintenance",
+      "parentEventName": "A.C.P.U.! HO HO HOLD IT!"
+    },
+    {
+      "id": "2026-1203-winter-audit-11",
+      "date": "2026-12-03",
+      "name": "ストーリーライン：A.C.P.U.! HO HO HOLD IT!",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "christmas26Patch"
+      ],
+      "startRule": "after_maintenance"
     },
     {
       "id": "2026-1204-seed-56",
@@ -3264,11 +3517,13 @@
         "dec3media",
         "dec3summary",
         "latest",
-        "audit_unionHub"
+        "audit_unionHub",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": "2026-12-04T05:00:00+09:00",
-      "endAt": "2026-12-10T04:59+09:00",
+      "endAt": "2026-12-10T04:59:59+09:00",
       "assetStatus": "pending",
       "season": 47,
       "bossesSourceCandidates": [
@@ -3278,7 +3533,8 @@
         "スプーキー",
         "モダニア"
       ],
-      "notes": " ボス名区切りと全件は公式告知にて要確認。"
+      "notes": " ボス名区切りと全件は公式告知にて要確認。",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1204-seed-57",
@@ -3291,12 +3547,15 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": "2026-12-04T12:00:00+09:00",
-      "endAt": "2026-12-06T23:59+09:00",
-      "assetStatus": "pending"
+      "endAt": "2026-12-06T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1208-seed-58",
@@ -3309,13 +3568,37 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
+      "verification": "date_supported",
+      "startAt": "2026-12-08T05:00:00+09:00",
+      "endAt": "2027-01-05T04:59:59+09:00",
       "assetStatus": "pending",
-      "status": "scheduled"
+      "status": "scheduled",
+      "endKind": "login_reward",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2026-1208-winter-audit-10",
+      "date": "2026-12-08",
+      "name": "COZY ROZY X-MAS",
+      "category": "EVENT",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "startAt": "2026-12-08T05:00:00+09:00",
+      "endAt": "2027-01-05T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "dec3",
+        "christmas26Patch",
+        "christmas26Detail"
+      ],
+      "status": "scheduled",
+      "parentEventName": "A.C.P.U.! HO HO HOLD IT!"
     },
     {
       "id": "2026-1210-seed-59",
@@ -3349,14 +3632,17 @@
         "dec3media",
         "dec3summary",
         "latest",
-        "audit_soloHub"
+        "audit_soloHub",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": "2026-12-10T12:00:00+09:00",
-      "endAt": "2026-12-17T04:59+09:00",
+      "endAt": "2026-12-17T04:59:59+09:00",
       "assetStatus": "pending",
       "status": "scheduled",
-      "season": 44
+      "season": 44,
+      "datePrecision": "exact"
     },
     {
       "id": "2026-1218-seed-61",
@@ -3369,13 +3655,16 @@
         "dec3",
         "dec3media",
         "dec3summary",
-        "latest"
+        "latest",
+        "christmas26Patch",
+        "christmas26Detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": "2026-12-18T12:00:00+09:00",
-      "endAt": "2026-12-20T23:59+09:00",
+      "endAt": "2026-12-20T23:59:59+09:00",
       "assetStatus": "pending",
-      "status": "scheduled"
+      "status": "scheduled",
+      "datePrecision": "exact"
     }
   ],
   "reviewQueue": [
