@@ -645,14 +645,15 @@
     },
     "2023-1228-archive-7": {
       "name": "NYA NYA PARADISE（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-700b59ac10b6e872251d37972c5c18f7-1388x781.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "source": "https://prtimes.jp/main/html/rd/p/000000156.000084968.html",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/109/84968-109-fa2beead51d0909ae562c9b82ec2a9bf-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000109.000084968.html",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
     },
     "2022-1208-miracle-snow": {
       "name": "MIRACLE SNOW",
@@ -3388,6 +3389,140 @@
       "crop": [
         0.5,
         0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0706-seed-19": {
+      "name": "NYA NYA PARADISE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/109/84968-109-fa2beead51d0909ae562c9b82ec2a9bf-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000109.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0706-seed-20": {
+      "name": "ネロ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/109/84968-109-29c3d06b55e1f0f82ae0e307d67011a5-1376x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000109.000084968.html",
+      "crop": [
+        0.75,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-costume-window-0706-8": {
+      "name": "ドレイク：ヴィランレーサー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/109/84968-109-4fe07e1d805ce4f180df5075416e75e6-1343x756.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000109.000084968.html",
+      "crop": [
+        0.72,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0808-seed-48": {
+      "name": "COLORLESS",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/9/145037-9-97953cce3e7032dc4003e446645a99f5-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000009.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0703-archive-10": {
+      "name": "COLORLESS（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/9/145037-9-97953cce3e7032dc4003e446645a99f5-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000009.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-0808-seed-49": {
+      "name": "ツバイ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/9/145037-9-70854fa0f0fa5ec395a1239232994209-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000009.000145037.html",
+      "crop": [
+        0.7,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-0808-12": {
+      "name": "マルチャーナ：スクールデイズ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/9/145037-9-2181f9290922b3b17a5f376bbfc86bcd-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000009.000145037.html",
+      "crop": [
+        0.77,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0529-seed-31": {
+      "name": "LORD, FOR JUSTICE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/51/145037-51-b2b1f7454d72e13ae9456573aacf4383-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000051.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0423-archive-8": {
+      "name": "LORD, FOR JUSTICE（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/51/145037-51-b2b1f7454d72e13ae9456573aacf4383-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000051.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2025-0529-seed-32": {
+      "name": "K",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/51/145037-51-07405b4f9d75e8f13a303627741148c9-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000051.000145037.html",
+      "crop": [
+        0.52,
+        0.26
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0101-costume-zwei": {
+      "name": "ツバイ：ファーストフェスタ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/32/145037-32-df59be5677e4a1e63d3178e27d096b94-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000032.000145037.html",
+      "crop": [
+        0.24,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1226-audit-014": {
+      "name": "アイン：ハンドメイドフェスタ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/32/145037-32-09ade733da95e1fc7c053c263a14f97e-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000032.000145037.html",
+      "crop": [
+        0.23,
+        0.17
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
