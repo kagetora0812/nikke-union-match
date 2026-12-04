@@ -1025,6 +1025,116 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "元イベントの公式画像。"
+    },
+    "2026-0212-seed-6": {
+      "name": "LIE CAUSE RECOIL",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-8a4b53404cbb83be366b73763c6caca1-3900x2194.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000107.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0212-seed-8": {
+      "name": "錦木千束",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-896c9c1550dc94ab4df0dc2a3ff6fea7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000107.000145037.html",
+      "crop": [
+        0.54,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0219-seed-9": {
+      "name": "井ノ上たきな",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-013b27b1d29d9bad955a4b2f0b204d0d-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000107.000145037.html",
+      "crop": [
+        0.59,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "20260212-new_character-roster-audit-1": {
+      "name": "クルミ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/107/145037-107-fc917fd6685d10dfd7bee78e9cccde41-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000107.000145037.html",
+      "crop": [
+        0.48,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1230-seed-59": {
+      "name": "ARK GUARDIAN",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-757014ab9896823df384205e02f6198e-3900x2194.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000098.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0101-seed-1": {
+      "name": "スノーホワイト：ヘビーアームズ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-05beacb6e4c38f28243dc1a0e3596aa1-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000098.000145037.html",
+      "crop": [
+        0.29,
+        0.35
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0101-winter-audit-1": {
+      "name": "ラピ：レッドフード",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-0f814cab9fdd2dbb82b75bf73f4a1ca6-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000098.000145037.html",
+      "crop": [
+        0.72,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0101-winter-audit-2": {
+      "name": "アリス：メルヘンドリーム",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-65f0b93c64e4956faef77d932d78be50-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000098.000145037.html",
+      "crop": [
+        0.28,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0101-winter-audit-3": {
+      "name": "クエンシー：エスケープクイーン：マスカレードスワン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-d41591627c3a574c4d42ba2bde08f2db-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000098.000145037.html",
+      "crop": [
+        0.23,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0101-winter-audit-4": {
+      "name": "エマ：タクティカルアップ：シークレットセラピー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-add0a6579ed493743e06433c37c36a8c-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000098.000145037.html",
+      "crop": [
+        0.24,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
