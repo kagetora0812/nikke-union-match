@@ -150,6 +150,27 @@
       "kind": "secondary",
       "url": "https://www.long-life-tour.com/how-to-play-event-archive-in-nikke/",
       "note": "アーカイブ実装日とメモリーフィルム開催期間表を参照。元イベントの別表には年・日付誤記があるため採用しない。"
+    },
+    "timelineAudit": {
+      "kind": "community",
+      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html",
+      "note": "更新履歴の8月10日版を閲覧。衣装は更新期間のみ記載される場合がある。"
+    },
+    "fourVideo": {
+      "kind": "official",
+      "url": "https://www.youtube.com/watch?v=5XpP5C9kFAY"
+    },
+    "fourPatch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/october-29-patch-notes/"
+    },
+    "fourGuide": {
+      "kind": "secondary",
+      "url": "https://gamewith.jp/nikke/article/show/579902"
+    },
+    "fourOfficial": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKE4MARIA-n-"
     }
   },
   "entries": [
@@ -843,6 +864,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2026-0401-audit-002",
+      "date": "2026-04-01",
+      "name": "メカミシフティー",
+      "category": "NIKKE",
+      "subtype": "temporary_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "sourceWindow": {
+        "from": "2026-04-01",
+        "to": "2026-04-03"
+      }
+    },
+    {
       "anniversary": false,
       "startAt": null,
       "endAt": null,
@@ -850,11 +890,15 @@
       "verification": "needs_primary_verification",
       "id": "2026-0401-supplement-2",
       "date": "2026-04-01",
-      "name": "FOOL METAL PANIC",
+      "name": "METAL FOOL PANIC",
       "category": "EVENT",
       "subtype": "special_event",
       "sources": [
-        "aprFool"
+        "aprFool",
+        "timelineAudit"
+      ],
+      "aliases": [
+        "FOOL METAL PANIC"
       ]
     },
     {
@@ -1691,6 +1735,22 @@
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
+      "id": "2026-0813-audit-001",
+      "date": "2026-08-13",
+      "name": "メインストーリー CHAPTER 47・48",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0813-seed-33",
       "date": "2026-08-13",
       "name": "PERSONA ON FRONTLINE",
@@ -2072,6 +2132,147 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2026-1029-audit-003",
+      "date": "2026-10-29",
+      "name": "メインストーリー CHAPTER 49・50",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "fourVideo",
+        "fourPatch"
+      ],
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2026-1029-audit-004",
+      "date": "2026-10-29",
+      "name": "FADING AFFECTION",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "fourPatch",
+        "fourGuide"
+      ],
+      "parentEventName": "MARIA-n",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2026-1029-audit-005",
+      "date": "2026-10-29",
+      "name": "VOLT TRIP",
+      "category": "EVENT",
+      "subtype": "event_activity",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "fourPatch",
+        "fourGuide"
+      ],
+      "parentEventName": "MARIA-n",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2026-1029-audit-006",
+      "date": "2026-10-29",
+      "name": "スノーホワイト：ヘビーアームズ：ラクリモーサ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "fourOfficial",
+        "fourGuide"
+      ],
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2026-1029-audit-007",
+      "date": "2026-10-29",
+      "name": "マリアン：クイーン：ラスト・アフェクション",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "fourOfficial",
+        "fourGuide"
+      ],
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2026-1029-audit-008",
+      "date": "2026-10-29",
+      "name": "ナユタ：三毒",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "fourOfficial",
+        "fourGuide"
+      ],
+      "endKind": "event_pass",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2026-1029-audit-010",
+      "date": "2026-10-29",
+      "name": "チャンピオンアリーナ正式オープン",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "fourPatch",
+        "fourGuide"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2026-1029-audit-011",
+      "date": "2026-10-29",
+      "name": "ジオラマロビー追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "fourPatch",
+        "fourGuide"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-1029-seed-37",
       "date": "2026-10-29",
       "name": "MARIA-n",
@@ -2138,6 +2339,23 @@
         "raid2026ko"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
+    },
+    {
+      "id": "2026-1101-audit-009",
+      "date": "2026-11-01",
+      "name": "ネオン：ビジョン・アイ：ディアグレイス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-11-01T00:00:00+09:00",
+      "endAt": "2026-11-30T23:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "fourOfficial",
+        "fourGuide"
+      ],
+      "endKind": "mission_pass"
     },
     {
       "id": "2026-1105-seed-40",
