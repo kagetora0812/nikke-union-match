@@ -191,6 +191,30 @@
     "costumeAudit_summer25": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/july-17-update-patch-notes/"
+    },
+    "blankOfficial": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000092.000145037.html"
+    },
+    "blankPatch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/november-20-update-patch-notes/"
+    },
+    "terminusOfficial": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000095.000145037.html"
+    },
+    "terminusPatch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/december-4-update-patch-notes/"
+    },
+    "newYearOfficial": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000098.000145037.html"
+    },
+    "newYearPatch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/december-30-update-patch-notes/"
     }
   },
   "entries": [
@@ -3608,28 +3632,14 @@
       "startRule": "after_maintenance",
       "endAt": null,
       "sources": [
-        "archiveChronology"
+        "archiveChronology",
+        "blankOfficial",
+        "blankPatch"
       ],
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "assetStatus": "pending",
-      "displayStatus": "undecided"
-    },
-    {
-      "id": "2025-1120-audit-016",
-      "date": "2025-11-20",
-      "name": "ジャッカル：クラスの問題児",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "displayStatus": "undecided",
+      "datePrecision": "exact"
     },
     {
       "id": "2025-1120-seed-55",
@@ -3641,13 +3651,17 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "blankOfficial",
+        "blankPatch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2025-12-04T04:59+09:00",
+      "endAt": "2025-12-04T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
     },
     {
       "id": "2025-1120-seed-56",
@@ -3657,12 +3671,18 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "blankOfficial",
+        "blankPatch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-12-04T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "datePrecision": "exact"
     },
     {
       "id": "2025-1121-coop-supp",
@@ -3681,6 +3701,26 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2025-1120-audit-016",
+      "date": "2025-12-01",
+      "name": "ジャッカル：クラスの問題児",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2025-12-01T00:00:00+09:00",
+      "endAt": "2025-12-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "blankOfficial",
+        "blankPatch"
+      ],
+      "datePrecision": "exact",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。",
+      "endKind": "mission_pass"
+    },
+    {
       "id": "2025-1204-archive-17",
       "date": "2025-12-04",
       "name": "ICE DRAGON SAGA（アーカイブ追加）",
@@ -3693,45 +3733,56 @@
       "startRule": "after_maintenance",
       "endAt": null,
       "sources": [
-        "archiveChronology"
+        "archiveChronology",
+        "terminusOfficial",
+        "terminusPatch"
       ],
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "assetStatus": "pending",
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "datePrecision": "exact"
     },
     {
       "id": "2025-1204-audit-017",
       "date": "2025-12-04",
       "name": "ブラン：フォーチューンエクスプレス",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-12-30T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "terminusOfficial",
+        "terminusPatch"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。",
+      "startRule": "after_maintenance",
+      "endKind": "costume_gacha"
     },
     {
       "id": "2025-1204-audit-018",
       "date": "2025-12-04",
       "name": "ブレッディ：フロスティバイト",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-12-30T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "terminusOfficial",
+        "terminusPatch"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass"
     },
     {
       "id": "2025-1204-audit-030",
@@ -3743,11 +3794,15 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "terminusOfficial",
+        "terminusPatch"
       ],
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
     },
     {
       "id": "2025-1204-seed-57",
@@ -3759,13 +3814,17 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "terminusOfficial",
+        "terminusPatch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2025-12-30T04:59+09:00",
+      "endAt": "2025-12-30T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
     },
     {
       "id": "2025-1204-seed-58",
@@ -3775,12 +3834,157 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "terminusOfficial",
+        "terminusPatch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-12-25T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true,
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2025-1204-winter-audit-1",
+      "date": "2025-12-04",
+      "name": "メイデン：アイスローズ",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-12-25T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "terminusOfficial",
+        "terminusPatch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "limited": true,
+      "rarity": "SSR"
+    },
+    {
+      "id": "2025-1204-winter-audit-2",
+      "date": "2025-12-04",
+      "name": "ギロチン：ウィンタースレイヤー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-12-25T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "terminusOfficial",
+        "terminusPatch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "limited": true,
+      "rarity": "SSR"
+    },
+    {
+      "id": "2025-1204-winter-audit-3",
+      "date": "2025-12-04",
+      "name": "エマ：ダーリンレッド",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-12-30T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "terminusOfficial",
+        "terminusPatch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun"
+    },
+    {
+      "id": "2025-1204-winter-audit-4",
+      "date": "2025-12-04",
+      "name": "ベスティー：アークメイジ",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-12-30T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "terminusOfficial",
+        "terminusPatch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun"
+    },
+    {
+      "id": "2025-1204-winter-audit-5",
+      "date": "2025-12-04",
+      "name": "ボリューム：ビート・ザ・ガン",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-12-30T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "terminusOfficial",
+        "terminusPatch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun"
+    },
+    {
+      "id": "2025-1204-winter-audit-6",
+      "date": "2025-12-04",
+      "name": "AZX Service Time",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-12-30T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "terminusOfficial",
+        "terminusPatch"
+      ],
+      "startRule": "after_maintenance",
+      "parentEventName": "TERMINUS TICKET",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2025-1204-winter-audit-7",
+      "date": "2025-12-04",
+      "name": "TRAIN PAMPHLET",
+      "category": "EVENT",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-12-30T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "terminusOfficial",
+        "terminusPatch"
+      ],
+      "startRule": "after_maintenance",
+      "parentEventName": "TERMINUS TICKET"
     },
     {
       "id": "2025-1205-coop-supp",
@@ -3821,15 +4025,20 @@
       "category": "NIKKE",
       "subtype": "new_character",
       "anniversary": false,
-      "startAt": null,
-      "endAt": "2025-12-31T23:59+09:00",
+      "startAt": "2025-12-11T05:00:00+09:00",
+      "endAt": "2025-12-31T23:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "terminusOfficial",
+        "terminusPatch"
       ],
       "endKind": "pickup",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "rarity": "SSR",
+      "limited": true,
+      "datePrecision": "exact"
     },
     {
       "id": "2025-1211-solo-supp",
@@ -3879,62 +4088,14 @@
       "startRule": "after_maintenance",
       "endAt": null,
       "sources": [
-        "archiveChronology"
+        "archiveChronology",
+        "newYearOfficial",
+        "newYearPatch"
       ],
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "assetStatus": "pending",
-      "displayStatus": "undecided"
-    },
-    {
-      "id": "2025-1230-audit-019",
-      "date": "2025-12-30",
-      "name": "アリス：メルヘンドリーム",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2025-1230-audit-020",
-      "date": "2025-12-30",
-      "name": "クエンシー：エスケープクイーン：マスカレードスワン",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2025-1230-audit-021",
-      "date": "2025-12-30",
-      "name": "エマ：タクティカルアップ：シークレットセラピー",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "displayStatus": "undecided",
+      "datePrecision": "exact"
     },
     {
       "id": "2025-1230-seed-59",
@@ -3946,13 +4107,36 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "newYearOfficial",
+        "newYearPatch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2026-01-20T04:59+09:00",
+      "endAt": "2026-01-20T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2025-1230-winter-audit-8",
+      "date": "2025-12-30",
+      "name": "UNTIL CLOSE",
+      "category": "EVENT",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-01-20T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "sources": [
+        "newYearOfficial",
+        "newYearPatch"
+      ],
+      "startRule": "after_maintenance",
+      "parentEventName": "ARK GUARDIAN"
     }
   ],
   "reviewQueue": [
