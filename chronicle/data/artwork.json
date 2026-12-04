@@ -3676,6 +3676,76 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0717-seed-43": {
+      "name": "BOOM！THE GHOST！",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-2c2ffad0f0283afd20479cfc86186a28-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0717-supplement-3": {
+      "name": "ドロシー：セレンディピティ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-bf23a9edb4b6499e070bb98e0d383d14-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.71,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0724-supplement-4": {
+      "name": "エレグ：ブーム・アンド・ショック",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-945394ec33fb4d5c86b864749e08c8c2-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.65,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0717-20": {
+      "name": "ラピ：レッドフード：レッドフレーバー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-ba4d9f910a795bf5dccd5fe6688b7562-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.71,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0717-21": {
+      "name": "トーブ：サンブレイズ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-63ece3b844d164d06160fdf261e882e3-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.8,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0703-seed-39": {
+      "name": "ソラ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-8e91dcb17a2a29fbdd30ce6f6892100c-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.76,
+        0.22
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0703-19": {
+      "name": "プリバティ：青い絆",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-bfdcab30ed3a534e596e20320f1a16e6-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.77,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
