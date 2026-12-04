@@ -127,6 +127,18 @@
     "miniGuideAudit": {
       "kind": "secondary",
       "url": "https://gamewith.jp/nikke/article/show/489727"
+    },
+    "audit_jan24": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202401/08330426.html"
+    },
+    "audit_feb24": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202402/19335005.html"
+    },
+    "audit_apr24": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202404/08338910.html"
     }
   },
   "entries": [
@@ -196,22 +208,6 @@
       "displayStatus": "undecided"
     },
     {
-      "id": "2024-0111-audit-016",
-      "date": "2024-01-11",
-      "name": "シミュレーションルーム：オーバークロック（ベータ）",
-      "category": "EVENT",
-      "subtype": "system_update",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "single_secondary_source",
-      "sources": [
-        "timelineAudit"
-      ],
-      "displayStatus": "undecided"
-    },
-    {
       "id": "2024-0111-seed-3",
       "date": "2024-01-11",
       "name": "LION HEART",
@@ -243,6 +239,55 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2024-0112-coop-media-audit",
+      "date": "2024-01-12",
+      "name": "ニヒリスター「H.S.T.A.」",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2024-01-12T12:00:00+09:00",
+      "endAt": "2024-01-14T23:59+09:00",
+      "sources": [
+        "audit_jan24"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2024-0111-audit-016",
+      "date": "2024-01-16",
+      "name": "シミュレーションルーム：オーバークロック（ベータ）",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": "2024-01-16T05:00:00+09:00",
+      "endAt": "2024-01-30T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "timelineAudit",
+        "audit_jan24"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-0119-union-media-audit",
+      "date": "2024-01-19",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2024-01-19T12:00:00+09:00",
+      "endAt": "2024-01-25T04:59+09:00",
+      "sources": [
+        "audit_jan24"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
     },
     {
       "id": "2024-0125-archive-2",
@@ -542,6 +587,22 @@
       "endAt": null,
       "assetStatus": "pending",
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2024-0223-union-media-audit",
+      "date": "2024-02-23",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2024-02-23T12:00:00+09:00",
+      "endAt": "2024-02-29T04:59+09:00",
+      "sources": [
+        "audit_feb24"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
     },
     {
       "id": "2024-0307-archive-5",
@@ -1027,6 +1088,22 @@
       "endAt": null,
       "assetStatus": "pending",
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2024-0419-union-media-audit",
+      "date": "2024-04-19",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2024-04-19T12:00:00+09:00",
+      "endAt": "2024-04-24T04:59+09:00",
+      "sources": [
+        "audit_apr24"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
     },
     {
       "id": "2024-0425-archive-7",
