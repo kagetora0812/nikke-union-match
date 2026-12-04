@@ -55,6 +55,10 @@ html.tablet-device .period-option small{font-size:12px}
 .chart .val{fill:var(--ink);font-size:20px;font-weight:600}
 .chart .phase{fill:var(--ink);font-size:14px;font-weight:500}
 .chart .date{font-size:13px}
+.slv-chart .slv-band{font-size:13px;fill:var(--ink)}
+.slv-chart .slv-value{font-size:17px;font-weight:600;fill:var(--ink)}
+.slv-chart .slv-divider{stroke:var(--muted);stroke-dasharray:4 5;opacity:.6}
+.slv-chart .slv-unknown{fill:#92999f;opacity:.85}
 .guide{border-top:1px solid var(--line);padding-top:0}
 .guide dl{margin:0}
 .guide-row{display:grid;grid-template-columns:1fr;gap:2px;padding:6px 0;line-height:1.55;font-size:12px}
