@@ -6,11 +6,20 @@
   "coverage": {
     "status": "partial",
     "months": {
+      "10": "partial",
+      "11": "partial",
+      "12": "partial",
       "01": "partial",
       "02": "partial",
-      "03": "partial"
+      "03": "partial",
+      "04": "partial",
+      "05": "partial",
+      "06": "partial",
+      "07": "partial",
+      "08": "partial",
+      "09": "partial"
     },
-    "note": "1〜3月の初回調査。各月の網羅性・実際の開催結果・画像は未確認。現行HTMLには未接続。"
+    "note": "年別の主要イベント・キャラクターを中心とする初期収集。needs_primary_verification は一次告知照合前の候補で公開用確定データではない。開催終了・画像・全レイド・衣装・ミニゲームの網羅性は未確定。現行HTML未接続。"
   },
   "sources": {
     "dec29": {
@@ -97,6 +106,22 @@
     "coopCollab": {
       "kind": "secondary",
       "url": "https://gamewith.jp/nikke/article/show/387666"
+    },
+    "eventOverview": {
+      "kind": "secondary",
+      "url": "https://nikke.gg/event-overview/"
+    },
+    "game8Events": {
+      "kind": "secondary",
+      "url": "https://game8.jp/nikke/561068"
+    },
+    "raidArchive": {
+      "kind": "secondary",
+      "url": "https://nikkehub.com/ja/raids/archive"
+    },
+    "minigameIndex": {
+      "kind": "secondary",
+      "url": "https://gamevika.com/ja/nikke/events"
     }
   },
   "entries": [
@@ -841,6 +866,825 @@
       "assetStatus": "pending",
       "season": 3,
       "notes": "ボス一覧未確認。"
+    },
+    {
+      "id": "2023-0401-seed-1",
+      "date": "2023-04-01",
+      "name": "FULL FOOL DAY",
+      "category": "EVENT",
+      "subtype": "special_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0401-seed-2",
+      "date": "2023-04-01",
+      "name": "シフティー",
+      "category": "NIKKE",
+      "subtype": "temporary_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0413-seed-3",
+      "date": "2023-04-13",
+      "name": "LICENSE TO KILL",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0413-seed-4",
+      "date": "2023-04-13",
+      "name": "D",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0413-seed-5",
+      "date": "2023-04-13",
+      "name": "アリス",
+      "category": "NIKKE",
+      "subtype": "standard_pickup",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0427-seed-6",
+      "date": "2023-04-27",
+      "name": "OVER ZONE",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": true,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "anniversaryYear": 0.5
+    },
+    {
+      "id": "2023-0427-seed-7",
+      "date": "2023-04-27",
+      "name": "メインストーリー CHAPTER 21・22",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0427-seed-8",
+      "date": "2023-04-27",
+      "name": "ドロシー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0427-seed-9",
+      "date": "2023-04-27",
+      "name": "ライ",
+      "category": "NIKKE",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "acquisition": "event_reward"
+    },
+    {
+      "id": "2023-0511-seed-10",
+      "date": "2023-05-11",
+      "name": "第1回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0518-seed-11",
+      "date": "2023-05-18",
+      "name": "Bunny X 777",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0518-seed-12",
+      "date": "2023-05-18",
+      "name": "ブラン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0525-seed-13",
+      "date": "2023-05-25",
+      "name": "ノワール",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0601-seed-14",
+      "date": "2023-06-01",
+      "name": "Queen's Order",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0601-seed-15",
+      "date": "2023-06-01",
+      "name": "ロザンナ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0615-seed-16",
+      "date": "2023-06-15",
+      "name": "BLUEWATER ISLAND",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0615-seed-17",
+      "date": "2023-06-15",
+      "name": "メアリー：ベイゴッデス",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0622-seed-18",
+      "date": "2023-06-22",
+      "name": "ネオン：ブルーオーシャン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0706-seed-19",
+      "date": "2023-07-06",
+      "name": "NYA NYA PARADISE",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0706-seed-20",
+      "date": "2023-07-06",
+      "name": "ネロ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0720-seed-21",
+      "date": "2023-07-20",
+      "name": "GOLDEN SHIP",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0720-seed-22",
+      "date": "2023-07-20",
+      "name": "メインストーリー CHAPTER 23・24",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0720-seed-23",
+      "date": "2023-07-20",
+      "name": "マスト",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0803-seed-24",
+      "date": "2023-08-03",
+      "name": "SEA, YOU, AGAIN",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0803-seed-25",
+      "date": "2023-08-03",
+      "name": "アニス：スパークリングサマー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0803-seed-26",
+      "date": "2023-08-03",
+      "name": "アンカー",
+      "category": "NIKKE",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "acquisition": "event_reward"
+    },
+    {
+      "id": "2023-0810-seed-27",
+      "date": "2023-08-10",
+      "name": "ヘルム：アクアマリン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0824-seed-28",
+      "date": "2023-08-24",
+      "name": "First Affection",
+      "category": "EVENT",
+      "subtype": "special_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0824-seed-29",
+      "date": "2023-08-24",
+      "name": "モダニア：ファースト・アフェクション",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0901-seed-30",
+      "date": "2023-09-01",
+      "name": "OuteR:Automata",
+      "category": "EVENT",
+      "subtype": "collab",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0901-seed-31",
+      "date": "2023-09-01",
+      "name": "2B",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0901-seed-32",
+      "date": "2023-09-01",
+      "name": "パスカル",
+      "category": "NIKKE",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "acquisition": "event_reward"
+    },
+    {
+      "id": "2023-0908-seed-33",
+      "date": "2023-09-08",
+      "name": "A2",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0921-seed-34",
+      "date": "2023-09-21",
+      "name": "SCHOOL OF LOCK",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0921-seed-35",
+      "date": "2023-09-21",
+      "name": "マルチャーナ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0921-seed-36",
+      "date": "2023-09-21",
+      "name": "イベントアーカイブ実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1005-seed-37",
+      "date": "2023-10-05",
+      "name": "DAZZLING CUPID",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1005-seed-38",
+      "date": "2023-10-05",
+      "name": "ナガ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1012-seed-39",
+      "date": "2023-10-12",
+      "name": "ティア",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1019-seed-40",
+      "date": "2023-10-19",
+      "name": "A.C.P.U.! FREEZE!",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1019-seed-41",
+      "date": "2023-10-19",
+      "name": "キリ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1102-seed-42",
+      "date": "2023-11-02",
+      "name": "RED ASH",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": true,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "anniversaryYear": 1
+    },
+    {
+      "id": "2023-1102-seed-43",
+      "date": "2023-11-02",
+      "name": "メインストーリー CHAPTER 25・26",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1102-seed-44",
+      "date": "2023-11-02",
+      "name": "レッドフード",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1102-seed-45",
+      "date": "2023-11-02",
+      "name": "スノーホワイト：イノセントデイズ",
+      "category": "NIKKE",
+      "subtype": "event_reward",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "acquisition": "event_reward"
+    },
+    {
+      "id": "2023-1123-seed-46",
+      "date": "2023-11-23",
+      "name": "ALONE SURVIVOR",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1123-seed-47",
+      "date": "2023-11-23",
+      "name": "トーブ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1207-seed-48",
+      "date": "2023-12-07",
+      "name": "NEVERLAND",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1207-seed-49",
+      "date": "2023-12-07",
+      "name": "ルドミラ：ウィンターオーナー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1207-seed-50",
+      "date": "2023-12-07",
+      "name": "ルピー：ウィンターショッパー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1207-seed-51",
+      "date": "2023-12-07",
+      "name": "エヌ：ミラクルフェアリー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1214-seed-52",
+      "date": "2023-12-14",
+      "name": "ミカ：スノーバディ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "timeline"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1228-seed-53",
+      "date": "2023-12-28",
+      "name": "NEW YEAR, NEW SWORD",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "game8Events"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending"
     }
   ],
   "reviewQueue": [
@@ -901,6 +1745,15 @@
         "feb22detail",
         "mar15",
         "mar30"
+      ]
+    },
+    {
+      "topic": "各月の公式パッチ告知照合・全衣装・復刻・協同作戦・ソロレイド・ユニオンレイド・ミニゲーム・システム更新",
+      "reason": "日付が明示されていない素材・内容は未登録。各項目の個別日付と終了日時・画像利用条件の確認を優先。",
+      "sources": [
+        "timeline",
+        "raidArchive",
+        "minigameIndex"
       ]
     }
   ]
