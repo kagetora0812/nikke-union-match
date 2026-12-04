@@ -3526,6 +3526,152 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0725-seed-43": {
+      "name": "JUVENILE DAYS",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/6/145037-6-f99aaf76d81a21ab94377de26668500d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000006.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0529-archive-9": {
+      "name": "JUVENILE DAYS（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/6/145037-6-f99aaf76d81a21ab94377de26668500d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000006.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-0725-seed-45": {
+      "name": "アイン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/6/145037-6-0456fd6d886359623e143ee7bc5f1179-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000006.000145037.html",
+      "crop": [
+        0.52,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0327-seed-18": {
+      "name": "NEW FLAVOR",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/43/145037-43-04358fa261fcfb9760170a102ed305c5-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000043.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0723-archive-13": {
+      "name": "NEW FLAVOR（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/43/145037-43-04358fa261fcfb9760170a102ed305c5-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000043.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2025-0327-seed-19": {
+      "name": "ブレッディ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/43/145037-43-f6028a64fb692769f9864ed4ff5a1b81-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000043.000145037.html",
+      "crop": [
+        0.55,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0313-seed-16": {
+      "name": "FOR REST",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/42/145037-42-4997dc0e8f3e9dca440037d9bb462d4a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000042.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0702-archive-12": {
+      "name": "FOR REST（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/42/145037-42-4997dc0e8f3e9dca440037d9bb462d4a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000042.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2025-0313-seed-17": {
+      "name": "トリナ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/42/145037-42-30982d0a2e159316bf5d8d9b1a8e2bf7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000042.000145037.html",
+      "crop": [
+        0.54,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0220-seed-8": {
+      "name": "SECOND QUEST",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/41/145037-41-6f55f2031e91d8dcb9885c433f4d0534-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000041.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0220-seed-10": {
+      "name": "式波・アスカ・ラングレー：WILLE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/41/145037-41-89d36c8330c8f9197ddb82003caca32b-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000041.000145037.html",
+      "crop": [
+        0.77,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0227-seed-13": {
+      "name": "アヤナミレイ（仮称）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/41/145037-41-192a5459200f3451bfb9e6ff0ecbf160-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000041.000145037.html",
+      "crop": [
+        0.72,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0220-seed-11": {
+      "name": "鈴原サクラ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/41/145037-41-8568287c6a1727cf459011decffa464a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000041.000145037.html",
+      "crop": [
+        0.73,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
