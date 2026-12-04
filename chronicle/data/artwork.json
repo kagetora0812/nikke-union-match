@@ -3746,6 +3746,67 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-1008-seed-36": {
+      "name": "LITTLE WITCH TRICK",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/141/145037-141-9686cefde1ed0daade729431691aebd5-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-1008-supplement-10": {
+      "name": "ベロータ：パンプキンウィッチ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/141/145037-141-ea58cd375255812bd67ee996e61f044e-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.66,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1016-seed-48": {
+      "name": "GO! NINJA THIEF!",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/81/145037-81-7dede9fcb07c78b2aafd4279ac4d3428-3900x2198.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1016-audit-048": {
+      "name": "デルタ：ニンジャシーフ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/81/145037-81-59e92b62fce2a043bd958468bbf38fb0-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.52,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1016-audit-011": {
+      "name": "ラピ：レッドフード：チェリッシュレッド",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/81/145037-81-208161cce41cf99d898cc9dce5b53d17-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.17,
+        0.22
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0116-audit-031": {
+      "name": "Dessert Rush",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/168/84968-168-ddaf1c8578648efced39372e7935a27e-516x1024.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一ミニゲームの元公式画像を再利用。"
     }
   }
 }
