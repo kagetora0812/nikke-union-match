@@ -53,6 +53,18 @@
     "miniWiki": {
       "kind": "community",
       "url": "https://wikiwiki.jp/kedama-ketsu/minigame"
+    },
+    "raidSupplement_dec28": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/patch-notes-december-28/"
+    },
+    "raidSupplement_july": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/july-25-update-patch-notes/"
+    },
+    "raidSupplement_aug": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/august-22-update-patch-notes/"
     }
   },
   "entries": [
@@ -85,6 +97,22 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2024-0104-solo-supp",
+      "date": "2024-01-04",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_dec28"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2024-01-04T12:00:00+09:00",
+      "endAt": "2024-01-11T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
       "id": "2024-0111-seed-3",
@@ -871,6 +899,38 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2024-0726-union-supp",
+      "date": "2024-07-26",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_july"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2024-07-26T12:00:00+09:00",
+      "endAt": "2024-07-31T23:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
+      "id": "2024-0802-solo-supp",
+      "date": "2024-08-02",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_july"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2024-08-02T12:00:00+09:00",
+      "endAt": "2024-08-09T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
       "id": "2024-0808-seed-48",
       "date": "2024-08-08",
       "name": "COLORLESS",
@@ -967,6 +1027,22 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "2024-0823-union-supp",
+      "date": "2024-08-23",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_aug"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2024-08-23T12:00:00+09:00",
+      "endAt": "2024-08-28T23:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
       "id": "2024-0829-seed-53",
       "date": "2024-08-29",
       "name": "レイ",
@@ -1004,12 +1080,14 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "eva"
+        "eva",
+        "raidSupplement_aug"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "single_contemporary_source",
+      "startAt": "2024-09-05T12:00:00+09:00",
+      "endAt": "2024-09-12T04:59+09:00",
+      "assetStatus": "pending",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
       "id": "2024-0919-seed-56",
