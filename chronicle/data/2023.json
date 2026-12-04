@@ -204,6 +204,10 @@
     "tove23": {
       "kind": "official",
       "url": "https://prtimes.jp/main/html/rd/p/000000146.000084968.html"
+    },
+    "gapAudit_sep23": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000127.000084968.html"
     }
   },
   "entries": [
@@ -2284,6 +2288,22 @@
       "endAt": null,
       "assetStatus": "pending",
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "20230929-union-gapaudit-1",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2023-09-29T12:00:00+09:00",
+      "endAt": "2023-10-05T04:59:59+09:00",
+      "verification": "date_supported",
+      "date": "2023-09-29",
+      "name": "第9回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "season": 9,
+      "sources": [
+        "gapAudit_sep23"
+      ]
     },
     {
       "id": "2023-1005-audit-002",
