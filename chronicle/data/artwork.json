@@ -1844,6 +1844,406 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0518-seed-11": {
+      "name": "Bunny X 777",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/99/84968-99-74dad1236ccdaac8cf3aa3874d9e0caa-1405x790.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000099.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0222-archive-4": {
+      "name": "Bunny X 777（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/99/84968-99-74dad1236ccdaac8cf3aa3874d9e0caa-1405x790.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000099.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0518-seed-12": {
+      "name": "ブラン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/99/84968-99-3775e34c4519056053b328cd1ca3083d-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000099.000084968.html",
+      "crop": [
+        0.71,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0525-seed-13": {
+      "name": "ノワール",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/99/84968-99-358e1c259fa8a5b52a32989cc0c35ae6-1378x2115.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000099.000084968.html",
+      "crop": [
+        0.52,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-costume-window-0518-3": {
+      "name": "ルピー：ラグジュアリーラビット",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/99/84968-99-4f976f8e4898e07947092bece9597c69-1368x1884.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000099.000084968.html",
+      "crop": [
+        0.55,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0803-seed-24": {
+      "name": "SEA, YOU, AGAIN",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-80c63dd989a9eadb7c684047c1294988-1920x1080.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0725-archive-12": {
+      "name": "SEA, YOU, AGAIN（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-80c63dd989a9eadb7c684047c1294988-1920x1080.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0803-seed-25": {
+      "name": "アニス：スパークリングサマー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-91cf4f605ddeca8d1e8fe93ea3fbd038-1406x791.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.76,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0725-seed-46": {
+      "name": "アニス：スパークリングサマー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-91cf4f605ddeca8d1e8fe93ea3fbd038-1406x791.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.76,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0904-audit-036": {
+      "name": "アニス：スパークリングサマー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-91cf4f605ddeca8d1e8fe93ea3fbd038-1406x791.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.76,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "20260611-rerun-roster-audit-5": {
+      "name": "アニス：スパークリングサマー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-91cf4f605ddeca8d1e8fe93ea3fbd038-1406x791.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.76,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2023-0810-seed-27": {
+      "name": "ヘルム：アクアマリン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-3805ccf50ced1381029de0efbcfc030b-1398x786.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.7,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0725-seed-47": {
+      "name": "ヘルム：アクアマリン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-3805ccf50ced1381029de0efbcfc030b-1398x786.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.7,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0904-audit-037": {
+      "name": "ヘルム：アクアマリン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-3805ccf50ced1381029de0efbcfc030b-1398x786.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.7,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "20260611-rerun-roster-audit-6": {
+      "name": "ヘルム：アクアマリン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-3805ccf50ced1381029de0efbcfc030b-1398x786.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.7,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2023-0803-seed-26": {
+      "name": "アンカー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-2d746eead1cf77d5d341fd3957c5f8da-1920x1080.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000116.000084968.html",
+      "crop": [
+        0.75,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0222-seed-10": {
+      "name": "BOOMS DAY",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/169/84968-169-5e67bb86ad9a269627217d12493eb091-1413x795.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000169.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0130-archive-2": {
+      "name": "BOOMS DAY（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/169/84968-169-5e67bb86ad9a269627217d12493eb091-1413x795.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000169.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-0222-seed-12": {
+      "name": "エレグ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/169/84968-169-7f625c1d34ce114264a99c091b50dc2d-638x1134.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000169.000084968.html",
+      "crop": [
+        0.44,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0901-seed-30": {
+      "name": "OuteR:Automata",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-1d382ae7e847ab7f218769e17fab9a28-1472x826.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0901-seed-31": {
+      "name": "2B",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-de34649e86b4da364ee96292f42b9873-1470x827.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html",
+      "crop": [
+        0.71,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0703-seed-40": {
+      "name": "2B",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-de34649e86b4da364ee96292f42b9873-1470x827.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html",
+      "crop": [
+        0.71,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2023-0908-seed-33": {
+      "name": "A2",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-367f42d2524aaea227485f14da09a1fd-1443x812.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html",
+      "crop": [
+        0.71,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0703-seed-41": {
+      "name": "A2",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-367f42d2524aaea227485f14da09a1fd-1443x812.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html",
+      "crop": [
+        0.71,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2023-0901-seed-32": {
+      "name": "パスカル",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-4e0a398a6dfe21f697b3258014c07501-1464x824.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html",
+      "crop": [
+        0.61,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0703-seed-42": {
+      "name": "パスカル",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-4e0a398a6dfe21f697b3258014c07501-1464x824.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html",
+      "crop": [
+        0.61,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2023-costume-window-0901-14": {
+      "name": "2B：ヨルハ制式装束・壱",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-df295ffbdbd008d6fe108fc70c73b1c2-1470x827.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html",
+      "crop": [
+        0.73,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-costume-window-0901-13": {
+      "name": "2B：中破状態",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-fc79bf323943f7827c18ab622ca1216f-1473x829.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html",
+      "crop": [
+        0.19,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-costume-window-0901-15": {
+      "name": "A2：中破状態",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-58237108b97d465a10646c84c99865f0-1470x827.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html",
+      "crop": [
+        0.17,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1207-seed-48": {
+      "name": "NEVERLAND",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-d892c4ed821c7142976e557ab100996f-1491x839.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000149.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1121-archive-19": {
+      "name": "NEVERLAND（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-d892c4ed821c7142976e557ab100996f-1491x839.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000149.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-1207-seed-49": {
+      "name": "ルドミラ：ウィンターオーナー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-96906d676cb1f94c237525ad8d2e48f1-1403x789.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000149.000084968.html",
+      "crop": [
+        0.68,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1205-seed-75": {
+      "name": "ルドミラ：ウィンターオーナー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-96906d676cb1f94c237525ad8d2e48f1-1403x789.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000149.000084968.html",
+      "crop": [
+        0.68,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2023-1214-seed-52": {
+      "name": "ミカ：スノーバディ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-9949ce822abf4e6ef2a68be7c948ab5c-1434x807.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000149.000084968.html",
+      "crop": [
+        0.67,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1212-seed-77": {
+      "name": "ミカ：スノーバディ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-9949ce822abf4e6ef2a68be7c948ab5c-1434x807.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000149.000084968.html",
+      "crop": [
+        0.67,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
     }
   }
 }
