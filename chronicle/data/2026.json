@@ -125,6 +125,10 @@
     "raid2026ko": {
       "kind": "secondary",
       "url": "https://nikkehub.com/raids/archive?year=2026"
+    },
+    "raidSupplement_archive": {
+      "kind": "secondary",
+      "url": "https://nikkehub.com/en/raids/archive"
     }
   },
   "entries": [
@@ -142,6 +146,54 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2026-0102-coop-supp",
+      "date": "2026-01-02",
+      "name": "トーカティブ",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-01-02T12:00:00+09:00",
+      "endAt": "2026-01-04T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0102-union-supp",
+      "date": "2026-01-02",
+      "name": "第36回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-01-02T05:00:00+09:00",
+      "endAt": "2026-01-08T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0108-solo-supp",
+      "date": "2026-01-08",
+      "name": "第33回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-01-08T12:00:00+09:00",
+      "endAt": "2026-01-15T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2026-0115-seed-2",
@@ -175,6 +227,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2026-0116-coop-supp",
+      "date": "2026-01-16",
+      "name": "ランドイーター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-01-16T12:00:00+09:00",
+      "endAt": "2026-01-18T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "id": "2026-0129-seed-4",
       "date": "2026-01-29",
       "name": "FATAL MAID",
@@ -204,6 +272,54 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2026-0130-coop-supp",
+      "date": "2026-01-30",
+      "name": "ジズ",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-01-30T12:00:00+09:00",
+      "endAt": "2026-01-31T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0130-union-supp",
+      "date": "2026-01-30",
+      "name": "第37回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-01-30T05:00:00+09:00",
+      "endAt": "2026-02-05T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0206-coop-supp",
+      "date": "2026-02-06",
+      "name": "モダニア",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-02-06T12:00:00+09:00",
+      "endAt": "2026-02-08T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2026-0212-seed-6",
@@ -252,6 +368,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2026-0213-coop-supp",
+      "date": "2026-02-13",
+      "name": "ゲートキーパー I",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-02-13T12:00:00+09:00",
+      "endAt": "2026-02-15T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "id": "2026-0219-seed-9",
       "date": "2026-02-19",
       "name": "井ノ上たきな",
@@ -265,6 +397,54 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2026-0219-solo-supp",
+      "date": "2026-02-19",
+      "name": "第34回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-02-19T12:00:00+09:00",
+      "endAt": "2026-02-26T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0220-coop-supp",
+      "date": "2026-02-20",
+      "name": "ゲートキーパー II",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-02-20T12:00:00+09:00",
+      "endAt": "2026-02-22T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0227-coop-supp",
+      "date": "2026-02-27",
+      "name": "ゲートキーパー III",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-02-27T12:00:00+09:00",
+      "endAt": "2026-03-01T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2026-0305-seed-10",
@@ -296,6 +476,38 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2026-0306-union-supp",
+      "date": "2026-03-06",
+      "name": "第38回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-03-06T05:00:00+09:00",
+      "endAt": "2026-03-12T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0313-coop-supp",
+      "date": "2026-03-13",
+      "name": "ストームブリンガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-03-13T12:00:00+09:00",
+      "endAt": "2026-03-15T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2026-0319-seed-12",
@@ -346,6 +558,22 @@
         "raid2026ko"
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
+    },
+    {
+      "id": "2026-0327-coop-supp",
+      "date": "2026-03-27",
+      "name": "トーカティブ",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-03-27T12:00:00+09:00",
+      "endAt": "2026-03-29T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "anniversary": false,
@@ -407,6 +635,38 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2026-0410-coop-supp",
+      "date": "2026-04-10",
+      "name": "ハーベスター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-04-10T12:00:00+09:00",
+      "endAt": "2026-04-12T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0410-union-supp",
+      "date": "2026-04-10",
+      "name": "第39回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-04-10T05:00:00+09:00",
+      "endAt": "2026-04-16T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2026-0423-seed-17",
@@ -480,6 +740,22 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "2026-0424-coop-supp",
+      "date": "2026-04-24",
+      "name": "ブラックスミス",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-04-24T12:00:00+09:00",
+      "endAt": "2026-04-26T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "id": "2026-0430-seed-20",
       "date": "2026-04-30",
       "name": "ネオン：ビジョン・アイ",
@@ -495,6 +771,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2026-0430-solo-supp",
+      "date": "2026-04-30",
+      "name": "第36回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-04-30T12:00:00+09:00",
+      "endAt": "2026-05-07T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "anniversary": false,
       "startAt": null,
       "endAt": null,
@@ -508,6 +800,22 @@
       "sources": [
         "star2"
       ]
+    },
+    {
+      "id": "2026-0508-coop-supp",
+      "date": "2026-05-08",
+      "name": "アルトアイゼン",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-05-08T12:00:00+09:00",
+      "endAt": "2026-05-10T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2026-0514-seed-21",
@@ -539,6 +847,38 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2026-0515-union-supp",
+      "date": "2026-05-15",
+      "name": "第40回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-05-15T05:00:00+09:00",
+      "endAt": "2026-05-21T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0522-coop-supp",
+      "date": "2026-05-22",
+      "name": "ストームブリンガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-05-22T12:00:00+09:00",
+      "endAt": "2026-05-24T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2026-0528-seed-23",
@@ -622,6 +962,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2026-0612-union-supp",
+      "date": "2026-06-12",
+      "name": "第41回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-06-12T05:00:00+09:00",
+      "endAt": "2026-06-18T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "anniversary": false,
       "startAt": "2026-06-18T12:00:00+09:00",
       "endAt": "2026-07-08T04:59+09:00",
@@ -639,6 +995,22 @@
       ],
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。 正式日本語名未確定。",
       "bossSourceLabel": "Annihilio"
+    },
+    {
+      "id": "2026-0619-coop-supp",
+      "date": "2026-06-19",
+      "name": "モダニア",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-06-19T12:00:00+09:00",
+      "endAt": "2026-06-21T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2026-0702-seed-27",
@@ -672,6 +1044,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2026-0703-coop-supp",
+      "date": "2026-07-03",
+      "name": "ブラックスミス",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-07-03T12:00:00+09:00",
+      "endAt": "2026-07-05T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "id": "2026-0709-seed-29",
       "date": "2026-07-09",
       "name": "マルチャーナ：マリンスタディ",
@@ -685,6 +1073,54 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2026-0710-union-supp",
+      "date": "2026-07-10",
+      "name": "第42回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-07-10T05:00:00+09:00",
+      "endAt": "2026-07-16T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0716-solo-supp",
+      "date": "2026-07-16",
+      "name": "第39回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-07-16T12:00:00+09:00",
+      "endAt": "2026-07-23T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0717-coop-supp",
+      "date": "2026-07-17",
+      "name": "ストームブリンガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-07-17T12:00:00+09:00",
+      "endAt": "2026-07-19T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2026-0723-seed-30",
@@ -1118,6 +1554,38 @@
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
+      "id": "2026-1015-solo-supp",
+      "date": "2026-10-15",
+      "name": "第42回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-10-15T12:00:00+09:00",
+      "endAt": "2026-10-22T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-1023-coop-supp",
+      "date": "2026-10-23",
+      "name": "ニヒリスター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-10-23T12:00:00+09:00",
+      "endAt": "2026-10-25T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "id": "2026-1029-seed-37",
       "date": "2026-10-29",
       "name": "MARIA-n",
@@ -1202,6 +1670,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2026-1106-coop-supp",
+      "date": "2026-11-06",
+      "name": "ストームブリンガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-11-06T12:00:00+09:00",
+      "endAt": "2026-11-08T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "anniversary": false,
       "startAt": "2026-11-12T12:00:00+09:00",
       "endAt": "2026-11-19T04:59+09:00",
@@ -1283,6 +1767,22 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2026-1120-coop-supp",
+      "date": "2026-11-20",
+      "name": "ランドイーター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2026-11-20T12:00:00+09:00",
+      "endAt": "2026-11-22T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2026-1201-seed-45",
