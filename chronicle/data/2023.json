@@ -192,6 +192,18 @@
     "audit_dec23": {
       "kind": "media",
       "url": "https://www.famitsu.com/news/202312/04326512.html"
+    },
+    "summer23": {
+      "kind": "media_with_official_notice",
+      "url": "https://dengekionline.com/articles/189474/"
+    },
+    "modernia23": {
+      "kind": "media_with_official_notice",
+      "url": "https://dengekionline.com/articles/198867/"
+    },
+    "tove23": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000146.000084968.html"
     }
   },
   "entries": [
@@ -1449,11 +1461,12 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "summer23"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2023-07-06T04:59:59+09:00",
       "assetStatus": "pending"
     },
     {
@@ -1514,6 +1527,39 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "20230615-event_minigame-dec04-6",
+      "date": "2023-06-15",
+      "name": "volt Road",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2023-07-06T04:59:59+09:00",
+      "assetStatus": "pending",
+      "parentEventName": "BLUEWATER ISLAND",
+      "startRule": "after_maintenance",
+      "displayStatus": "undecided",
+      "verification": "date_supported",
+      "sources": [
+        "summer23"
+      ]
+    },
+    {
+      "id": "20230616-coop-dec04-1",
+      "date": "2023-06-16",
+      "name": "ストームブリンガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-06-16T12:00:00+09:00",
+      "endAt": "2023-06-18T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "summer23"
+      ]
+    },
+    {
       "id": "2023-0622-seed-18",
       "date": "2023-06-22",
       "name": "ネオン：ブルーオーシャン",
@@ -1521,12 +1567,44 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "summer23"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
+      "verification": "date_supported",
+      "startAt": "2023-06-22T05:00:00+09:00",
+      "endAt": "2023-07-13T04:59:59+09:00",
       "assetStatus": "pending"
+    },
+    {
+      "id": "20230630-coop-dec04-2",
+      "date": "2023-06-30",
+      "name": "トーカティブ",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-06-30T12:00:00+09:00",
+      "endAt": "2023-07-02T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "summer23"
+      ]
+    },
+    {
+      "id": "20230630-union-dec04-3",
+      "date": "2023-06-30",
+      "name": "第6回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-06-30T12:00:00+09:00",
+      "endAt": "2023-07-06T04:59:59+09:00",
+      "assetStatus": "pending",
+      "season": 6,
+      "verification": "date_supported",
+      "sources": [
+        "summer23"
+      ]
     },
     {
       "id": "2023-0706-seed-19",
@@ -1880,11 +1958,12 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "modernia23"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2023-08-31T23:59:59+09:00",
       "assetStatus": "pending"
     },
     {
@@ -1895,12 +1974,29 @@
       "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "modernia23"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2023-09-27T04:59:59+09:00",
       "assetStatus": "pending"
+    },
+    {
+      "id": "20230825-union-dec04-4",
+      "date": "2023-08-25",
+      "name": "第8回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-08-25T12:00:00+09:00",
+      "endAt": "2023-08-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "season": 8,
+      "verification": "date_supported",
+      "sources": [
+        "modernia23"
+      ]
     },
     {
       "id": "2023-0901-seed-30",
@@ -2641,6 +2737,21 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "20231124-union-dec04-5",
+      "date": "2023-11-24",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-11-24T12:00:00+09:00",
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "tove23"
+      ]
     },
     {
       "id": "2023-1207-archive-6",
