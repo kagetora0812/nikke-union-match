@@ -109,6 +109,11 @@
     "verifiedPatch_oct30": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/october-30-update-patch-notes/"
+    },
+    "archiveChronology": {
+      "kind": "secondary",
+      "url": "https://www.long-life-tour.com/how-to-play-event-archive-in-nikke/",
+      "note": "アーカイブ実装日とメモリーフィルム開催期間表を参照。元イベントの別表には年・日付誤記があるため採用しない。"
     }
   },
   "entries": [
@@ -159,6 +164,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2025-0116-archive-1",
+      "date": "2025-01-16",
+      "name": "PERFECT MAID（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "PERFECT MAID",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0116-seed-3",
       "date": "2025-01-16",
       "name": "WISDOM SPRING",
@@ -167,12 +191,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-01-30T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0116-seed-4",
@@ -206,6 +232,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2025-0130-archive-2",
+      "date": "2025-01-30",
+      "name": "BOOMS DAY（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "BOOMS DAY",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0130-seed-5",
       "date": "2025-01-30",
       "name": "ROMANTIC VALENTINE",
@@ -214,12 +259,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-02-19T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0130-seed-6",
@@ -474,6 +521,44 @@
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
+      "id": "2025-0313-archive-3",
+      "date": "2025-03-13",
+      "name": "FULL FOOL DAY（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "FULL FOOL DAY",
+      "archiveKind": "event_quest",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2025-0313-archive-4",
+      "date": "2025-03-13",
+      "name": "LIAR'S END（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "LIAR'S END",
+      "archiveKind": "event_quest",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0313-seed-16",
       "date": "2025-03-13",
       "name": "FOR REST",
@@ -482,12 +567,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-03-27T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0313-seed-17",
@@ -505,6 +592,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2025-0327-archive-5",
+      "date": "2025-03-27",
+      "name": "ONE MORE TIME（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "ONE MORE TIME",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0327-seed-18",
       "date": "2025-03-27",
       "name": "NEW FLAVOR",
@@ -513,12 +619,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-04-10T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0327-seed-19",
@@ -610,6 +718,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2025-0410-archive-6",
+      "date": "2025-04-10",
+      "name": "OLD TALES（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "OLD TALES",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0410-seed-21",
       "date": "2025-04-10",
       "name": "TRUE FLAVOR",
@@ -618,12 +745,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-04-23T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0410-seed-22",
@@ -656,6 +785,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2025-0424-archive-7",
+      "date": "2025-04-24",
+      "name": "KILL THE LORD（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "KILL THE LORD",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0424-event_minigame-6",
       "date": "2025-04-24",
       "name": "Bubble March",
@@ -682,13 +830,15 @@
       "anniversary": true,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-05-15T04:59+09:00",
       "assetStatus": "pending",
-      "anniversaryYear": 2.5
+      "anniversaryYear": 2.5,
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0424-seed-25",
@@ -868,6 +1018,25 @@
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
+      "id": "2025-0515-archive-8",
+      "date": "2025-05-15",
+      "name": "CLAY, MORE!（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "CLAY, MORE!",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0515-seed-29",
       "date": "2025-05-15",
       "name": "ARCANE ARCHIVE",
@@ -876,12 +1045,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-05-29T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0515-seed-30",
@@ -899,6 +1070,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2025-0529-archive-9",
+      "date": "2025-05-29",
+      "name": "JUVENILE DAYS（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "JUVENILE DAYS",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0529-seed-31",
       "date": "2025-05-29",
       "name": "LORD, FOR JUSTICE",
@@ -907,12 +1097,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-06-11T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0529-seed-32",
@@ -1218,6 +1410,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2025-0703-archive-10",
+      "date": "2025-07-03",
+      "name": "COLORLESS（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "COLORLESS",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0703-seed-37",
       "date": "2025-07-03",
       "name": "OuteR:Automata",
@@ -1242,12 +1453,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-07-17T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0703-seed-39",
@@ -1373,6 +1586,25 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "2025-0717-archive-11",
+      "date": "2025-07-17",
+      "name": "BEAUTY FULL SHOT（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "BEAUTY FULL SHOT",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0717-event_minigame-7",
       "date": "2025-07-17",
       "name": "BFG CLEAN UP!",
@@ -1399,12 +1631,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-08-07T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "anniversary": false,
@@ -1502,6 +1736,25 @@
       "endKind": "pickup"
     },
     {
+      "id": "2025-0807-archive-12",
+      "date": "2025-08-07",
+      "name": "JINX PLAYER（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "JINX PLAYER",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0807-seed-44",
       "date": "2025-08-07",
       "name": "ABSOLUTE",
@@ -1510,12 +1763,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-09-04T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0807-seed-45",
@@ -1638,6 +1893,25 @@
       "endKind": "pickup"
     },
     {
+      "id": "2025-0904-archive-13",
+      "date": "2025-09-04",
+      "name": "GOLDEN COIN RUSH（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "GOLDEN COIN RUSH",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-0904-seed-46",
       "date": "2025-09-04",
       "name": "COINS IN RUSH",
@@ -1646,12 +1920,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-09-23T11:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-0924-seed-47",
@@ -1750,6 +2026,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2025-1016-archive-14",
+      "date": "2025-10-16",
+      "name": "UNBREAKABLE SPHERE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "UNBREAKABLE SPHERE",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-1016-seed-48",
       "date": "2025-10-16",
       "name": "GO! NINJA THIEF!",
@@ -1758,12 +2053,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-10-29T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-1016-seed-49",
@@ -1797,6 +2094,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2025-1030-archive-15",
+      "date": "2025-10-30",
+      "name": "PHANTOM THIEF VS DETECTIVE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "PHANTOM THIEF VS DETECTIVE",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-1030-event_minigame-8",
       "date": "2025-10-30",
       "name": "REBUILD : EDEN",
@@ -1823,13 +2139,15 @@
       "anniversary": true,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-11-19T04:59+09:00",
       "assetStatus": "pending",
-      "anniversaryYear": 3
+      "anniversaryYear": 3,
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-1030-seed-51",
@@ -1992,6 +2310,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2025-1120-archive-16",
+      "date": "2025-11-20",
+      "name": "LIFE AGAIN（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "LIFE AGAIN",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-1120-seed-55",
       "date": "2025-11-20",
       "name": "BLANK TICKET",
@@ -2000,12 +2337,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-12-04T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-1120-seed-56",
@@ -2039,6 +2378,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2025-1204-archive-17",
+      "date": "2025-12-04",
+      "name": "ICE DRAGON SAGA（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "ICE DRAGON SAGA",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-1204-seed-57",
       "date": "2025-12-04",
       "name": "TERMINUS TICKET",
@@ -2047,12 +2405,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-12-30T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2025-1204-seed-58",
@@ -2134,6 +2494,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2025-1230-archive-18",
+      "date": "2025-12-30",
+      "name": "FOOTSTEP, WALK, RUN（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "FOOTSTEP, WALK, RUN",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-1230-seed-59",
       "date": "2025-12-30",
       "name": "ARK GUARDIAN",
@@ -2142,12 +2521,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-01-20T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     }
   ],
   "reviewQueue": [
