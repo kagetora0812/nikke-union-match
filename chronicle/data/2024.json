@@ -221,6 +221,86 @@
     "newyear24Prydwen": {
       "kind": "patch_note_republication",
       "url": "https://blog.prydwen.gg/2023/12/25/nikke-scarlet-modernia-banners/"
+    },
+    "audit24_ny": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000156.000084968.html"
+    },
+    "audit24_jan11": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/january-11-2024-update-patch-notes/"
+    },
+    "audit24_jan25": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000164.000084968.html"
+    },
+    "audit24_jan25detail": {
+      "kind": "contemporary_media",
+      "url": "https://www.famitsu.com/news/202401/22331965.html"
+    },
+    "audit24_feb5": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000168.000084968.html"
+    },
+    "audit24_feb5detail": {
+      "kind": "contemporary_media",
+      "url": "https://www.famitsu.com/news/202402/01333242.html"
+    },
+    "audit24_feb5ade": {
+      "kind": "contemporary_media",
+      "url": "https://www.4gamer.net/games/456/G045622/20240205024/"
+    },
+    "audit24_dessert": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/february-5-2024-update-patch-notes/"
+    },
+    "audit24_feb22": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/february-22-2024-update-patch-notes/"
+    },
+    "audit24_mar7": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/march-7-2024-update-patch-notes/"
+    },
+    "audit24_reZero": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000174.000084968.html"
+    },
+    "audit24_reZeroJP": {
+      "kind": "contemporary_media",
+      "url": "https://www.famitsu.com/news/202403/18337560.html"
+    },
+    "audit24_reZeroMini": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/recipe-for-you/"
+    },
+    "audit24_reZeroDates": {
+      "kind": "contemporary_media",
+      "url": "https://s.animeanime.jp/article/2024/03/21/83472.html"
+    },
+    "audit24_fools": {
+      "kind": "contemporary_media",
+      "url": "https://www.famitsu.com/news/202404/01338465.html"
+    },
+    "audit24_foolsGuide": {
+      "kind": "contemporary_media",
+      "url": "https://gamewith.jp/nikke/article/show/443502"
+    },
+    "audit24_apr11": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000182.000084968.html"
+    },
+    "audit24_apr11patch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-11-2024-update-patch-notes/"
+    },
+    "audit24_apr25": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-25-2024-update-patch-notes/"
+    },
+    "audit24_apr25JP": {
+      "kind": "contemporary_media",
+      "url": "https://www.famitsu.com/article/202404/3060"
     }
   },
   "entries": [
@@ -232,12 +312,16 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_ny"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2024-01-01T00:00:00+09:00",
+      "endAt": "2024-01-18T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
     },
     {
       "id": "2024-0101-seed-2",
@@ -247,12 +331,16 @@
       "subtype": "rerun",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_ny"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2024-01-01T00:00:00+09:00",
+      "endAt": "2024-01-18T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
     },
     {
       "id": "2024-0101-costume-move-008",
@@ -359,13 +447,15 @@
       "sources": [
         "timeline",
         "game8Events",
-        "archiveChronology"
+        "archiveChronology",
+        "audit24_jan11"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2024-01-25T04:59+09:00",
+      "endAt": "2024-01-25T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0111-seed-4",
@@ -375,12 +465,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_jan11"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-01-25T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR"
     },
     {
       "id": "2024-0112-coop-media-audit",
@@ -460,13 +555,15 @@
       "sources": [
         "timeline",
         "game8Events",
-        "archiveChronology"
+        "archiveChronology",
+        "audit24_jan25",
+        "audit24_jan25detail"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": "2024-02-08T04:59+09:00",
+      "verification": "date_supported",
+      "startAt": "2024-01-25T12:00:00+09:00",
+      "endAt": "2024-02-08T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact"
     },
     {
       "id": "2024-0125-seed-6",
@@ -476,33 +573,36 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_jan25",
+        "audit24_jan25detail"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2024-01-25T12:00:00+09:00",
+      "endAt": "2024-02-08T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
     },
     {
       "id": "2024-costume-window-0125-1",
-      "date": "2024-01-25",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-01-25",
-        "to": "2024-02-08"
-      },
+      "date": "2024-02-01",
+      "datePrecision": "exact",
       "name": "シュガー：ワイルド・バックヤード",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit24_jan25"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "2月ミッションパス。正確な販売時刻は未確認。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2024-0205-archive-3",
@@ -533,13 +633,16 @@
       "sources": [
         "timeline",
         "game8Events",
-        "archiveChronology"
+        "archiveChronology",
+        "audit24_feb5",
+        "audit24_feb5detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2024-02-22T04:59+09:00",
+      "endAt": "2024-02-22T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0205-seed-8",
@@ -549,51 +652,60 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_feb5",
+        "audit24_feb5detail"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-02-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR"
     },
     {
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2024-0205-supplement-1",
       "date": "2024-02-05",
       "name": "Dessert Rush",
       "category": "EVENT",
       "subtype": "event_minigame",
       "sources": [
-        "miniWiki"
+        "miniWiki",
+        "audit24_dessert",
+        "audit24_feb5"
       ],
       "parentEventName": "PERFECT MAID",
       "displayStatus": "undecided",
-      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+      "notes": "新規ミニゲームの実装日を照合。個別終了時刻・常設化日は別途確認。",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-costume-window-0205-2",
       "date": "2024-02-05",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-02-05",
-        "to": "2024-02-22"
-      },
+      "datePrecision": "exact",
       "name": "ドレイク：メイド・フォー・ヴィラン",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit24_feb5"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で入手方法・開始日を照合。未確認の時刻は空欄。",
+      "endKind": "event_pass",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0209-solo-patch",
@@ -619,12 +731,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_feb5",
+        "audit24_feb5ade"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2024-02-15T05:00:00+09:00",
+      "endAt": "2024-02-29T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR"
     },
     {
       "id": "2024-0222-archive-4",
@@ -671,13 +788,16 @@
       "sources": [
         "timeline",
         "game8Events",
-        "archiveChronology"
+        "archiveChronology",
+        "audit24_feb22"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": "2024-03-06T23:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0222-seed-11",
@@ -687,12 +807,15 @@
       "subtype": "main_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_feb22"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0222-seed-12",
@@ -702,12 +825,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_feb22"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-03-06T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR"
     },
     {
       "id": "2024-0223-union-media-audit",
@@ -822,13 +950,16 @@
       "sources": [
         "timeline",
         "game8Events",
-        "archiveChronology"
+        "archiveChronology",
+        "audit24_mar7"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": "2024-03-20T23:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0307-seed-14",
@@ -838,12 +969,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_mar7"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-03-20T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR"
     },
     {
       "id": "2024-0308-solo-patch",
@@ -887,13 +1023,16 @@
       "sources": [
         "timeline",
         "game8Events",
-        "archiveChronology"
+        "archiveChronology",
+        "audit24_reZero",
+        "audit24_reZeroJP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2024-04-11T04:59+09:00",
+      "endAt": "2024-04-11T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0321-seed-16",
@@ -903,12 +1042,19 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_reZero",
+        "audit24_reZeroJP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-04-11T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true
     },
     {
       "id": "2024-0321-seed-17",
@@ -918,136 +1064,101 @@
       "subtype": "event_reward",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_reZero",
+        "audit24_reZeroJP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-04-11T04:59:59+09:00",
       "assetStatus": "pending",
-      "acquisition": "event_reward"
+      "acquisition": "event_reward",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SR"
     },
     {
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2024-0321-supplement-2",
       "date": "2024-03-21",
       "name": "Re:ADY TO ORDER",
       "category": "EVENT",
       "subtype": "event_minigame",
       "sources": [
-        "miniWiki"
+        "miniWiki",
+        "audit24_reZeroMini",
+        "audit24_reZeroJP"
       ],
       "parentEventName": "Re:CIPE FOR YOU",
       "displayStatus": "undecided",
-      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+      "notes": "コラボミニゲームの実装日を照合。個別終了時刻は未確認。",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-costume-window-0321-4",
       "date": "2024-03-21",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-03-21",
-        "to": "2024-04-11"
-      },
+      "datePrecision": "exact",
       "name": "エミリア：クラムジーメイド",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit24_reZero",
+        "audit24_reZeroJP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で入手方法・開始日を照合。未確認の時刻は空欄。",
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-costume-window-0321-5",
       "date": "2024-03-21",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-03-21",
-        "to": "2024-04-11"
-      },
+      "datePrecision": "exact",
       "name": "エミリア：スプリングブリーズ",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit24_reZeroDates"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で入手方法・開始日を照合。未確認の時刻は空欄。",
+      "acquisition": "character_acquisition",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-costume-window-0321-6",
       "date": "2024-03-21",
       "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-03-21",
-        "to": "2024-04-11"
-      },
       "name": "レム：ピュアブロッサム",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit24_reZero",
+        "audit24_reZeroJP"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
-      "id": "2024-costume-window-0321-7",
-      "date": "2024-03-21",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-03-21",
-        "to": "2024-04-11"
-      },
-      "name": "レム：ハンディメイド",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
-      "id": "2024-costume-window-0321-8",
-      "date": "2024-03-21",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-03-21",
-        "to": "2024-04-11"
-      },
-      "name": "ロザンナ：ミス・デンジャラス",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "Re:FRESH PASSの衣装。販売開始日・終了時刻の個別照合は未完了。",
+      "endKind": "event_pass"
     },
     {
       "id": "2024-0322-union-patch",
@@ -1066,6 +1177,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2024-costume-window-0321-7",
+      "date": "2024-03-28",
+      "datePrecision": "exact",
+      "name": "レム：ハンディメイド",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit24_reZeroDates"
+      ],
+      "verification": "date_supported",
+      "startAt": "2024-03-28T05:00:00+09:00",
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "告知で入手方法・開始日を照合。未確認の時刻は空欄。",
+      "acquisition": "character_acquisition"
+    },
+    {
       "id": "2024-0328-seed-18",
       "date": "2024-03-28",
       "name": "レム",
@@ -1073,12 +1203,37 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_reZeroDates",
+        "audit24_reZeroJP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
+      "startAt": "2024-03-28T05:00:00+09:00",
+      "endAt": "2024-04-11T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true
+    },
+    {
+      "id": "2024-costume-window-0321-8",
+      "date": "2024-04-01",
+      "datePrecision": "exact",
+      "name": "ロザンナ：ミス・デンジャラス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit24_reZeroJP"
+      ],
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "notes": "4月ミッションパス。正確な販売時刻は未確認。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2024-0401-seed-19",
@@ -1089,12 +1244,16 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "audit24_fools",
+        "audit24_foolsGuide"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "notes": "2024年エイプリルフールイベントでの登場を照合。個別終了時刻は未確認。"
     },
     {
       "id": "2024-0401-seed-20",
@@ -1104,12 +1263,16 @@
       "subtype": "temporary_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_fools",
+        "audit24_foolsGuide"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "notes": "2024年エイプリルフールイベントでの登場を照合。個別終了時刻は未確認。"
     },
     {
       "id": "2024-0401-seed-21",
@@ -1119,12 +1282,16 @@
       "subtype": "temporary_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_fools",
+        "audit24_foolsGuide"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "notes": "2024年エイプリルフールイベントでの登場を照合。個別終了時刻は未確認。"
     },
     {
       "id": "2024-0404-solo-patch",
@@ -1171,13 +1338,17 @@
       "sources": [
         "timeline",
         "game8Events",
-        "archiveChronology"
+        "archiveChronology",
+        "audit24_apr11",
+        "audit24_apr11patch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": "2024-04-24T11:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0411-seed-23",
@@ -1187,12 +1358,16 @@
       "subtype": "side_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_apr11",
+        "audit24_apr11patch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0411-seed-24",
@@ -1202,12 +1377,18 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_apr11",
+        "audit24_apr11patch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2024-costume-window-0411-9",
@@ -1365,12 +1546,16 @@
       "subtype": "main_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_apr25",
+        "audit24_apr25JP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0425-seed-27",
@@ -1380,12 +1565,18 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_apr25",
+        "audit24_apr25JP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-05-16T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2024-0425-seed-28",
@@ -1395,13 +1586,18 @@
       "subtype": "event_reward",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_apr25",
+        "audit24_apr25JP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "acquisition": "event_reward"
+      "acquisition": "event_reward",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR"
     },
     {
       "anniversary": false,
