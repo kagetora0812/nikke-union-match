@@ -183,6 +183,43 @@
     "matis26": {
       "kind": "official",
       "url": "https://press.levelinfinite.com/ja-JP/NIKKEPROJECT-MATIS-"
+    },
+    "marianCostume": {
+      "kind": "official",
+      "url": "https://www.youtube.com/watch?v=nJg2r2-zHik"
+    },
+    "lycoris": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000107.000145037.html"
+    },
+    "lycorisGuide": {
+      "kind": "secondary",
+      "url": "https://gamewith.jp/nikke/article/show/543113"
+    },
+    "arkRanger": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKEARK-RANGER"
+    },
+    "recentBanners": {
+      "kind": "secondary_patch_summary",
+      "url": "https://nikkers.cc/updates",
+      "note": "2026年7月時点の一覧。メンテ終了予定時刻は実績と見なさない。"
+    },
+    "may14Patch": {
+      "kind": "secondary_patch_summary",
+      "url": "https://nikkers.cc/updates/2026-05-14"
+    },
+    "june11Patch": {
+      "kind": "secondary_patch_summary",
+      "url": "https://nikkers.cc/updates/2026-06-11"
+    },
+    "july2Patch": {
+      "kind": "secondary_patch_summary",
+      "url": "https://nikkers.cc/updates/2026-07-02"
+    },
+    "july23Patch": {
+      "kind": "secondary_patch_summary",
+      "url": "https://nikkers.cc/updates/2026-07-23"
     }
   },
   "entries": [
@@ -524,6 +561,26 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "20260212-new_character-roster-audit-1",
+      "date": "2026-02-12",
+      "name": "クルミ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-03-12T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "lycoris",
+        "lycorisGuide"
+      ],
+      "rarity": "SR",
+      "acquisition": "event_reward",
+      "startRule": "after_maintenance",
+      "endKind": "event_acquisition"
     },
     {
       "id": "2026-0213-coop-supp",
@@ -1264,6 +1321,24 @@
       "assetStatus": "pending"
     },
     {
+      "id": "20260514-rerun-roster-audit-3",
+      "date": "2026-05-14",
+      "name": "イヴ",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-06-11T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "recentBanners",
+        "may14Patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
       "id": "2026-0515-union-supp",
       "date": "2026-05-15",
       "name": "第40回 ユニオンレイド",
@@ -1278,6 +1353,23 @@
       "endAt": "2026-05-21T04:59+09:00",
       "verification": "single_secondary_source",
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "20260521-rerun-roster-audit-4",
+      "date": "2026-05-21",
+      "name": "レイヴン",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": "2026-05-21T05:00:00+09:00",
+      "endAt": "2026-06-11T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "recentBanners",
+        "may14Patch"
+      ],
+      "endKind": "pickup"
     },
     {
       "id": "2026-0522-coop-supp",
@@ -1438,6 +1530,132 @@
       "assetStatus": "pending"
     },
     {
+      "id": "20260611-event_minigame-roster-audit-2",
+      "date": "2026-06-11",
+      "name": "FIGHT! ARK RANGER!",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "arkRanger"
+      ],
+      "parentEventName": "ARK RANGER",
+      "startRule": "after_maintenance",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "20260611-rerun-roster-audit-10",
+      "date": "2026-06-11",
+      "name": "ロザンナ：シックオーシャン",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "recentBanners",
+        "june11Patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
+      "id": "20260611-rerun-roster-audit-5",
+      "date": "2026-06-11",
+      "name": "アニス：スパークリングサマー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "recentBanners",
+        "june11Patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
+      "id": "20260611-rerun-roster-audit-6",
+      "date": "2026-06-11",
+      "name": "ヘルム：アクアマリン",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "recentBanners",
+        "june11Patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
+      "id": "20260611-rerun-roster-audit-7",
+      "date": "2026-06-11",
+      "name": "メアリー：ベイゴッデス",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "recentBanners",
+        "june11Patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
+      "id": "20260611-rerun-roster-audit-8",
+      "date": "2026-06-11",
+      "name": "ネオン：ブルーオーシャン",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "recentBanners",
+        "june11Patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
+      "id": "20260611-rerun-roster-audit-9",
+      "date": "2026-06-11",
+      "name": "サクラ：ブルーム・イン・サマー",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-02T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "recentBanners",
+        "june11Patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
+    },
+    {
       "id": "2026-0612-union-supp",
       "date": "2026-06-12",
       "name": "第41回 ユニオンレイド",
@@ -1555,12 +1773,34 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "july2Patch"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-07-23T04:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup",
+      "startRule": "after_maintenance",
+      "endVerification": "single_secondary_source"
+    },
+    {
+      "id": "20260702-rerun-roster-audit-11",
+      "date": "2026-07-02",
+      "name": "ドロシー：セレンディピティ",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-23T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "recentBanners",
+        "july2Patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
     },
     {
       "id": "2026-0703-coop-supp",
@@ -1603,12 +1843,32 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "july2Patch"
       ],
       "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "startAt": "2026-07-09T05:00:00+09:00",
+      "endAt": "2026-07-30T04:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup",
+      "endVerification": "single_secondary_source"
+    },
+    {
+      "id": "20260709-rerun-roster-audit-12",
+      "date": "2026-07-09",
+      "name": "エレグ：ブーム・アンド・ショック",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "startAt": "2026-07-09T05:00:00+09:00",
+      "endAt": "2026-07-30T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "recentBanners",
+        "july2Patch"
+      ],
+      "endKind": "pickup"
     },
     {
       "id": "2026-0710-union-supp",
@@ -1704,12 +1964,32 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "july23Patch"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
+      "endAt": "2026-08-12T23:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup",
+      "startRule": "after_maintenance",
+      "endVerification": "single_secondary_source"
+    },
+    {
+      "id": "20260723-costume_rerun-roster-audit-13",
+      "date": "2026-07-23",
+      "name": "ドロシー：ノスタルジア",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "july23Patch"
+      ],
+      "startRule": "after_maintenance"
     },
     {
       "id": "2026-0730-seed-32",
@@ -1719,12 +1999,15 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "july23Patch"
       ],
       "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "startAt": "2026-07-30T05:00:00+09:00",
+      "endAt": "2026-08-20T04:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup",
+      "endVerification": "single_secondary_source"
     },
     {
       "anniversary": false,
@@ -2246,24 +2529,6 @@
       "startRule": "after_maintenance"
     },
     {
-      "id": "2026-1029-audit-007",
-      "date": "2026-10-29",
-      "name": "マリアン：クイーン：ラスト・アフェクション",
-      "category": "NIKKE",
-      "subtype": "new_costume",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "date_supported",
-      "sources": [
-        "fourOfficial",
-        "fourGuide"
-      ],
-      "endKind": "costume_gacha",
-      "startRule": "after_maintenance"
-    },
-    {
       "id": "2026-1029-audit-008",
       "date": "2026-10-29",
       "name": "ナユタ：三毒",
@@ -2407,6 +2672,25 @@
         "fourGuide"
       ],
       "endKind": "mission_pass"
+    },
+    {
+      "id": "2026-1029-audit-007",
+      "date": "2026-11-05",
+      "name": "マリアン：クイーン：ラスト・アフェクション",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2026-11-05T05:00:00+09:00",
+      "endAt": "2026-11-26T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "fourOfficial",
+        "fourGuide",
+        "marianCostume"
+      ],
+      "endKind": "costume_gacha",
+      "notes": "公式衣装紹介動画の期間を採用。"
     },
     {
       "id": "2026-1105-seed-40",
