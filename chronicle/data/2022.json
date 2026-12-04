@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "region": "JP",
+  "timezone": "Asia/Tokyo",
+  "year": 2022,
+  "coverage": {
+    "status": "partial",
+    "months": {
+      "11": "partial",
+      "12": "partial"
+    },
+    "note": "一次資料または当時の報道で開始日を確認した作業データ。月全体の完全性・画像利用条件・終了実績は未確定。現行HTMLには未接続。"
+  },
+  "sources": {
+    "launch": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000059.000084968.html",
+      "date": "2022-11-14"
+    },
+    "helm": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202211/14282709.html"
+    },
+    "noCaller": {
+      "kind": "secondary",
+      "url": "https://gamerch.com/nikke/508472"
+    },
+    "firstCoop": {
+      "kind": "media_with_official_post",
+      "url": "https://dengekionline.com/articles/159433/"
+    },
+    "postpone": {
+      "kind": "media_with_official_post",
+      "url": "https://dengekionline.com/articles/158226/"
+    },
+    "nov24": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000063.000084968.html"
+    },
+    "nov24detail": {
+      "kind": "media",
+      "url": "https://gameo.jp/nikke/1042"
+    },
+    "nov24famitsu": {
+      "kind": "media_with_official_post",
+      "url": "https://www.famitsu.com/news/202211/21283640.html"
+    },
+    "dec8": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000066.000084968.html"
+    },
+    "dec8detail": {
+      "kind": "media_with_official_post",
+      "url": "https://gameo.jp/nikke/1781"
+    },
+    "dec20": {
+      "kind": "media",
+      "url": "https://dengekionline.com/articles/164902/"
+    },
+    "dec29": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000070.000084968.html"
+    },
+    "dec29detail": {
+      "kind": "media_with_official_post",
+      "url": "https://www.famitsu.com/news/202212/26288014.html"
+    },
+    "julia": {
+      "kind": "media",
+      "url": "https://dengekionline.com/articles/166218/"
+    },
+    "timeline": {
+      "kind": "community",
+      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
+    },
+    "wiki": {
+      "kind": "community",
+      "url": "https://nikke.wikiru.jp/"
+    },
+    "noCaller2": {
+      "kind": "community",
+      "url": "https://w.atwiki.jp/nikkegg/pages/205.html"
+    },
+    "maxwell": {
+      "kind": "media_with_official_post",
+      "url": "https://www.animatetimes.com/news/details.php?id=1670533724"
+    },
+    "diesel": {
+      "kind": "secondary",
+      "url": "https://www.apprentice-prince.net/nikke/45488/"
+    },
+    "costumes": {
+      "kind": "secondary",
+      "url": "https://game8.jp/nikke/492199"
+    },
+    "launchRoster": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202211/04281372.html"
+    }
+  },
+  "entries": [
+    {
+      "id": "2022-1104-launch",
+      "date": "2022-11-04",
+      "name": "サービス開始",
+      "category": "EVENT",
+      "subtype": "launch",
+      "anniversary": false,
+      "sources": [
+        "launch",
+        "launchRoster"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "初期キャラ・衣装とメインチャプター1〜16の内訳は別途照合する。"
+    },
+    {
+      "id": "2022-1110-no-caller-id",
+      "date": "2022-11-10",
+      "name": "NO CALLER ID",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "noCaller",
+        "noCaller2",
+        "postpone"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": "2022-11-24T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2022-1110-helm",
+      "date": "2022-11-10",
+      "name": "ヘルム",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "launch",
+        "helm"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2022-11-24T04:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "notes": "終了時刻は分精度。"
+    },
+    {
+      "id": "2022-1118-coop-alteisen",
+      "date": "2022-11-18",
+      "name": "アルトアイゼンMK.VI",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "firstCoop",
+        "postpone",
+        "wiki"
+      ],
+      "verification": "date_supported",
+      "startAt": "2022-11-18T12:00:00+09:00",
+      "endAt": "2022-11-20T23:59+09:00",
+      "assetStatus": "pending",
+      "originalPlannedDate": "2022-11-11",
+      "notes": "延期後の日付を採用。秒は未確認。"
+    },
+    {
+      "id": "2022-1124-hightech-toy",
+      "date": "2022-11-24",
+      "name": "HIGHTECH TOY",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "nov24",
+        "nov24detail",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "announcedEndAt": "2022-12-08T04:59:59+09:00",
+      "playableUntilExclusive": "2022-12-08T00:00:00+09:00",
+      "notes": "12月6日公式投稿の転載によるとメンテ開始後終了。正確なサーバー上の終了秒は不明。HERO ROADは関連コンテンツ。"
+    },
+    {
+      "id": "2022-1124-chapters17-18",
+      "date": "2022-11-24",
+      "name": "メインストーリー CHAPTER 17・18",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "sources": [
+        "nov24",
+        "nov24famitsu"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "chapters": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": "2022-1124-laplace",
+      "date": "2022-11-24",
+      "name": "ラプラス",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "nov24",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "announcedEndAt": "2022-12-08T04:59:59+09:00",
+      "playableUntilExclusive": "2022-12-08T00:00:00+09:00",
+      "notes": "メンテ開始で募集終了。"
+    },
+    {
+      "id": "2022-1201-maxwell-mechanic-white",
+      "date": "2022-12-01",
+      "name": "マクスウェル：メカニックホワイト",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "nov24detail",
+        "maxwell"
+      ],
+      "verification": "date_supported",
+      "startAt": "2022-12-01T00:00:00+09:00",
+      "endAt": "2022-12-31T23:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "mission_pass",
+      "notes": "11月24日告知の実装日ではなく12月1日パス更新日を採用。"
+    },
+    {
+      "id": "2022-1208-miracle-snow",
+      "date": "2022-12-08",
+      "name": "MIRACLE SNOW",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "dec8",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2022-12-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "related": [
+        {
+          "name": "Eternal Memory",
+          "kind": "event_story_part",
+          "date": "2022-12-15",
+          "startAt": "2022-12-15T05:00:00+09:00"
+        },
+        {
+          "name": "Gift Factory",
+          "kind": "minigame",
+          "date": "2022-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2022-1208-rupee-winter-shopper",
+      "date": "2022-12-08",
+      "name": "ルピー：ウィンターショッパー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "dec8",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2022-12-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "limited": true
+    },
+    {
+      "id": "2022-1208-neve",
+      "date": "2022-12-08",
+      "name": "ネヴェ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "dec8",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2022-12-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "event_acquisition",
+      "acquisition": "event_reward"
+    },
+    {
+      "id": "2022-1208-poli-costume",
+      "date": "2022-12-08",
+      "name": "ポリ：スイートホリック",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2022-1208-brid-costume",
+      "date": "2022-12-08",
+      "name": "ブリッド：クラシックワーカー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2022-1208-maiden-costume",
+      "date": "2022-12-08",
+      "name": "メイデン：シークレットナース",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2022-1208-exia-costume",
+      "date": "2022-12-08",
+      "name": "エクシア：メリー・ナードデー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    },
+    {
+      "id": "2022-1208-emma-darling-red",
+      "date": "2022-12-08",
+      "name": "エマ：ダーリンレッド",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "timeline"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": null,
+      "endAt": "2022-12-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "winter_pass"
+    },
+    {
+      "id": "2022-1209-coop-grave-digger",
+      "date": "2022-12-09",
+      "name": "グレイブディガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "dec8detail",
+        "wiki"
+      ],
+      "verification": "secondary_corroborated",
+      "startAt": "2022-12-09T12:00:00+09:00",
+      "endAt": "2022-12-11T23:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2022-1215-anne-miracle-fairy",
+      "date": "2022-12-15",
+      "name": "エヌ：ミラクルフェアリー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "anniversary": false,
+      "sources": [
+        "dec8",
+        "dec8detail"
+      ],
+      "verification": "date_supported",
+      "startAt": "2022-12-15T05:00:00+09:00",
+      "endAt": "2022-12-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup",
+      "limited": true
+    },
+    {
+      "id": "2022-1223-coop-storm-bringer",
+      "date": "2022-12-23",
+      "name": "ストームブリンガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "dec20"
+      ],
+      "verification": "single_contemporary_source",
+      "startAt": "2022-12-23T12:00:00+09:00",
+      "endAt": "2022-12-25T23:59:59+09:00",
+      "assetStatus": "pending"
+    },
+    {
+      "id": "2022-1229-brand-new-year",
+      "date": "2022-12-29",
+      "name": "BRAND NEW YEAR",
+      "category": "EVENT",
+      "subtype": "story_event",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2023-01-11T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance"
+    },
+    {
+      "id": "2022-1229-julia-mild-nocturne",
+      "date": "2022-12-29",
+      "name": "ジュリア：マイルドノクターン",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "dec29",
+        "julia"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "acquisition": "permanent_shop"
+    }
+  ],
+  "reviewQueue": [
+    {
+      "topic": "初期実装ニケ全件、初期衣装（ラピ：ホワイトプロミス、ネオン：ブリングバレット）、初期メインストーリー",
+      "sources": [
+        "launchRoster",
+        "timeline"
+      ],
+      "reason": "初期実装一覧と衣装の正確な入手開始日を要照合。初期キャラは同日大量実装のため表示方法は後で決める。"
+    },
+    {
+      "topic": "ディーゼル：ブラックホリデー",
+      "sources": [
+        "diesel",
+        "costumes",
+        "timeline"
+      ],
+      "reason": "11月ミッションパス報酬は確認。開始日未確認、年表サイト間で名称・日付が一致しない。"
+    },
+    {
+      "topic": "11月〜12月の全協同作戦、復刻有無",
+      "sources": [
+        "wiki",
+        "timeline"
+      ],
+      "reason": "3回確認済み、網羅性を別資料で照合する。"
+    },
+    {
+      "topic": "アリーナ12月8日、スペシャルアリーナ12月22日5時",
+      "sources": [
+        "dec8detail",
+        "dec20"
+      ],
+      "reason": "新コンテンツ実装として記録候補。3種カードへの表示分類は未決定。"
+    },
+    {
+      "topic": "2023年1月1日 モダニア・ヘルム：シャンデリアライト・シュガー：コールミー・ハードボイルド、1月6日協同作戦ランドイーター",
+      "sources": [
+        "dec29",
+        "dec29detail"
+      ],
+      "reason": "12月告知だが実装は2023年。2023年ファイルに収録する。"
+    },
+    {
+      "topic": "2022年12月8日更新によるラプラス/HIGHTECH TOY終了",
+      "sources": [
+        "nov24detail",
+        "dec8detail"
+      ],
+      "reason": "告知上の終了日時とメンテ開始時刻を区別した。正確な終了秒は未確認。"
+    },
+    {
+      "topic": "画像素材",
+      "sources": [
+        "launch",
+        "nov24",
+        "dec8",
+        "dec29"
+      ],
+      "reason": "プレス記事を素材探索の出発点として記録。再利用条件・縦長素材・実ファイルは未確認。"
+    }
+  ]
+}
