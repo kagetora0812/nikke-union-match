@@ -49,6 +49,10 @@
     "footstep": {
       "kind": "official",
       "url": "https://press.levelinfinite.com/ja-JP/NIKKEFOOTSTEP-WALK-RUN"
+    },
+    "miniWiki": {
+      "kind": "community",
+      "url": "https://wikiwiki.jp/kedama-ketsu/minigame"
     }
   },
   "entries": [
@@ -174,6 +178,24 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2024-0205-supplement-1",
+      "date": "2024-02-05",
+      "name": "Dessert Rush",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "PERFECT MAID",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
       "id": "2024-0215-seed-9",
@@ -313,6 +335,24 @@
       "endAt": null,
       "assetStatus": "pending",
       "acquisition": "event_reward"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2024-0321-supplement-2",
+      "date": "2024-03-21",
+      "name": "Re:ADY TO ORDER",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "Re:CIPE FOR YOU",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
       "id": "2024-0328-seed-18",
@@ -485,6 +525,24 @@
       "acquisition": "event_reward"
     },
     {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2024-0425-supplement-3",
+      "date": "2024-04-25",
+      "name": "FOR THE KING",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "LAST KINGDOM",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+    },
+    {
       "id": "2024-0516-seed-29",
       "date": "2024-05-16",
       "name": "D.ARK HERO",
@@ -561,6 +619,24 @@
       "endAt": null,
       "assetStatus": "pending",
       "displayStatus": "undecided"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2024-0530-supplement-4",
+      "date": "2024-05-30",
+      "name": "LET'S PLAY SODA!",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "GOLDEN COIN RUSH",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
       "id": "2024-0606-seed-34",
@@ -684,6 +760,24 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2024-0704-supplement-5",
+      "date": "2024-07-04",
+      "name": "CORAL ISLAND ADVENTURE",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "BEAUTY FULL SHOT",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
       "id": "2024-0711-seed-42",
@@ -853,6 +947,24 @@
       "endAt": null,
       "assetStatus": "pending",
       "acquisition": "event_reward"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2024-0822-supplement-6",
+      "date": "2024-08-22",
+      "name": "BATTLE SIMULATOR",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "YOU CAN (NOT) EVADE.",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
       "id": "2024-0829-seed-53",
@@ -1118,6 +1230,24 @@
       "displayStatus": "undecided"
     },
     {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2024-1031-supplement-7",
+      "date": "2024-10-31",
+      "name": "IN THE MIRROR",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "OLD TALES",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+    },
+    {
       "id": "2024-1107-seed-70",
       "date": "2024-11-07",
       "name": "グレイブ",
@@ -1208,6 +1338,24 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2024-1205-supplement-8",
+      "date": "2024-12-05",
+      "name": "DRAGON DUNGEON RUN",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "ICE DRAGON SAGA",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
       "id": "2024-1212-seed-76",
