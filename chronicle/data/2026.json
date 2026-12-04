@@ -145,6 +145,11 @@
     "verifiedPatch_jul2": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/july-2-patch-notes/"
+    },
+    "archiveChronology": {
+      "kind": "secondary",
+      "url": "https://www.long-life-tour.com/how-to-play-event-archive-in-nikke/",
+      "note": "アーカイブ実装日とメモリーフィルム開催期間表を参照。元イベントの別表には年・日付誤記があるため採用しない。"
     }
   },
   "entries": [
@@ -212,6 +217,44 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2026-0115-archive-1",
+      "date": "2026-01-15",
+      "name": "Nonsense Red（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "Nonsense Red",
+      "archiveKind": "event_quest",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2026-0115-archive-2",
+      "date": "2026-01-15",
+      "name": "OUT OF UNIFORM（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "OUT OF UNIFORM",
+      "archiveKind": "event_quest",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0115-seed-2",
       "date": "2026-01-15",
       "name": "SIN EDITOR",
@@ -220,12 +263,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-01-29T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2026-0115-seed-3",
@@ -259,6 +304,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2026-0129-archive-3",
+      "date": "2026-01-29",
+      "name": "ROMANTIC VALENTINE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "ROMANTIC VALENTINE",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0129-seed-4",
       "date": "2026-01-29",
       "name": "FATAL MAID",
@@ -267,12 +331,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-02-11T11:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2026-0129-seed-5",
@@ -357,6 +423,25 @@
       "endAt": "2026-02-08T23:59+09:00",
       "verification": "single_secondary_source",
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0212-archive-4",
+      "date": "2026-02-12",
+      "name": "SECRET GARDEN（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "SECRET GARDEN",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
     },
     {
       "id": "2026-0212-seed-6",
@@ -484,6 +569,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2026-0305-archive-5",
+      "date": "2026-03-05",
+      "name": "WISDOM SPRING（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "WISDOM SPRING",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0305-seed-10",
       "date": "2026-03-05",
       "name": "ENTER HEAVEN",
@@ -547,6 +651,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2026-0319-archive-6",
+      "date": "2026-03-19",
+      "name": "FOOL BURST DAY（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "FOOL BURST DAY",
+      "archiveKind": "event_quest",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0319-seed-12",
       "date": "2026-03-19",
       "name": "2X2 LOVE",
@@ -555,12 +678,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-04-09T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2026-0319-seed-13",
@@ -751,6 +876,25 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2026-0409-archive-7",
+      "date": "2026-04-09",
+      "name": "GODDESS FALL（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "GODDESS FALL",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0409-seed-14",
       "date": "2026-04-09",
       "name": "GOOD WORLD",
@@ -759,12 +903,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-04-22T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2026-0409-seed-15",
@@ -829,6 +975,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2026-0423-archive-8",
+      "date": "2026-04-23",
+      "name": "LORD, FOR JUSTICE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "LORD, FOR JUSTICE",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0423-seed-17",
       "date": "2026-04-23",
       "name": "STAR ANIS",
@@ -837,14 +1002,16 @@
       "anniversary": true,
       "sources": [
         "star",
-        "starPatch"
+        "starPatch",
+        "archiveChronology"
       ],
       "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2026-05-14T04:59+09:00",
       "assetStatus": "pending",
       "anniversaryYear": 3.5,
-      "notes": "旧候補4月22日を公式告知・パッチノートの4月23日に訂正。"
+      "notes": "旧候補4月22日を公式告知・パッチノートの4月23日に訂正。",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2026-0423-seed-18",
@@ -979,6 +1146,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2026-0514-archive-9",
+      "date": "2026-05-14",
+      "name": "MEMORIES TELLER（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "MEMORIES TELLER",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0514-seed-21",
       "date": "2026-05-14",
       "name": "B-SIDE IDOL",
@@ -987,12 +1173,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-05-28T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2026-0514-seed-22",
@@ -1042,6 +1230,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2026-0528-archive-10",
+      "date": "2026-05-28",
+      "name": "OVER THE HORIZON（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "OVER THE HORIZON",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0528-seed-23",
       "date": "2026-05-28",
       "name": "BITTER SPICE",
@@ -1050,12 +1257,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-06-11T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2026-0528-seed-24",
@@ -1110,6 +1319,25 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2026-0611-archive-11",
+      "date": "2026-06-11",
+      "name": "BOOM！THE GHOST！（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "BOOM！THE GHOST！",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0611-seed-25",
       "date": "2026-06-11",
       "name": "ARK RANGER",
@@ -1118,12 +1346,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-07-02T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2026-0611-seed-26",
@@ -1194,6 +1424,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2026-0702-archive-12",
+      "date": "2026-07-02",
+      "name": "FOR REST（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "FOR REST",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0702-event_minigame-3",
       "date": "2026-07-02",
       "name": "ISLAND BREAKER",
@@ -1220,12 +1469,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2026-07-23T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2026-0702-seed-28",
@@ -1337,6 +1588,25 @@
       "endAt": "2026-07-19T23:59+09:00",
       "verification": "single_secondary_source",
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0723-archive-13",
+      "date": "2026-07-23",
+      "name": "NEW FLAVOR（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "NEW FLAVOR",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
     },
     {
       "id": "2026-0723-seed-30",
