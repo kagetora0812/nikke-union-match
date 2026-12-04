@@ -291,6 +291,22 @@
     "audit25_oct30": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/october-30-update-patch-notes/"
+    },
+    "audit25_valentine": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000039.000145037.html"
+    },
+    "audit25_valentine_detail": {
+      "kind": "contemporary_media",
+      "url": "https://dengekionline.com/article/202501/32033"
+    },
+    "audit25_evaofficial": {
+      "kind": "official",
+      "url": "https://www.eva-info.jp/23300"
+    },
+    "audit25_evadetail": {
+      "kind": "contemporary_media",
+      "url": "https://dengekionline.com/article/202502/34254"
     }
   },
   "entries": [
@@ -535,34 +551,20 @@
       "date": "2025-01-30",
       "name": "シン：バックストリートドリーム",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
-      "startAt": null,
-      "endAt": null,
+      "startAt": "2025-01-30T12:00:00+09:00",
+      "endAt": "2025-02-19T23:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "audit25_valentine",
+        "audit25_valentine_detail"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2025-0130-audit-002",
-      "date": "2025-01-30",
-      "name": "トロニー：スイートステップ",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。",
+      "endKind": "event_pass"
     },
     {
       "id": "2025-0130-seed-5",
@@ -639,6 +641,26 @@
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
+      "id": "2025-0130-audit-002",
+      "date": "2025-02-01",
+      "name": "トロニー：スイートステップ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2025-02-01T00:00:00+09:00",
+      "endAt": "2025-02-28T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit25_valentine",
+        "audit25_valentine_detail"
+      ],
+      "datePrecision": "exact",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。",
+      "endKind": "mission_pass"
+    },
+    {
       "id": "2025-0206-seed-7",
       "date": "2025-02-06",
       "name": "アンカー：イノセントメイド",
@@ -646,12 +668,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_valentine",
+        "audit25_valentine_detail"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2025-02-06T05:00:00+09:00",
+      "endAt": "2025-02-27T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-0206-solo-supp",
@@ -710,55 +737,25 @@
       "endKind": "event_pass"
     },
     {
-      "id": "2025-0220-audit-008",
-      "date": "2025-02-20",
-      "name": "アヤナミレイ（仮称）：第3村のそっくりさん",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
       "id": "2025-0220-audit-009",
       "date": "2025-02-20",
       "name": "式波・アスカ・ラングレー：WILLE：最終決戦：アスカ",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "audit25_evaofficial",
+        "audit25_evadetail"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2025-0220-audit-010",
-      "date": "2025-02-20",
-      "name": "マリ：最終決戦：マリ",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "キャラクター入手条件を満たしたうえでコラボのアチーブメントミッションから獲得。記載日は入手可能となる募集開始日。個別の獲得日時は条件による。",
+      "startRule": "after_maintenance",
+      "endKind": "event_reward"
     },
     {
       "id": "2025-0220-audit-023",
@@ -942,6 +939,46 @@
       "sources": [
         "eva25"
       ]
+    },
+    {
+      "id": "2025-0220-audit-008",
+      "date": "2025-02-27",
+      "name": "アヤナミレイ（仮称）：第3村のそっくりさん",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2025-02-27T05:00:00+09:00",
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit25_evaofficial",
+        "audit25_evadetail"
+      ],
+      "datePrecision": "exact",
+      "notes": "キャラクター入手条件を満たしたうえでコラボのアチーブメントミッションから獲得。記載日は入手可能となる募集開始日。個別の獲得日時は条件による。",
+      "endKind": "event_reward"
+    },
+    {
+      "id": "2025-0220-audit-010",
+      "date": "2025-02-27",
+      "name": "マリ：最終決戦：マリ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2025-02-27T05:00:00+09:00",
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit25_evaofficial",
+        "audit25_evadetail"
+      ],
+      "datePrecision": "exact",
+      "notes": "キャラクター入手条件を満たしたうえでコラボのアチーブメントミッションから獲得。記載日は入手可能となる募集開始日。個別の獲得日時は条件による。",
+      "endKind": "event_reward"
     },
     {
       "id": "2025-0220-audit-006",
