@@ -3190,6 +3190,119 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0530-seed-31": {
+      "name": "GOLDEN COIN RUSH",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-782f9db223e0145cd3d957488d66c7c4-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000196.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0904-archive-13": {
+      "name": "GOLDEN COIN RUSH（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-782f9db223e0145cd3d957488d66c7c4-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000196.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-0530-seed-32": {
+      "name": "ソーダ：トゥインクルバニー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-da99fb39d8619a8da8fdd8e53186f5a1-908x1614.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000196.000084968.html",
+      "crop": [
+        0.48,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0606-seed-34": {
+      "name": "アリス：ワンダーランドバニー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-f9d92d9a1fb34f6a1a1d312b383081ad-869x1545.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000196.000084968.html",
+      "crop": [
+        0.49,
+        0.32
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1003-seed-59": {
+      "name": "PHANTOM THIEF VS DETECTIVE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/19/145037-19-77d516083b55f10111b9f6439044ed6e-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000019.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1030-archive-15": {
+      "name": "PHANTOM THIEF VS DETECTIVE（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/19/145037-19-77d516083b55f10111b9f6439044ed6e-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000019.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-1003-seed-60": {
+      "name": "クエンシー：エスケープクイーン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/19/145037-19-75abdb04041f8e733fb0fbfd7eeb1c57-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000019.000145037.html",
+      "crop": [
+        0.66,
+        0.38
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1010-seed-61": {
+      "name": "ファントム",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/19/145037-19-b1de900edf4208cb931ef4253cabefe8-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000019.000145037.html",
+      "crop": [
+        0.63,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-1003-22": {
+      "name": "トーブ：アイラブベースボール",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/19/145037-19-40630f5c7534181f411b450b2de300bd-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000019.000145037.html",
+      "crop": [
+        0.25,
+        0.17
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "衣装が掲載された公式ログイン報酬告知。衣装単体の縦長画像を引き続き探索。"
+    },
+    "2025-0904-seed-46": {
+      "name": "COINS IN RUSH",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/68/145037-68-fedf17167237bae72b05ad2ef0f3775d-2560x1440.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000068.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
