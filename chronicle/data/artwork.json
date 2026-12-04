@@ -2732,15 +2732,14 @@
     },
     "2024-0530-archive-9": {
       "name": "GOLDEN SHIP（アーカイブ追加）",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/113/84968-113-512065ebd6bb4170b92cc547725ddcc2-1350x759.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "source": "https://prtimes.jp/main/html/rd/p/000000113.000084968.html",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-be5010b85aadef7beabed966376ced6a-776x1379.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000196.000084968.html",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "元イベントの公式画像。"
+      "usage": "publisher_press_material_rights_not_confirmed"
     },
     "2023-0720-seed-23": {
       "name": "マスト",
@@ -3297,6 +3296,95 @@
       "name": "COINS IN RUSH",
       "url": "https://prcdn.freetls.fastly.net/release_image/145037/68/145037-68-fedf17167237bae72b05ad2ef0f3775d-2560x1440.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
       "source": "https://prtimes.jp/main/html/rd/p/000000068.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0911-audit-033": {
+      "name": "ミルク：ブルーミングバニー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/68/145037-68-73e1856b59f107fbfa262494b14deb23-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000068.000145037.html",
+      "crop": [
+        0.53,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0924-seed-47": {
+      "name": "REBORN EVIL",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-e60665738afe10f318eff3aa4d119793-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000078.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0924-audit-046": {
+      "name": "エイダ：SEPARATE WAYS",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-b14750108ddebab7f3811ea86fc422d8-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000078.000145037.html",
+      "crop": [
+        0.22,
+        0.15
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1002-audit-047": {
+      "name": "ジル：CLASSIC",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-c6204af0cb191be837d0790ee9d7a5ea-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000078.000145037.html",
+      "crop": [
+        0.2,
+        0.15
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0530-supplement-4": {
+      "name": "LET'S PLAY SODA!",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-87e81fe317eeb61bed394db0c49f6db4-832x2131.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000196.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "20250904-arcade_addition-gapaudit-9": {
+      "name": "LET'S PLAY, SODA!",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-87e81fe317eeb61bed394db0c49f6db4-832x2131.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000196.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "初回開催時の公式ミニゲーム画像。"
+    },
+    "2024-0530-seed-33": {
+      "name": "MOG E.X.",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-9e64951d1d0a7fc74b95c025fd7bc18d-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000196.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0530-audit-024": {
+      "name": "コレクション・宝ものシステム実装",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/196/84968-196-55e030ba4b06b77edb80851b45c166e5-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000196.000084968.html",
       "crop": [
         0.5,
         0.5
