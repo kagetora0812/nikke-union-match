@@ -118,6 +118,15 @@
       "kind": "secondary",
       "url": "https://www.long-life-tour.com/how-to-play-event-archive-in-nikke/",
       "note": "アーカイブ実装日とメモリーフィルム開催期間表を参照。元イベントの別表には年・日付誤記があるため採用しない。"
+    },
+    "timelineAudit": {
+      "kind": "community",
+      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html",
+      "note": "更新履歴の8月10日版を閲覧。衣装は更新期間のみ記載される場合がある。"
+    },
+    "miniGuideAudit": {
+      "kind": "secondary",
+      "url": "https://gamewith.jp/nikke/article/show/489727"
     }
   },
   "entries": [
@@ -184,6 +193,22 @@
       ],
       "verification": "single_secondary_source",
       "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-0111-audit-016",
+      "date": "2024-01-11",
+      "name": "シミュレーションルーム：オーバークロック（ベータ）",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
       "displayStatus": "undecided"
     },
     {
@@ -434,6 +459,22 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2024-0222-audit-017",
+      "date": "2024-02-22",
+      "name": "ロストセクター19・20追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0222-seed-10",
       "date": "2024-02-22",
       "name": "BOOMS DAY",
@@ -522,6 +563,54 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2024-0307-audit-018",
+      "date": "2024-03-07",
+      "name": "プロフィールフレーム機能実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-0307-audit-019",
+      "date": "2024-03-07",
+      "name": "遺失物探索機能実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-0307-audit-020",
+      "date": "2024-03-07",
+      "name": "協同作戦バースト投票機能",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0307-seed-13",
       "date": "2024-03-07",
       "name": "KILL THE LORD",
@@ -569,6 +658,22 @@
       "assetStatus": "pending",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "2024-0321-audit-021",
+      "date": "2024-03-21",
+      "name": "アリーナクイック機能",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
     },
     {
       "id": "2024-0321-seed-15",
@@ -943,6 +1048,106 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2024-0425-audit-001",
+      "date": "2024-04-25",
+      "name": "モダニア：セカンド・アフェクション",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-0425-audit-002",
+      "date": "2024-04-25",
+      "name": "スノーホワイト：ホワイトナイト",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-0425-audit-003",
+      "date": "2024-04-25",
+      "name": "ディーゼル：ミッドナイトストロベリー",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-0425-audit-004",
+      "date": "2024-04-25",
+      "name": "クラウン：ネイキッドキング",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-0425-audit-022",
+      "date": "2024-04-25",
+      "name": "ロストセクター21・EX-07追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-0425-audit-023",
+      "date": "2024-04-25",
+      "name": "クイック面談機能",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0425-seed-25",
       "date": "2024-04-25",
       "name": "LAST KINGDOM",
@@ -1113,6 +1318,56 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2024-0530-audit-005",
+      "date": "2024-05-30",
+      "name": "メアリー：メディカルラビット",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-0530-audit-006",
+      "date": "2024-05-30",
+      "name": "フォルクヴァン：モイストラビット",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-0530-audit-024",
+      "date": "2024-05-30",
+      "name": "コレクション・宝ものシステム実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0530-seed-31",
       "date": "2024-05-30",
       "name": "GOLDEN COIN RUSH",
@@ -1148,18 +1403,23 @@
     {
       "id": "2024-0530-seed-33",
       "date": "2024-05-30",
-      "name": "MOG 2.0",
+      "name": "MOG E.X.",
       "category": "EVENT",
       "subtype": "permanent_minigame",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "miniGuideAudit",
+        "timelineAudit"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "aliases": [
+        "MOG 2.0"
+      ]
     },
     {
       "anniversary": false,
@@ -1230,6 +1490,23 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2024-0620-audit-007",
+      "date": "2024-06-20",
+      "name": "メイデン：アンダー・ザ・サン",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
       "id": "2024-0620-seed-35",
       "date": "2024-06-20",
       "name": "CLAY, MORE!",
@@ -1279,6 +1556,90 @@
       ],
       "verification": "single_secondary_source",
       "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-0704-audit-008",
+      "date": "2024-07-04",
+      "name": "バイパー：シャイン・オブ・ラブ",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-0704-audit-009",
+      "date": "2024-07-04",
+      "name": "ギルティ：ディスビリーフウェーブ",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-0704-audit-010",
+      "date": "2024-07-04",
+      "name": "マスト：マスト・ザ・ダイバー",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-0704-audit-011",
+      "date": "2024-07-04",
+      "name": "アンカー：アンカー・ザ・ダイバー",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-0704-audit-025",
+      "date": "2024-07-04",
+      "name": "称号システム実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
       "displayStatus": "undecided"
     },
     {
@@ -1426,6 +1787,22 @@
       ],
       "verification": "single_secondary_source",
       "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-0725-audit-026",
+      "date": "2024-07-25",
+      "name": "ロストセクター22・EX-08追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
       "displayStatus": "undecided"
     },
     {
@@ -1652,6 +2029,54 @@
       "endAt": null,
       "assetStatus": "pending",
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2024-0822-audit-027",
+      "date": "2024-08-22",
+      "name": "迎撃戦（異常個体）実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-0822-audit-028",
+      "date": "2024-08-22",
+      "name": "企業装備合成装置実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-0822-audit-029",
+      "date": "2024-08-22",
+      "name": "カスタムロックキー実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
     },
     {
       "id": "2024-0822-seed-50",
@@ -1945,6 +2370,22 @@
       ],
       "verification": "single_secondary_source",
       "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-0919-audit-030",
+      "date": "2024-09-19",
+      "name": "面談図鑑システム実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
       "displayStatus": "undecided"
     },
     {
@@ -2264,6 +2705,38 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2024-1031-audit-031",
+      "date": "2024-10-31",
+      "name": "BONUS RECRUIT実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-1031-audit-032",
+      "date": "2024-10-31",
+      "name": "ロストセクター23・24追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-1031-seed-65",
       "date": "2024-10-31",
       "name": "OLD TALES",
@@ -2570,6 +3043,23 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2024-1205-audit-012",
+      "date": "2024-12-05",
+      "name": "ベスティー：アークメイジ",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
       "id": "2024-1205-seed-73",
       "date": "2024-12-05",
       "name": "ICE DRAGON SAGA",
@@ -2698,6 +3188,89 @@
       ],
       "verification": "single_secondary_source",
       "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-1226-audit-013",
+      "date": "2024-12-26",
+      "name": "ナガ：ラストガールフッド",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-1226-audit-014",
+      "date": "2024-12-26",
+      "name": "アイン：ハンドメイドフェスタ",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-1226-audit-015",
+      "date": "2024-12-26",
+      "name": "ツバイ：ファーストフェスタ",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2024-1226-audit-033",
+      "date": "2024-12-26",
+      "name": "オーバースペック区分追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-1226-audit-034",
+      "date": "2024-12-26",
+      "name": "ユニオンレイド新システム（ベータ）",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
       "displayStatus": "undecided"
     },
     {
