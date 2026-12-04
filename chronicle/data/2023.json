@@ -142,6 +142,18 @@
     "costumeHistory": {
       "kind": "community",
       "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
+    },
+    "verifiedPatch_may18": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/update-on-may-18/"
+    },
+    "verifiedPatch_aug3": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/august-3-update/"
+    },
+    "verifiedPatch_anniv23": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/anniversary-patch-notes/"
     }
   },
   "entries": [
@@ -1173,6 +1185,22 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "2023-0519-coop-patch",
+      "date": "2023-05-19",
+      "name": "ニヒリスター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-05-19T12:00:00+09:00",
+      "endAt": "2023-05-21T23:59:59+09:00",
+      "sources": [
+        "verifiedPatch_may18"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
       "id": "2023-0525-seed-13",
       "date": "2023-05-25",
       "name": "ノワール",
@@ -1186,6 +1214,22 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0526-union-patch",
+      "date": "2023-05-26",
+      "name": "第5回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-05-26T12:00:00+09:00",
+      "endAt": "2023-06-01T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_may18"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
       "id": "2023-0601-seed-14",
@@ -1611,6 +1655,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-0810-solo-patch",
+      "date": "2023-08-10",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2023-08-10T12:00:00+09:00",
+      "endAt": "2023-08-17T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_aug3"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
       "id": "2023-0824-seed-28",
       "date": "2023-08-24",
       "name": "First Affection",
@@ -2029,6 +2089,22 @@
       "parentEventName": "RED ASH",
       "displayStatus": "undecided",
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+    },
+    {
+      "id": "2023-1109-solo-patch",
+      "date": "2023-11-09",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2023-11-09T12:00:00+09:00",
+      "endAt": "2023-11-16T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_anniv23"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
       "id": "2023-1123-seed-46",
