@@ -77,6 +77,38 @@
     "costumeHistory": {
       "kind": "community",
       "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
+    },
+    "verifiedPatch_dec26": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/december-26-patch-notes/"
+    },
+    "verifiedPatch_jan23": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/january-23-update-patch-notes/"
+    },
+    "verifiedPatch_mar27": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/march-27-update-patch-notes/"
+    },
+    "verifiedPatch_jun12": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/june-12-update-patch-notes/"
+    },
+    "verifiedPatch_aug7": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/august-7-update-patchnotes/"
+    },
+    "verifiedPatch_apr24": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-24-update-patch-notes/"
+    },
+    "verifiedPatch_jul17": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/july-17-update-patch-notes/"
+    },
+    "verifiedPatch_oct30": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/october-30-update-patch-notes/"
     }
   },
   "entries": [
@@ -111,6 +143,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2025-0103-coop-patch",
+      "date": "2025-01-03",
+      "name": "アルトアイゼン",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2025-01-03T12:00:00+09:00",
+      "endAt": "2025-01-05T23:59:59+09:00",
+      "sources": [
+        "verifiedPatch_dec26"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
       "id": "2025-0116-seed-3",
       "date": "2025-01-16",
       "name": "WISDOM SPRING",
@@ -140,6 +188,22 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2025-0124-union-patch",
+      "date": "2025-01-24",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2025-01-24T05:00:00+09:00",
+      "endAt": "2025-01-30T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_jan23"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
       "id": "2025-0130-seed-5",
@@ -530,6 +594,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2025-0403-solo-patch",
+      "date": "2025-04-03",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2025-04-03T12:00:00+09:00",
+      "endAt": null,
+      "sources": [
+        "verifiedPatch_mar27"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
       "id": "2025-0410-seed-21",
       "date": "2025-04-10",
       "name": "TRUE FLAVOR",
@@ -574,6 +654,24 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2025-0424-event_minigame-6",
+      "date": "2025-04-24",
+      "name": "Bubble March",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "parentEventName": "UNBREAKABLE SPHERE",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "verifiedPatch_apr24"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "displayStatus": "undecided"
     },
     {
       "id": "2025-0424-seed-24",
@@ -1104,6 +1202,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2025-0619-solo-patch",
+      "date": "2025-06-19",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2025-06-19T12:00:00+09:00",
+      "endAt": null,
+      "sources": [
+        "verifiedPatch_jun12"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
       "id": "2025-0703-seed-37",
       "date": "2025-07-03",
       "name": "OuteR:Automata",
@@ -1257,6 +1371,24 @@
       "endAt": null,
       "assetStatus": "pending",
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2025-0717-event_minigame-7",
+      "date": "2025-07-17",
+      "name": "BFG CLEAN UP!",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "parentEventName": "BOOM！THE GHOST！",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": "2025-08-07T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_jul17"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "displayStatus": "undecided"
     },
     {
       "id": "2025-0717-seed-43",
@@ -1474,6 +1606,22 @@
       "endKind": "pickup"
     },
     {
+      "id": "2025-0821-solo-patch",
+      "date": "2025-08-21",
+      "name": "第28回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2025-08-21T12:00:00+09:00",
+      "endAt": null,
+      "sources": [
+        "verifiedPatch_aug7"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
       "anniversary": false,
       "startAt": null,
       "endAt": "2025-09-11T04:59:59+09:00",
@@ -1649,6 +1797,24 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2025-1030-event_minigame-8",
+      "date": "2025-10-30",
+      "name": "REBUILD : EDEN",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "parentEventName": "GODDESS FALL",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": "2025-11-20T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_oct30"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2025-1030-seed-50",
       "date": "2025-10-30",
       "name": "GODDESS FALL",
@@ -1710,6 +1876,57 @@
       "endAt": null,
       "assetStatus": "pending",
       "acquisition": "event_reward"
+    },
+    {
+      "id": "2025-1030-system-10",
+      "date": "2025-10-30",
+      "name": "ヘキサコード（ベータ）",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "verifiedPatch_oct30"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2025-1030-system-11",
+      "date": "2025-10-30",
+      "name": "キャンペーン ストーリーモード",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "verifiedPatch_oct30"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2025-1030-system-9",
+      "date": "2025-10-30",
+      "name": "地上コンテンツ（ベータ）",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": "2025-12-23T15:59:00+09:00",
+      "sources": [
+        "verifiedPatch_oct30"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "displayStatus": "undecided"
     },
     {
       "id": "2025-1031-union-supp",
