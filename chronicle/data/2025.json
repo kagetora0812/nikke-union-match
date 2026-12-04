@@ -159,6 +159,26 @@
     "sep25": {
       "kind": "player_record",
       "url": "https://ore-game.com/nikke/post/unionraid-20250905/"
+    },
+    "gapAudit_dec24": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/december-26-patch-notes/"
+    },
+    "gapAudit_mar25": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/march-13-update-patch-notes/"
+    },
+    "gapAudit_jul25a": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/july-3-update-patch-notes/"
+    },
+    "gapAudit_jul25b": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/july-17-update-patch-notes/"
+    },
+    "gapAudit_sep25": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/update-on-september-4-code-catch-me-bunny/"
     }
   },
   "entries": [
@@ -207,6 +227,21 @@
       "assetStatus": "pending",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "20250109-solo-gapaudit-1",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2025-01-09T12:00:00+09:00",
+      "endAt": "2025-01-16T04:59:59+09:00",
+      "verification": "single_contemporary_source",
+      "date": "2025-01-09",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "sources": [
+        "gapAudit_dec24"
+      ]
     },
     {
       "id": "2025-0116-archive-1",
@@ -918,6 +953,36 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "20250321-coop-gapaudit-3",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2025-03-21T12:00:00+09:00",
+      "endAt": "2025-03-23T23:59:59+09:00",
+      "verification": "single_contemporary_source",
+      "date": "2025-03-21",
+      "name": "アルトアイゼン",
+      "category": "RAID",
+      "subtype": "coop",
+      "sources": [
+        "gapAudit_mar25"
+      ]
+    },
+    {
+      "id": "20250321-union-gapaudit-2",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2025-03-21T05:00:00+09:00",
+      "endAt": "2025-03-27T04:59:59+09:00",
+      "verification": "single_contemporary_source",
+      "date": "2025-03-21",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "sources": [
+        "gapAudit_mar25"
+      ]
     },
     {
       "id": "2025-0327-archive-5",
@@ -1982,6 +2047,23 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "20250703-solo-gapaudit-4",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": null,
+      "endAt": "2025-07-10T04:59:59+09:00",
+      "verification": "single_contemporary_source",
+      "date": "2025-07-03",
+      "name": "第26回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "season": 26,
+      "startRule": "after_maintenance",
+      "sources": [
+        "gapAudit_jul25a"
+      ]
+    },
+    {
       "id": "20250711-union-dec04-5",
       "date": "2025-07-11",
       "name": "第30回 ユニオンレイド",
@@ -2133,6 +2215,74 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "20250717-costume_rerun-gapaudit-10",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": null,
+      "endAt": null,
+      "verification": "single_contemporary_source",
+      "date": "2025-07-17",
+      "name": "ペッパー：オーシャンビタミン",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "startRule": "after_maintenance",
+      "sources": [
+        "gapAudit_jul25b"
+      ],
+      "notes": "販売期間の詳細は追加確認。"
+    },
+    {
+      "id": "20250717-costume_rerun-gapaudit-11",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": null,
+      "endAt": null,
+      "verification": "single_contemporary_source",
+      "date": "2025-07-17",
+      "name": "リター：フィッシュガード",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "startRule": "after_maintenance",
+      "sources": [
+        "gapAudit_jul25b"
+      ],
+      "notes": "販売期間の詳細は追加確認。"
+    },
+    {
+      "id": "20250717-costume_rerun-gapaudit-12",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": null,
+      "endAt": null,
+      "verification": "single_contemporary_source",
+      "date": "2025-07-17",
+      "name": "プリム：レイジーサマー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "startRule": "after_maintenance",
+      "sources": [
+        "gapAudit_jul25b"
+      ],
+      "notes": "販売期間の詳細は追加確認。"
+    },
+    {
+      "id": "20250717-costume_rerun-gapaudit-13",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": null,
+      "endAt": null,
+      "verification": "single_contemporary_source",
+      "date": "2025-07-17",
+      "name": "ヤン：サンライズマーケット",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "startRule": "after_maintenance",
+      "sources": [
+        "gapAudit_jul25b"
+      ],
+      "notes": "販売期間の詳細は追加確認。"
+    },
+    {
       "anniversary": false,
       "startAt": null,
       "endAt": "2025-08-14T04:59:59+09:00",
@@ -2147,6 +2297,36 @@
         "jul17"
       ],
       "endKind": "pickup"
+    },
+    {
+      "id": "20250724-solo-gapaudit-5",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2025-07-24T12:00:00+09:00",
+      "endAt": "2025-07-31T04:59:59+09:00",
+      "verification": "single_contemporary_source",
+      "date": "2025-07-24",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "sources": [
+        "gapAudit_jul25b"
+      ]
+    },
+    {
+      "id": "20250725-coop-gapaudit-6",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2025-07-25T12:00:00+09:00",
+      "endAt": "2025-07-27T23:59:59+09:00",
+      "verification": "single_contemporary_source",
+      "date": "2025-07-25",
+      "name": "ブラックスミス",
+      "category": "RAID",
+      "subtype": "coop",
+      "sources": [
+        "gapAudit_jul25b"
+      ]
     },
     {
       "id": "2025-0807-archive-12",
@@ -2523,6 +2703,39 @@
       }
     },
     {
+      "id": "20250904-arcade_addition-gapaudit-9",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": null,
+      "endAt": null,
+      "verification": "single_contemporary_source",
+      "date": "2025-09-04",
+      "name": "LET'S PLAY, SODA!",
+      "category": "EVENT",
+      "subtype": "arcade_addition",
+      "parentEventName": "GOLDEN COIN RUSH",
+      "displayStatus": "undecided",
+      "startRule": "after_maintenance",
+      "sources": [
+        "gapAudit_sep25"
+      ]
+    },
+    {
+      "id": "20250905-coop-gapaudit-7",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2025-09-05T12:00:00+09:00",
+      "endAt": "2025-09-07T23:59:59+09:00",
+      "verification": "single_contemporary_source",
+      "date": "2025-09-05",
+      "name": "ストームブリンガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "sources": [
+        "gapAudit_sep25"
+      ]
+    },
+    {
       "id": "20250905-union-dec04-7",
       "date": "2025-09-05",
       "name": "ユニオンレイド",
@@ -2553,6 +2766,22 @@
         "coinsOfficial"
       ],
       "endKind": "pickup"
+    },
+    {
+      "id": "20250916-solo-gapaudit-8",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2025-09-16T12:00:00+09:00",
+      "endAt": "2025-09-23T04:59:59+09:00",
+      "verification": "single_contemporary_source",
+      "date": "2025-09-16",
+      "name": "第29回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "season": 29,
+      "sources": [
+        "gapAudit_sep25"
+      ]
     },
     {
       "id": "2025-0924-audit-040",
