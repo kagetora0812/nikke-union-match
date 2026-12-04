@@ -552,6 +552,107 @@
       ],
       "status": "existing_preview_reference_not_rechecked",
       "usage": "rights_not_confirmed"
+    },
+    "20241031-solo-oldtales-1": {
+      "name": "第19回 ソロレイド（ベヒモス）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-16fdbd4f285088551945fc11e9afbff5-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.23,
+        0.57
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "当初の開催予定が印刷された公式ボス紹介。延期・再開履歴は年表データを参照。"
+    },
+    "2024-1031-seed-66": {
+      "name": "メインストーリー CHAPTER 33・34",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-ac9033af445fcc3cacc0cfaac324b9c7-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1031-seed-69": {
+      "name": "アーケード実装",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-c7dfd1fed54a421d52a439729f4fdd65-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1228-seed-53": {
+      "name": "NEW YEAR, NEW SWORD",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-4dac74951f20978a9e0d77327813b144-1380x777.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000156.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1031-archive-17": {
+      "name": "NEW YEAR, NEW SWORD（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-4dac74951f20978a9e0d77327813b144-1380x777.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000156.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式KV。アーカイブ追加日の告知画像ではない。"
+    },
+    "2024-0101-seed-1": {
+      "name": "紅蓮：ブラックシャドウ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-1635c8a70ce917cf0095aa2ab1845d25-1379x776.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000156.000084968.html",
+      "crop": [
+        0.75,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0101-seed-2": {
+      "name": "モダニア",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-a9c576c68e06f6e088d3dcfcb01cbae2-1386x780.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000156.000084968.html",
+      "crop": [
+        0.76,
+        0.59
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0101-costume-move-008": {
+      "name": "ノイズ：クラシックディーバ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-21b5c99cb1321d61c10e833f4f76b4fc-1379x776.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000156.000084968.html",
+      "crop": [
+        0.68,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1228-archive-7": {
+      "name": "NYA NYA PARADISE（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-700b59ac10b6e872251d37972c5c18f7-1388x781.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000156.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
