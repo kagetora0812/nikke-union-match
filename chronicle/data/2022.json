@@ -125,6 +125,14 @@
     "launchOfficial": {
       "kind": "official",
       "url": "https://tencentjapan.com/pressrelease/893/"
+    },
+    "launchCostumeArchive": {
+      "kind": "secondary",
+      "url": "https://npc-jail.pages.dev/nikke/archive/timeline"
+    },
+    "heroPatch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/update-on-november-24/"
     }
   },
   "entries": [
@@ -133,34 +141,38 @@
       "date": "2022-11-04",
       "name": "ラピ：ホワイトプロミス",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "secondary_corroborated",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "launchCostumeArchive"
       ],
       "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "notes": "初期実装期の衣装と入手方法を複数の二次資料で確認。正確な配布・販売開始時刻と終了日は未確認。",
+      "acquisition": "event_reward"
     },
     {
       "id": "2022-1104-audit-002",
       "date": "2022-11-04",
       "name": "ネオン：ブリングバレット",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "secondary_corroborated",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "launchCostumeArchive"
       ],
       "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "notes": "初期実装期の衣装と入手方法を複数の二次資料で確認。正確な配布・販売開始時刻と終了日は未確認。",
+      "acquisition": "cash_shop"
     },
     {
       "id": "2022-1104-audit-003",
@@ -1443,12 +1455,20 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "nov24detail",
+        "dec8detail",
+        "heroPatch"
       ],
       "parentEventName": "HIGHTECH TOY",
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "announcedEndAt": "2022-12-08T04:59:59+09:00",
+      "playableUntilExclusive": "2022-12-08T00:00:00+09:00",
+      "notes": "告知転載では12月8日メンテ開始後終了。実際の終了秒は不明。"
     },
     {
       "id": "2022-1124-chapters17-18",
@@ -1497,9 +1517,12 @@
           "kind": "minigame",
           "date": "2022-11-24",
           "sources": [
-            "miniWiki"
+            "miniWiki",
+            "nov24detail",
+            "dec8detail",
+            "heroPatch"
           ],
-          "verification": "needs_primary_verification"
+          "verification": "date_supported"
         }
       ]
     },
