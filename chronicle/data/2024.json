@@ -405,6 +405,18 @@
     "audit24_dec26JP": {
       "kind": "contemporary_media",
       "url": "https://www.famitsu.com/article/202412/28921"
+    },
+    "audit24_evaPassDates": {
+      "kind": "contemporary_media",
+      "url": "https://volx.jp/nikke-eva-collaboration-costume-skin/"
+    },
+    "audit24_iceJP": {
+      "kind": "contemporary_media",
+      "url": "https://dengekionline.com/article/202412/26482"
+    },
+    "audit24_poli": {
+      "kind": "contemporary_media",
+      "url": "https://volx.jp/nikke-costume-cheer-up-police/"
     }
   },
   "entries": [
@@ -1184,7 +1196,7 @@
     {
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-04-11T04:59:59+09:00",
       "assetStatus": "pending",
       "verification": "date_supported",
       "id": "2024-0321-supplement-2",
@@ -1195,11 +1207,12 @@
       "sources": [
         "miniWiki",
         "audit24_reZeroMini",
-        "audit24_reZeroJP"
+        "audit24_reZeroJP",
+        "verifiedPatch_mar21"
       ],
       "parentEventName": "Re:CIPE FOR YOU",
       "displayStatus": "undecided",
-      "notes": "コラボミニゲームの実装日を照合。個別終了時刻は未確認。",
+      "notes": "パッチ告知で期間確認。",
       "datePrecision": "exact",
       "startRule": "after_maintenance"
     },
@@ -1214,13 +1227,14 @@
       "sources": [
         "costumeHistory",
         "audit24_reZero",
-        "audit24_reZeroJP"
+        "audit24_reZeroJP",
+        "verifiedPatch_mar21"
       ],
       "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-04-11T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "告知で入手方法・開始日を照合。未確認の時刻は空欄。",
+      "notes": "告知の販売または配布期間を照合。",
       "endKind": "costume_gacha",
       "startRule": "after_maintenance"
     },
@@ -1247,7 +1261,7 @@
     {
       "id": "2024-costume-window-0321-6",
       "date": "2024-03-21",
-      "datePrecision": "update_window_only",
+      "datePrecision": "exact",
       "name": "レム：ピュアブロッサム",
       "category": "NIKKE",
       "subtype": "new_costume",
@@ -1255,14 +1269,16 @@
       "sources": [
         "costumeHistory",
         "audit24_reZero",
-        "audit24_reZeroJP"
+        "audit24_reZeroJP",
+        "verifiedPatch_mar21"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-04-11T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "Re:FRESH PASSの衣装。販売開始日・終了時刻の個別照合は未完了。",
-      "endKind": "event_pass"
+      "notes": "告知の販売または配布期間を照合。",
+      "endKind": "event_pass",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0322-union-patch",
@@ -1330,13 +1346,14 @@
       "anniversary": false,
       "sources": [
         "costumeHistory",
-        "audit24_reZeroJP"
+        "audit24_reZeroJP",
+        "verifiedPatch_mar21"
       ],
       "verification": "date_supported",
-      "startAt": null,
-      "endAt": null,
+      "startAt": "2024-04-01T00:00:00+09:00",
+      "endAt": "2024-04-30T23:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "4月ミッションパス。正確な販売時刻は未確認。",
+      "notes": "告知の販売または配布期間を照合。",
       "endKind": "mission_pass"
     },
     {
@@ -2467,20 +2484,23 @@
     {
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-07-25T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2024-0704-supplement-5",
       "date": "2024-07-04",
       "name": "CORAL ISLAND ADVENTURE",
       "category": "EVENT",
       "subtype": "event_minigame",
       "sources": [
-        "miniWiki"
+        "miniWiki",
+        "audit24_jul4Patch"
       ],
       "parentEventName": "BEAUTY FULL SHOT",
       "displayStatus": "undecided",
-      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+      "notes": "パッチ告知で期間確認。",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0711-seed-42",
@@ -2930,20 +2950,23 @@
     {
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-09-19T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2024-0822-supplement-6",
       "date": "2024-08-22",
       "name": "BATTLE SIMULATOR",
       "category": "EVENT",
       "subtype": "event_minigame",
       "sources": [
-        "miniWiki"
+        "miniWiki",
+        "audit24_evaPatch"
       ],
       "parentEventName": "YOU CAN (NOT) EVADE.",
       "displayStatus": "undecided",
-      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+      "notes": "パッチ告知で期間確認。",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-costume-window-0822-13",
@@ -3015,32 +3038,6 @@
       "startRule": "after_maintenance"
     },
     {
-      "id": "2024-costume-window-0822-16",
-      "date": "2024-08-22",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-08-22",
-        "to": "2024-09-19"
-      },
-      "name": "レイ：ピースフルバカンス",
-      "category": "NIKKE",
-      "subtype": "new_costume",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory",
-        "audit24_eva",
-        "audit24_evaIP",
-        "audit24_evaJP",
-        "audit24_evaPatch"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "コラボ告知で衣装と入手方法を確認。個別の販売・配布開始日は未確定。",
-      "endKind": "event_pass"
-    },
-    {
       "id": "2024-costume-window-0822-17",
       "date": "2024-08-22",
       "datePrecision": "update_window_only",
@@ -3065,32 +3062,6 @@
       "assetStatus": "pending",
       "notes": "コラボ告知で衣装と入手方法を確認。個別の販売・配布開始日は未確定。",
       "endKind": "event_reward"
-    },
-    {
-      "id": "2024-costume-window-0822-18",
-      "date": "2024-08-22",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-08-22",
-        "to": "2024-09-19"
-      },
-      "name": "マリ：レジャートラベル",
-      "category": "NIKKE",
-      "subtype": "new_costume",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory",
-        "audit24_eva",
-        "audit24_evaIP",
-        "audit24_evaJP",
-        "audit24_evaPatch"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "コラボ告知で衣装と入手方法を確認。個別の販売・配布開始日は未確定。",
-      "endKind": "event_pass"
     },
     {
       "id": "2024-costume-window-0822-19",
@@ -3135,6 +3106,29 @@
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
+      "id": "2024-costume-window-0822-16",
+      "date": "2024-08-29",
+      "datePrecision": "exact",
+      "name": "レイ：ピースフルバカンス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit24_eva",
+        "audit24_evaIP",
+        "audit24_evaJP",
+        "audit24_evaPatch",
+        "audit24_evaPassDates"
+      ],
+      "verification": "date_supported",
+      "startAt": "2024-08-29T05:00:00+09:00",
+      "endAt": "2024-09-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "告知の販売または配布期間を照合。",
+      "endKind": "event_pass"
+    },
+    {
       "id": "2024-0829-seed-53",
       "date": "2024-08-29",
       "name": "レイ",
@@ -3156,6 +3150,29 @@
       "rarity": "SSR",
       "endKind": "pickup",
       "limited": true
+    },
+    {
+      "id": "2024-costume-window-0822-18",
+      "date": "2024-09-05",
+      "datePrecision": "exact",
+      "name": "マリ：レジャートラベル",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit24_eva",
+        "audit24_evaIP",
+        "audit24_evaJP",
+        "audit24_evaPatch",
+        "audit24_evaPassDates"
+      ],
+      "verification": "date_supported",
+      "startAt": "2024-09-05T05:00:00+09:00",
+      "endAt": "2024-09-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "告知の販売または配布期間を照合。",
+      "endKind": "event_pass"
     },
     {
       "id": "2024-0905-seed-54",
@@ -3320,27 +3337,6 @@
       "startRule": "after_maintenance"
     },
     {
-      "id": "2024-costume-window-0919-21",
-      "date": "2024-09-19",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-09-19",
-        "to": "2024-10-03"
-      },
-      "name": "ミランダ：シーフ・オブ・ジャスティス",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
       "id": "2024-0920-union-patch",
       "date": "2024-09-20",
       "name": "ユニオンレイド",
@@ -3355,6 +3351,25 @@
       "assetStatus": "pending",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "2024-costume-window-0919-21",
+      "date": "2024-10-01",
+      "datePrecision": "exact",
+      "name": "ミランダ：シーフ・オブ・ジャスティス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit24_sep19JP"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "10月ミッションパス。開始時刻は未確認。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2024-1003-archive-15",
@@ -4183,17 +4198,21 @@
       "date": "2024-12-05",
       "name": "ベスティー：アークメイジ",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-12-26T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "audit24_iceJP",
+        "audit24_dec5"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "告知の販売または配布期間を照合。",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass"
     },
     {
       "id": "2024-1205-seed-73",
@@ -4244,12 +4263,18 @@
       "subtype": "rerun",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_dec5"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-12-26T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "limited": true,
+      "endKind": "pickup"
     },
     {
       "anniversary": false,
@@ -4271,6 +4296,27 @@
       "notes": "新規ミニゲームの実装日を照合。個別終了時刻は未確認。",
       "datePrecision": "exact",
       "startRule": "after_maintenance"
+    },
+    {
+      "id": "2024-1212-seed-77",
+      "date": "2024-12-05",
+      "name": "ミカ：スノーバディ",
+      "category": "NIKKE",
+      "subtype": "rerun",
+      "anniversary": false,
+      "sources": [
+        "timeline",
+        "audit24_dec5"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2024-12-26T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "limited": true,
+      "endKind": "pickup"
     },
     {
       "id": "20241206-coop-dec04-6",
@@ -4295,27 +4341,18 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit24_dec5"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
-    },
-    {
-      "id": "2024-1212-seed-77",
-      "date": "2024-12-12",
-      "name": "ミカ：スノーバディ",
-      "category": "NIKKE",
-      "subtype": "rerun",
-      "anniversary": false,
-      "sources": [
-        "timeline"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2024-12-12T05:00:00+09:00",
+      "endAt": "2024-12-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "limited": true,
+      "endKind": "pickup",
+      "notes": "パッチ告知の臨時合流期間と募集案内を参照。"
     },
     {
       "id": "2024-1212-solo-patch",
@@ -4369,27 +4406,6 @@
       "displayStatus": "undecided"
     },
     {
-      "id": "2024-1226-audit-013",
-      "date": "2024-12-26",
-      "name": "ナガ：ラストガールフッド",
-      "category": "NIKKE",
-      "subtype": "new_costume",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "date_supported",
-      "sources": [
-        "timelineAudit",
-        "audit24_dec26",
-        "audit24_dec26JP"
-      ],
-      "datePrecision": "exact",
-      "notes": "告知で入手方法・開始日を照合。未確認の時刻は空欄。",
-      "endKind": "costume_gacha",
-      "startRule": "after_maintenance"
-    },
-    {
       "id": "2024-1226-audit-014",
       "date": "2024-12-26",
       "name": "アイン：ハンドメイドフェスタ",
@@ -4409,23 +4425,6 @@
       "notes": "告知で入手方法・開始日を照合。未確認の時刻は空欄。",
       "endKind": "event_pass",
       "startRule": "after_maintenance"
-    },
-    {
-      "id": "2024-1226-audit-015",
-      "date": "2024-12-26",
-      "name": "ツバイ：ファーストフェスタ",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
     },
     {
       "id": "2024-1226-audit-033",
