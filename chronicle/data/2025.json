@@ -215,6 +215,14 @@
     "newYearPatch": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/december-30-update-patch-notes/"
+    },
+    "audit25_newyearPatch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/december-26-patch-notes/"
+    },
+    "audit25_newyearOfficial": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKEFOOTSTEP-WALK-RUN"
     }
   },
   "entries": [
@@ -247,6 +255,44 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2025-0101-costume-naga",
+      "date": "2025-01-01",
+      "name": "ナガ：ラストガールフッド",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2025-01-01T00:00:00+09:00",
+      "endAt": "2025-01-23T04:59:59+09:00",
+      "endKind": "costume_gacha",
+      "sources": [
+        "audit25_newyearPatch",
+        "audit25_newyearOfficial"
+      ],
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "assetStatus": "pending",
+      "notes": "2024年12月26日アップデート告知の販売開始日時に基づき2025年に移動。"
+    },
+    {
+      "id": "2025-0101-costume-zwei",
+      "date": "2025-01-01",
+      "name": "ツバイ：ファーストフェスタ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2025-01-01T00:00:00+09:00",
+      "endAt": "2025-01-31T23:59:59+09:00",
+      "endKind": "mission_pass",
+      "sources": [
+        "audit25_newyearPatch",
+        "audit25_newyearOfficial"
+      ],
+      "verification": "date_supported",
+      "datePrecision": "exact",
+      "assetStatus": "pending",
+      "notes": "2024年12月26日アップデート告知の販売開始日時に基づき2025年に移動。"
     },
     {
       "id": "2025-0103-coop-patch",
