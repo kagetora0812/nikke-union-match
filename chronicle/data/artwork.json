@@ -2244,6 +2244,163 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0130-seed-5": {
+      "name": "ROMANTIC VALENTINE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-2ce5ab36c75b01e2dba60eb01c15a2c7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000039.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0129-archive-3": {
+      "name": "ROMANTIC VALENTINE（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-2ce5ab36c75b01e2dba60eb01c15a2c7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000039.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2025-1120-seed-55": {
+      "name": "BLANK TICKET",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/92/145037-92-a2105338ba2f4d43918bfaaedd3c7c5b-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000092.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-1203-winter-audit-8": {
+      "name": "BLANK TICKET（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/92/145037-92-a2105338ba2f4d43918bfaaedd3c7c5b-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000092.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2025-1120-seed-56": {
+      "name": "ソリン：フロストチケット",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/92/145037-92-a82c47cb8d927e582895c5868929e8d0-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000092.000145037.html",
+      "crop": [
+        0.55,
+        0.35
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1204-seed-57": {
+      "name": "TERMINUS TICKET",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-f44d52e9599edef40fffad32f532bd7f-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000095.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1204-seed-58": {
+      "name": "ディーゼル：ウィンタースイーツ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-ebddd3833f5abf8d398634fd3fd99e82-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000095.000145037.html",
+      "crop": [
+        0.55,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-1203-seed-48": {
+      "name": "ディーゼル：ウィンタースイーツ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-ebddd3833f5abf8d398634fd3fd99e82-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000095.000145037.html",
+      "crop": [
+        0.55,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1211-audit-049": {
+      "name": "ブリッド：サイレントトラック",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-4479515cf52f4db2609c17ef7053b518-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000095.000145037.html",
+      "crop": [
+        0.69,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-1203-seed-49": {
+      "name": "ブリッド：サイレントトラック",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/95/145037-95-4479515cf52f4db2609c17ef7053b518-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000095.000145037.html",
+      "crop": [
+        0.69,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0904-audit-032": {
+      "name": "エード：エージェントバニー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/68/145037-68-e85ba8d4aa1131601d7d2d39ad419934-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000068.000145037.html",
+      "crop": [
+        0.57,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0703-seed-37": {
+      "name": "OuteR:Automata",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-16f14d70d985cb23f13ed62d1061cd6b-3900x2194.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000056.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0703-seed-38": {
+      "name": "OVER THE HORIZON",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-e0996e4ad2af5eba40b443448b969b05-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000056.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0528-archive-10": {
+      "name": "OVER THE HORIZON（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-e0996e4ad2af5eba40b443448b969b05-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000056.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
     }
   }
 }
