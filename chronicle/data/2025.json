@@ -57,6 +57,22 @@
     "aug7": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/august-7-update-patchnotes/"
+    },
+    "raidSupplement_jan": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/january-23-update-patch-notes/"
+    },
+    "raidSupplement_feb": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/february-20-update-patch-notes/"
+    },
+    "raidSupplement_apr25": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-24-update-patch-notes/"
+    },
+    "raidSupplement_archive": {
+      "kind": "secondary",
+      "url": "https://nikkehub.com/en/raids/archive"
     }
   },
   "entries": [
@@ -171,6 +187,22 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "2025-0131-coop-supp",
+      "date": "2025-01-31",
+      "name": "ブラックスミス",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_jan"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-01-31T12:00:00+09:00",
+      "endAt": "2025-02-02T23:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
       "id": "2025-0206-seed-7",
       "date": "2025-02-06",
       "name": "アンカー：イノセントメイド",
@@ -184,6 +216,22 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2025-0206-solo-supp",
+      "date": "2025-02-06",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_jan"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-02-06T12:00:00+09:00",
+      "endAt": "2025-02-13T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
       "id": "2025-0220-seed-10",
@@ -281,6 +329,22 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "2025-0221-union-supp",
+      "date": "2025-02-21",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_feb"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-02-21T05:00:00+09:00",
+      "endAt": "2025-02-27T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
       "id": "2025-0227-seed-13",
       "date": "2025-02-27",
       "name": "アヤナミレイ（仮称）",
@@ -324,6 +388,22 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2025-0306-solo-supp",
+      "date": "2025-03-06",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_feb"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-03-06T12:00:00+09:00",
+      "endAt": "2025-03-13T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
       "id": "2025-0313-seed-16",
@@ -513,6 +593,22 @@
       "acquisition": "event_reward"
     },
     {
+      "id": "2025-0425-union-supp",
+      "date": "2025-04-25",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_apr25"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-04-25T05:00:00+09:00",
+      "endAt": "2025-05-01T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
       "id": "2025-0501-seed-28",
       "date": "2025-05-01",
       "name": "ミハラ：ボンディングチェーン",
@@ -526,6 +622,22 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2025-0508-solo-supp",
+      "date": "2025-05-08",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_apr25"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-05-08T12:00:00+09:00",
+      "endAt": "2025-05-15T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
       "id": "2025-0515-seed-29",
@@ -902,6 +1014,86 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2025-0926-coop-supp",
+      "date": "2025-09-26",
+      "name": "ゲートキーパー I",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-09-26T12:00:00+09:00",
+      "endAt": "2025-09-28T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2025-1003-coop-supp",
+      "date": "2025-10-03",
+      "name": "ゲートキーパー II",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-10-03T12:00:00+09:00",
+      "endAt": "2025-10-05T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2025-1003-union-supp",
+      "date": "2025-10-03",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-10-03T05:00:00+09:00",
+      "endAt": "2025-10-09T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2025-1009-solo-supp",
+      "date": "2025-10-09",
+      "name": "第30回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-10-09T12:00:00+09:00",
+      "endAt": "2025-10-16T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2025-1010-coop-supp",
+      "date": "2025-10-10",
+      "name": "ゲートキーパー III",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-10-10T12:00:00+09:00",
+      "endAt": "2025-10-12T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "id": "2025-1016-seed-48",
       "date": "2025-10-16",
       "name": "GO! NINJA THIEF!",
@@ -931,6 +1123,22 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2025-1024-coop-supp",
+      "date": "2025-10-24",
+      "name": "モダニア",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-10-24T12:00:00+09:00",
+      "endAt": "2025-10-26T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2025-1030-seed-50",
@@ -996,6 +1204,22 @@
       "acquisition": "event_reward"
     },
     {
+      "id": "2025-1031-union-supp",
+      "date": "2025-10-31",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-10-31T05:00:00+09:00",
+      "endAt": "2025-11-06T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "id": "2025-1106-seed-54",
       "date": "2025-11-06",
       "name": "リバーレリオ",
@@ -1009,6 +1233,38 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2025-1107-coop-supp",
+      "date": "2025-11-07",
+      "name": "ブラックスミス",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-11-07T12:00:00+09:00",
+      "endAt": "2025-11-09T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2025-1113-solo-supp",
+      "date": "2025-11-13",
+      "name": "第31回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-11-13T12:00:00+09:00",
+      "endAt": "2025-11-20T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2025-1120-seed-55",
@@ -1042,6 +1298,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2025-1121-coop-supp",
+      "date": "2025-11-21",
+      "name": "ランドイーター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-11-21T12:00:00+09:00",
+      "endAt": "2025-11-23T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
       "id": "2025-1204-seed-57",
       "date": "2025-12-04",
       "name": "TERMINUS TICKET",
@@ -1071,6 +1343,70 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2025-1205-coop-supp",
+      "date": "2025-12-05",
+      "name": "モダニア",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-12-05T12:00:00+09:00",
+      "endAt": "2025-12-07T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2025-1205-union-supp",
+      "date": "2025-12-05",
+      "name": "第35回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-12-05T05:00:00+09:00",
+      "endAt": "2025-12-11T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2025-1211-solo-supp",
+      "date": "2025-12-11",
+      "name": "第32回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-12-11T12:00:00+09:00",
+      "endAt": "2025-12-18T04:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2025-1219-coop-supp",
+      "date": "2025-12-19",
+      "name": "ハーベスター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "sources": [
+        "raidSupplement_archive"
+      ],
+      "assetStatus": "pending",
+      "startAt": "2025-12-19T12:00:00+09:00",
+      "endAt": "2025-12-21T23:59+09:00",
+      "verification": "single_secondary_source",
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
       "id": "2025-1230-seed-59",
