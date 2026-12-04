@@ -159,6 +159,11 @@
       "kind": "secondary",
       "url": "https://www.long-life-tour.com/how-to-play-event-archive-in-nikke/",
       "note": "アーカイブ実装日とメモリーフィルム開催期間表を参照。元イベントの別表には年・日付誤記があるため採用しない。"
+    },
+    "timelineAudit": {
+      "kind": "community",
+      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html",
+      "note": "更新履歴の8月10日版を閲覧。衣装は更新期間のみ記載される場合がある。"
     }
   },
   "entries": [
@@ -228,6 +233,38 @@
       "startAt": "2023-01-06T12:00:00+09:00",
       "endAt": "2023-01-08T23:59:59+09:00",
       "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0112-audit-011",
+      "date": "2023-01-12",
+      "name": "解放システム実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-0112-audit-012",
+      "date": "2023-01-12",
+      "name": "ロストセクター12・13・EX-03追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
     },
     {
       "id": "2023-0112-chapters19-20",
@@ -793,6 +830,23 @@
       "acquisition": "permanent_shop"
     },
     {
+      "id": "2023-0330-audit-001",
+      "date": "2023-03-30",
+      "name": "ノイズ：チェリーブロッサム",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
       "id": "2023-0330-cherry-blossom",
       "date": "2023-03-30",
       "name": "CHERRY BLOSSOM",
@@ -980,6 +1034,22 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2023-0427-audit-013",
+      "date": "2023-04-27",
+      "name": "ロストセクター14・15・EX-04・EX-05追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
     },
     {
       "id": "2023-0427-seed-6",
@@ -1469,6 +1539,22 @@
       "endAt": null,
       "assetStatus": "pending",
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2023-0720-audit-014",
+      "date": "2023-07-20",
+      "name": "ロストセクター16・17追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
     },
     {
       "id": "2023-0720-seed-21",
@@ -1978,6 +2064,23 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "2023-1005-audit-002",
+      "date": "2023-10-05",
+      "name": "ディーゼル：ストロベリーフラワー",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
       "id": "2023-1005-seed-37",
       "date": "2023-10-05",
       "name": "DAZZLING CUPID",
@@ -2045,6 +2148,23 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2023-1019-audit-003",
+      "date": "2023-10-19",
+      "name": "プリバティ：バンケット・プリンセス",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
       "id": "2023-1019-seed-40",
       "date": "2023-10-19",
       "name": "A.C.P.U.! FREEZE!",
@@ -2094,6 +2214,72 @@
       ],
       "verification": "single_secondary_source",
       "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1102-audit-004",
+      "date": "2023-11-02",
+      "name": "ドロシー：ノスタルジア",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2023-1102-audit-005",
+      "date": "2023-11-02",
+      "name": "ハラン：バンケット・ウィッチ",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2023-1102-audit-015",
+      "date": "2023-11-02",
+      "name": "ロストセクター18・EX-06追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1102-audit-016",
+      "date": "2023-11-02",
+      "name": "ニケ臨時合流機能実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
       "displayStatus": "undecided"
     },
     {
@@ -2215,6 +2401,23 @@
       "displayStatus": "undecided"
     },
     {
+      "id": "2023-1123-audit-006",
+      "date": "2023-11-23",
+      "name": "ノワール：ブラックラビット",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
       "id": "2023-1123-seed-46",
       "date": "2023-11-23",
       "name": "ALONE SURVIVOR",
@@ -2265,6 +2468,23 @@
       "verification": "single_secondary_source",
       "assetStatus": "pending",
       "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1207-audit-007",
+      "date": "2023-12-07",
+      "name": "ブラン：ホワイトラビット",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
     },
     {
       "id": "2023-1207-seed-48",
@@ -2396,6 +2616,57 @@
       "verification": "single_secondary_source",
       "assetStatus": "pending",
       "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-1228-audit-008",
+      "date": "2023-12-28",
+      "name": "ノイズ：クラシックディーバ",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2023-1228-audit-009",
+      "date": "2023-12-28",
+      "name": "ギロチン：ダークトレーサー",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2023-1228-audit-010",
+      "date": "2023-12-28",
+      "name": "リター：キュートサンフラワー",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
     },
     {
       "id": "2023-1228-seed-53",
