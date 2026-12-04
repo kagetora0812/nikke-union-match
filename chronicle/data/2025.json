@@ -179,6 +179,18 @@
     "gapAudit_sep25": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/update-on-september-4-code-catch-me-bunny/"
+    },
+    "costumeAudit_half25": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000049.000145037.html"
+    },
+    "costumeAudit_half25patch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-24-update-patch-notes/"
+    },
+    "costumeAudit_summer25": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/july-17-update-patch-notes/"
     }
   },
   "entries": [
@@ -1233,21 +1245,23 @@
       "date": "2025-04-24",
       "name": "Bubble March",
       "category": "EVENT",
-      "subtype": "arcade_addition",
-      "parentEventName": "LAST KINGDOM",
+      "subtype": "event_minigame",
+      "parentEventName": "UNBREAKABLE SPHERE",
       "anniversary": false,
       "startAt": null,
       "startRule": "after_maintenance",
-      "endAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
       "sources": [
         "verifiedPatch_apr24",
         "bubblePatch",
-        "miniGuideAudit"
+        "miniGuideAudit",
+        "costumeAudit_half25",
+        "costumeAudit_half25patch"
       ],
       "assetStatus": "pending",
-      "verification": "single_contemporary_source",
+      "verification": "date_supported",
       "displayStatus": "undecided",
-      "notes": "2025年4月24日アーケード収録。新規ミニゲームではなく復刻・常設化。"
+      "notes": "公式告知により新規期間限定ミニゲームと確認。旧常設化分類は誤り。"
     },
     {
       "id": "2025-0424-seed-24",
@@ -1291,12 +1305,15 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "costumeAudit_half25"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-05-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup"
     },
     {
       "id": "2025-0424-seed-27",
@@ -1306,97 +1323,205 @@
       "subtype": "event_reward",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "costumeAudit_half25"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
       "assetStatus": "pending",
-      "acquisition": "event_reward"
+      "acquisition": "event_reward",
+      "startRule": "after_maintenance",
+      "endKind": "event_acquisition"
     },
     {
       "id": "2025-costume-window-0424-3",
       "date": "2025-04-24",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-04-24",
-        "to": "2025-05-15"
-      },
+      "datePrecision": "exact",
       "name": "リトルマーメイド：アビスフラワー",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "costumeAudit_half25"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
-      "id": "2025-costume-window-0424-4",
-      "date": "2025-04-24",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-04-24",
-        "to": "2025-05-15"
-      },
-      "name": "ミハラ：ボンディングチェーン：ペインイーター",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-costume-window-0424-5",
       "date": "2025-04-24",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-04-24",
-        "to": "2025-05-15"
-      },
-      "name": "グレイブ：ビューティフルユー",
+      "datePrecision": "exact",
+      "name": "グレイブ：ビューティフル・ユー",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "costumeAudit_half25",
+        "costumeAudit_half25patch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "event_pass",
+      "startRule": "after_maintenance"
     },
     {
-      "id": "2025-costume-window-0424-6",
+      "id": "20250424-costume_rerun-costumeaudit-1",
       "date": "2025-04-24",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-04-24",
-        "to": "2025-05-15"
-      },
-      "name": "シンデレラ：ビューティフルミー",
+      "name": "アリス：スイートホーム",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "costume_rerun",
       "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
+      "assetStatus": "pending",
       "sources": [
-        "costumeHistory"
+        "costumeAudit_half25",
+        "costumeAudit_half25patch"
       ],
-      "verification": "needs_primary_verification",
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20250424-costume_rerun-costumeaudit-2",
+      "date": "2025-04-24",
+      "name": "リター：キュートサンフラワー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_half25",
+        "costumeAudit_half25patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20250424-costume_rerun-costumeaudit-3",
+      "date": "2025-04-24",
+      "name": "ディーゼル：ブラックホリデー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_half25",
+        "costumeAudit_half25patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20250424-costume_rerun-costumeaudit-4",
+      "date": "2025-04-24",
+      "name": "シュガー：コールミー・ハードボイルド",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_half25",
+        "costumeAudit_half25patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20250424-costume_rerun-costumeaudit-5",
+      "date": "2025-04-24",
+      "name": "ドラー：ダークローズ",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_half25",
+        "costumeAudit_half25patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20250424-costume_rerun-costumeaudit-6",
+      "date": "2025-04-24",
+      "name": "ノイズ：チェリーブロッサムステージ",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_half25",
+        "costumeAudit_half25patch"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20250424-event_activity-costumeaudit-8",
+      "date": "2025-04-24",
+      "name": "5x5 Supplies",
+      "category": "EVENT",
+      "subtype": "event_activity",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-05-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_half25"
+      ],
+      "startRule": "after_maintenance",
+      "verification": "date_supported",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "20250424-system_update-costumeaudit-7",
+      "date": "2025-04-24",
+      "name": "ROAD TO VILLAIN",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "sources": [
+        "costumeAudit_half25"
+      ],
+      "startRule": "after_maintenance",
+      "verification": "date_supported",
+      "displayStatus": "undecided"
     },
     {
       "id": "2025-0425-union-supp",
@@ -1422,12 +1547,53 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "costumeAudit_half25"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2025-05-01T05:00:00+09:00",
+      "endAt": "2025-05-22T04:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup"
+    },
+    {
+      "id": "2025-costume-window-0424-4",
+      "date": "2025-05-01",
+      "datePrecision": "exact",
+      "name": "ミハラ：ボンディングチェーン：ペインイーター",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_half25"
+      ],
+      "verification": "date_supported",
+      "startAt": "2025-05-01T05:00:00+09:00",
+      "endAt": "2025-05-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "costume_gacha"
+    },
+    {
+      "id": "2025-costume-window-0424-6",
+      "date": "2025-05-01",
+      "datePrecision": "exact",
+      "name": "シンデレラ：ビューティフル・ミー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_half25",
+        "costumeAudit_half25patch"
+      ],
+      "verification": "date_supported",
+      "startAt": "2025-05-01T00:00:00+09:00",
+      "endAt": "2025-05-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2025-0508-solo-supp",
@@ -2154,72 +2320,49 @@
     {
       "id": "2025-costume-window-0717-20",
       "date": "2025-07-17",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-07-17",
-        "to": "2025-08-07"
-      },
+      "datePrecision": "exact",
       "name": "ラピ：レッドフード：レッドフレーバー",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "costumeAudit_summer25"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "single_contemporary_source",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-08-07T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-costume-window-0717-21",
       "date": "2025-07-17",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-07-17",
-        "to": "2025-08-07"
-      },
+      "datePrecision": "exact",
       "name": "トーブ：サンブレイズ",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "costumeAudit_summer25"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "single_contemporary_source",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-08-07T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
-      "id": "2025-costume-window-0717-22",
-      "date": "2025-07-17",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-07-17",
-        "to": "2025-08-07"
-      },
-      "name": "ジュリア：サマーロマンス",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "event_pass",
+      "startRule": "after_maintenance"
     },
     {
       "id": "20250717-costume_rerun-gapaudit-10",
       "anniversary": false,
       "assetStatus": "pending",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-08-07T04:59:59+09:00",
       "verification": "single_contemporary_source",
       "date": "2025-07-17",
       "name": "ペッパー：オーシャンビタミン",
@@ -2227,16 +2370,19 @@
       "subtype": "costume_rerun",
       "startRule": "after_maintenance",
       "sources": [
-        "gapAudit_jul25b"
+        "gapAudit_jul25b",
+        "costumeAudit_summer25"
       ],
-      "notes": "販売期間の詳細は追加確認。"
+      "notes": "販売期間の詳細は追加確認。",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact"
     },
     {
       "id": "20250717-costume_rerun-gapaudit-11",
       "anniversary": false,
       "assetStatus": "pending",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-08-07T04:59:59+09:00",
       "verification": "single_contemporary_source",
       "date": "2025-07-17",
       "name": "リター：フィッシュガード",
@@ -2244,16 +2390,19 @@
       "subtype": "costume_rerun",
       "startRule": "after_maintenance",
       "sources": [
-        "gapAudit_jul25b"
+        "gapAudit_jul25b",
+        "costumeAudit_summer25"
       ],
-      "notes": "販売期間の詳細は追加確認。"
+      "notes": "販売期間の詳細は追加確認。",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact"
     },
     {
       "id": "20250717-costume_rerun-gapaudit-12",
       "anniversary": false,
       "assetStatus": "pending",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-08-07T04:59:59+09:00",
       "verification": "single_contemporary_source",
       "date": "2025-07-17",
       "name": "プリム：レイジーサマー",
@@ -2261,16 +2410,19 @@
       "subtype": "costume_rerun",
       "startRule": "after_maintenance",
       "sources": [
-        "gapAudit_jul25b"
+        "gapAudit_jul25b",
+        "costumeAudit_summer25"
       ],
-      "notes": "販売期間の詳細は追加確認。"
+      "notes": "販売期間の詳細は追加確認。",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact"
     },
     {
       "id": "20250717-costume_rerun-gapaudit-13",
       "anniversary": false,
       "assetStatus": "pending",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-08-07T04:59:59+09:00",
       "verification": "single_contemporary_source",
       "date": "2025-07-17",
       "name": "ヤン：サンライズマーケット",
@@ -2278,9 +2430,12 @@
       "subtype": "costume_rerun",
       "startRule": "after_maintenance",
       "sources": [
-        "gapAudit_jul25b"
+        "gapAudit_jul25b",
+        "costumeAudit_summer25"
       ],
-      "notes": "販売期間の詳細は追加確認。"
+      "notes": "販売期間の詳細は追加確認。",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact"
     },
     {
       "anniversary": false,
@@ -2327,6 +2482,25 @@
       "sources": [
         "gapAudit_jul25b"
       ]
+    },
+    {
+      "id": "2025-costume-window-0717-22",
+      "date": "2025-08-01",
+      "datePrecision": "exact",
+      "name": "ジュリア：サマーロマンス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_summer25"
+      ],
+      "verification": "single_contemporary_source",
+      "startAt": "2025-08-01T00:00:00+09:00",
+      "endAt": "2025-08-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2025-0807-archive-12",
