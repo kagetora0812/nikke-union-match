@@ -85,6 +85,46 @@
     "nov19": {
       "kind": "official",
       "url": "https://prtimes.jp/main/html/rd/p/000000149.000145037.html"
+    },
+    "star": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKESTAR-ANIS"
+    },
+    "starPatch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-23-update-patchnotes/"
+    },
+    "miniGuide": {
+      "kind": "secondary",
+      "url": "https://gamewith.jp/nikke/article/show/489727"
+    },
+    "aprFool": {
+      "kind": "secondary",
+      "url": "https://metammo.com/nikke-guide/updates"
+    },
+    "star2": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKE35STAR-ANISPART"
+    },
+    "personaPress": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/GODDESS-OF-VICTORY-NIKKE-LATEST-COLLABORATION-VERSION-PERSONA-ON-FRONT"
+    },
+    "greatVillain": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKEGREAT-VILLAIN-UNION-"
+    },
+    "coinRush": {
+      "kind": "official",
+      "url": "https://press.levelinfinite.com/ja-JP/NIKKECOIN-RUSH-SHOWDOWN-C"
+    },
+    "raid2026": {
+      "kind": "secondary",
+      "url": "https://nikkehub.com/ja/raids/archive?year=2026"
+    },
+    "raid2026ko": {
+      "kind": "secondary",
+      "url": "https://nikkehub.com/raids/archive?year=2026"
     }
   },
   "entries": [
@@ -289,6 +329,40 @@
       "assetStatus": "pending"
     },
     {
+      "anniversary": false,
+      "startAt": "2026-03-20T12:00:00+09:00",
+      "endAt": "2026-03-27T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0320-solo-35",
+      "date": "2026-03-20",
+      "name": "ソロレイド シーズン35",
+      "category": "RAID",
+      "subtype": "solo",
+      "season": 35,
+      "boss": "クリスタルチャンバー",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2026-0401-supplement-2",
+      "date": "2026-04-01",
+      "name": "FOOL METAL PANIC",
+      "category": "EVENT",
+      "subtype": "special_event",
+      "sources": [
+        "aprFool"
+      ]
+    },
+    {
       "id": "2026-0409-seed-14",
       "date": "2026-04-09",
       "name": "GOOD WORLD",
@@ -335,51 +409,75 @@
       "assetStatus": "pending"
     },
     {
-      "id": "2026-0422-seed-17",
-      "date": "2026-04-22",
+      "id": "2026-0423-seed-17",
+      "date": "2026-04-23",
       "name": "STAR ANIS",
       "category": "EVENT",
       "subtype": "story_event",
       "anniversary": true,
       "sources": [
-        "timeline",
-        "eventOverview"
+        "star",
+        "starPatch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "anniversaryYear": 3.5
+      "anniversaryYear": 3.5,
+      "notes": "旧候補4月22日を公式告知・パッチノートの4月23日に訂正。"
     },
     {
-      "id": "2026-0422-seed-18",
-      "date": "2026-04-22",
+      "id": "2026-0423-seed-18",
+      "date": "2026-04-23",
       "name": "メインストーリー CHAPTER 45・46",
       "category": "EVENT",
       "subtype": "main_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "star",
+        "starPatch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "notes": "旧候補4月22日を公式告知・パッチノートの4月23日に訂正。"
     },
     {
-      "id": "2026-0422-seed-19",
-      "date": "2026-04-22",
+      "id": "2026-0423-seed-19",
+      "date": "2026-04-23",
       "name": "アニス：スター",
       "category": "NIKKE",
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "star",
+        "starPatch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": "2026-05-14T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "旧候補4月22日を公式告知・パッチノートの4月23日に訂正。",
+      "endKind": "pickup"
+    },
+    {
+      "anniversary": false,
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2026-0423-supplement-1",
+      "date": "2026-04-23",
+      "name": "TRACING THE STARS",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniGuide"
+      ],
+      "parentEventName": "STAR ANIS",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
       "id": "2026-0430-seed-20",
@@ -395,6 +493,21 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2026-0430-supplement-3",
+      "date": "2026-04-30",
+      "name": "アニス：スター：スターライト",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "sources": [
+        "star2"
+      ]
     },
     {
       "id": "2026-0514-seed-21",
@@ -459,6 +572,25 @@
       "assetStatus": "pending"
     },
     {
+      "anniversary": false,
+      "startAt": "2026-05-28T12:00:00+09:00",
+      "endAt": "2026-06-04T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0528-solo-37",
+      "date": "2026-05-28",
+      "name": "ソロレイド シーズン37",
+      "category": "RAID",
+      "subtype": "solo",
+      "season": 37,
+      "boss": "ウルトラ",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
       "id": "2026-0611-seed-25",
       "date": "2026-06-11",
       "name": "ARK RANGER",
@@ -488,6 +620,25 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-06-18T12:00:00+09:00",
+      "endAt": "2026-07-08T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0618-solo-38",
+      "date": "2026-06-18",
+      "name": "ソロレイド シーズン38",
+      "category": "RAID",
+      "subtype": "solo",
+      "season": 38,
+      "boss": "Annihilio",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
     },
     {
       "id": "2026-0702-seed-27",
@@ -582,6 +733,42 @@
       "assetStatus": "pending"
     },
     {
+      "anniversary": false,
+      "startAt": "2026-07-31T12:00:00+09:00",
+      "endAt": "2026-08-02T23:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0731-coop-boss",
+      "date": "2026-07-31",
+      "name": "アルトアイゼン",
+      "category": "RAID",
+      "subtype": "coop",
+      "boss": "アルトアイゼン",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-07-31T05:00:00+09:00",
+      "endAt": "2026-08-06T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0731-union-43",
+      "date": "2026-07-31",
+      "name": "第43回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "season": 43,
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
       "id": "2026-0813-seed-33",
       "date": "2026-08-13",
       "name": "PERSONA ON FRONTLINE",
@@ -595,6 +782,125 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2026-0813-supplement-4",
+      "date": "2026-08-13",
+      "name": "新島真（QUEEN）",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "personaPress"
+      ]
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2026-0813-supplement-5",
+      "date": "2026-08-13",
+      "name": "アイギス",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "personaPress"
+      ]
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-08-14T12:00:00+09:00",
+      "endAt": "2026-08-16T23:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0814-coop-boss",
+      "date": "2026-08-14",
+      "name": "ゲートキーパー I",
+      "category": "RAID",
+      "subtype": "coop",
+      "boss": "ゲートキーパー I",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-08-20T12:00:00+09:00",
+      "endAt": "2026-08-27T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0820-solo-40",
+      "date": "2026-08-20",
+      "name": "ソロレイド シーズン40",
+      "category": "RAID",
+      "subtype": "solo",
+      "season": 40,
+      "boss": "사치스러운 거미",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-09-10T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2026-0820-supplement-6",
+      "date": "2026-08-20",
+      "name": "天城雪子",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "persona"
+      ],
+      "endKind": "pickup"
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-08-21T12:00:00+09:00",
+      "endAt": "2026-08-23T23:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0821-coop-boss",
+      "date": "2026-08-21",
+      "name": "ゲートキーパー II",
+      "category": "RAID",
+      "subtype": "coop",
+      "boss": "ゲートキーパー II",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-08-28T12:00:00+09:00",
+      "endAt": "2026-08-30T23:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0828-coop-boss",
+      "date": "2026-08-28",
+      "name": "ゲートキーパー III",
+      "category": "RAID",
+      "subtype": "coop",
+      "boss": "ゲートキーパー III",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
     },
     {
       "id": "2026-0903-seed-34",
@@ -612,6 +918,57 @@
       "assetStatus": "pending"
     },
     {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2026-0903-supplement-7",
+      "date": "2026-09-03",
+      "name": "ドレイク：グレイトヴィラン",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "greatVillain"
+      ]
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-09-04T05:00:00+09:00",
+      "endAt": "2026-09-10T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0904-union-44",
+      "date": "2026-09-04",
+      "name": "第44回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "season": 44,
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-09-11T12:00:00+09:00",
+      "endAt": "2026-09-13T23:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0911-coop-boss",
+      "date": "2026-09-11",
+      "name": "ストームブリンガー",
+      "category": "RAID",
+      "subtype": "coop",
+      "boss": "ストームブリンガー",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
       "id": "2026-0917-seed-35",
       "date": "2026-09-17",
       "name": "COIN RUSH SHOWDOWN",
@@ -627,6 +984,74 @@
       "assetStatus": "pending"
     },
     {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2026-0917-supplement-8",
+      "date": "2026-09-17",
+      "name": "ギルティ：マイティバニー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "coinRush"
+      ]
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-09-24T12:00:00+09:00",
+      "endAt": "2026-10-01T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0924-solo-41",
+      "date": "2026-09-24",
+      "name": "ソロレイド シーズン41",
+      "category": "RAID",
+      "subtype": "solo",
+      "season": 41,
+      "boss": "リバーレリオ ボディ",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-10-15T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2026-0924-supplement-9",
+      "date": "2026-09-24",
+      "name": "シン：スウィフトバニー",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "sep17"
+      ],
+      "endKind": "pickup"
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-09-25T12:00:00+09:00",
+      "endAt": "2026-09-27T23:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-0925-coop-boss",
+      "date": "2026-09-25",
+      "name": "ランドイーター",
+      "category": "RAID",
+      "subtype": "coop",
+      "boss": "ランドイーター",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
       "id": "2026-1008-seed-36",
       "date": "2026-10-08",
       "name": "LITTLE WITCH TRICK",
@@ -640,6 +1065,57 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2026-1008-supplement-10",
+      "date": "2026-10-08",
+      "name": "ベロータ：パンプキンウィッチ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "oct8"
+      ]
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-10-09T12:00:00+09:00",
+      "endAt": "2026-10-11T23:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-1009-coop-boss",
+      "date": "2026-10-09",
+      "name": "モダニア",
+      "category": "RAID",
+      "subtype": "coop",
+      "boss": "モダニア",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-10-09T05:00:00+09:00",
+      "endAt": "2026-10-15T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-1009-union-45",
+      "date": "2026-10-09",
+      "name": "第45回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "season": 45,
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
     },
     {
       "id": "2026-1029-seed-37",
@@ -692,6 +1168,24 @@
       "acquisition": "event_reward"
     },
     {
+      "anniversary": false,
+      "startAt": "2026-10-30T05:00:00+09:00",
+      "endAt": "2026-11-05T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-1030-union-46",
+      "date": "2026-10-30",
+      "name": "第46回 ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "season": 46,
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+    },
+    {
       "id": "2026-1105-seed-40",
       "date": "2026-11-05",
       "name": "紅蓮：神殺",
@@ -706,6 +1200,25 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": "2026-11-12T12:00:00+09:00",
+      "endAt": "2026-11-19T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "id": "2026-1112-solo-43",
+      "date": "2026-11-12",
+      "name": "ソロレイド シーズン43",
+      "category": "RAID",
+      "subtype": "solo",
+      "season": 43,
+      "boss": "勝利の女神",
+      "sources": [
+        "raid2026",
+        "raid2026ko"
+      ],
+      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
     },
     {
       "id": "2026-1119-seed-41",
