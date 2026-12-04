@@ -100,9 +100,68 @@
     "miniWiki": {
       "kind": "community",
       "url": "https://wikiwiki.jp/kedama-ketsu/minigame"
+    },
+    "timelineAudit": {
+      "kind": "community",
+      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html",
+      "note": "更新履歴の8月10日版を閲覧。衣装は更新期間のみ記載される場合がある。"
+    },
+    "miniGuideAudit": {
+      "kind": "secondary",
+      "url": "https://gamewith.jp/nikke/article/show/489727"
     }
   },
   "entries": [
+    {
+      "id": "2022-1104-audit-001",
+      "date": "2022-11-04",
+      "name": "ラピ：ホワイトプロミス",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2022-1104-audit-002",
+      "date": "2022-11-04",
+      "name": "ネオン：ブリングバレット",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "datePrecision": "update_window_only",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+    },
+    {
+      "id": "2022-1104-audit-003",
+      "date": "2022-11-04",
+      "name": "メインストーリー CHAPTER 1〜16",
+      "category": "EVENT",
+      "subtype": "main_story",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
+    },
     {
       "id": "2022-1104-launch",
       "date": "2022-11-04",
@@ -175,6 +234,23 @@
       "assetStatus": "pending",
       "originalPlannedDate": "2022-11-11",
       "notes": "延期後の日付を採用。秒は未確認。"
+    },
+    {
+      "id": "2022-1124-audit-005",
+      "date": "2022-11-24",
+      "name": "HERO ROAD",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "sources": [
+        "timelineAudit"
+      ],
+      "parentEventName": "HIGHTECH TOY",
+      "displayStatus": "undecided"
     },
     {
       "id": "2022-1124-chapters17-18",
@@ -267,6 +343,23 @@
       "assetStatus": "pending",
       "endKind": "mission_pass",
       "notes": "11月24日告知の実装日ではなく12月1日パス更新日を採用。"
+    },
+    {
+      "id": "2022-1208-audit-006",
+      "date": "2022-12-08",
+      "name": "Gift Factory",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "secondary_corroborated",
+      "sources": [
+        "miniGuideAudit"
+      ],
+      "parentEventName": "MIRACLE SNOW",
+      "displayStatus": "undecided"
     },
     {
       "id": "2022-1208-brid-costume",
@@ -459,6 +552,22 @@
       "assetStatus": "pending",
       "endKind": "pickup",
       "limited": true
+    },
+    {
+      "id": "2022-1222-audit-004",
+      "date": "2022-12-22",
+      "name": "スペシャルアリーナ実装",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit"
+      ],
+      "displayStatus": "undecided"
     },
     {
       "id": "2022-1223-coop-storm-bringer",
