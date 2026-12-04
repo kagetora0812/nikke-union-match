@@ -113,6 +113,11 @@
     "verifiedPatch_dec26": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/december-26-patch-notes/"
+    },
+    "archiveChronology": {
+      "kind": "secondary",
+      "url": "https://www.long-life-tour.com/how-to-play-event-archive-in-nikke/",
+      "note": "アーカイブ実装日とメモリーフィルム開催期間表を参照。元イベントの別表には年・日付誤記があるため採用しない。"
     }
   },
   "entries": [
@@ -163,6 +168,25 @@
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
+      "id": "2024-0111-archive-1",
+      "date": "2024-01-11",
+      "name": "CHERRY BLOSSOM（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "CHERRY BLOSSOM",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0111-seed-3",
       "date": "2024-01-11",
       "name": "LION HEART",
@@ -171,12 +195,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-01-25T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0111-seed-4",
@@ -194,6 +220,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2024-0125-archive-2",
+      "date": "2024-01-25",
+      "name": "D-OUTSIDERS（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "D-OUTSIDERS",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0125-seed-5",
       "date": "2024-01-25",
       "name": "DIRTY BACKYARD",
@@ -202,12 +247,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-02-08T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0125-seed-6",
@@ -246,6 +293,25 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "2024-0205-archive-3",
+      "date": "2024-02-05",
+      "name": "Maid in Valentine（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "Maid in Valentine",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0205-seed-7",
       "date": "2024-02-05",
       "name": "PERFECT MAID",
@@ -254,12 +320,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-02-22T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0205-seed-8",
@@ -347,6 +415,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2024-0222-archive-4",
+      "date": "2024-02-22",
+      "name": "Bunny X 777（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "Bunny X 777",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0222-seed-10",
       "date": "2024-02-22",
       "name": "BOOMS DAY",
@@ -355,12 +442,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-03-06T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0222-seed-11",
@@ -414,6 +503,25 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "2024-0307-archive-5",
+      "date": "2024-03-07",
+      "name": "SCHOOL OF LOCK（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "SCHOOL OF LOCK",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0307-seed-13",
       "date": "2024-03-07",
       "name": "KILL THE LORD",
@@ -422,12 +530,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-03-20T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0307-seed-14",
@@ -469,12 +579,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-04-11T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0321-seed-16",
@@ -724,6 +836,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2024-0411-archive-6",
+      "date": "2024-04-11",
+      "name": "RED ASH（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "RED ASH",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0411-seed-22",
       "date": "2024-04-11",
       "name": "ONE MORE TIME",
@@ -732,12 +863,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-04-24T11:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0411-seed-23",
@@ -791,6 +924,25 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "2024-0425-archive-7",
+      "date": "2024-04-25",
+      "name": "BRAND NEW YEAR（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "BRAND NEW YEAR",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0425-seed-25",
       "date": "2024-04-25",
       "name": "LAST KINGDOM",
@@ -799,13 +951,15 @@
       "anniversary": true,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-05-16T04:59+09:00",
       "assetStatus": "pending",
-      "anniversaryYear": 1.5
+      "anniversaryYear": 1.5,
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0425-seed-26",
@@ -888,6 +1042,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2024-0516-archive-8",
+      "date": "2024-05-16",
+      "name": "HIGHTECH TOY（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "HIGHTECH TOY",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0516-seed-29",
       "date": "2024-05-16",
       "name": "D.ARK HERO",
@@ -896,12 +1069,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-05-30T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0516-seed-30",
@@ -919,6 +1094,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2024-0530-archive-9",
+      "date": "2024-05-30",
+      "name": "GOLDEN SHIP（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "GOLDEN SHIP",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0530-seed-31",
       "date": "2024-05-30",
       "name": "GOLDEN COIN RUSH",
@@ -927,12 +1121,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-06-20T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0530-seed-32",
@@ -1015,6 +1211,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2024-0620-archive-10",
+      "date": "2024-06-20",
+      "name": "DAZZLING CUPID（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "DAZZLING CUPID",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0620-seed-35",
       "date": "2024-06-20",
       "name": "CLAY, MORE!",
@@ -1023,12 +1238,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-07-03T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0620-seed-36",
@@ -1046,6 +1263,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2024-0704-archive-11",
+      "date": "2024-07-04",
+      "name": "BLUEWATER ISLAND（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "BLUEWATER ISLAND",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0704-seed-37",
       "date": "2024-07-04",
       "name": "BEAUTY FULL SHOT",
@@ -1054,12 +1290,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-07-25T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0704-seed-38",
@@ -1172,6 +1410,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2024-0725-archive-12",
+      "date": "2024-07-25",
+      "name": "SEA, YOU, AGAIN（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "SEA, YOU, AGAIN",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0725-seed-43",
       "date": "2024-07-25",
       "name": "JUVENILE DAYS",
@@ -1180,12 +1437,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-08-08T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0725-seed-44",
@@ -1322,6 +1581,25 @@
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
+      "id": "2024-0808-archive-13",
+      "date": "2024-08-08",
+      "name": "A.C.P.U.! FREEZE!（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "A.C.P.U.! FREEZE!",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0808-seed-48",
       "date": "2024-08-08",
       "name": "COLORLESS",
@@ -1330,12 +1608,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-08-21T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0808-seed-49",
@@ -1649,6 +1929,25 @@
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
+      "id": "2024-0919-archive-14",
+      "date": "2024-09-19",
+      "name": "DIRTY BACKYARD（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "DIRTY BACKYARD",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-0919-seed-56",
       "date": "2024-09-19",
       "name": "JINX PLAYER",
@@ -1657,12 +1956,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-10-03T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-0919-seed-57",
@@ -1754,6 +2055,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2024-1003-archive-15",
+      "date": "2024-10-03",
+      "name": "LION HEART（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "LION HEART",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-1003-seed-59",
       "date": "2024-10-03",
       "name": "PHANTOM THIEF VS DETECTIVE",
@@ -1762,12 +2082,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-10-17T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-1003-seed-60",
@@ -1837,6 +2159,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2024-1017-archive-16",
+      "date": "2024-10-17",
+      "name": "LAST KINGDOM（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "LAST KINGDOM",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-1017-seed-62",
       "date": "2024-10-17",
       "name": "LIFE AGAIN",
@@ -1845,12 +2186,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-10-30T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-1017-seed-63",
@@ -1883,6 +2226,44 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2024-1031-archive-17",
+      "date": "2024-10-31",
+      "name": "NEW YEAR, NEW SWORD（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "NEW YEAR, NEW SWORD",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2024-1031-archive-18",
+      "date": "2024-10-31",
+      "name": "First Affection（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "First Affection",
+      "archiveKind": "event_quest",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-1031-seed-65",
       "date": "2024-10-31",
       "name": "OLD TALES",
@@ -1891,13 +2272,15 @@
       "anniversary": true,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-11-21T04:59+09:00",
       "assetStatus": "pending",
-      "anniversaryYear": 2
+      "anniversaryYear": 2,
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-1031-seed-66",
@@ -2095,6 +2478,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2024-1121-archive-19",
+      "date": "2024-11-21",
+      "name": "NEVERLAND（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "NEVERLAND",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-1121-seed-71",
       "date": "2024-11-21",
       "name": "SECRET GARDEN",
@@ -2103,12 +2505,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-12-05T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-1121-seed-72",
@@ -2147,6 +2551,25 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "2024-1205-archive-20",
+      "date": "2024-12-05",
+      "name": "D.ARK HERO（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "D.ARK HERO",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-1205-seed-73",
       "date": "2024-12-05",
       "name": "ICE DRAGON SAGA",
@@ -2155,12 +2578,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-12-26T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-1205-seed-74",
@@ -2257,6 +2682,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2024-1226-archive-21",
+      "date": "2024-12-26",
+      "name": "ALONE SURVIVOR（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "ALONE SURVIVOR",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2024-1226-seed-78",
       "date": "2024-12-26",
       "name": "FOOTSTEP, WALK, RUN",
@@ -2264,12 +2708,14 @@
       "subtype": "story_event",
       "anniversary": false,
       "sources": [
-        "footstep"
+        "footstep",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-01-16T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2024-1227-union-patch",
