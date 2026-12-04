@@ -2944,6 +2944,85 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0111-seed-4": {
+      "name": "レオナ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/161/84968-161-f088307d8a3de32d95f03695ed680af9-697x1239.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000161.000084968.html",
+      "crop": [
+        0.52,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0111-seed-3": {
+      "name": "LION HEART",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/161/84968-161-104b7da0bbf7ca6b858dc093554e2b9d-1376x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000161.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1003-archive-15": {
+      "name": "LION HEART（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/161/84968-161-104b7da0bbf7ca6b858dc093554e2b9d-1376x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000161.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-0307-seed-14": {
+      "name": "D：キラーワイフ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/171/84968-171-9c1c8c5c90a5f5371fbf2c2f4a95b022-1080x1920.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000171.000084968.html",
+      "crop": [
+        0.59,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1226-seed-78": {
+      "name": "FOOTSTEP, WALK, RUN",
+      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2024/12/290738-cecf1acf/01.jpeg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=4eb55036483a8ab2f1f76147028f373e14cfda272a97b4dee39568bd39319bd5&w=700",
+      "source": "https://press.levelinfinite.com/ja-JP/NIKKEFOOTSTEP-WALK-RUN",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1230-archive-18": {
+      "name": "FOOTSTEP, WALK, RUN（アーカイブ追加）",
+      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2024/12/290738-cecf1acf/01.jpeg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=4eb55036483a8ab2f1f76147028f373e14cfda272a97b4dee39568bd39319bd5&w=700",
+      "source": "https://press.levelinfinite.com/ja-JP/NIKKEFOOTSTEP-WALK-RUN",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2025-0101-costume-naga": {
+      "name": "ナガ：ラストガールフッド",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/33/145037-33-8c0790a5930009002cc1974e94754cd9-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://press.levelinfinite.com/ja-JP/NIKKEFOOTSTEP-WALK-RUN",
+      "crop": [
+        0.76,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
