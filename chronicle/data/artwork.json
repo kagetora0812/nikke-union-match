@@ -1135,6 +1135,259 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0321-seed-15": {
+      "name": "Re:CIPE FOR YOU",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/174/84968-174-a2a05a9deac47b68738e976e32920e27-1396x786.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000174.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0822-seed-50": {
+      "name": "YOU CAN (NOT) EVADE.",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-aef7916819f7a62f6d5cb5292100cdd3-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0822-seed-51": {
+      "name": "アスカ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-53d265b3f7a7bb677b515743036ae31d-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.55,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0829-seed-53": {
+      "name": "レイ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-d93c480bd63125978161062fcb7b830d-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.59,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0905-seed-54": {
+      "name": "マリ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-5999ac54301adab180c9719502c59126-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.55,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0822-seed-52": {
+      "name": "ミサト",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-bdcc80fa296788bdeb1695fb868dd305-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.7,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-0822-13": {
+      "name": "アスカ：テスト用プラグスーツ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-bed9073a379941ca39efda9a5f7f98d0-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.83,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-0822-14": {
+      "name": "アスカ：シニカルストリート",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-922cd8d1d3719d0523429ead28da5700-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.43,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-0822-15": {
+      "name": "アスカ：アスカの制服",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-2a90b58b62129b0ca1d29501882dd6a9-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.28,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-0822-16": {
+      "name": "レイ：ピースフルバカンス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-97324c9b3427339fef57a9ac29bf4a58-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.53,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-0822-17": {
+      "name": "レイ：レイの制服",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-c85b373f9272032be74dd14a527a7c23-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.3,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-0822-18": {
+      "name": "マリ：レジャートラベル",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-d027add78ea0a5480be12afc2d29dfa3-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.49,
+        0.14
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-0822-19": {
+      "name": "マリ：マリの制服",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-4ec206e06abaae28050b4871639cd34d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.3,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0612-seed-33": {
+      "name": "MEMORIES TELLER",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-448cb9efa2c1ccb1c40c54c890c2698a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0612-seed-34": {
+      "name": "イヴ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-1b7293c77f8d2901d5d9d212bef813d2-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.56,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0619-seed-36": {
+      "name": "レイヴン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-0979f482cd6441a1fa911158572dcff7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.48,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0612-seed-35": {
+      "name": "リリー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-21ea9715982c6f6c6914ca905b2bb555-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.48,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0612-11": {
+      "name": "イヴ：スキンスーツ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-de4349419ca943ed95d1384ecf0e8a4a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.71,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0612-12": {
+      "name": "イヴ：ニューロリンクスーツ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-a56e09971781d3b22661eb9597ce562f-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.79,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0612-13": {
+      "name": "イヴ：キーホールドレス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-ffef22ed2261848b1feb1cf692c789d8-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.21,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0612-14": {
+      "name": "レイヴン：ミッドサマーアリス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-ea8b65ab8dc8720bdf7c4849fa86bdaa-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.77,
+        0.32
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0612-15": {
+      "name": "レイヴン：プラネットダイブスーツ（第6）V2",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-07d81a95a7091756eb3363acf9fefaaa-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.19,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0612-10": {
+      "name": "紅蓮：レーサーズハイ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-a07aef671d1a203abff0d7dcbef75dbc-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.78,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
