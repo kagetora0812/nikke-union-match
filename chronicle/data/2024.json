@@ -139,6 +139,22 @@
     "audit_apr24": {
       "kind": "media",
       "url": "https://www.famitsu.com/news/202404/08338910.html"
+    },
+    "half24": {
+      "kind": "publisher_press_republication",
+      "url": "https://yoyaku-top10.jp/pc/blogs/MTQwNg"
+    },
+    "dark24": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000193.000084968.html"
+    },
+    "garden24": {
+      "kind": "publisher_press_republication",
+      "url": "https://www.4gamer.net/games/456/G045622/20241121005/"
+    },
+    "ice24": {
+      "kind": "publisher_press_republication",
+      "url": "https://appmedia.jp/news/78358334"
     }
   },
   "entries": [
@@ -1234,11 +1250,12 @@
       "sources": [
         "timeline",
         "game8Events",
-        "archiveChronology"
+        "archiveChronology",
+        "half24"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2024-05-16T04:59+09:00",
+      "endAt": "2024-05-16T04:59:59+09:00",
       "assetStatus": "pending",
       "anniversaryYear": 1.5,
       "endVerification": "single_secondary_source"
@@ -1292,16 +1309,17 @@
     {
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-05-16T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2024-0425-supplement-3",
       "date": "2024-04-25",
       "name": "FOR THE KING",
       "category": "EVENT",
       "subtype": "event_minigame",
       "sources": [
-        "miniWiki"
+        "miniWiki",
+        "half24"
       ],
       "parentEventName": "LAST KINGDOM",
       "displayStatus": "undecided",
@@ -1322,6 +1340,21 @@
       "assetStatus": "pending",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "20240503-coop-dec04-1",
+      "date": "2024-05-03",
+      "name": "協同作戦",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2024-05-03T12:00:00+09:00",
+      "endAt": "2024-05-05T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "half24"
+      ]
     },
     {
       "id": "2024-0516-archive-8",
@@ -1374,6 +1407,36 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "20240517-coop-dec04-3",
+      "date": "2024-05-17",
+      "name": "トーカティブ「H.S.T.A.」",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2024-05-17T12:00:00+09:00",
+      "endAt": "2024-05-19T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "dark24"
+      ]
+    },
+    {
+      "id": "20240517-union-dec04-2",
+      "date": "2024-05-17",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2024-05-17T12:00:00+09:00",
+      "endAt": "2024-05-22T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "dark24"
+      ]
     },
     {
       "id": "2024-0530-archive-9",
@@ -3101,6 +3164,36 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "20241122-coop-dec04-4",
+      "date": "2024-11-22",
+      "name": "ハーベスター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2024-11-22T12:00:00+09:00",
+      "endAt": "2024-11-24T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "garden24"
+      ]
+    },
+    {
+      "id": "20241122-union-dec04-5",
+      "date": "2024-11-22",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2024-11-22T12:00:00+09:00",
+      "endAt": "2024-11-27T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "garden24"
+      ]
+    },
+    {
       "id": "2024-1205-archive-20",
       "date": "2024-12-05",
       "name": "D.ARK HERO（アーカイブ追加）",
@@ -3203,6 +3296,21 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "20241206-coop-dec04-6",
+      "date": "2024-12-06",
+      "name": "モダニア",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2024-12-06T12:00:00+09:00",
+      "endAt": "2024-12-08T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "ice24"
+      ]
+    },
+    {
       "id": "2024-1212-seed-76",
       "date": "2024-12-12",
       "name": "ギロチン：ウィンタースレイヤー",
@@ -3240,13 +3348,29 @@
       "subtype": "solo",
       "anniversary": false,
       "startAt": "2024-12-12T12:00:00+09:00",
-      "endAt": null,
+      "endAt": "2024-12-19T04:59:59+09:00",
       "sources": [
-        "verifiedPatch_dec5"
+        "verifiedPatch_dec5",
+        "ice24"
       ],
       "assetStatus": "pending",
-      "verification": "single_contemporary_source",
+      "verification": "date_supported",
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "20241220-coop-dec04-7",
+      "date": "2024-12-20",
+      "name": "トーカティブ",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2024-12-20T12:00:00+09:00",
+      "endAt": "2024-12-22T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "ice24"
+      ]
     },
     {
       "id": "2024-1226-archive-21",
