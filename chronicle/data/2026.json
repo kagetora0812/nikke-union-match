@@ -129,6 +129,10 @@
     "raidSupplement_archive": {
       "kind": "secondary",
       "url": "https://nikkehub.com/en/raids/archive"
+    },
+    "costumeHistory": {
+      "kind": "community",
+      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
     }
   },
   "entries": [
@@ -272,6 +276,27 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2026-costume-window-0129-1",
+      "date": "2026-01-29",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2026-01-29",
+        "to": "2026-02-11"
+      },
+      "name": "ベルベット：センシュアルラビット",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
       "id": "2026-0130-coop-supp",
@@ -539,6 +564,111 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2026-costume-window-0319-2",
+      "date": "2026-03-19",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2026-03-19",
+        "to": "2026-04-09"
+      },
+      "name": "プリバティ：シャープレッスン",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2026-costume-window-0319-3",
+      "date": "2026-03-19",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2026-03-19",
+        "to": "2026-04-09"
+      },
+      "name": "ベスティーTU：ピュアビギナー",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2026-costume-window-0319-4",
+      "date": "2026-03-19",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2026-03-19",
+        "to": "2026-04-09"
+      },
+      "name": "バイパー：パンキーストリート",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2026-costume-window-0319-5",
+      "date": "2026-03-19",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2026-03-19",
+        "to": "2026-04-09"
+      },
+      "name": "ソラ：スプリングフライト",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2026-costume-window-0319-6",
+      "date": "2026-03-19",
+      "datePrecision": "update_window_only",
+      "sourceWindow": {
+        "from": "2026-03-19",
+        "to": "2026-04-09"
+      },
+      "name": "クレイ：チアーアップトレーニング",
+      "category": "NIKKE",
+      "subtype": "costume_unverified",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory"
+      ],
+      "verification": "needs_primary_verification",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
       "anniversary": false,
