@@ -22,3 +22,18 @@ function slvChart(d){
  const h=(base-top)*share;s+='<line class="slv-divider" x1="515" x2="515" y1="17" y2="200"/><rect class="slv-unknown" x="548" y="'+(base-h)+'" width="50" height="'+h+'" rx="3"/><text class="slv-value" x="573" y="'+Math.max(15,base-h-7)+'" text-anchor="middle">'+fmt(unknown)+'</text><text class="slv-band" x="573" y="179" text-anchor="middle">未確認</text><text x="573" y="195" text-anchor="middle">'+(n?(share*100).toFixed(1)+'%':'—')+'</text><text x="573" y="211" text-anchor="middle">割合尺度</text></svg>';
  return s+(!complete?'<p class="hint">当時のLV帯内訳が未確定：'+fmt(missing)+'名'+(minimum.size?'（＋は最低人数）':'')+'</p>':'');
 }
+
+// Card 04: only published membership counts enter the stacked bar.
+function membershipStack(d){
+ const groups=[{label:'長期',keys:['長期','長期加入'],kind:'long'},{label:'短期',keys:['短期','短期加入'],kind:'short'},{label:'傭兵',keys:['傭兵'],kind:'mercenary'},{label:'不明',keys:['不明'],kind:'unknown'}];
+ const rows=Array.isArray(d.membership)?d.membership:[];
+ const values=groups.map(g=>{const match=rows.find(r=>Array.isArray(r)&&g.keys.includes(r[0])&&Number.isSafeInteger(r[1])&&r[1]>=0);return {...g,n:match?match[1]:null};});
+ const total=values.reduce((sum,g)=>sum+(g.n??0),0);
+ const invalid=Number.isSafeInteger(d.n)&&total>d.n;
+ if(invalid){for(const g of values)g.n=null;}
+ const size=invalid?0:total;
+ const legend=values.map(g=>'<div class="membership-key"><span><i class="membership-color '+g.kind+'"></i>'+g.label+'</span><b>'+fmt(g.n)+(g.n==null?'':'名')+'</b><small>'+(size&&g.n!=null?pct(g.n,size)+'%':'—')+'</small></div>').join('');
+ const bar=size?values.filter(g=>g.n>0).map(g=>'<div class="membership-segment '+g.kind+'" style="width:'+(100*g.n/size)+'%" title="'+g.label+' '+fmt(g.n)+'名（'+pct(g.n,size)+'%）">'+(g.n/size>=.12?fmt(g.n):'')+'</div>').join(''):'';
+ const countLabel=Number.isSafeInteger(d.n)&&d.n>=0?'内訳集計：'+(size?fmt(size)+'名':'—')+' / '+fmt(d.n)+'名':'内訳集計：'+(size?fmt(size)+'名':'—');
+ return '<div class="membership-stack"><div class="membership-track" role="img" aria-label="'+values.map(g=>g.label+' '+(g.n==null?'未集計':fmt(g.n)+'名')).join('、')+'">'+bar+'</div><div class="membership-legend">'+legend+'</div><p class="hint">'+countLabel+'</p></div>';
+}
