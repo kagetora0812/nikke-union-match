@@ -154,6 +154,11 @@
     "verifiedPatch_anniv23": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/anniversary-patch-notes/"
+    },
+    "archiveChronology": {
+      "kind": "secondary",
+      "url": "https://www.long-life-tour.com/how-to-play-event-archive-in-nikke/",
+      "note": "アーカイブ実装日とメモリーフィルム開催期間表を参照。元イベントの別表には年・日付誤記があるため採用しない。"
     }
   },
   "entries": [
@@ -1866,6 +1871,44 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-0921-archive-1",
+      "date": "2023-09-21",
+      "name": "NO CALLER ID（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "NO CALLER ID",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
+      "id": "2023-0921-archive-2",
+      "date": "2023-09-21",
+      "name": "OVER ZONE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "OVER ZONE",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2023-0921-seed-34",
       "date": "2023-09-21",
       "name": "SCHOOL OF LOCK",
@@ -1874,12 +1917,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2023-10-05T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2023-0921-seed-35",
@@ -1941,12 +1986,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2023-10-19T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2023-1005-seed-38",
@@ -1979,6 +2026,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-1019-archive-3",
+      "date": "2023-10-19",
+      "name": "BOW-WOW PARADISE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "BOW-WOW PARADISE",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2023-1019-seed-40",
       "date": "2023-10-19",
       "name": "A.C.P.U.! FREEZE!",
@@ -1987,12 +2053,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2023-11-01T23:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2023-1019-seed-41",
@@ -2010,6 +2078,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-1102-archive-4",
+      "date": "2023-11-02",
+      "name": "LICENSE TO KILL（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "LICENSE TO KILL",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2023-1102-seed-42",
       "date": "2023-11-02",
       "name": "RED ASH",
@@ -2018,13 +2105,15 @@
       "anniversary": true,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2023-11-23T04:59+09:00",
       "assetStatus": "pending",
-      "anniversaryYear": 1
+      "anniversaryYear": 1,
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2023-1102-seed-43",
@@ -2107,6 +2196,25 @@
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
     },
     {
+      "id": "2023-1123-archive-5",
+      "date": "2023-11-23",
+      "name": "MIRACLE SNOW（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "MIRACLE SNOW",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2023-1123-seed-46",
       "date": "2023-11-23",
       "name": "ALONE SURVIVOR",
@@ -2115,12 +2223,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2023-12-07T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2023-1123-seed-47",
@@ -2138,6 +2248,25 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-1207-archive-6",
+      "date": "2023-12-07",
+      "name": "Queen's Order（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "Queen's Order",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2023-1207-seed-48",
       "date": "2023-12-07",
       "name": "NEVERLAND",
@@ -2146,12 +2275,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2023-12-28T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2023-1207-seed-49",
@@ -2248,6 +2379,25 @@
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
     },
     {
+      "id": "2023-1228-archive-7",
+      "date": "2023-12-28",
+      "name": "NYA NYA PARADISE（アーカイブ追加）",
+      "category": "EVENT",
+      "subtype": "archive_addition",
+      "parentEventName": "NYA NYA PARADISE",
+      "archiveKind": "story_event",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "archiveChronology"
+      ],
+      "verification": "single_secondary_source",
+      "assetStatus": "pending",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2023-1228-seed-53",
       "date": "2023-12-28",
       "name": "NEW YEAR, NEW SWORD",
@@ -2256,12 +2406,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "archiveChronology"
       ],
       "verification": "needs_primary_verification",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2024-01-11T04:59+09:00",
+      "assetStatus": "pending",
+      "endVerification": "single_secondary_source"
     },
     {
       "id": "2023-1229-coop-supp",
