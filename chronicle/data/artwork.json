@@ -2786,6 +2786,164 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1005-seed-37": {
+      "name": "DAZZLING CUPID",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/130/84968-130-466f29160ee340828481154b85b23629-1375x773.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000130.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0620-archive-10": {
+      "name": "DAZZLING CUPID（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/130/84968-130-466f29160ee340828481154b85b23629-1375x773.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000130.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-1005-seed-38": {
+      "name": "ナガ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/130/84968-130-7750b8fe63a68b7d91057bab2309943f-778x1383.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000130.000084968.html",
+      "crop": [
+        0.54,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1012-seed-39": {
+      "name": "ティア",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/130/84968-130-52dae97194a78970ae22d92f74f52df0-735x1306.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000130.000084968.html",
+      "crop": [
+        0.52,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1019-seed-40": {
+      "name": "A.C.P.U.! FREEZE!",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/136/84968-136-090981a62b5bdd6c14ef8c425ef74fff-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000136.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0808-archive-13": {
+      "name": "A.C.P.U.! FREEZE!（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/136/84968-136-090981a62b5bdd6c14ef8c425ef74fff-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000136.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-1019-seed-41": {
+      "name": "キリ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/136/84968-136-a2420ce218f561261a9a297af36c92e9-722x1283.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000136.000084968.html",
+      "crop": [
+        0.46,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0919-seed-56": {
+      "name": "JINX PLAYER",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/16/145037-16-c5e99c07b3d6e084a1e59c940e2db8b7-1299x731.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C75&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000016.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0807-archive-12": {
+      "name": "JINX PLAYER（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/16/145037-16-c5e99c07b3d6e084a1e59c940e2db8b7-1299x731.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C75&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000016.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-0919-seed-58": {
+      "name": "ルージュ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/16/145037-16-03befb3590d8c38606624320f551f2c3-493x877.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C75&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000016.000145037.html",
+      "crop": [
+        0.53,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-0919-20": {
+      "name": "レッドフード：ナンセンスレッド",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/16/145037-16-49d14745395d5f321e5e51ff592d5eb0-1299x731.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C75&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000016.000145037.html",
+      "crop": [
+        0.65,
+        0.22
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1017-seed-62": {
+      "name": "LIFE AGAIN",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/21/145037-21-8abc009ed1d6727e503f109609b27834-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000021.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1120-archive-16": {
+      "name": "LIFE AGAIN（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/21/145037-21-8abc009ed1d6727e503f109609b27834-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000021.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-1017-seed-64": {
+      "name": "ルマニ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/21/145037-21-c20e24d18ddca8f9331fc7d5d9db9979-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000021.000145037.html",
+      "crop": [
+        0.55,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
