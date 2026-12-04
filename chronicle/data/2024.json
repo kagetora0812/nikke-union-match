@@ -189,6 +189,14 @@
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/october-31-update-patch-notes/",
       "note": "本文確認。日本語公式発表にない協同作戦・日程を補完"
+    },
+    "clayOfficial": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000197.000084968.html"
+    },
+    "clayPatch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/june-20-2024-update-patch-notes/"
     }
   },
   "entries": [
@@ -1705,11 +1713,13 @@
       "startRule": "after_maintenance",
       "endAt": null,
       "sources": [
-        "archiveChronology"
+        "archiveChronology",
+        "clayPatch"
       ],
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "assetStatus": "pending",
-      "displayStatus": "undecided"
+      "displayStatus": "undecided",
+      "datePrecision": "exact"
     },
     {
       "id": "2024-0620-seed-35",
@@ -1721,13 +1731,17 @@
       "sources": [
         "timeline",
         "game8Events",
-        "archiveChronology"
+        "archiveChronology",
+        "clayOfficial",
+        "clayPatch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2024-07-03T23:59+09:00",
+      "endAt": "2024-07-03T23:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
     },
     {
       "id": "2024-0620-seed-36",
@@ -1737,11 +1751,37 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "clayOfficial",
+        "clayPatch"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-07-03T23:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "notes": "6月20日運営発表と英語パッチ告知の終了時刻を採用。",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "2024-0620-clay-audit-login",
+      "date": "2024-06-20",
+      "name": "THE DAILY FIGHT",
+      "category": "EVENT",
+      "subtype": "event_reward",
+      "parentEventName": "CLAY, MORE!",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": "2024-07-03T23:59:59+09:00",
+      "sources": [
+        "clayOfficial",
+        "clayPatch"
+      ],
+      "verification": "date_supported",
+      "datePrecision": "exact",
       "assetStatus": "pending"
     },
     {
@@ -1749,15 +1789,19 @@
       "anniversary": false,
       "assetStatus": "pending",
       "startAt": "2024-06-21T12:00:00+09:00",
-      "endAt": "2024-06-26T04:59+09:00",
-      "verification": "single_contemporary_source",
+      "endAt": "2024-06-26T23:59:59+09:00",
+      "verification": "date_supported",
       "date": "2024-06-21",
       "name": "ユニオンレイド",
       "category": "RAID",
       "subtype": "union",
       "sources": [
-        "gapAudit_jun24"
-      ]
+        "gapAudit_jun24",
+        "clayOfficial",
+        "clayPatch"
+      ],
+      "notes": "6月20日の運営発表および英語パッチ告知の終了時刻に訂正。",
+      "datePrecision": "exact"
     },
     {
       "id": "2024-0620-audit-007",
@@ -1766,17 +1810,18 @@
       "category": "NIKKE",
       "subtype": "new_costume",
       "anniversary": false,
-      "startAt": null,
-      "endAt": "2024-07-31T04:59+09:00",
+      "startAt": "2024-07-01T00:00:00+09:00",
+      "endAt": "2024-07-31T23:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "single_contemporary_source",
+      "verification": "date_supported",
       "sources": [
         "timelineAudit",
-        "gapAudit_jun24"
+        "gapAudit_jun24",
+        "clayOfficial",
+        "clayPatch"
       ],
       "datePrecision": "exact",
       "notes": "6月20日告知の7月ミッションパス。開始日を7月1日に訂正。",
-      "startRule": "after_maintenance",
       "endKind": "mission_pass"
     },
     {
