@@ -417,6 +417,38 @@
     "audit24_poli": {
       "kind": "contemporary_media",
       "url": "https://volx.jp/nikke-costume-cheer-up-police/"
+    },
+    "finalPoliTW": {
+      "kind": "official",
+      "url": "https://nikke.hotcool.tw/News_detail-81"
+    },
+    "finalPoliGuide": {
+      "kind": "media_with_official_post",
+      "url": "https://volx.jp/nikke-costume-cheer-up-police/"
+    },
+    "finalReiJP": {
+      "kind": "media_with_official_post",
+      "url": "https://dengekionline.com/article/202408/14592"
+    },
+    "finalMariJP": {
+      "kind": "media_with_official_post",
+      "url": "https://dengekionline.com/article/202408/14614"
+    },
+    "finalMariPlay": {
+      "kind": "contemporary_media",
+      "url": "https://dengekionline.com/article/202409/15290"
+    },
+    "finalEvaIP": {
+      "kind": "official",
+      "url": "https://www.eva-info.jp/22269"
+    },
+    "finalUnionTW": {
+      "kind": "official",
+      "url": "https://nikke.hotcool.tw/News_detail-109"
+    },
+    "finalUnionPlay": {
+      "kind": "contemporary_gameplay",
+      "url": "https://www.youtube.com/watch?v=r6qvuQRAKLM"
     }
   },
   "entries": [
@@ -1337,6 +1369,27 @@
       "limited": true
     },
     {
+      "id": "2024-costume-window-0411-9",
+      "date": "2024-03-28",
+      "datePrecision": "exact",
+      "name": "ポリ：チアーアップ・ポリス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "finalPoliTW",
+        "finalPoliGuide"
+      ],
+      "verification": "date_supported",
+      "startAt": "2024-03-28T05:00:00+09:00",
+      "endAt": "2024-04-24T23:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "Cheer UP! SPRING! のログイン報酬。台湾版公式告知の3月29日訂正後の日程を採用。日本版当時の記事でも同じイベントでの無料配布を確認。dateはイベント開始日であり、衣装を実際に獲得した日ではない。",
+      "endKind": "login_reward",
+      "acquisition": "login_reward"
+    },
+    {
       "id": "2024-costume-window-0321-8",
       "date": "2024-04-01",
       "datePrecision": "exact",
@@ -1510,27 +1563,6 @@
       "startRule": "after_maintenance",
       "rarity": "SSR",
       "endKind": "pickup"
-    },
-    {
-      "id": "2024-costume-window-0411-9",
-      "date": "2024-04-11",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-04-11",
-        "to": "2024-04-24"
-      },
-      "name": "ポリ：チアーアップポリス",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
       "id": "2024-0419-union-media-audit",
@@ -3038,58 +3070,6 @@
       "startRule": "after_maintenance"
     },
     {
-      "id": "2024-costume-window-0822-17",
-      "date": "2024-08-22",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-08-22",
-        "to": "2024-09-19"
-      },
-      "name": "レイ：レイの制服",
-      "category": "NIKKE",
-      "subtype": "new_costume",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory",
-        "audit24_eva",
-        "audit24_evaIP",
-        "audit24_evaJP",
-        "audit24_evaPatch"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "コラボ告知で衣装と入手方法を確認。個別の販売・配布開始日は未確定。",
-      "endKind": "event_reward"
-    },
-    {
-      "id": "2024-costume-window-0822-19",
-      "date": "2024-08-22",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-08-22",
-        "to": "2024-09-19"
-      },
-      "name": "マリ：マリの制服",
-      "category": "NIKKE",
-      "subtype": "new_costume",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory",
-        "audit24_eva",
-        "audit24_evaIP",
-        "audit24_evaJP",
-        "audit24_evaPatch"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "コラボ告知で衣装と入手方法を確認。個別の販売・配布開始日は未確定。",
-      "endKind": "event_reward"
-    },
-    {
       "id": "2024-0823-union-supp",
       "date": "2024-08-23",
       "name": "ユニオンレイド",
@@ -3104,6 +3084,31 @@
       "endAt": "2024-08-28T23:59+09:00",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
+      "id": "2024-costume-window-0822-17",
+      "date": "2024-08-29",
+      "datePrecision": "exact",
+      "name": "レイ：レイの制服",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit24_eva",
+        "audit24_evaIP",
+        "audit24_evaJP",
+        "audit24_evaPatch",
+        "finalReiJP",
+        "finalEvaIP"
+      ],
+      "verification": "date_supported",
+      "startAt": "2024-08-29T05:00:00+09:00",
+      "endAt": "2024-09-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "公式コラボ告知のキャラクター募集開始日と、当時の無料衣装告知を照合。対象キャラクター入手後、YOU CAN (NOT) EVADE. のアチーブメントミッションから取得可能。dateは最初に入手可能となる日時。",
+      "endKind": "event_reward",
+      "acquisition": "event_reward"
     },
     {
       "id": "2024-costume-window-0822-16",
@@ -3150,6 +3155,32 @@
       "rarity": "SSR",
       "endKind": "pickup",
       "limited": true
+    },
+    {
+      "id": "2024-costume-window-0822-19",
+      "date": "2024-09-05",
+      "datePrecision": "exact",
+      "name": "マリ：マリの制服",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit24_eva",
+        "audit24_evaIP",
+        "audit24_evaJP",
+        "audit24_evaPatch",
+        "finalMariJP",
+        "finalMariPlay",
+        "finalEvaIP"
+      ],
+      "verification": "date_supported",
+      "startAt": "2024-09-05T05:00:00+09:00",
+      "endAt": "2024-09-19T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "公式コラボ告知のキャラクター募集開始日と、当時の無料衣装告知を照合。対象キャラクター入手後、YOU CAN (NOT) EVADE. のアチーブメントミッションから取得可能。dateは最初に入手可能となる日時。",
+      "endKind": "event_reward",
+      "acquisition": "event_reward"
     },
     {
       "id": "2024-costume-window-0822-18",
@@ -3569,7 +3600,7 @@
       "assetStatus": "pending",
       "startAt": "2024-10-18T12:00:00+09:00",
       "endAt": "2024-10-23T23:59:59+09:00",
-      "verification": "conflicting_source",
+      "verification": "date_supported",
       "date": "2024-10-18",
       "name": "ユニオンレイド",
       "category": "RAID",
@@ -3577,15 +3608,17 @@
       "sources": [
         "gapAudit_oct24",
         "gapAudit_oct24jp",
-        "oct17Patch"
+        "oct17Patch",
+        "finalUnionTW",
+        "finalUnionPlay"
       ],
-      "publishable": false,
-      "notes": "英語パッチノート転載2件は10月18日〜23日。日本語プレスは協同作戦と同じ10月25日〜27日を記載。実開催の独立資料は未確認のため保留。",
+      "notes": "台湾版公式10月17日更新告知と英語パッチ転載で10月18日12:00〜23日23:59:59（JST）が一致。10月19日の日本語プレイ配信で実開催を裏付け。日本語プレス記載の25日〜27日は協同作戦の日程と同一であり採用しない。日本版公式の個別訂正告知は未確認。",
       "alternativePeriod": {
         "startAt": "2024-10-25T12:00:00+09:00",
         "endAt": "2024-10-27T23:59:59+09:00",
         "source": "gapAudit_oct24jp"
-      }
+      },
+      "datePrecision": "exact"
     },
     {
       "id": "20241025-coop-gapaudit-3",
