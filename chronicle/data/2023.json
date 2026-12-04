@@ -122,6 +122,10 @@
     "minigameIndex": {
       "kind": "secondary",
       "url": "https://gamevika.com/ja/nikke/events"
+    },
+    "miniWiki": {
+      "kind": "community",
+      "url": "https://wikiwiki.jp/kedama-ketsu/minigame"
     }
   },
   "entries": [
@@ -1008,6 +1012,24 @@
       "acquisition": "event_reward"
     },
     {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2023-0427-supplement-1",
+      "date": "2023-04-27",
+      "name": "WHITE MEMORY",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "OVER ZONE",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+    },
+    {
       "id": "2023-0511-seed-10",
       "date": "2023-05-11",
       "name": "第1回 ソロレイド",
@@ -1270,6 +1292,24 @@
       "acquisition": "event_reward"
     },
     {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2023-0803-supplement-2",
+      "date": "2023-08-03",
+      "name": "BBQ MASTER",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "SEA, YOU, AGAIN",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+    },
+    {
       "id": "2023-0810-seed-27",
       "date": "2023-08-10",
       "name": "ヘルム：アクアマリン",
@@ -1361,6 +1401,24 @@
       "endAt": null,
       "assetStatus": "pending",
       "acquisition": "event_reward"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2023-0901-supplement-3",
+      "date": "2023-09-01",
+      "name": "Hacking Game",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "OuteR:Automata",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
       "id": "2023-0908-seed-33",
@@ -1564,6 +1622,24 @@
       "acquisition": "event_reward"
     },
     {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2023-1102-supplement-4",
+      "date": "2023-11-02",
+      "name": "Memory of Goddess",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "RED ASH",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+    },
+    {
       "id": "2023-1123-seed-46",
       "date": "2023-11-23",
       "name": "ALONE SURVIVOR",
@@ -1654,6 +1730,24 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2023-1207-supplement-5",
+      "date": "2023-12-07",
+      "name": "Snowfall Oasis",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "NEVERLAND",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
       "id": "2023-1214-seed-52",
