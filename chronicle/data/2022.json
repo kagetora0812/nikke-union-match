@@ -109,6 +109,10 @@
     "miniGuideAudit": {
       "kind": "secondary",
       "url": "https://gamewith.jp/nikke/article/show/489727"
+    },
+    "earlyWiki": {
+      "kind": "community",
+      "url": "https://nikke.wikiru.jp/"
     }
   },
   "entries": [
@@ -208,13 +212,15 @@
       "sources": [
         "noCaller",
         "noCaller2",
-        "postpone"
+        "postpone",
+        "earlyWiki"
       ],
       "verification": "secondary_corroborated",
-      "startAt": null,
+      "startAt": "2022-11-10T19:00:00+09:00",
       "endAt": "2022-11-24T04:59:59+09:00",
       "assetStatus": "pending",
-      "startRule": "after_maintenance"
+      "startRule": "after_maintenance",
+      "startVerification": "single_secondary_source"
     },
     {
       "id": "2022-1118-coop-alteisen",
