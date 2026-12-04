@@ -47,14 +47,14 @@ function conditionBreakdown(d){
  ['attack_management','凸管理'],
  ['attack_time','凸時間'],
  ['attack_quota','凸数ノルマ'],
- ['damage_quota','ダメージノルマ'],
  ['practice','模擬戦'],
  ['external_tools','外部ツール'],
  ['discord','Discord'],
  ['vc','VC'],
  ['interaction','交流'],
  ['play_style','プレイスタイル'],
- ['activity_periods','活動時間帯']
+ ['activity_periods','活動時間帯'],
+ ['coop','共同作戦']
  ];
  const details=d.conditionDetails;
  const escapeLabel=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
