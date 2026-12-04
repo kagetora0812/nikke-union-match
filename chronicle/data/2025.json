@@ -45,6 +45,18 @@
     "footstep": {
       "kind": "official",
       "url": "https://press.levelinfinite.com/ja-JP/NIKKEFOOTSTEP-WALK-RUN"
+    },
+    "miniWiki": {
+      "kind": "community",
+      "url": "https://wikiwiki.jp/kedama-ketsu/minigame"
+    },
+    "jul17": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/july-17-update-patch-notes/"
+    },
+    "aug7": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/august-7-update-patchnotes/"
     }
   },
   "entries": [
@@ -141,6 +153,24 @@
       "assetStatus": "pending"
     },
     {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2025-0130-supplement-1",
+      "date": "2025-01-30",
+      "name": "PIRATE CAFE",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "ROMANTIC VALENTINE",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+    },
+    {
       "id": "2025-0206-seed-7",
       "date": "2025-02-06",
       "name": "アンカー：イノセントメイド",
@@ -231,6 +261,24 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2025-0220-supplement-2",
+      "date": "2025-02-20",
+      "name": "EVANGELION RedSea Scout",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "sources": [
+        "miniWiki"
+      ],
+      "parentEventName": "SECOND QUEST",
+      "displayStatus": "undecided",
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
       "id": "2025-0227-seed-13",
@@ -712,6 +760,38 @@
       "assetStatus": "pending"
     },
     {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-08-07T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2025-0717-supplement-3",
+      "date": "2025-07-17",
+      "name": "ドロシー：セレンディピティ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "jul17"
+      ],
+      "endKind": "pickup"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-08-14T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2025-0724-supplement-4",
+      "date": "2025-07-24",
+      "name": "エレグ：ブーム・アンド・ショック",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "jul17"
+      ],
+      "endKind": "pickup"
+    },
+    {
       "id": "2025-0807-seed-44",
       "date": "2025-08-07",
       "name": "ABSOLUTE",
@@ -741,6 +821,53 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "needs_primary_verification",
+      "id": "2025-0807-supplement-5",
+      "date": "2025-08-07",
+      "name": "エマ：タクティカルアップ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "aug7"
+      ]
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-09-04T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2025-0814-supplement-6",
+      "date": "2025-08-14",
+      "name": "ウンファ：タクティカルアップ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "aug7"
+      ],
+      "endKind": "pickup"
+    },
+    {
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2025-09-11T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "id": "2025-0821-supplement-7",
+      "date": "2025-08-21",
+      "name": "ベスティー：タクティカルアップ",
+      "category": "NIKKE",
+      "subtype": "new_character",
+      "sources": [
+        "aug7"
+      ],
+      "endKind": "pickup"
     },
     {
       "id": "2025-0904-seed-46",
