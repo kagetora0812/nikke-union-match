@@ -878,6 +878,153 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0112-d-outsiders": {
+      "name": "D-OUTSIDERS",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/73/84968-73-01d9f423232ef723d9380200041ca5f2-1403x789.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000073.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0125-archive-2": {
+      "name": "D-OUTSIDERS（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/73/84968-73-01d9f423232ef723d9380200041ca5f2-1403x789.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000073.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0112-jackal": {
+      "name": "ジャッカル",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/73/84968-73-1df80f971683df8a975140757a266f5e-1228x691.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000073.000084968.html",
+      "crop": [
+        0.68,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0201-maid-in-valentine": {
+      "name": "Maid in Valentine",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/77/84968-77-df532e30e21a8e417cf8a0ffda7d663f-1331x749.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000077.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0205-archive-3": {
+      "name": "Maid in Valentine（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/77/84968-77-df532e30e21a8e417cf8a0ffda7d663f-1331x749.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000077.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0201-cocoa": {
+      "name": "ココア",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/77/84968-77-551387c0be852ab9c9c38fff30e81a90-1330x748.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000077.000084968.html",
+      "crop": [
+        0.68,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0315-bow-wow-paradise": {
+      "name": "BOW-WOW PARADISE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/86/84968-86-968dceb1e959951b5ff1f832da5a52ef-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1019-archive-3": {
+      "name": "BOW-WOW PARADISE（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/86/84968-86-968dceb1e959951b5ff1f832da5a52ef-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0315-biscuit": {
+      "name": "ビスケット",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/86/84968-86-fa66ed11a9931ba564b4836c05fd1668-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000084968.html",
+      "crop": [
+        0.7,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0330-sakura": {
+      "name": "サクラ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/90/84968-90-c9e711a86abf90740b3867afd982ab1e-1375x773.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000090.000084968.html",
+      "crop": [
+        0.73,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0330-nihilister": {
+      "name": "ニヒリスター",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/90/84968-90-6b92cca664e260daba321f603dca3cda-522x928.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000090.000084968.html",
+      "crop": [
+        0.63,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0330-cherry-blossom": {
+      "name": "CHERRY BLOSSOM",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/90/84968-90-486b2222069f80a5cf4170b5da1ccb09-549x976.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000090.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0111-archive-1": {
+      "name": "CHERRY BLOSSOM（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/90/84968-90-486b2222069f80a5cf4170b5da1ccb09-549x976.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000090.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
     }
   }
 }
