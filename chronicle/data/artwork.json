@@ -3023,6 +3023,173 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0723-seed-30": {
+      "name": "PROJECT MATIS",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/129/145037-129-ef9cb2117249510ac78f8041bfebffb5-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000129.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0723-seed-31": {
+      "name": "ラプラス：アルティメットヒーロー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/129/145037-129-8a15162c6e5465f764dc9047ebe24623-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000129.000145037.html",
+      "crop": [
+        0.75,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0730-seed-32": {
+      "name": "マクスウェル：オーディナリーメカニック",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/129/145037-129-e7f2c288deb9976b1bcaf98a5eb10abe-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000129.000145037.html",
+      "crop": [
+        0.5,
+        0.26
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1205-seed-73": {
+      "name": "ICE DRAGON SAGA",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-334379804e1260ecdfaa618f3a23041d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000031.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1204-archive-17": {
+      "name": "ICE DRAGON SAGA（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-334379804e1260ecdfaa618f3a23041d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000031.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-1205-seed-74": {
+      "name": "メイデン：アイスローズ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-cecdade42ca72ebb361f8d6d2dc093ef-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000031.000145037.html",
+      "crop": [
+        0.54,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1204-winter-audit-1": {
+      "name": "メイデン：アイスローズ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-cecdade42ca72ebb361f8d6d2dc093ef-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000031.000145037.html",
+      "crop": [
+        0.54,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1212-seed-76": {
+      "name": "ギロチン：ウィンタースレイヤー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-ce1200f2f56998cccafbe015125f32bc-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000031.000145037.html",
+      "crop": [
+        0.52,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1204-winter-audit-2": {
+      "name": "ギロチン：ウィンタースレイヤー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-ce1200f2f56998cccafbe015125f32bc-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000031.000145037.html",
+      "crop": [
+        0.52,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1205-supplement-8": {
+      "name": "DRAGON DUNGEON RUN",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/31/145037-31-f6bf12386e60e8949eef748a40c05857-1124x2700.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000031.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0116-seed-3": {
+      "name": "WISDOM SPRING",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/38/145037-38-f87c86cadd7b1eb0c438d3971f85965a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000038.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0305-archive-5": {
+      "name": "WISDOM SPRING（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/38/145037-38-f87c86cadd7b1eb0c438d3971f85965a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000038.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2025-0116-seed-4": {
+      "name": "マナ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/38/145037-38-25d8ebafd05bc0cf85f43c0cd6655adb-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000038.000145037.html",
+      "crop": [
+        0.65,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0305-seed-10": {
+      "name": "ENTER HEAVEN",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/108/145037-108-d5104992ef4820bf28bd6c52d27e2624-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000108.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0305-seed-11": {
+      "name": "E.H.",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/108/145037-108-9231d878e6bbff0528d2cc87b185d40a-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000108.000145037.html",
+      "crop": [
+        0.65,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
