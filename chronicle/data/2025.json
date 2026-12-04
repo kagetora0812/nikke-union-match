@@ -307,6 +307,22 @@
     "audit25_evadetail": {
       "kind": "contemporary_media",
       "url": "https://dengekionline.com/article/202502/34254"
+    },
+    "finalRavenRelease": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html"
+    },
+    "finalRavenFamitsu": {
+      "kind": "contemporary_media",
+      "url": "https://www.famitsu.com/article/202506/44209"
+    },
+    "finalRavenGuide": {
+      "kind": "media_with_official_post",
+      "url": "https://volx.jp/nikke-stellar-blade-costume-list/"
+    },
+    "finalRavenArchive": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000121.000145037.html"
     }
   },
   "entries": [
@@ -2242,24 +2258,26 @@
     },
     {
       "id": "2025-costume-window-0612-15",
-      "date": "2025-06-12",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-06-12",
-        "to": "2025-07-03"
-      },
-      "name": "レイヴン：プラネットダイブスーツ",
+      "date": "2025-06-19",
+      "datePrecision": "exact",
+      "name": "レイヴン：プラネットダイブスーツ（第6）V2",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "finalRavenRelease",
+        "finalRavenFamitsu",
+        "finalRavenGuide",
+        "finalRavenArchive"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
+      "verification": "date_supported",
+      "startAt": "2025-06-19T05:00:00+09:00",
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "2025年6月12日の実装告知に記載。レイヴン募集開始の6月19日5時以降、キャラクター所持およびMEMORIES TELLERのアチーブメントミッション達成で無料獲得可能。衣装個別の当初受取終了時刻は未確認のためnull。2026年5月14日のアーカイブ追加後も入手可能と公式告知。",
+      "endKind": "event_reward",
+      "acquisition": "event_reward"
     },
     {
       "id": "2025-costume-window-0612-14",
