@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-05",
   "months": [
     {
       "id": "2026-11",
@@ -44,7 +44,7 @@
       "raid": 47,
       "partial": true,
       "counts": [
-        45,
+        40,
         null,
         null,
         null
@@ -55,35 +55,19 @@
         "未集計",
         "未集計"
       ],
-      "sum": 45,
-      "saved": 44,
-      "n": 42,
-      "fresh": 41,
+      "sum": 40,
+      "saved": 39,
+      "n": 38,
+      "fresh": 37,
       "previous": 1,
-      "known": 7,
-      "avg": 597,
-      "median": 640,
-      "min": 191,
+      "known": 3,
+      "avg": 832.3,
+      "median": 907,
+      "min": 640,
       "max": 950,
       "distribution": [
         [
-          "100～199",
-          1
-        ],
-        [
-          "200～299",
-          1
-        ],
-        [
-          "500～599",
-          1
-        ],
-        [
           "600～699",
-          1
-        ],
-        [
-          "700～799",
           1
         ],
         [
@@ -92,109 +76,88 @@
         ]
       ],
       "begin": null,
-      "returning": 0,
-      "mercenaryN": 0,
-      "membership": [
-        [
-          "不明",
-          5
-        ]
-      ],
-      "conditions": null,
+      "returning": null,
+      "mercenaryN": null,
+      "membership": null,
       "conditionN": null,
-      "raidDamageN": 0,
-      "singleDamageN": 0,
+      "raidDamageN": null,
       "powerN": null,
-      "soloN": 0,
+      "soloN": null,
       "battleN": null,
-      "watchN": 0,
-      "classified": 5,
-      "changePercent": null
+      "classified": 0,
+      "changePercent": null,
+      "classifiedV2": 0,
+      "disbandN": null,
+      "timeConstraintN": null,
+      "conditionDetails": null,
+      "elementN": null,
+      "elementDetails": null,
+      "extraN": null,
+      "extraDetails": null
     }
   ],
   "ranges": {
     "2026-11:2026-12": {
       "id": "2026-11:2026-12",
+      "aggregationMode": "monthly_sum",
       "partial": true,
       "counts": [
-        194,
+        189,
         110,
         64,
         101
       ],
       "dates": [],
-      "sum": 469,
-      "saved": 384,
-      "n": 355,
-      "fresh": 350,
-      "previous": null,
-      "known": 22,
-      "avg": 605.7,
-      "median": 716.5,
+      "sum": 464,
+      "saved": 379,
+      "n": 352,
+      "known": 20,
+      "avg": 622,
+      "avgApprox": true,
+      "median": null,
       "min": 8,
       "max": 950,
       "distribution": [
         [
-          "1～99",
-          2
-        ],
-        [
-          "100～199",
-          1
-        ],
-        [
-          "200～299",
-          1
-        ],
-        [
-          "300～399",
-          1
-        ],
-        [
-          "400～499",
-          1
-        ],
-        [
-          "500～599",
-          1
-        ],
-        [
           "600～699",
-          3
+          1
         ],
         [
           "700～799",
-          8
-        ],
-        [
-          "800～899",
-          2
+          7
         ],
         [
           "900～999",
           2
-        ]
-      ],
-      "begin": null,
-      "returning": 0,
-      "mercenaryN": 0,
-      "membership": [
+        ],
         [
-          "不明",
-          5
+          "その他のLV帯",
+          10
         ]
       ],
-      "conditions": null,
+      "fresh": 346,
+      "previous": 6,
+      "classified": 0,
+      "classifiedV2": 0,
+      "begin": null,
+      "returning": null,
+      "disbandN": null,
+      "timeConstraintN": null,
+      "mercenaryN": null,
       "conditionN": null,
-      "raidDamageN": 0,
-      "singleDamageN": 0,
+      "raidDamageN": null,
       "powerN": null,
-      "soloN": 0,
+      "soloN": null,
+      "elementN": null,
       "battleN": null,
-      "watchN": 0,
-      "classified": 5,
+      "extraN": null,
+      "membership": null,
+      "conditionDetails": null,
+      "elementDetails": null,
+      "extraDetails": null,
       "changePercent": null
     }
   },
-  "live": false
+  "live": false,
+  "aggregationCutoff": "2026-12-02T15:00:00.000Z"
 }
