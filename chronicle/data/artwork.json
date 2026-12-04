@@ -2650,6 +2650,142 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2023-0601-seed-14": {
+      "name": "Queen's Order",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/101/84968-101-bbfdb1fd364af7865489e6d18b160ee5-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000101.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1207-archive-6": {
+      "name": "Queen's Order（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/101/84968-101-bbfdb1fd364af7865489e6d18b160ee5-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000101.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0601-seed-15": {
+      "name": "ロザンナ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/101/84968-101-e27a0387a08060b9e83dd099ebceae6e-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000101.000084968.html",
+      "crop": [
+        0.69,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-costume-window-0601-4": {
+      "name": "サクラ：黒夜密行",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/101/84968-101-8054b58e54405a9e1763d3471fe7b50e-768x1229.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000101.000084968.html",
+      "crop": [
+        0.51,
+        0.17
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0615-seed-16": {
+      "name": "BLUEWATER ISLAND",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/104/84968-104-cb31ceaecaa794eef2b0ca702046636d-1461x822.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000104.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0704-archive-11": {
+      "name": "BLUEWATER ISLAND（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/104/84968-104-cb31ceaecaa794eef2b0ca702046636d-1461x822.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000104.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0720-seed-21": {
+      "name": "GOLDEN SHIP",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/113/84968-113-512065ebd6bb4170b92cc547725ddcc2-1350x759.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000113.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0530-archive-9": {
+      "name": "GOLDEN SHIP（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/113/84968-113-512065ebd6bb4170b92cc547725ddcc2-1350x759.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000113.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0720-seed-23": {
+      "name": "マスト",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/113/84968-113-a52cceb411106b2f3904f738bf702f6a-1333x750.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000113.000084968.html",
+      "crop": [
+        0.7,
+        0.34
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0921-seed-34": {
+      "name": "SCHOOL OF LOCK",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/127/84968-127-3976fe639d4de27373ff1f39f24e3762-1336x752.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000127.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0307-archive-5": {
+      "name": "SCHOOL OF LOCK（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/127/84968-127-3976fe639d4de27373ff1f39f24e3762-1336x752.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000127.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2023-0921-seed-35": {
+      "name": "マルチャーナ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/127/84968-127-c2c20d1707ce93753e7246d03d08a964-680x1209.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000127.000084968.html",
+      "crop": [
+        0.52,
+        0.26
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
