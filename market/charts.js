@@ -41,29 +41,29 @@ function membershipStack(d){
 // Card 05: conditionDetails contains independent aggregate [label, count] pairs per category.
 function conditionBreakdown(d){
  const groups=[
- ['rank','希望ランク・順位','希望ランク・順位帯'],
- ['raid_goal','レイド目標','上位志向・クリア重視・まったり・指定なし'],
- ['attack_management','凸管理','自由凸・管理凸・どちらでも'],
- ['attack_time','凸時間','自由・時間指定・夜間・指定なし'],
- ['attack_quota','凸数ノルマ','対応可能・なし希望・どちらでも'],
- ['damage_quota','ダメージノルマ','対応可能・なし希望・どちらでも'],
- ['practice','模擬戦','対応可能・任意希望・対応不可・どちらでも'],
- ['external_tools','外部ツール','利用可能・利用不可・どちらでも'],
- ['discord','Discord','必須でも可・任意希望・利用不可・どちらでも'],
- ['vc','VC','通話可能・聞き専・利用不可・どちらでも'],
- ['interaction','交流','活発・適度・静かな環境・指定なし'],
- ['play_style','プレイスタイル','ガチ・セミガチ・まったり・指定なし'],
- ['activity_periods','活動時間帯','朝・昼・夜・深夜・不定期・指定なし']
+ ['rank','希望ランク・順位'],
+ ['raid_goal','レイド目標'],
+ ['attack_management','凸管理'],
+ ['attack_time','凸時間'],
+ ['attack_quota','凸数ノルマ'],
+ ['damage_quota','ダメージノルマ'],
+ ['practice','模擬戦'],
+ ['external_tools','外部ツール'],
+ ['discord','Discord'],
+ ['vc','VC'],
+ ['interaction','交流'],
+ ['play_style','プレイスタイル'],
+ ['activity_periods','活動時間帯']
  ];
  const details=d.conditionDetails;
  const escapeLabel=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- const blocks=groups.map(([key,title,example])=>{
+ const blocks=groups.map(([key,title])=>{
    const values=details?.[key];
-   if(!Array.isArray(values))return '<div class="preference-group"><div class="preference-head"><b>'+title+'</b><span>集計中</span></div><p>'+example+'</p></div>';
+   if(!Array.isArray(values))return '';
    const rows=values.filter(r=>Array.isArray(r)&&typeof r[0]==='string'&&r[0].trim()&&Number.isSafeInteger(r[1])&&r[1]>0&&(!Number.isSafeInteger(d.n)||r[1]<=d.n));
    if(!rows.length)return '';
    const peak=Math.max(...rows.map(r=>r[1]));
    return '<div class="preference-group"><div class="preference-head"><b>'+title+'</b></div><div class="preference-values">'+rows.map(([label,n])=>'<div class="preference-value"><span>'+escapeLabel(label)+'</span><b>'+fmt(n)+'名</b><div class="preference-track"><i style="width:'+(100*n/peak)+'%"></i></div></div>').join('')+'</div></div>';
  }).filter(Boolean);
- return blocks.length?'<div class="preference-grid">'+blocks.join('')+'</div>':'<p class="empty">該当する希望条件なし</p>';
+ return blocks.length?'<div class="preference-grid">'+blocks.join('')+'</div>':'<p class="empty">'+(groups.every(([key])=>Array.isArray(details?.[key]))?'該当する希望条件なし':'集計中')+'</p>';
 }
