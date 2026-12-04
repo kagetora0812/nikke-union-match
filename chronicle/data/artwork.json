@@ -3672,6 +3672,83 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0130-seed-6": {
+      "name": "マスト：ロマンチックメイド",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-29cc10f194a2c7ed18914f45e694788d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000039.000145037.html",
+      "crop": [
+        0.76,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0206-seed-7": {
+      "name": "アンカー：イノセントメイド",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-b3473216b93722b48aca3c519eba1407-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000039.000145037.html",
+      "crop": [
+        0.72,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0702-seed-27": {
+      "name": "WAVE TO YOU",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-ee7b4413f83427c5ce98fcfe8f038b17-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000127.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0702-seed-28": {
+      "name": "シンデレラ：クリスタルウェーブ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-0758f24ea43fc1a840ef6b6a69898e85-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000127.000145037.html",
+      "crop": [
+        0.5,
+        0.35
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0709-seed-29": {
+      "name": "マルチャーナ：マリンスタディ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-3a6404de6774e6e5f2c7ec96329585e3-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000127.000145037.html",
+      "crop": [
+        0.5,
+        0.35
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "20260702-new_costume-costumeaudit-7": {
+      "name": "リトルマーメイド：シェルプリンセス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-00c61ada9ac693c19fc61ae121c6f98d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000127.000145037.html",
+      "crop": [
+        0.78,
+        0.35
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "20260702-new_costume-costumeaudit-8": {
+      "name": "ティア：シー・リジー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-39f7e64e794c51a1961c07cddf80e753-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000127.000145037.html",
+      "crop": [
+        0.74,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
