@@ -208,6 +208,14 @@
     "gapAudit_sep23": {
       "kind": "official",
       "url": "https://prtimes.jp/main/html/rd/p/000000127.000084968.html"
+    },
+    "costumeAudit_pass": {
+      "kind": "secondary",
+      "url": "https://game8.jp/nikke/541806"
+    },
+    "costumeAudit_list": {
+      "kind": "secondary",
+      "url": "https://game8.jp/nikke/492199"
     }
   },
   "entries": [
@@ -1198,27 +1206,6 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
-      "id": "2023-costume-window-0427-2",
-      "date": "2023-04-27",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2023-04-27",
-        "to": "2023-05-18"
-      },
-      "name": "バイパー：トキシックラビット",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
       "id": "2023-0428-union-supp",
       "date": "2023-04-28",
       "name": "第4回 ユニオンレイド",
@@ -1233,6 +1220,26 @@
       "endAt": "2023-05-04T04:59+09:00",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-costume-window-0427-2",
+      "date": "2023-05-01",
+      "datePrecision": "month_only",
+      "name": "バイパー：トキシックラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_pass"
+      ],
+      "verification": "single_secondary_source",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
     },
     {
       "id": "2023-0511-seed-10",
@@ -1405,23 +1412,22 @@
     {
       "id": "2023-costume-window-0601-5",
       "date": "2023-06-01",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2023-06-01",
-        "to": "2023-06-15"
-      },
+      "datePrecision": "month_only",
       "name": "エマ：オフィスセラピー",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "costumeAudit_pass"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "single_secondary_source",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
     },
     {
       "id": "2023-0602-coop-media-audit",
@@ -1497,27 +1503,6 @@
         "to": "2023-07-06"
       },
       "name": "ペッパー：オーシャンビタミン",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
-      "id": "2023-costume-window-0615-7",
-      "date": "2023-06-15",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2023-06-15",
-        "to": "2023-07-06"
-      },
-      "name": "プリム：レイジーサマー",
       "category": "NIKKE",
       "subtype": "costume_unverified",
       "anniversary": false,
@@ -1609,6 +1594,26 @@
       "sources": [
         "summer23"
       ]
+    },
+    {
+      "id": "2023-costume-window-0615-7",
+      "date": "2023-07-01",
+      "datePrecision": "month_only",
+      "name": "プリム：レイジーサマー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_pass"
+      ],
+      "verification": "single_secondary_source",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
     },
     {
       "id": "2023-0706-seed-19",
@@ -1779,27 +1784,6 @@
       "assetStatus": "pending"
     },
     {
-      "id": "2023-costume-window-0720-10",
-      "date": "2023-07-20",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2023-07-20",
-        "to": "2023-08-03"
-      },
-      "name": "ヤン：サンライズマーケット",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
       "id": "2023-0728-union-media-audit",
       "date": "2023-07-28",
       "name": "ユニオンレイド",
@@ -1814,6 +1798,26 @@
       "verification": "single_contemporary_source",
       "assetStatus": "pending",
       "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-costume-window-0720-10",
+      "date": "2023-08-01",
+      "datePrecision": "month_only",
+      "name": "ヤン：サンライズマーケット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_pass"
+      ],
+      "verification": "single_secondary_source",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
     },
     {
       "id": "2023-0803-seed-24",
@@ -2709,23 +2713,6 @@
       "displayStatus": "undecided"
     },
     {
-      "id": "2023-1123-audit-006",
-      "date": "2023-11-23",
-      "name": "ノワール：ブラックラビット",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
       "id": "2023-1123-seed-46",
       "date": "2023-11-23",
       "name": "ALONE SURVIVOR",
@@ -2772,6 +2759,26 @@
       "sources": [
         "tove23"
       ]
+    },
+    {
+      "id": "2023-1123-audit-006",
+      "date": "2023-12-01",
+      "name": "ノワール：ブラックラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "single_secondary_source",
+      "sources": [
+        "timelineAudit",
+        "costumeAudit_list"
+      ],
+      "datePrecision": "month_only",
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
     },
     {
       "id": "2023-1207-archive-6",
