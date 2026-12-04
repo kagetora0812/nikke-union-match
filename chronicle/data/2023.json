@@ -216,6 +216,18 @@
     "costumeAudit_list": {
       "kind": "secondary",
       "url": "https://game8.jp/nikke/492199"
+    },
+    "nierOfficial": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000123.000084968.html"
+    },
+    "nierPatch": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/september-1-patch-notes/"
+    },
+    "nierJP": {
+      "kind": "contemporary_media",
+      "url": "https://www.famitsu.com/news/202308/28314816.html"
     }
   },
   "entries": [
@@ -2015,12 +2027,41 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "game8Events"
+        "game8Events",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact",
+      "notes": "当時の公式発表とパッチノートで照合。",
+      "related": [
+        {
+          "name": "STORY I",
+          "kind": "event_story_part",
+          "date": "2023-09-01",
+          "startRule": "after_maintenance",
+          "endAt": "2023-09-28T04:59:59+09:00"
+        },
+        {
+          "name": "STORY II",
+          "kind": "event_story_part",
+          "date": "2023-09-08",
+          "startAt": "2023-09-08T05:00:00+09:00",
+          "endAt": "2023-09-28T04:59:59+09:00"
+        },
+        {
+          "name": "Memories of:Automata",
+          "kind": "login_reward",
+          "date": "2023-09-01",
+          "startRule": "after_maintenance",
+          "endAt": "2023-09-28T04:59:59+09:00"
+        }
+      ]
     },
     {
       "id": "2023-0901-seed-31",
@@ -2030,130 +2071,170 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "startRule": "after_maintenance",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true,
+      "datePrecision": "exact",
+      "notes": "当時の公式発表とパッチノートで照合。"
     },
     {
       "id": "2023-0901-seed-32",
       "date": "2023-09-01",
       "name": "パスカル",
       "category": "NIKKE",
-      "subtype": "event_reward",
+      "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2023-09-28T04:59:59+09:00",
       "assetStatus": "pending",
-      "acquisition": "event_reward"
+      "acquisition": "event_reward",
+      "startRule": "after_maintenance",
+      "endKind": "event_acquisition",
+      "rarity": "SR",
+      "limited": true,
+      "datePrecision": "exact",
+      "notes": "当時の公式発表とパッチノートで照合。"
     },
     {
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2023-09-28T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2023-0901-supplement-3",
       "date": "2023-09-01",
-      "name": "Hacking Game",
+      "name": "HACKING GAME",
       "category": "EVENT",
       "subtype": "event_minigame",
       "sources": [
-        "miniWiki"
+        "miniWiki",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
       ],
       "parentEventName": "OuteR:Automata",
       "displayStatus": "undecided",
-      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+      "notes": "当時の公式発表とパッチノートで照合。",
+      "startRule": "after_maintenance",
+      "datePrecision": "exact"
     },
     {
       "id": "2023-costume-window-0901-13",
       "date": "2023-09-01",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2023-09-01",
-        "to": "2023-09-28"
-      },
+      "datePrecision": "exact",
       "name": "2B：中破状態",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2023-09-28T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "対象キャラ所持・チャレンジ条件が必要。日付は最速取得可能となる実装日、個人の達成日は異なる。",
+      "endKind": "event_acquisition",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2023-costume-window-0901-14",
       "date": "2023-09-01",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2023-09-01",
-        "to": "2023-09-28"
-      },
+      "datePrecision": "exact",
       "name": "2B：ヨルハ制式装束・壱",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2023-09-28T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "当時の公式発表とパッチノートで照合。",
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
     },
     {
-      "id": "2023-costume-window-0901-15",
+      "id": "20230901-coop-nier-2",
       "date": "2023-09-01",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2023-09-01",
-        "to": "2023-09-28"
-      },
-      "name": "A2：中破状態",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "name": "ゲートキーパー",
+      "category": "RAID",
+      "subtype": "coop",
       "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
+      "startAt": "2023-09-01T12:00:00+09:00",
+      "endAt": "2023-09-03T23:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "verification": "single_contemporary_source",
+      "sources": [
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "part": 1,
+      "relatedEventId": "2023-0901-seed-30"
     },
     {
-      "id": "2023-costume-window-0901-16",
+      "id": "20230901-new_costume-nier-1",
       "date": "2023-09-01",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2023-09-01",
-        "to": "2023-09-28"
-      },
-      "name": "A2：ヨルハ制式装束・試作",
+      "name": "ブリッド：ブラックムーン",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
+      "startAt": null,
+      "endAt": "2023-09-30T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
       "sources": [
-        "costumeHistory"
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
       ],
-      "verification": "needs_primary_verification",
+      "startRule": "after_maintenance",
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "20230901-system_update-nier-5",
+      "date": "2023-09-01",
+      "name": "ニケのボイス閲覧機能追加",
+      "category": "EVENT",
+      "subtype": "system_update",
+      "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "verification": "single_contemporary_source",
+      "sources": [
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "startRule": "after_maintenance",
+      "displayStatus": "undecided"
     },
     {
       "id": "2023-0908-seed-33",
@@ -2163,12 +2244,81 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2023-09-08T05:00:00+09:00",
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "endKind": "pickup",
+      "rarity": "SSR",
+      "limited": true,
+      "datePrecision": "exact",
+      "notes": "当時の公式発表とパッチノートで照合。"
+    },
+    {
+      "id": "2023-costume-window-0901-15",
+      "date": "2023-09-08",
+      "datePrecision": "exact",
+      "name": "A2：中破状態",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-09-08T05:00:00+09:00",
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "対象キャラ所持・チャレンジ条件が必要。日付は最速取得可能となる実装日、個人の達成日は異なる。",
+      "endKind": "event_acquisition"
+    },
+    {
+      "id": "2023-costume-window-0901-16",
+      "date": "2023-09-08",
+      "datePrecision": "exact",
+      "name": "A2：ヨルハ制式装束・試作",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "verification": "date_supported",
+      "startAt": "2023-09-08T05:00:00+09:00",
+      "endAt": "2023-09-28T04:59:59+09:00",
+      "assetStatus": "pending",
+      "notes": "当時の公式発表とパッチノートで照合。",
+      "endKind": "event_pass"
+    },
+    {
+      "id": "20230908-coop-nier-3",
+      "date": "2023-09-08",
+      "name": "ゲートキーパー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-09-08T12:00:00+09:00",
+      "endAt": "2023-09-10T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "part": 2,
+      "relatedEventId": "2023-0901-seed-30"
     },
     {
       "id": "2023-0914-solo-media-audit",
@@ -2178,13 +2328,36 @@
       "subtype": "solo",
       "anniversary": false,
       "startAt": "2023-09-14T12:00:00+09:00",
-      "endAt": "2023-09-21T04:59+09:00",
+      "endAt": "2023-09-21T04:59:59+09:00",
       "sources": [
-        "audit_sep23"
+        "audit_sep23",
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
       ],
-      "verification": "single_contemporary_source",
+      "verification": "date_supported",
       "assetStatus": "pending",
-      "notes": "当時記事の告知日時。終了は分精度。"
+      "notes": "当時の公式発表とパッチノートで照合。",
+      "datePrecision": "exact"
+    },
+    {
+      "id": "20230915-coop-nier-4",
+      "date": "2023-09-15",
+      "name": "ゲートキーパー",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-09-15T12:00:00+09:00",
+      "endAt": "2023-09-17T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "nierOfficial",
+        "nierPatch",
+        "nierJP"
+      ],
+      "part": 3,
+      "relatedEventId": "2023-0901-seed-30"
     },
     {
       "id": "2023-0921-archive-1",
