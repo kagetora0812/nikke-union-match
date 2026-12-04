@@ -333,7 +333,7 @@
       "startAt": "2026-03-20T12:00:00+09:00",
       "endAt": "2026-03-27T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0320-solo-35",
       "date": "2026-03-20",
       "name": "ソロレイド シーズン35",
@@ -345,7 +345,7 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "anniversary": false,
@@ -576,7 +576,7 @@
       "startAt": "2026-05-28T12:00:00+09:00",
       "endAt": "2026-06-04T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0528-solo-37",
       "date": "2026-05-28",
       "name": "ソロレイド シーズン37",
@@ -588,7 +588,7 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "id": "2026-0611-seed-25",
@@ -626,19 +626,19 @@
       "startAt": "2026-06-18T12:00:00+09:00",
       "endAt": "2026-07-08T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0618-solo-38",
       "date": "2026-06-18",
       "name": "ソロレイド シーズン38",
       "category": "RAID",
       "subtype": "solo",
       "season": 38,
-      "boss": "Annihilio",
       "sources": [
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。 正式日本語名未確定。",
+      "bossSourceLabel": "Annihilio"
     },
     {
       "id": "2026-0702-seed-27",
@@ -737,7 +737,7 @@
       "startAt": "2026-07-31T12:00:00+09:00",
       "endAt": "2026-08-02T23:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0731-coop-boss",
       "date": "2026-07-31",
       "name": "アルトアイゼン",
@@ -748,14 +748,14 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "anniversary": false,
       "startAt": "2026-07-31T05:00:00+09:00",
       "endAt": "2026-08-06T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0731-union-43",
       "date": "2026-07-31",
       "name": "第43回 ユニオンレイド",
@@ -766,7 +766,7 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "id": "2026-0813-seed-33",
@@ -818,7 +818,7 @@
       "startAt": "2026-08-14T12:00:00+09:00",
       "endAt": "2026-08-16T23:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0814-coop-boss",
       "date": "2026-08-14",
       "name": "ゲートキーパー I",
@@ -829,26 +829,26 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "anniversary": false,
       "startAt": "2026-08-20T12:00:00+09:00",
       "endAt": "2026-08-27T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0820-solo-40",
       "date": "2026-08-20",
       "name": "ソロレイド シーズン40",
       "category": "RAID",
       "subtype": "solo",
       "season": 40,
-      "boss": "사치스러운 거미",
       "sources": [
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。 正式日本語名未確定。",
+      "bossSourceLabel": "사치스러운 거미"
     },
     {
       "anniversary": false,
@@ -871,7 +871,7 @@
       "startAt": "2026-08-21T12:00:00+09:00",
       "endAt": "2026-08-23T23:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0821-coop-boss",
       "date": "2026-08-21",
       "name": "ゲートキーパー II",
@@ -882,14 +882,14 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "anniversary": false,
       "startAt": "2026-08-28T12:00:00+09:00",
       "endAt": "2026-08-30T23:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0828-coop-boss",
       "date": "2026-08-28",
       "name": "ゲートキーパー III",
@@ -900,7 +900,7 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "id": "2026-0903-seed-34",
@@ -937,7 +937,7 @@
       "startAt": "2026-09-04T05:00:00+09:00",
       "endAt": "2026-09-10T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0904-union-44",
       "date": "2026-09-04",
       "name": "第44回 ユニオンレイド",
@@ -948,14 +948,14 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "anniversary": false,
       "startAt": "2026-09-11T12:00:00+09:00",
       "endAt": "2026-09-13T23:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0911-coop-boss",
       "date": "2026-09-11",
       "name": "ストームブリンガー",
@@ -966,7 +966,7 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "id": "2026-0917-seed-35",
@@ -1003,19 +1003,19 @@
       "startAt": "2026-09-24T12:00:00+09:00",
       "endAt": "2026-10-01T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0924-solo-41",
       "date": "2026-09-24",
       "name": "ソロレイド シーズン41",
       "category": "RAID",
       "subtype": "solo",
       "season": 41,
-      "boss": "リバーレリオ ボディ",
       "sources": [
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。 正式日本語名未確定。",
+      "bossSourceLabel": "リバーレリオ ボディ"
     },
     {
       "anniversary": false,
@@ -1038,7 +1038,7 @@
       "startAt": "2026-09-25T12:00:00+09:00",
       "endAt": "2026-09-27T23:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-0925-coop-boss",
       "date": "2026-09-25",
       "name": "ランドイーター",
@@ -1049,7 +1049,7 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "id": "2026-1008-seed-36",
@@ -1086,7 +1086,7 @@
       "startAt": "2026-10-09T12:00:00+09:00",
       "endAt": "2026-10-11T23:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-1009-coop-boss",
       "date": "2026-10-09",
       "name": "モダニア",
@@ -1097,14 +1097,14 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "anniversary": false,
       "startAt": "2026-10-09T05:00:00+09:00",
       "endAt": "2026-10-15T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-1009-union-45",
       "date": "2026-10-09",
       "name": "第45回 ユニオンレイド",
@@ -1115,7 +1115,7 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "id": "2026-1029-seed-37",
@@ -1172,7 +1172,7 @@
       "startAt": "2026-10-30T05:00:00+09:00",
       "endAt": "2026-11-05T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-1030-union-46",
       "date": "2026-10-30",
       "name": "第46回 ユニオンレイド",
@@ -1183,7 +1183,7 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "id": "2026-1105-seed-40",
@@ -1206,7 +1206,7 @@
       "startAt": "2026-11-12T12:00:00+09:00",
       "endAt": "2026-11-19T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "secondary_corroborated",
+      "verification": "single_secondary_source",
       "id": "2026-1112-solo-43",
       "date": "2026-11-12",
       "name": "ソロレイド シーズン43",
@@ -1218,7 +1218,7 @@
         "raid2026",
         "raid2026ko"
       ],
-      "notes": "レイド履歴に基づく日付・分精度の時刻。日本語の正式ボス名および一次告知は要照合。"
+      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
       "id": "2026-1119-seed-41",
