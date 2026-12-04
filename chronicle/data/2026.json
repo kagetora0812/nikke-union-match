@@ -220,6 +220,14 @@
     "july23Patch": {
       "kind": "secondary_patch_summary",
       "url": "https://nikkers.cc/updates/2026-07-23"
+    },
+    "costumeAudit_summer26": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000127.000145037.html"
+    },
+    "costumeAudit_half26": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-23-update-patchnotes/"
     }
   },
   "entries": [
@@ -1188,6 +1196,78 @@
       "permanent": true
     },
     {
+      "id": "20260423-costume_rerun-costumeaudit-10",
+      "date": "2026-04-23",
+      "name": "エマ：オフィスセラピー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-05-14T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_half26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "single_contemporary_source"
+    },
+    {
+      "id": "20260423-costume_rerun-costumeaudit-11",
+      "date": "2026-04-23",
+      "name": "ブリッド：ブラックムーン",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-05-14T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_half26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "single_contemporary_source"
+    },
+    {
+      "id": "20260423-costume_rerun-costumeaudit-12",
+      "date": "2026-04-23",
+      "name": "ロザンナ：ミス・デンジャラス",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-05-14T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_half26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "single_contemporary_source"
+    },
+    {
+      "id": "20260423-costume_rerun-costumeaudit-9",
+      "date": "2026-04-23",
+      "name": "ディーゼル：ミッドナイトストロベリー",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-05-14T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_half26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "single_contemporary_source"
+    },
+    {
       "id": "2026-0424-coop-supp",
       "date": "2026-04-24",
       "name": "ブラックスミス",
@@ -1741,10 +1821,11 @@
       "startRule": "after_maintenance",
       "endAt": "2026-07-23T04:59:59+09:00",
       "sources": [
-        "verifiedPatch_jul2"
+        "verifiedPatch_jul2",
+        "costumeAudit_summer26"
       ],
       "assetStatus": "pending",
-      "verification": "single_contemporary_source",
+      "verification": "date_supported",
       "displayStatus": "undecided"
     },
     {
@@ -1774,15 +1855,160 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "july2Patch"
+        "july2Patch",
+        "costumeAudit_summer26"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2026-07-23T04:59+09:00",
+      "endAt": "2026-07-23T04:59:59+09:00",
       "assetStatus": "pending",
       "endKind": "pickup",
       "startRule": "after_maintenance",
       "endVerification": "single_secondary_source"
+    },
+    {
+      "id": "20260702-costume_rerun-costumeaudit-1",
+      "date": "2026-07-02",
+      "name": "ペッパー：オーシャンビタミン",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_summer26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20260702-costume_rerun-costumeaudit-2",
+      "date": "2026-07-02",
+      "name": "ヤン：サンライズマーケット",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_summer26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20260702-costume_rerun-costumeaudit-3",
+      "date": "2026-07-02",
+      "name": "メイデン：アンダー・ザ・サン",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_summer26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20260702-costume_rerun-costumeaudit-4",
+      "date": "2026-07-02",
+      "name": "ギルティ：ディスビリーフウェーブ",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_summer26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20260702-costume_rerun-costumeaudit-5",
+      "date": "2026-07-02",
+      "name": "センチ：オーシャンリペア",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_summer26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20260702-costume_rerun-costumeaudit-6",
+      "date": "2026-07-02",
+      "name": "トーブ：サンブレイズ",
+      "category": "NIKKE",
+      "subtype": "costume_rerun",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_summer26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "shop_rerun",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20260702-new_costume-costumeaudit-7",
+      "date": "2026-07-02",
+      "name": "リトルマーメイド：シェルプリンセス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_summer26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "costume_gacha",
+      "datePrecision": "exact",
+      "verification": "date_supported"
+    },
+    {
+      "id": "20260702-new_costume-costumeaudit-8",
+      "date": "2026-07-02",
+      "name": "ティア：シー・リジー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2026-07-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_summer26"
+      ],
+      "startRule": "after_maintenance",
+      "endKind": "event_pass",
+      "datePrecision": "exact",
+      "verification": "date_supported"
     },
     {
       "id": "20260702-rerun-roster-audit-11",
@@ -1792,12 +2018,13 @@
       "subtype": "rerun",
       "anniversary": false,
       "startAt": null,
-      "endAt": "2026-07-23T04:59+09:00",
+      "endAt": "2026-07-23T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "sources": [
         "recentBanners",
-        "july2Patch"
+        "july2Patch",
+        "costumeAudit_summer26"
       ],
       "startRule": "after_maintenance",
       "endKind": "pickup"
@@ -1830,10 +2057,11 @@
       "startAt": "2026-07-03T12:00:00+09:00",
       "endAt": "2026-07-08T04:59:59+09:00",
       "sources": [
-        "verifiedPatch_jul2"
+        "verifiedPatch_jul2",
+        "costumeAudit_summer26"
       ],
       "assetStatus": "pending",
-      "verification": "single_contemporary_source"
+      "verification": "date_supported"
     },
     {
       "id": "2026-0709-seed-29",
@@ -1844,11 +2072,12 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "july2Patch"
+        "july2Patch",
+        "costumeAudit_summer26"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": "2026-07-09T05:00:00+09:00",
-      "endAt": "2026-07-30T04:59+09:00",
+      "endAt": "2026-07-30T04:59:59+09:00",
       "assetStatus": "pending",
       "endKind": "pickup",
       "endVerification": "single_secondary_source"
@@ -1861,12 +2090,13 @@
       "subtype": "rerun",
       "anniversary": false,
       "startAt": "2026-07-09T05:00:00+09:00",
-      "endAt": "2026-07-30T04:59+09:00",
+      "endAt": "2026-07-30T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "single_secondary_source",
+      "verification": "date_supported",
       "sources": [
         "recentBanners",
-        "july2Patch"
+        "july2Patch",
+        "costumeAudit_summer26"
       ],
       "endKind": "pickup"
     },
