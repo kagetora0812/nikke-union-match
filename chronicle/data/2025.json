@@ -223,6 +223,74 @@
     "audit25_newyearOfficial": {
       "kind": "official",
       "url": "https://press.levelinfinite.com/ja-JP/NIKKEFOOTSTEP-WALK-RUN"
+    },
+    "audit25_jan16": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/january-16-update-patch-notes/"
+    },
+    "audit25_jan23": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/january-23-update-patch-notes/"
+    },
+    "audit25_feb20": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/february-20-update-patch-notes/"
+    },
+    "audit25_mar13": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/march-13-update-patch-notes/"
+    },
+    "audit25_mar27": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/march-27-update-patch-notes/"
+    },
+    "audit25_fools": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000044.000145037.html"
+    },
+    "audit25_apr10": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-10-update-patch-notes/"
+    },
+    "audit25_apr24": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-24-update-patch-notes/"
+    },
+    "audit25_may15": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/may-15-update-patch-notes/"
+    },
+    "audit25_may29": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/may-29-update-patch-notes/"
+    },
+    "audit25_jun12": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/june-12-update-patch-notes/"
+    },
+    "audit25_stellar": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/goddess-of-victory-nikke-x-stellar-blade-collaboration/"
+    },
+    "audit25_jul3": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/july-3-update-patch-notes/"
+    },
+    "audit25_jul17": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/july-17-update-patch-notes/"
+    },
+    "audit25_aug7": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/august-7-update-patchnotes/"
+    },
+    "audit25_oct16": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/october-16-patch-notes/"
+    },
+    "audit25_oct30": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/october-30-update-patch-notes/"
     }
   },
   "entries": [
@@ -234,12 +302,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "footstep"
+        "footstep",
+        "audit25_newyearPatch",
+        "audit25_newyearOfficial"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2025-01-01T00:00:00+09:00",
+      "endAt": "2025-01-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-0101-seed-2",
@@ -249,12 +322,17 @@
       "subtype": "rerun",
       "anniversary": false,
       "sources": [
-        "footstep"
+        "footstep",
+        "audit25_newyearPatch",
+        "audit25_newyearOfficial"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2025-01-01T00:00:00+09:00",
+      "endAt": "2025-01-23T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-0101-costume-naga",
@@ -387,13 +465,15 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_jan16"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2025-01-30T04:59+09:00",
+      "endAt": "2025-01-30T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0116-seed-4",
@@ -403,12 +483,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_jan16"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-0124-union-patch",
@@ -489,13 +574,14 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_jan23"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": "2025-02-19T23:59+09:00",
+      "verification": "date_supported",
+      "startAt": "2025-01-30T05:00:00+09:00",
+      "endAt": "2025-02-19T23:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact"
     },
     {
       "id": "2025-0130-seed-6",
@@ -505,30 +591,36 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_jan23"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
+      "verification": "date_supported",
+      "startAt": "2025-01-30T12:00:00+09:00",
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "anniversary": false,
-      "startAt": null,
-      "endAt": null,
+      "startAt": "2025-01-30T12:00:00+09:00",
+      "endAt": "2025-02-19T23:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2025-0130-supplement-1",
       "date": "2025-01-30",
       "name": "PIRATE CAFE",
       "category": "EVENT",
       "subtype": "event_minigame",
       "sources": [
-        "miniWiki"
+        "miniWiki",
+        "audit25_jan23"
       ],
       "parentEventName": "ROMANTIC VALENTINE",
       "displayStatus": "undecided",
-      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+      "notes": "告知で開催期間確認。",
+      "datePrecision": "exact"
     },
     {
       "id": "2025-0131-coop-supp",
@@ -582,85 +674,40 @@
       "date": "2025-02-20",
       "name": "ヘルム：アフターシャワー",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-03-13T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "audit25_feb20"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2025-0220-audit-004",
-      "date": "2025-02-20",
-      "name": "ビスケット：スプリングパピー",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "startRule": "after_maintenance",
+      "endKind": "costume_gacha"
     },
     {
       "id": "2025-0220-audit-005",
       "date": "2025-02-20",
       "name": "式波・アスカ・ラングレー：WILLE：孤海の楽章",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-03-13T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "audit25_feb20"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2025-0220-audit-006",
-      "date": "2025-02-20",
-      "name": "アヤナミレイ（仮称）：霊魂の連結",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2025-0220-audit-007",
-      "date": "2025-02-20",
-      "name": "マリ：神秘の女神",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass"
     },
     {
       "id": "2025-0220-audit-008",
@@ -737,12 +784,18 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_feb20"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup",
+      "limited": true
     },
     {
       "id": "2025-0220-seed-11",
@@ -752,13 +805,17 @@
       "subtype": "event_reward",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_feb20"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "acquisition": "event_reward"
+      "acquisition": "event_reward",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SR"
     },
     {
       "id": "2025-0220-seed-12",
@@ -768,12 +825,18 @@
       "subtype": "rerun",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_feb20"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup",
+      "limited": true
     },
     {
       "id": "2025-0220-seed-8",
@@ -800,30 +863,36 @@
       "subtype": "main_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_feb20"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-03-13T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2025-0220-supplement-2",
       "date": "2025-02-20",
       "name": "EVANGELION RedSea Scout",
       "category": "EVENT",
       "subtype": "event_minigame",
       "sources": [
-        "miniWiki"
+        "miniWiki",
+        "audit25_feb20"
       ],
       "parentEventName": "SECOND QUEST",
       "displayStatus": "undecided",
-      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+      "notes": "開催期間を告知で確認。",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "20250220-rerun-dec04-8",
@@ -875,6 +944,44 @@
       ]
     },
     {
+      "id": "2025-0220-audit-006",
+      "date": "2025-02-27",
+      "name": "アヤナミレイ（仮称）：霊魂の連結",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2025-02-27T05:00:00+09:00",
+      "endAt": "2025-03-13T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit25_feb20"
+      ],
+      "datePrecision": "exact",
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "event_pass"
+    },
+    {
+      "id": "2025-0220-audit-007",
+      "date": "2025-02-27",
+      "name": "マリ：神秘の女神",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2025-02-27T05:00:00+09:00",
+      "endAt": "2025-03-13T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit25_feb20"
+      ],
+      "datePrecision": "exact",
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "event_pass"
+    },
+    {
       "id": "2025-0227-seed-13",
       "date": "2025-02-27",
       "name": "アヤナミレイ（仮称）",
@@ -882,12 +989,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_feb20"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup",
+      "limited": true
     },
     {
       "id": "2025-0227-seed-14",
@@ -897,12 +1009,17 @@
       "subtype": "rerun",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_feb20"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup",
+      "limited": true
     },
     {
       "id": "2025-0227-seed-15",
@@ -912,12 +1029,17 @@
       "subtype": "rerun",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_feb20"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup",
+      "limited": true
     },
     {
       "id": "20250228-coop-dec04-2",
@@ -933,6 +1055,25 @@
       "sources": [
         "eva25"
       ]
+    },
+    {
+      "id": "2025-0220-audit-004",
+      "date": "2025-03-01",
+      "name": "ビスケット：スプリングパピー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2025-03-01T00:00:00+09:00",
+      "endAt": "2025-03-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit25_feb20"
+      ],
+      "datePrecision": "exact",
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2025-0306-solo-supp",
@@ -1013,13 +1154,15 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_mar13"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2025-03-27T04:59+09:00",
+      "endAt": "2025-03-27T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0313-seed-17",
@@ -1029,12 +1172,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_mar13"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "20250321-coop-gapaudit-3",
@@ -1127,13 +1275,15 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_mar27"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2025-04-10T04:59+09:00",
+      "endAt": "2025-04-10T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0327-seed-19",
@@ -1143,54 +1293,55 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_mar27"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
-    },
-    {
-      "id": "2025-costume-window-0327-1",
-      "date": "2025-03-27",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-03-27",
-        "to": "2025-04-10"
-      },
-      "name": "ティア：スウィートシェフ",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-costume-window-0327-2",
       "date": "2025-03-27",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-03-27",
-        "to": "2025-04-10"
-      },
+      "datePrecision": "exact",
       "name": "エード：メイド・イン・スプリング",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_mar27"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "21日ログイン報酬開始日。",
+      "endKind": "login_reward"
+    },
+    {
+      "id": "2025-costume-window-0327-1",
+      "date": "2025-04-01",
+      "datePrecision": "exact",
+      "name": "ティア：スウィートシェフ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit25_mar27"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "4月ミッションパス。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2025-0401-seed-20",
@@ -1201,12 +1352,14 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "audit25_fools"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact"
     },
     {
       "id": "2025-0403-solo-patch",
@@ -1253,13 +1406,15 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_apr10"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2025-04-23T23:59+09:00",
+      "endAt": "2025-04-23T23:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0410-seed-22",
@@ -1269,12 +1424,15 @@
       "subtype": "side_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_apr10"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0410-seed-23",
@@ -1284,12 +1442,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_apr10"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-0424-archive-7",
@@ -1343,14 +1506,16 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_apr24"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2025-05-15T04:59+09:00",
+      "endAt": "2025-05-15T04:59:59+09:00",
       "assetStatus": "pending",
       "anniversaryYear": 2.5,
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0424-seed-25",
@@ -1360,12 +1525,15 @@
       "subtype": "main_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_apr24"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0424-seed-26",
@@ -1710,13 +1878,15 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_may15"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2025-05-29T04:59+09:00",
+      "endAt": "2025-05-29T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0515-seed-30",
@@ -1726,12 +1896,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_may15"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-0529-archive-9",
@@ -1762,13 +1937,15 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_may29"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2025-06-11T23:59+09:00",
+      "endAt": "2025-06-11T23:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0529-seed-32",
@@ -1778,75 +1955,55 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_may29"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-costume-window-0529-7",
       "date": "2025-05-29",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-05-29",
-        "to": "2025-06-11"
-      },
+      "datePrecision": "exact",
       "name": "ブラン：77番バッター",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_may29"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "event_pass"
     },
     {
       "id": "2025-costume-window-0529-8",
       "date": "2025-05-29",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-05-29",
-        "to": "2025-06-11"
-      },
+      "datePrecision": "exact",
       "name": "ノワール：ベースボールチアリーダー",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_may29"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
-      "id": "2025-costume-window-0529-9",
-      "date": "2025-05-29",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-05-29",
-        "to": "2025-06-11"
-      },
-      "name": "モラン：オフ・デューティー・クイーン",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "login_reward"
     },
     {
       "id": "20250530-union-dec04-4",
@@ -1864,6 +2021,25 @@
       "sources": [
         "seasons25"
       ]
+    },
+    {
+      "id": "2025-costume-window-0529-9",
+      "date": "2025-06-01",
+      "datePrecision": "exact",
+      "name": "モラン：オフ・デューティー・クイーン",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit25_may29"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "6月ミッションパス。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2025-0612-audit-026",
@@ -1890,12 +2066,15 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "audit25_jun12"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-07-03T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0612-seed-34",
@@ -1905,12 +2084,20 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_jun12",
+        "audit25_jul3"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup",
+      "limited": true,
+      "notes": "7月3日告知で募集期間延長あり。最終終了日時は個別確認。"
     },
     {
       "id": "2025-0612-seed-35",
@@ -1920,118 +2107,101 @@
       "subtype": "event_reward",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_jun12"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-07-03T04:59:59+09:00",
       "assetStatus": "pending",
-      "acquisition": "event_reward"
+      "acquisition": "event_reward",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SR"
     },
     {
       "id": "2025-costume-window-0612-10",
       "date": "2025-06-12",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-06-12",
-        "to": "2025-07-03"
-      },
+      "datePrecision": "exact",
       "name": "紅蓮：レーサーズハイ",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_jun12",
+        "audit25_stellar"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-costume-window-0612-11",
       "date": "2025-06-12",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-06-12",
-        "to": "2025-07-03"
-      },
+      "datePrecision": "exact",
       "name": "イヴ：スキンスーツ",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_jun12",
+        "audit25_stellar"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-costume-window-0612-12",
       "date": "2025-06-12",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-06-12",
-        "to": "2025-07-03"
-      },
+      "datePrecision": "exact",
       "name": "イヴ：ニューロリンクスーツ",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_jun12",
+        "audit25_stellar"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "event_pass",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-costume-window-0612-13",
       "date": "2025-06-12",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-06-12",
-        "to": "2025-07-03"
-      },
+      "datePrecision": "exact",
       "name": "イヴ：キーホールドレス",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_jun12",
+        "audit25_stellar"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
-      "id": "2025-costume-window-0612-14",
-      "date": "2025-06-12",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-06-12",
-        "to": "2025-07-03"
-      },
-      "name": "レイヴン：ミッドサマーアリス",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "event_reward",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-costume-window-0612-15",
@@ -2055,25 +2225,24 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
-      "id": "2025-costume-window-0612-16",
-      "date": "2025-06-12",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-06-12",
-        "to": "2025-07-03"
-      },
-      "name": "センチ：オーシャンリペア",
+      "id": "2025-costume-window-0612-14",
+      "date": "2025-06-19",
+      "datePrecision": "exact",
+      "name": "レイヴン：ミッドサマーアリス",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_jun12",
+        "audit25_stellar"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
+      "verification": "date_supported",
+      "startAt": "2025-06-19T05:00:00+09:00",
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "event_pass"
     },
     {
       "id": "2025-0619-seed-36",
@@ -2083,12 +2252,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_jun12"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
+      "verification": "date_supported",
+      "startAt": "2025-06-19T05:00:00+09:00",
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup",
+      "limited": true
     },
     {
       "id": "2025-0619-solo-patch",
@@ -2105,6 +2279,25 @@
       "assetStatus": "pending",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "2025-costume-window-0612-16",
+      "date": "2025-07-01",
+      "datePrecision": "exact",
+      "name": "センチ：オーシャンリペア",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit25_jun12"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "7月ミッションパス。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2025-0703-archive-10",
@@ -2134,12 +2327,15 @@
       "anniversary": false,
       "sources": [
         "timeline",
-        "eventOverview"
+        "eventOverview",
+        "audit25_jul3"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-07-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0703-seed-38",
@@ -2151,13 +2347,16 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_jul3"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": "2025-07-17T04:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0703-seed-39",
@@ -2167,12 +2366,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_jul3"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-0703-seed-40",
@@ -2182,12 +2386,18 @@
       "subtype": "rerun",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_jul3"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-07-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup",
+      "limited": true
     },
     {
       "id": "2025-0703-seed-41",
@@ -2197,12 +2407,18 @@
       "subtype": "rerun",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_jul3"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-07-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup",
+      "limited": true
     },
     {
       "id": "2025-0703-seed-42",
@@ -2212,75 +2428,76 @@
       "subtype": "rerun",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_jul3"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "endAt": "2025-07-31T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SR"
     },
     {
       "id": "2025-costume-window-0703-17",
       "date": "2025-07-03",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-07-03",
-        "to": "2025-07-31"
-      },
+      "datePrecision": "exact",
       "name": "2B：ヨルハ非公式水域活動服・壱",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_jul3"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "event_pass",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-costume-window-0703-18",
       "date": "2025-07-03",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-07-03",
-        "to": "2025-07-31"
-      },
+      "datePrecision": "exact",
       "name": "A2：ヨルハ非公式水域活動服・試作",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_jul3"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-07-31T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "login_reward",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-costume-window-0703-19",
       "date": "2025-07-03",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-07-03",
-        "to": "2025-07-17"
-      },
+      "datePrecision": "exact",
       "name": "プリバティ：青い絆",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_jul3"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-07-31T04:59:59+09:00",
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "login_reward",
+      "startRule": "after_maintenance"
     },
     {
       "id": "20250703-solo-gapaudit-4",
@@ -2363,13 +2580,16 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_jul17"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": "2025-08-07T04:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "anniversary": false,
@@ -2633,13 +2853,15 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_aug7"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": "2025-09-04T04:59+09:00",
+      "endAt": "2025-09-04T04:59:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-0807-seed-45",
@@ -2649,69 +2871,55 @@
       "subtype": "main_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_aug7"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "id": "2025-0807-supplement-5",
       "date": "2025-08-07",
       "name": "エマ：タクティカルアップ",
       "category": "NIKKE",
       "subtype": "new_character",
       "sources": [
-        "aug7"
-      ]
+        "aug7",
+        "audit25_aug7"
+      ],
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-costume-window-0807-23",
       "date": "2025-08-07",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-08-07",
-        "to": "2025-09-04"
-      },
+      "datePrecision": "exact",
       "name": "ウンファ：タクティカルアップ：デイオフ",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "sources": [
-        "costumeHistory"
+        "costumeHistory",
+        "audit25_aug7"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
-      "id": "2025-costume-window-0807-24",
-      "date": "2025-08-07",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2025-08-07",
-        "to": "2025-09-04"
-      },
-      "name": "エクシア：ハッカーラビット",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "login_reward",
+      "startRule": "after_maintenance"
     },
     {
       "id": "20250808-union-dec04-6",
@@ -2777,6 +2985,25 @@
         "aug7"
       ],
       "endKind": "pickup"
+    },
+    {
+      "id": "2025-costume-window-0807-24",
+      "date": "2025-09-01",
+      "datePrecision": "exact",
+      "name": "エクシア：ハッカーラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "audit25_aug7"
+      ],
+      "verification": "date_supported",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "9月ミッションパス。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2025-0904-archive-13",
@@ -3284,17 +3511,20 @@
       "date": "2025-10-16",
       "name": "ラピ：レッドフード：チェリッシュレッド",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "audit25_oct16"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "event_reward",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-1016-audit-048",
@@ -3323,13 +3553,16 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_oct16"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": "2025-10-29T23:59+09:00",
       "assetStatus": "pending",
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-1016-seed-49",
@@ -3339,12 +3572,15 @@
       "subtype": "side_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_oct16"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-1024-coop-supp",
@@ -3386,68 +3622,60 @@
       "date": "2025-10-30",
       "name": "ナユタ：無為",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "audit25_oct30"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-1030-audit-013",
       "date": "2025-10-30",
       "name": "レッドフード：レトロデイズ",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "audit25_oct30"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2025-1030-audit-014",
-      "date": "2025-10-30",
-      "name": "リトルマーメイド：ビューティフルバブル",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "costume_gacha",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-1030-audit-015",
       "date": "2025-10-30",
       "name": "クラウン：グロリアスフラワー",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "audit25_oct30"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "告知で開始日・入手方法を照合。未確認の時刻は空欄。",
+      "endKind": "event_pass",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-1030-audit-029",
@@ -3493,14 +3721,17 @@
       "sources": [
         "timeline",
         "eventOverview",
-        "archiveChronology"
+        "archiveChronology",
+        "audit25_oct30"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": "2025-11-19T04:59+09:00",
       "assetStatus": "pending",
       "anniversaryYear": 3,
-      "endVerification": "single_secondary_source"
+      "endVerification": "single_secondary_source",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-1030-seed-51",
@@ -3510,12 +3741,15 @@
       "subtype": "main_story",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_oct30"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2025-1030-seed-52",
@@ -3525,12 +3759,17 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_oct30"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
       "endAt": null,
-      "assetStatus": "pending"
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-1030-seed-53",
@@ -3540,13 +3779,17 @@
       "subtype": "event_reward",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_oct30"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "date_supported",
       "startAt": null,
-      "endAt": null,
+      "endAt": "2025-11-20T04:59:59+09:00",
       "assetStatus": "pending",
-      "acquisition": "event_reward"
+      "acquisition": "event_reward",
+      "datePrecision": "exact",
+      "startRule": "after_maintenance",
+      "rarity": "SSR"
     },
     {
       "id": "2025-1030-system-10",
@@ -3616,6 +3859,25 @@
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
     },
     {
+      "id": "2025-1030-audit-014",
+      "date": "2025-11-01",
+      "name": "リトルマーメイド：ビューティフルバブル",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "verification": "date_supported",
+      "sources": [
+        "timelineAudit",
+        "audit25_oct30"
+      ],
+      "datePrecision": "exact",
+      "notes": "11月ミッションパス。",
+      "endKind": "mission_pass"
+    },
+    {
       "id": "2025-1106-seed-54",
       "date": "2025-11-06",
       "name": "リバーレリオ",
@@ -3623,12 +3885,16 @@
       "subtype": "new_character",
       "anniversary": false,
       "sources": [
-        "timeline"
+        "timeline",
+        "audit25_oct30"
       ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending"
+      "verification": "date_supported",
+      "startAt": "2025-11-06T05:00:00+09:00",
+      "endAt": "2025-11-27T04:59:59+09:00",
+      "assetStatus": "pending",
+      "datePrecision": "exact",
+      "rarity": "SSR",
+      "endKind": "pickup"
     },
     {
       "id": "2025-1107-coop-supp",
