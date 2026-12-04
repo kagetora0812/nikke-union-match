@@ -14,6 +14,7 @@ const rad=d=>d*Math.PI/180;let angle=0,target=0;
 const cards=groups.map((g,i)=>{const b=document.createElement('button');b.className='card-hit';b.type='button';b.setAttribute('aria-label',g[1]);b.onclick=()=>{if(!suppressClick)choose(i)};ring.append(b);return b});
 const dots=groups.map((g,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',g[1]);b.onclick=()=>selectCard(i,detailMode);$('dots').append(b);return b});
 function data(){if(!snapshot)return null;if(mode!=='TOTAL')return snapshot.months.find(d=>d.id===mode)||null;const [a,b]=fullPeriod();return !a||!b?null:a.id===b.id?a:snapshot.ranges[a.id+':'+b.id]||null}
+function monthlyTotal(d){return mode==='TOTAL'&&d?.aggregationMode==='monthly_sum'}
 function value(i){const d=data();return fmt(d?[d.sum,d.sum,d.avg,d.n,d.conditionN,d.battleN,d.extraN][i]:null)}
 const TW=768,TH=324,margin=14,CW=740,CH=296;
 function rr(c,x,y,w,h,r){c.beginPath();if(c.roundRect)c.roundRect(x,y,w,h,r);else{c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}}
@@ -154,11 +155,11 @@ const names=['レイド準備期間','ハード攻略・終了期間','報酬配
 const guide=['公式Xでの開催発表から、レイド初日（ノーマル攻略日）まで','レイド2日目（ハード攻略）から、報酬配布前日まで','報酬配布日（月曜日）から7日間','報酬配布週の翌日から、次回レイドの開催発表まで'];
 const empty='<p class="empty">集計データなし</p>';
 const monthLabel=id=>id.replace(/^(\d{4})-(\d{2})$/,(_,y,m)=>`${y}年${Number(m)}月`);
-function periodLabel(){if(!mode)return '—';if(mode==='TOTAL')return `TOTAL / ${rangeMonthLabel(...fullPeriod())}`;const m=snapshot?.months.find(d=>d.id===mode);return monthLabel(mode)+(m?` ／ 第${m.raid}回ユニオンレイド`:'')}
-function detail(d){if(!d)return empty;const n=d.n,known=d.known;
-switch(index){case 0:{const repeated=Number.isSafeInteger(d.saved)&&Number.isSafeInteger(n)&&n>=0&&d.saved>=n?d.saved-n:null;return section('X募集投稿の内訳',metrics([['複数回目の応募投稿数（初回を除く）',fmt(repeated),repeated==null?'':'件'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名'],['応募投稿のピーク','—',''],['平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">集計対象の募集投稿${fmt(d.saved)}件をもとに集計しています。</p>`;}
+function periodLabel(){if(!mode)return '—';if(mode==='TOTAL')return `TOTAL${monthlyTotal(data())?'（月別合算）':''} / ${rangeMonthLabel(...fullPeriod())}`;const m=snapshot?.months.find(d=>d.id===mode);return monthLabel(mode)+(m?` ／ 第${m.raid}回ユニオンレイド`:'')}
+function detail(d){if(!d)return empty;const n=d.n,known=d.known,combined=monthlyTotal(d);
+switch(index){case 0:{const repeated=Number.isSafeInteger(d.saved)&&Number.isSafeInteger(n)&&n>=0&&d.saved>=n?d.saved-n:null;return section('X募集投稿の内訳',metrics([['複数回目の応募投稿数（初回を除く）',fmt(repeated),repeated==null?'':'件'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名'],['応募投稿のピーク','—',''],[d.avgApprox?'平均シンクロLV（概算）':'平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">集計対象の募集投稿${fmt(d.saved)}件をもとに集計しています。${combined?' 月別集計の合算（延べ人数）です。':''}</p>`;}
 case 1:return chart([['レイド準備'],['ハード攻略'],['報酬配布'],['レイド後']],d.counts,d.dates||[])+`<section class="guide"><dl>${names.map((n,i)=>{const date=d.dates?.[i];const label=typeof date==='string'&&/^(?:\d{1,2}\/\d{1,2})(?:～\d{1,2}\/\d{1,2})?$/.test(date)?date:date==='未集計'?'未集計':'';return `<div class="guide-row"><dt>${n}${label?`<span class="guide-period">（${label}）</span>`:''}</dt><dd>${guide[i]}</dd></div>`}).join('')}</dl></section>`;
-case 2:return '<section class="section">'+slvChart(d)+metrics([['最低LV',fmt(d.min)],['中央値',fmt(d.median)],['最高LV',fmt(d.max)],['SLV確認人数',fmt(known),'名',`集計対象：${fmt(n)}名`]])+'</section>';
+case 2:return '<section class="section">'+slvChart(d)+metrics([['最低LV',fmt(d.min)],['中央値',fmt(d.median)],['最高LV',fmt(d.max)],['SLV確認人数',fmt(known),'名',`集計対象：${fmt(n)}名`]])+(combined&&d.median==null?'<p class="hint">TOTALの中央値は月別統計から算出できないため未表示です。</p>':'')+'</section>';
 case 3:return section('指揮官の募集傾向',metrics([['所属ユニオンの解散・活動停止',fmt(d.disbandN),d.disbandN==null?'':'名'],['リアル事情による移籍',fmt(d.timeConstraintN),d.timeConstraintN==null?'':'名'],['初心者（自己申告）',fmt(d.begin),d.begin==null?'':'名'],['復帰勢（自己申告）',fmt(d.returning),d.returning==null?'':'名']]))+section('加入希望の内訳',membershipStack(d));
 case 4:return '<section class="section">'+conditionBreakdown(d)+'</section>';
 case 5:{const count=v=>Number.isSafeInteger(v)&&v>=0?v:null,show=v=>fmt(count(v)),unit=v=>count(v)==null?'':'名';
@@ -172,7 +173,7 @@ case 6:{
   return [label,fmt(n),n==null?'':'名'];
  });
  return '<section class="section">'+metrics(rows)+'</section>';}}}
-function render(){if(index<0||!detailMode)return;const d=data(),g=groups[index];$('card').innerHTML=`<button type="button" id="closeCard" class="close" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="card-top"><div class="brand">${periodLabel()}${d?.partial?'（集計途中）':''}</div><div class="count">${String(index+1).padStart(2,'0')} / 07</div></div><div class="data"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 64 64">${icons[index].map(p=>`<path d="${p}"/>`).join('')}</svg></div><div class="labels"><div class="en">${g[0]}</div><div class="ja">${g[1]}</div></div><div class="total"><div class="number">${value(index)}${d&&value(index)!=='—'?(index<2?'<small>件</small>':index===3?'<small>名</small>':''):''}</div><div class="total-label">${g[2]}</div></div></div>${detail(d)}<div class="foot"><span>UNION MARKET</span><span>${snapshot?.asOf||''}</span></div>`;$('closeCard').onclick=closeCard;$('card').scrollTop=0}
+function render(){if(index<0||!detailMode)return;const d=data(),g=groups[index];$('card').innerHTML=`<button type="button" id="closeCard" class="close" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="card-top"><div class="brand">${periodLabel()}${d?.partial?'（集計途中）':''}</div><div class="count">${String(index+1).padStart(2,'0')} / 07</div></div><div class="data"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 64 64">${icons[index].map(p=>`<path d="${p}"/>`).join('')}</svg></div><div class="labels"><div class="en">${g[0]}</div><div class="ja">${g[1]}</div></div><div class="total"><div class="number">${value(index)}${d&&value(index)!=='—'?(index<2?'<small>件</small>':index===3?'<small>名</small>':''):''}</div><div class="total-label">${monthlyTotal(d)&&index===3?'延べ指揮官数':index===2&&d?.avgApprox?'平均シンクロLV（概算）':g[2]}</div></div></div>${detail(d)}<div class="foot"><span>UNION MARKET</span><span>${snapshot?.asOf||''}</span></div>`;$('closeCard').onclick=closeCard;$('card').scrollTop=0}
 // Use the recorded ADMIN phase labels; for an open period end at the snapshot date.
 function periodDates(m){
   if(!m)return {start:'',end:'',partial:false};
@@ -190,7 +191,7 @@ function refresh(){
   cardData();layout();render();
   const m=snapshot?.months.find(d=>d.id===mode),[a,b]=fullPeriod(),total=mode==='TOTAL';
   $('periods').querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.period===mode)));
-  $('periodTitle').textContent=total?'TOTAL':m?monthLabel(m.id):'—';
+  $('periodTitle').textContent=total?(monthlyTotal(data())?'TOTAL（延べ）':'TOTAL'):m?monthLabel(m.id):'—';
   $('periodRaid').textContent=total?rangeMonthLabel(a,b):m?.raid?`第${m.raid}回ユニオンレイド`:'';
   $('periodDates').textContent=total?dateLabel(a,b):m?dateLabel(m):'';
   $('periodToggle').setAttribute('aria-label',`集計期間を選択：${$('periodTitle').textContent} ${$('periodRaid').textContent} ${$('periodDates').textContent}`);
@@ -204,7 +205,7 @@ function setupPeriods(){
   $('periods').replaceChildren(...[{id:'TOTAL'},...ms].map(m=>{
     const b=document.createElement('button');b.type='button';b.className='period-option';b.dataset.period=m.id;
     const title=document.createElement('span'),sub=document.createElement('small'),dates=document.createElement('small');
-    title.textContent=m.id==='TOTAL'?'TOTAL':monthLabel(m.id);sub.className='option-sub';dates.className='option-dates';
+    title.textContent=m.id==='TOTAL'?(Object.values(snapshot.ranges||{}).some(d=>d.aggregationMode==='monthly_sum')?'TOTAL（延べ）':'TOTAL'):monthLabel(m.id);sub.className='option-sub';dates.className='option-dates';
     sub.textContent=m.raid?`第${m.raid}回ユニオンレイド`:'';dates.textContent=m.id==='TOTAL'?'':dateLabel(m);b.append(title,sub,dates);
     b.onclick=()=>{mode=m.id;refresh();togglePeriod(false)};return b;
   }));
