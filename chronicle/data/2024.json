@@ -155,6 +155,18 @@
     "ice24": {
       "kind": "publisher_press_republication",
       "url": "https://appmedia.jp/news/78358334"
+    },
+    "gapAudit_jun24": {
+      "kind": "contemporary_media",
+      "url": "https://www.famitsu.com/article/202406/8255"
+    },
+    "gapAudit_oct24": {
+      "kind": "patch_note_republication",
+      "url": "https://earlygg.com/news/goddess-of-victory-nikke-october-updates-revealed"
+    },
+    "gapAudit_oct24jp": {
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000000021.000145037.html"
     }
   },
   "entries": [
@@ -1630,23 +1642,6 @@
       "displayStatus": "undecided"
     },
     {
-      "id": "2024-0620-audit-007",
-      "date": "2024-06-20",
-      "name": "メイデン：アンダー・ザ・サン",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
       "id": "2024-0620-seed-35",
       "date": "2024-06-20",
       "name": "CLAY, MORE!",
@@ -1678,6 +1673,41 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "20240621-union-gapaudit-1",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2024-06-21T12:00:00+09:00",
+      "endAt": "2024-06-26T04:59+09:00",
+      "verification": "single_contemporary_source",
+      "date": "2024-06-21",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "sources": [
+        "gapAudit_jun24"
+      ]
+    },
+    {
+      "id": "2024-0620-audit-007",
+      "date": "2024-07-01",
+      "name": "メイデン：アンダー・ザ・サン",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": null,
+      "endAt": "2024-07-31T04:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "timelineAudit",
+        "gapAudit_jun24"
+      ],
+      "datePrecision": "exact",
+      "notes": "6月20日告知の7月ミッションパス。開始日を7月1日に訂正。",
+      "startRule": "after_maintenance",
+      "endKind": "mission_pass"
     },
     {
       "id": "2024-0704-archive-11",
@@ -2805,6 +2835,44 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "20241018-union-gapaudit-2",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2024-10-18T12:00:00+09:00",
+      "endAt": "2024-10-23T23:59:59+09:00",
+      "verification": "conflicting_source",
+      "date": "2024-10-18",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "sources": [
+        "gapAudit_oct24",
+        "gapAudit_oct24jp"
+      ],
+      "publishable": false,
+      "notes": "英語パッチ転載は10月18日〜23日、日本語プレスは10月25日〜27日（協同作戦と同じ期間）と記載。公式開催実績を確認するまで候補扱い。",
+      "alternativePeriod": {
+        "startAt": "2024-10-25T12:00:00+09:00",
+        "endAt": "2024-10-27T23:59:59+09:00",
+        "source": "gapAudit_oct24jp"
+      }
+    },
+    {
+      "id": "20241025-coop-gapaudit-3",
+      "anniversary": false,
+      "assetStatus": "pending",
+      "startAt": "2024-10-25T12:00:00+09:00",
+      "endAt": "2024-10-27T23:59:59+09:00",
+      "verification": "date_supported",
+      "date": "2024-10-25",
+      "name": "トーカティブ",
+      "category": "RAID",
+      "subtype": "coop",
+      "sources": [
+        "gapAudit_oct24jp"
+      ]
     },
     {
       "id": "2024-1031-archive-17",
