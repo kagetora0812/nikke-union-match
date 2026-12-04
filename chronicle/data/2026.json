@@ -133,6 +133,18 @@
     "costumeHistory": {
       "kind": "community",
       "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
+    },
+    "verifiedPatch_apr9": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-9-2026-patch-notes/"
+    },
+    "verifiedPatch_jun11": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/june-11-2026-update-patch-notes/"
+    },
+    "verifiedPatch_jul2": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/july-2-patch-notes/"
     }
   },
   "entries": [
@@ -721,6 +733,24 @@
       ]
     },
     {
+      "id": "2026-0409-arcade_addition-1",
+      "date": "2026-04-09",
+      "name": "REBUILD : EDEN",
+      "category": "EVENT",
+      "subtype": "arcade_addition",
+      "parentEventName": "GODDESS FALL",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "verifiedPatch_apr9"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0409-seed-14",
       "date": "2026-04-09",
       "name": "GOOD WORLD",
@@ -867,7 +897,8 @@
       ],
       "parentEventName": "STAR ANIS",
       "displayStatus": "undecided",
-      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+      "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。",
+      "permanent": true
     },
     {
       "id": "2026-0424-coop-supp",
@@ -1061,6 +1092,24 @@
       "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。"
     },
     {
+      "id": "2026-0611-arcade_addition-2",
+      "date": "2026-06-11",
+      "name": "BFG CLEAN UP!",
+      "category": "EVENT",
+      "subtype": "arcade_addition",
+      "parentEventName": "BOOM！THE GHOST！",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": null,
+      "sources": [
+        "verifiedPatch_jun11"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "displayStatus": "undecided"
+    },
+    {
       "id": "2026-0611-seed-25",
       "date": "2026-06-11",
       "name": "ARK RANGER",
@@ -1110,7 +1159,7 @@
     {
       "anniversary": false,
       "startAt": "2026-06-18T12:00:00+09:00",
-      "endAt": "2026-07-08T04:59+09:00",
+      "endAt": null,
       "assetStatus": "pending",
       "verification": "single_secondary_source",
       "id": "2026-0618-solo-38",
@@ -1121,9 +1170,11 @@
       "season": 38,
       "sources": [
         "raid2026",
-        "raid2026ko"
+        "raid2026ko",
+        "verifiedPatch_jul2",
+        "verifiedPatch_jun11"
       ],
-      "notes": "同一レイドアーカイブの複数言語版による候補。公式開催告知および日本語ボス名の照合が必要。 正式日本語名未確定。",
+      "notes": "不具合による中断あり。6月18日の初回開始と7月3日の再開を分ける。初回の中断日時は未確認。",
       "bossSourceLabel": "Annihilio"
     },
     {
@@ -1141,6 +1192,24 @@
       "endAt": "2026-06-21T23:59+09:00",
       "verification": "single_secondary_source",
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0702-event_minigame-3",
+      "date": "2026-07-02",
+      "name": "ISLAND BREAKER",
+      "category": "EVENT",
+      "subtype": "event_minigame",
+      "parentEventName": "WAVE TO YOU",
+      "anniversary": false,
+      "startAt": null,
+      "startRule": "after_maintenance",
+      "endAt": "2026-07-23T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_jul2"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "displayStatus": "undecided"
     },
     {
       "id": "2026-0702-seed-27",
@@ -1188,6 +1257,23 @@
       "endAt": "2026-07-05T23:59+09:00",
       "verification": "single_secondary_source",
       "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+    },
+    {
+      "id": "2026-0703-solo-38-reopen",
+      "date": "2026-07-03",
+      "name": "ソロレイド シーズン38（再開）",
+      "category": "RAID",
+      "subtype": "solo",
+      "season": 38,
+      "status": "reopened",
+      "anniversary": false,
+      "startAt": "2026-07-03T12:00:00+09:00",
+      "endAt": "2026-07-08T04:59:59+09:00",
+      "sources": [
+        "verifiedPatch_jul2"
+      ],
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source"
     },
     {
       "id": "2026-0709-seed-29",
