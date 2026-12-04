@@ -143,6 +143,10 @@
     "deltaPatch": {
       "kind": "patch_note_republication",
       "url": "https://nikke.gg/october-16-patch-notes/"
+    },
+    "audit_soloHub": {
+      "kind": "secondary",
+      "url": "https://nikkehub.com/ja/raids/archive?kind=solo"
     }
   },
   "entries": [
@@ -2613,13 +2617,16 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "raidSupplement_archive"
+        "raidSupplement_archive",
+        "audit_soloHub"
       ],
       "assetStatus": "pending",
       "startAt": "2025-10-09T12:00:00+09:00",
       "endAt": "2025-10-16T04:59+09:00",
       "verification": "single_secondary_source",
-      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。",
+      "season": 30,
+      "boss": "冷徹な審判者"
     },
     {
       "id": "2025-1010-coop-supp",
@@ -3031,13 +3038,16 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "raidSupplement_archive"
+        "raidSupplement_archive",
+        "audit_soloHub"
       ],
       "assetStatus": "pending",
       "startAt": "2025-11-13T12:00:00+09:00",
       "endAt": "2025-11-20T04:59+09:00",
       "verification": "single_secondary_source",
-      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。",
+      "season": 31,
+      "boss": "クイーン001"
     },
     {
       "id": "2025-1120-archive-16",
@@ -3283,13 +3293,16 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "raidSupplement_archive"
+        "raidSupplement_archive",
+        "audit_soloHub"
       ],
       "assetStatus": "pending",
       "startAt": "2025-12-11T12:00:00+09:00",
       "endAt": "2025-12-18T04:59+09:00",
       "verification": "single_secondary_source",
-      "notes": "単一の履歴資料。日本版公式告知との照合待ち。"
+      "notes": "単一の履歴資料。日本版公式告知との照合待ち。",
+      "season": 32,
+      "boss": "アルトアイゼン"
     },
     {
       "id": "2025-1219-coop-supp",
