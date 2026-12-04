@@ -164,6 +164,34 @@
       "kind": "community",
       "url": "https://w.atwiki.jp/nikkepedia/pages/356.html",
       "note": "更新履歴の8月10日版を閲覧。衣装は更新期間のみ記載される場合がある。"
+    },
+    "audit_jun23": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202306/01304593.html"
+    },
+    "audit_jul23": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202307/03308412.html"
+    },
+    "audit_jul23b": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202307/17309966.html"
+    },
+    "audit_sep23": {
+      "kind": "media",
+      "url": "https://www.4gamer.net/games/456/G045622/20230901032/"
+    },
+    "audit_oct23": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202310/02319248.html"
+    },
+    "audit_oct23b": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202310/16320738.html"
+    },
+    "audit_dec23": {
+      "kind": "media",
+      "url": "https://www.famitsu.com/news/202312/04326512.html"
     }
   },
   "entries": [
@@ -1380,6 +1408,39 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "2023-0602-coop-media-audit",
+      "date": "2023-06-02",
+      "name": "アルトアイゼン",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-06-02T12:00:00+09:00",
+      "endAt": "2023-06-04T23:59+09:00",
+      "sources": [
+        "audit_jun23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-0608-solo-media-audit",
+      "date": "2023-06-08",
+      "name": "第2回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "season": 2,
+      "startAt": "2023-06-08T12:00:00+09:00",
+      "endAt": "2023-06-15T04:59+09:00",
+      "sources": [
+        "audit_jun23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
       "id": "2023-0615-seed-16",
       "date": "2023-06-15",
       "name": "BLUEWATER ISLAND",
@@ -1541,6 +1602,39 @@
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
     },
     {
+      "id": "2023-0713-solo-media-audit",
+      "date": "2023-07-13",
+      "name": "第3回 ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "season": 3,
+      "startAt": "2023-07-13T12:00:00+09:00",
+      "endAt": "2023-07-19T04:59+09:00",
+      "sources": [
+        "audit_jul23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-0714-coop-media-audit",
+      "date": "2023-07-14",
+      "name": "モダニア",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-07-14T12:00:00+09:00",
+      "endAt": "2023-07-16T23:59+09:00",
+      "sources": [
+        "audit_jul23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
       "id": "2023-0720-audit-014",
       "date": "2023-07-20",
       "name": "ロストセクター16・17追加",
@@ -1622,6 +1716,22 @@
       "endAt": null,
       "assetStatus": "pending",
       "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
+    },
+    {
+      "id": "2023-0728-union-media-audit",
+      "date": "2023-07-28",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-07-28T12:00:00+09:00",
+      "endAt": "2023-08-03T04:59+09:00",
+      "sources": [
+        "audit_jul23b"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
     },
     {
       "id": "2023-0803-seed-24",
@@ -1957,6 +2067,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-0914-solo-media-audit",
+      "date": "2023-09-14",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2023-09-14T12:00:00+09:00",
+      "endAt": "2023-09-21T04:59+09:00",
+      "sources": [
+        "audit_sep23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
       "id": "2023-0921-archive-1",
       "date": "2023-09-21",
       "name": "NO CALLER ID（アーカイブ追加）",
@@ -2114,6 +2240,22 @@
       "assetStatus": "pending"
     },
     {
+      "id": "2023-1006-coop-media-audit",
+      "date": "2023-10-06",
+      "name": "ハーベスター",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-10-06T12:00:00+09:00",
+      "endAt": "2023-10-08T23:59+09:00",
+      "sources": [
+        "audit_oct23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
       "id": "2023-1012-seed-39",
       "date": "2023-10-12",
       "name": "ティア",
@@ -2127,6 +2269,22 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1012-solo-media-audit",
+      "date": "2023-10-12",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2023-10-12T12:00:00+09:00",
+      "endAt": "2023-10-19T04:59+09:00",
+      "sources": [
+        "audit_oct23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
     },
     {
       "id": "2023-1019-archive-3",
@@ -2146,23 +2304,6 @@
       "verification": "single_secondary_source",
       "assetStatus": "pending",
       "displayStatus": "undecided"
-    },
-    {
-      "id": "2023-1019-audit-003",
-      "date": "2023-10-19",
-      "name": "プリバティ：バンケット・プリンセス",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
     },
     {
       "id": "2023-1019-seed-40",
@@ -2196,6 +2337,57 @@
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending"
+    },
+    {
+      "id": "2023-1020-coop-media-audit",
+      "date": "2023-10-20",
+      "name": "アルトアイゼン「P.S.I.D.」",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-10-20T12:00:00+09:00",
+      "endAt": "2023-10-22T23:59+09:00",
+      "sources": [
+        "audit_oct23b"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-1025-union-media-audit",
+      "date": "2023-10-25",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-10-25T12:00:00+09:00",
+      "endAt": null,
+      "sources": [
+        "audit_oct23b"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の終了日が開始日より前の誤記。終了は未確定。"
+    },
+    {
+      "id": "2023-1019-audit-003",
+      "date": "2023-11-01",
+      "name": "プリバティ：バンケット・プリンセス",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2023-11-01T00:00:00+09:00",
+      "endAt": "2023-11-30T23:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "timelineAudit",
+        "audit_oct23b"
+      ],
+      "datePrecision": "exact",
+      "notes": "10月19日告知の11月ミッションパス。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2023-1102-archive-4",
@@ -2474,17 +2666,20 @@
       "date": "2023-12-07",
       "name": "ブラン：ホワイトラビット",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2023-12-28T04:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "single_contemporary_source",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "audit_dec23"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。",
+      "startRule": "after_maintenance",
+      "endKind": "event_pass"
     },
     {
       "id": "2023-1207-seed-48",
@@ -2568,6 +2763,22 @@
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
     },
     {
+      "id": "2023-1208-solo-media-audit",
+      "date": "2023-12-08",
+      "name": "ソロレイド",
+      "category": "RAID",
+      "subtype": "solo",
+      "anniversary": false,
+      "startAt": "2023-12-08T12:00:00+09:00",
+      "endAt": "2023-12-15T04:59+09:00",
+      "sources": [
+        "audit_dec23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
       "id": "2023-1214-seed-52",
       "date": "2023-12-14",
       "name": "ミカ：スノーバディ",
@@ -2590,13 +2801,47 @@
       "subtype": "solo",
       "anniversary": false,
       "sources": [
-        "raidSupplement_dec13"
+        "raidSupplement_dec13",
+        "audit_dec23"
       ],
       "assetStatus": "pending",
       "startAt": "2023-12-14T12:00:00+09:00",
       "endAt": "2023-12-21T04:59+09:00",
+      "verification": "conflicting_source",
+      "notes": "当時の12月7日アップデート記事の開催日（ソロ12月8日・ユニオン12月22日）と不一致。旧候補として隔離し追加開催か誤記か確認する。",
+      "publishable": false
+    },
+    {
+      "id": "2023-1215-coop-media-audit",
+      "date": "2023-12-15",
+      "name": "ランドイーター[P.S.I.D.]",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2023-12-15T12:00:00+09:00",
+      "endAt": "2023-12-17T23:59+09:00",
+      "sources": [
+        "audit_dec23"
+      ],
       "verification": "single_contemporary_source",
-      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2023-1222-union-media-audit",
+      "date": "2023-12-22",
+      "name": "ユニオンレイド",
+      "category": "RAID",
+      "subtype": "union",
+      "anniversary": false,
+      "startAt": "2023-12-22T12:00:00+09:00",
+      "endAt": "2023-12-28T04:59+09:00",
+      "sources": [
+        "audit_dec23"
+      ],
+      "verification": "single_contemporary_source",
+      "assetStatus": "pending",
+      "notes": "当時記事の告知日時。終了は分精度。"
     },
     {
       "id": "2023-1228-archive-7",
@@ -2710,13 +2955,15 @@
       "subtype": "union",
       "anniversary": false,
       "sources": [
-        "raidSupplement_dec13"
+        "raidSupplement_dec13",
+        "audit_dec23"
       ],
       "assetStatus": "pending",
       "startAt": "2023-12-29T12:00:00+09:00",
       "endAt": "2024-01-04T04:59+09:00",
-      "verification": "single_contemporary_source",
-      "notes": "当時のパッチノート転載に基づく告知日時。終了は分精度。"
+      "verification": "conflicting_source",
+      "notes": "当時の12月7日アップデート記事の開催日（ソロ12月8日・ユニオン12月22日）と不一致。旧候補として隔離し追加開催か誤記か確認する。",
+      "publishable": false
     }
   ],
   "reviewQueue": [
