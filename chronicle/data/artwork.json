@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-05",
+  "note": "公式プレスリリース掲載画像の参照台帳。画像本体は未保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。",
+  "assets": {
+    "2023-0427-seed-6": {
+      "name": "OVER ZONE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-f5834288da15532d085806c3be2f5c20-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000096.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0427-seed-8": {
+      "name": "ドロシー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-7dd471b39d2ae67b2d0237c3f7c5c48e-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000096.000084968.html",
+      "crop": [
+        0.69,
+        0.35
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0427-seed-9": {
+      "name": "ライ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-67941f733262c5cb708f44fd1beb4a6d-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000096.000084968.html",
+      "crop": [
+        0.73,
+        0.36
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-costume-window-0427-1": {
+      "name": "アリス：スイートホーム",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-3945f568ef97ad3087be6347e8ec4fe2-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000096.000084968.html",
+      "crop": [
+        0.72,
+        0.33
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1102-seed-42": {
+      "name": "RED ASH",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-a6762c5a8105e68b1c9bb9b894d6fe70-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000142.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1102-seed-44": {
+      "name": "レッドフード",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-41b2c849d723d69b2a6ca2b9a6b330f9-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000142.000084968.html",
+      "crop": [
+        0.85,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1102-seed-45": {
+      "name": "スノーホワイト：イノセントデイズ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-ecea9e741390e75189684f7339b1967e-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000142.000084968.html",
+      "crop": [
+        0.73,
+        0.34
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-1102-audit-004": {
+      "name": "ドロシー：ノスタルジア",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-71675155bd92b0d797bb009a52ac751c-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000142.000084968.html",
+      "crop": [
+        0.68,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0425-seed-25": {
+      "name": "LAST KINGDOM",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-77439630ebc36d1790baa23495564d91-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000189.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0425-seed-27": {
+      "name": "クラウン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-c996edd19b6baebc9ea0dac3611c821b-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000189.000084968.html",
+      "crop": [
+        0.51,
+        0.22
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0425-seed-28": {
+      "name": "キロ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-9f6ec00526bbffc102a49fc66c14e90a-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000189.000084968.html",
+      "crop": [
+        0.57,
+        0.22
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1031-seed-65": {
+      "name": "OLD TALES",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-0773aeedf104a2abeb4839b46c39f1b7-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1031-seed-67": {
+      "name": "シンデレラ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-0f3e71fa8fd1e47221ac7fdf66581efc-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.68,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1107-seed-70": {
+      "name": "グレイブ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-e93888be96c160b9fca08508a9fc99c7-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.73,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-1031-seed-68": {
+      "name": "ラプンツェル：ピュアグレイス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-cd8e080314ac9d26113dbcb8194ecaab-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.76,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-1031-23": {
+      "name": "シンデレラ：ガラスのプリンセス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-613661a9b5825821dab4c36d88274ddc-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.8,
+        0.26
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-1031-26": {
+      "name": "紅蓮：ブラックシャドウ：ロンギングフラワー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-59f9b5f3824c7ad990af52fe0dd74a08-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.79,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-1031-25": {
+      "name": "イサベル：ハネムーンパーティー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-42e5aaeaa96a5fedf26bd79a05b267b1-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.78,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-costume-window-1031-24": {
+      "name": "D：キラーワイフ：シークレットパーティークリーナー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-a9950777fcbafa128adcba8ca53d2631-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.76,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0424-seed-24": {
+      "name": "UNBREAKABLE SPHERE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-e2f8f2a25d041eb09671130ae0cef5c9-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000049.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0424-seed-26": {
+      "name": "リトルマーメイド",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-1f4ebbea399cdba9326e9336a61a5f82-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000049.000145037.html",
+      "crop": [
+        0.69,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0501-seed-28": {
+      "name": "ミハラ：ボンディングチェーン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-872ddaf06530760edfc327fd1f537214-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000049.000145037.html",
+      "crop": [
+        0.66,
+        0.26
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0424-seed-27": {
+      "name": "モリー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-03d03955bf8f20fd476d1b7e8a498c07-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000049.000145037.html",
+      "crop": [
+        0.7,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0424-3": {
+      "name": "リトルマーメイド：アビスフラワー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-9e4a1ac01349610584e4bc65c6b25c91-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000049.000145037.html",
+      "crop": [
+        0.79,
+        0.32
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0424-5": {
+      "name": "グレイブ：ビューティフル・ユー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-7a3030f18610670c3020cc1b9543e104-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000049.000145037.html",
+      "crop": [
+        0.76,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0424-6": {
+      "name": "シンデレラ：ビューティフル・ミー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-849245fbc7b82253e96c5d5d72ac23be-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000049.000145037.html",
+      "crop": [
+        0.74,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-costume-window-0424-4": {
+      "name": "ミハラ：ボンディングチェーン：ペインイーター",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-ce249687a36ea6f82c7a4a4f5a2076b0-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000049.000145037.html",
+      "crop": [
+        0.85,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1030-seed-50": {
+      "name": "GODDESS FALL",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-6a70754d633fbf5fa0facb0b2bc9c8be-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1030-seed-52": {
+      "name": "ナユタ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-40110c44ad95e0e1cb66ac7ddbd42171-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000145037.html",
+      "crop": [
+        0.78,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1106-seed-54": {
+      "name": "リバーレリオ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-f787abb4b4231ef1c115730bd026ef91-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000145037.html",
+      "crop": [
+        0.78,
+        0.33
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1030-seed-53": {
+      "name": "チャイム",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-5f2e2146adbea586ffae28f389c8ea78-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000145037.html",
+      "crop": [
+        0.83,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1030-audit-013": {
+      "name": "レッドフード：レトロデイズ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-716283380a7d557efd57ba72964537c5-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000145037.html",
+      "crop": [
+        0.72,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1030-audit-012": {
+      "name": "ナユタ：無為",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-83ff74d9d24abb0f16a816ca593d7e0e-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000145037.html",
+      "crop": [
+        0.73,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1030-audit-015": {
+      "name": "クラウン：グロリアスフラワー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-1c60c373a965aea8dde8bcae1ddfd3f4-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000145037.html",
+      "crop": [
+        0.7,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1030-audit-014": {
+      "name": "リトルマーメイド：ビューティフルバブル",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-f2fd3839c95a1598a9020b52c47b8eae-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000145037.html",
+      "crop": [
+        0.76,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0423-seed-17": {
+      "name": "STAR ANIS",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-a9901379a9ddbc08601dd67cce8ef21b-2560x1440.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000118.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0423-seed-19": {
+      "name": "アニス：スター",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-cff9e78ac2ccf129fb7728212a18dee6-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000118.000145037.html",
+      "crop": [
+        0.54,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0430-seed-20": {
+      "name": "ネオン：ビジョン・アイ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-c01129be35b00bcbe6d0d949fd6351fc-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000118.000145037.html",
+      "crop": [
+        0.67,
+        0.32
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0430-supplement-3": {
+      "name": "アニス：スター：スターライト",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-98a71c8ae5890ce84e73abfda02703b9-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000118.000145037.html",
+      "crop": [
+        0.79,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0430-costume-tt-star": {
+      "name": "アニス：スター：T.T. STAR",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-28de41326f1b1855e014e2f03566cd09-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000118.000145037.html",
+      "crop": [
+        0.28,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    }
+  }
+}
