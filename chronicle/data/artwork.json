@@ -2401,6 +2401,255 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "元イベントの公式画像。"
+    },
+    "2025-0924-audit-040": {
+      "name": "エイダ・ウォン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-cad029d035d6e8fd5ff72fedfd0a5788-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000078.000145037.html",
+      "crop": [
+        0.5,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-1002-audit-041": {
+      "name": "ジル・バレンタイン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-710cf2b5cb217cd217ee3f785fc11b7e-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000078.000145037.html",
+      "crop": [
+        0.57,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2025-0924-audit-042": {
+      "name": "クレア・レッドフィールド",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-2d09912867af1990bacb2974d9e82e0f-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000078.000145037.html",
+      "crop": [
+        0.6,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2023-0921-archive-2": {
+      "name": "OVER ZONE（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-f5834288da15532d085806c3be2f5c20-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000096.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-0411-archive-6": {
+      "name": "RED ASH（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-a6762c5a8105e68b1c9bb9b894d6fe70-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000142.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-1017-archive-16": {
+      "name": "LAST KINGDOM（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-77439630ebc36d1790baa23495564d91-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000189.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2024-1226-archive-21": {
+      "name": "ALONE SURVIVOR（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/146/84968-146-1cd3733facda9a671c5db101c9a4e1da-1346x757.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000146.000084968.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2025-0101-seed-1": {
+      "name": "ラピ：レッドフード",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-0f814cab9fdd2dbb82b75bf73f4a1ca6-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000098.000145037.html",
+      "crop": [
+        0.72,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0101-seed-2": {
+      "name": "紅蓮：ブラックシャドウ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-1635c8a70ce917cf0095aa2ab1845d25-1379x776.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000156.000084968.html",
+      "crop": [
+        0.75,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0220-seed-12": {
+      "name": "アスカ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-53d265b3f7a7bb677b515743036ae31d-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.55,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0227-seed-14": {
+      "name": "レイ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-d93c480bd63125978161062fcb7b830d-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.59,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0227-seed-15": {
+      "name": "マリ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-5999ac54301adab180c9719502c59126-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html",
+      "crop": [
+        0.55,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0410-archive-6": {
+      "name": "OLD TALES（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-0773aeedf104a2abeb4839b46c39f1b7-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "20250424-costume_rerun-costumeaudit-1": {
+      "name": "アリス：スイートホーム",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-3945f568ef97ad3087be6347e8ec4fe2-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000096.000084968.html",
+      "crop": [
+        0.72,
+        0.33
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-0904-audit-034": {
+      "name": "ルピー：ウィンターショッパー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/66/84968-66-3b992a6e1e70646461ca27529545a0ed-560x995.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000066.000084968.html",
+      "crop": [
+        0.6,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "2025-1016-archive-14": {
+      "name": "UNBREAKABLE SPHERE（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-e2f8f2a25d041eb09671130ae0cef5c9-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000049.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2026-0409-archive-7": {
+      "name": "GODDESS FALL（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-6a70754d633fbf5fa0facb0b2bc9c8be-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000086.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "2026-0514-archive-9": {
+      "name": "MEMORIES TELLER（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-448cb9efa2c1ccb1c40c54c890c2698a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "元イベントの公式画像。"
+    },
+    "20260514-rerun-roster-audit-3": {
+      "name": "イヴ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-1b7293c77f8d2901d5d9d212bef813d2-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.56,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "20260521-rerun-roster-audit-4": {
+      "name": "レイヴン",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-0979f482cd6441a1fa911158572dcff7-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000055.000145037.html",
+      "crop": [
+        0.48,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
+    },
+    "20260723-costume_rerun-roster-audit-13": {
+      "name": "ドロシー：ノスタルジア",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-71675155bd92b0d797bb009a52ac751c-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "source": "https://prtimes.jp/main/html/rd/p/000000142.000084968.html",
+      "crop": [
+        0.68,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一キャラクター・衣装の公式画像。"
     }
   }
 }
