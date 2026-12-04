@@ -167,6 +167,18 @@
     "gapAudit_oct24jp": {
       "kind": "official",
       "url": "https://prtimes.jp/main/html/rd/p/000000021.000145037.html"
+    },
+    "costumeAudit_list": {
+      "kind": "secondary",
+      "url": "https://game8.jp/nikke/492199"
+    },
+    "costumeAudit_half24": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/april-25-2024-update-patch-notes/"
+    },
+    "costumeAudit_bunny24": {
+      "kind": "patch_note_republication",
+      "url": "https://nikke.gg/may-30-patch-notes/"
     }
   },
   "entries": [
@@ -596,27 +608,6 @@
       "assetStatus": "pending"
     },
     {
-      "id": "2024-costume-window-0222-3",
-      "date": "2024-02-22",
-      "datePrecision": "update_window_only",
-      "sourceWindow": {
-        "from": "2024-02-22",
-        "to": "2024-03-06"
-      },
-      "name": "エクシア：ゲーマーズ",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "sources": [
-        "costumeHistory"
-      ],
-      "verification": "needs_primary_verification",
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "notes": "資料の更新期間を探索用に記録。衣装の実際の販売開始日・復刻区分は未確認。公開用確定日として使用不可。"
-    },
-    {
       "id": "2024-0223-union-media-audit",
       "date": "2024-02-23",
       "name": "ユニオンレイド",
@@ -631,6 +622,26 @@
       "verification": "single_contemporary_source",
       "assetStatus": "pending",
       "notes": "当時記事の告知日時。終了は分精度。"
+    },
+    {
+      "id": "2024-costume-window-0222-3",
+      "date": "2024-03-01",
+      "datePrecision": "month_only",
+      "name": "エクシア：ゲーマーズ",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "sources": [
+        "costumeHistory",
+        "costumeAudit_list"
+      ],
+      "verification": "single_secondary_source",
+      "startAt": null,
+      "endAt": null,
+      "assetStatus": "pending",
+      "notes": "月次パスの対象月を確認。月初日は仮の並べ替え用で、個別の正確な開始時刻・日付は一次告知待ち。",
+      "endKind": "mission_pass",
+      "publishable": false
     },
     {
       "id": "2024-0307-archive-5",
@@ -1157,68 +1168,40 @@
       "date": "2024-04-25",
       "name": "モダニア：セカンド・アフェクション",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "single_contemporary_source",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "costumeAudit_half24"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "開始日は確認済み。転載記事の終了年が2023と誤記されているため終了日を未確定とする。",
+      "startRule": "after_maintenance",
+      "endKind": "costume_gacha"
     },
     {
       "id": "2024-0425-audit-002",
       "date": "2024-04-25",
       "name": "スノーホワイト：ホワイトナイト",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-05-16T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "single_contemporary_source",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "costumeAudit_half24"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2024-0425-audit-003",
-      "date": "2024-04-25",
-      "name": "ディーゼル：ミッドナイトストロベリー",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2024-0425-audit-004",
-      "date": "2024-04-25",
-      "name": "クラウン：ネイキッドキング",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "event_pass",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0425-audit-022",
@@ -1336,6 +1319,44 @@
       "parentEventName": "LAST KINGDOM",
       "displayStatus": "undecided",
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+    },
+    {
+      "id": "2024-0425-audit-003",
+      "date": "2024-05-01",
+      "name": "ディーゼル：ミッドナイトストロベリー",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2024-05-01T00:00:00+09:00",
+      "endAt": "2024-05-31T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "timelineAudit",
+        "costumeAudit_half24"
+      ],
+      "datePrecision": "exact",
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "mission_pass"
+    },
+    {
+      "id": "2024-0425-audit-004",
+      "date": "2024-05-02",
+      "name": "クラウン：ネイキッドキング",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2024-05-02T05:00:00+09:00",
+      "endAt": "2024-05-16T04:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "timelineAudit",
+        "costumeAudit_half24"
+      ],
+      "datePrecision": "exact",
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "costume_gacha"
     },
     {
       "id": "2024-0502-solo-patch",
@@ -1474,34 +1495,20 @@
       "date": "2024-05-30",
       "name": "メアリー：メディカルラビット",
       "category": "NIKKE",
-      "subtype": "costume_unverified",
+      "subtype": "new_costume",
       "anniversary": false,
       "startAt": null,
-      "endAt": null,
+      "endAt": "2024-06-20T04:59:59+09:00",
       "assetStatus": "pending",
-      "verification": "needs_primary_verification",
+      "verification": "single_contemporary_source",
       "sources": [
-        "timelineAudit"
+        "timelineAudit",
+        "costumeAudit_bunny24"
       ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
-    },
-    {
-      "id": "2024-0530-audit-006",
-      "date": "2024-05-30",
-      "name": "フォルクヴァン：モイストラビット",
-      "category": "NIKKE",
-      "subtype": "costume_unverified",
-      "anniversary": false,
-      "startAt": null,
-      "endAt": null,
-      "assetStatus": "pending",
-      "verification": "needs_primary_verification",
-      "sources": [
-        "timelineAudit"
-      ],
-      "datePrecision": "update_window_only",
-      "notes": "更新履歴の掲載期間を探索用に記録。実際の入手開始日を要照合。"
+      "datePrecision": "exact",
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "event_pass",
+      "startRule": "after_maintenance"
     },
     {
       "id": "2024-0530-audit-024",
@@ -1562,16 +1569,20 @@
       "sources": [
         "timeline",
         "miniGuideAudit",
-        "timelineAudit"
+        "timelineAudit",
+        "costumeAudit_bunny24"
       ],
-      "verification": "needs_primary_verification",
+      "verification": "single_contemporary_source",
       "startAt": null,
       "endAt": null,
       "assetStatus": "pending",
       "displayStatus": "undecided",
       "aliases": [
-        "MOG 2.0"
-      ]
+        "MOG 2.0",
+        "MOG E.X."
+      ],
+      "permanent": true,
+      "startRule": "after_maintenance"
     },
     {
       "anniversary": false,
@@ -1590,6 +1601,40 @@
       "parentEventName": "GOLDEN COIN RUSH",
       "displayStatus": "undecided",
       "notes": "親イベント開始日を候補とする。個別の開始時刻・常設化日を要照合。"
+    },
+    {
+      "id": "20240531-coop-costumeaudit-1",
+      "date": "2024-05-31",
+      "name": "ハーベスター H.S.T.A.",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2024-05-31T12:00:00+09:00",
+      "endAt": "2024-06-02T23:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_bunny24"
+      ],
+      "verification": "single_contemporary_source"
+    },
+    {
+      "id": "2024-0530-audit-006",
+      "date": "2024-06-01",
+      "name": "フォルクヴァン：モイストラビット",
+      "category": "NIKKE",
+      "subtype": "new_costume",
+      "anniversary": false,
+      "startAt": "2024-06-01T00:00:00+09:00",
+      "endAt": "2024-06-30T23:59:59+09:00",
+      "assetStatus": "pending",
+      "verification": "single_contemporary_source",
+      "sources": [
+        "timelineAudit",
+        "costumeAudit_bunny24"
+      ],
+      "datePrecision": "exact",
+      "notes": "当時の告知で販売期間を確認。",
+      "endKind": "mission_pass"
     },
     {
       "id": "2024-0606-seed-34",
@@ -1621,6 +1666,21 @@
       "assetStatus": "pending",
       "verification": "single_contemporary_source",
       "notes": "当時のパッチノート転載で確認した告知日時。未取得の終了はnull。"
+    },
+    {
+      "id": "20240614-coop-costumeaudit-2",
+      "date": "2024-06-14",
+      "name": "アルトアイゼン P.S.I.D.",
+      "category": "RAID",
+      "subtype": "coop",
+      "anniversary": false,
+      "startAt": "2024-06-14T12:00:00+09:00",
+      "endAt": "2024-06-16T23:59:59+09:00",
+      "assetStatus": "pending",
+      "sources": [
+        "costumeAudit_bunny24"
+      ],
+      "verification": "single_contemporary_source"
     },
     {
       "id": "2024-0620-archive-10",
