@@ -23,311 +23,235 @@
   },
   "sources": {
     "timeline": {
-      "kind": "community",
-      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
+      "kind": "community"
     },
     "eventOverview": {
-      "kind": "secondary",
-      "url": "https://nikke.gg/event-overview/"
+      "kind": "secondary"
     },
     "game8Events": {
-      "kind": "secondary",
-      "url": "https://game8.jp/nikke/561068"
+      "kind": "secondary"
     },
     "raidArchive": {
-      "kind": "secondary",
-      "url": "https://nikkehub.com/ja/raids/archive"
+      "kind": "secondary"
     },
     "minigameIndex": {
-      "kind": "secondary",
-      "url": "https://gamevika.com/ja/nikke/events"
+      "kind": "secondary"
     },
     "persona": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/august-13-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "sep3": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/september-3-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "sep17": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/september-17-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "oct8": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/october-8-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "oct29": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/october-29-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "anniv": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/en-US/THE-BATTLE-FOR-HUMANITYS-FUTURE-ESCALATES-AS-GODDESS-OF-VICTORY-NIKKE-"
+      "kind": "official"
     },
     "dec3": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000150.000145037.html"
+      "kind": "official"
     },
     "dec3media": {
-      "kind": "media",
-      "url": "https://news.denfaminicogamer.jp/news/261203h"
+      "kind": "media"
     },
     "dec3summary": {
-      "kind": "community",
-      "url": "https://teapawt.net/nikkepedia_jp/status/2127334375310463179"
+      "kind": "community"
     },
     "latest": {
-      "kind": "secondary",
-      "url": "https://nikkehub.com/ja"
+      "kind": "secondary"
     },
     "nov19": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000149.000145037.html"
+      "kind": "official"
     },
     "star": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/ja-JP/NIKKESTAR-ANIS"
+      "kind": "official"
     },
     "starPatch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/april-23-update-patchnotes/"
+      "kind": "patch_note_republication"
     },
     "miniGuide": {
-      "kind": "secondary",
-      "url": "https://gamewith.jp/nikke/article/show/489727"
+      "kind": "secondary"
     },
     "aprFool": {
-      "kind": "secondary",
-      "url": "https://metammo.com/nikke-guide/updates"
+      "kind": "secondary"
     },
     "star2": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/ja-JP/NIKKE35STAR-ANISPART"
+      "kind": "official"
     },
     "personaPress": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/GODDESS-OF-VICTORY-NIKKE-LATEST-COLLABORATION-VERSION-PERSONA-ON-FRONT"
+      "kind": "official"
     },
     "greatVillain": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/ja-JP/NIKKEGREAT-VILLAIN-UNION-"
+      "kind": "official"
     },
     "coinRush": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/ja-JP/NIKKECOIN-RUSH-SHOWDOWN-C"
+      "kind": "official"
     },
     "raid2026": {
-      "kind": "secondary",
-      "url": "https://nikkehub.com/ja/raids/archive?year=2026"
+      "kind": "secondary"
     },
     "raid2026ko": {
-      "kind": "secondary",
-      "url": "https://nikkehub.com/raids/archive?year=2026"
+      "kind": "secondary"
     },
     "raidSupplement_archive": {
-      "kind": "secondary",
-      "url": "https://nikkehub.com/en/raids/archive"
+      "kind": "secondary"
     },
     "costumeHistory": {
-      "kind": "community",
-      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
+      "kind": "community"
     },
     "verifiedPatch_apr9": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/april-9-2026-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_jun11": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/june-11-2026-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_jul2": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/july-2-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "archiveChronology": {
       "kind": "secondary",
-      "url": "https://www.long-life-tour.com/how-to-play-event-archive-in-nikke/",
       "note": "アーカイブ実装日とメモリーフィルム開催期間表を参照。元イベントの別表には年・日付誤記があるため採用しない。"
     },
     "timelineAudit": {
       "kind": "community",
-      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html",
       "note": "更新履歴の8月10日版を閲覧。衣装は更新期間のみ記載される場合がある。"
     },
     "fourVideo": {
-      "kind": "official",
-      "url": "https://www.youtube.com/watch?v=5XpP5C9kFAY"
+      "kind": "official"
     },
     "fourPatch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/october-29-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "fourGuide": {
-      "kind": "secondary",
-      "url": "https://gamewith.jp/nikke/article/show/579902"
+      "kind": "secondary"
     },
     "fourOfficial": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/ja-JP/NIKKE4MARIA-n-"
+      "kind": "official"
     },
     "audit_soloHub": {
-      "kind": "secondary",
-      "url": "https://nikkehub.com/ja/raids/archive?kind=solo"
+      "kind": "secondary"
     },
     "audit_unionHub": {
-      "kind": "secondary",
-      "url": "https://nikkehub.com/ja/raids/archive?kind=union"
+      "kind": "secondary"
     },
     "matis26": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/ja-JP/NIKKEPROJECT-MATIS-"
+      "kind": "official"
     },
     "marianCostume": {
-      "kind": "official",
-      "url": "https://www.youtube.com/watch?v=nJg2r2-zHik"
+      "kind": "official"
     },
     "lycoris": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000107.000145037.html"
+      "kind": "official"
     },
     "lycorisGuide": {
-      "kind": "secondary",
-      "url": "https://gamewith.jp/nikke/article/show/543113"
+      "kind": "secondary"
     },
     "arkRanger": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/ja-JP/NIKKEARK-RANGER"
+      "kind": "official"
     },
     "recentBanners": {
       "kind": "secondary_patch_summary",
-      "url": "https://nikkers.cc/updates",
       "note": "2026年7月時点の一覧。メンテ終了予定時刻は実績と見なさない。"
     },
     "may14Patch": {
-      "kind": "secondary_patch_summary",
-      "url": "https://nikkers.cc/updates/2026-05-14"
+      "kind": "secondary_patch_summary"
     },
     "june11Patch": {
-      "kind": "secondary_patch_summary",
-      "url": "https://nikkers.cc/updates/2026-06-11"
+      "kind": "secondary_patch_summary"
     },
     "july2Patch": {
-      "kind": "secondary_patch_summary",
-      "url": "https://nikkers.cc/updates/2026-07-02"
+      "kind": "secondary_patch_summary"
     },
     "july23Patch": {
-      "kind": "secondary_patch_summary",
-      "url": "https://nikkers.cc/updates/2026-07-23"
+      "kind": "secondary_patch_summary"
     },
     "costumeAudit_summer26": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000127.000145037.html"
+      "kind": "official"
     },
     "costumeAudit_half26": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/april-23-update-patchnotes/"
+      "kind": "patch_note_republication"
     },
     "newYearOfficial": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000098.000145037.html"
+      "kind": "official"
     },
     "newYearPatch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/december-30-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "christmas26Patch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/december-3-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "christmas26Detail": {
-      "kind": "contemporary_media",
-      "url": "https://article.yahoo.co.jp/detail/2ca2537f09b63f0b33e8c6d5a6aff6103ff0fbeb"
+      "kind": "contemporary_media"
     },
     "audit26_jan15": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/january-15-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_jan29": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/january-29-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_feb12": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/february-12-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_mar5": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/march-5-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_mar19": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/march-19-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_fools": {
-      "kind": "contemporary_media",
-      "url": "https://www.gamer.ne.jp/news/202604010006"
+      "kind": "contemporary_media"
     },
     "audit26_apr9": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/april-9-2026-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_apr23": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/april-23-update-patchnotes/"
+      "kind": "patch_note_republication"
     },
     "audit26_may14": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/may-14-update-patchnotes/"
+      "kind": "patch_note_republication"
     },
     "audit26_may28": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/may-28-2026-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_jun11": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/june-11-2026-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_jul2": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/july-2-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_jul23": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/july-23-2026-update-project-matis/"
+      "kind": "patch_note_republication"
     },
     "audit26_aug13": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/august-13-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_persona": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/en-US/GODDESS-OF-VICTORY-NIKKE-LATEST-COLLABORATION-VERSION-PERSONA-ON-FRONT"
+      "kind": "official"
     },
     "audit26_sep3": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/september-3-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_sep17": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/september-17-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_oct8": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/october-8-patch-notes-summary/"
+      "kind": "patch_note_republication"
     },
     "audit26_oct29": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/october-29-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_nov19": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/november-19-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit26_starpart2": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/ja-JP/NIKKE35STAR-ANISPART"
+      "kind": "official"
     }
   },
   "entries": [

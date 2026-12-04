@@ -23,432 +23,326 @@
   },
   "sources": {
     "timeline": {
-      "kind": "community",
-      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
+      "kind": "community"
     },
     "eventOverview": {
-      "kind": "secondary",
-      "url": "https://nikke.gg/event-overview/"
+      "kind": "secondary"
     },
     "game8Events": {
-      "kind": "secondary",
-      "url": "https://game8.jp/nikke/561068"
+      "kind": "secondary"
     },
     "raidArchive": {
-      "kind": "secondary",
-      "url": "https://nikkehub.com/ja/raids/archive"
+      "kind": "secondary"
     },
     "minigameIndex": {
-      "kind": "secondary",
-      "url": "https://gamevika.com/ja/nikke/events"
+      "kind": "secondary"
     },
     "eva": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/august-22-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "footstep": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/ja-JP/NIKKEFOOTSTEP-WALK-RUN"
+      "kind": "official"
     },
     "miniWiki": {
-      "kind": "community",
-      "url": "https://wikiwiki.jp/kedama-ketsu/minigame"
+      "kind": "community"
     },
     "raidSupplement_dec28": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/patch-notes-december-28/"
+      "kind": "patch_note_republication"
     },
     "raidSupplement_july": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/july-25-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "raidSupplement_aug": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/august-22-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "costumeHistory": {
-      "kind": "community",
-      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
+      "kind": "community"
     },
     "verifiedPatch_feb5": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/february-5-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_mar7": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/march-7-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_mar21": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/march-21-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_apr25": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/april-25-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_may30": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/may-30-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_jul4": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/july-4-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_sep19": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/september-19-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_oct3": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/october-3-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_nov7": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/november-7-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_dec5": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/december-5-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "verifiedPatch_dec26": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/december-26-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "archiveChronology": {
       "kind": "secondary",
-      "url": "https://www.long-life-tour.com/how-to-play-event-archive-in-nikke/",
       "note": "アーカイブ実装日とメモリーフィルム開催期間表を参照。元イベントの別表には年・日付誤記があるため採用しない。"
     },
     "timelineAudit": {
       "kind": "community",
-      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html",
       "note": "更新履歴の8月10日版を閲覧。衣装は更新期間のみ記載される場合がある。"
     },
     "miniGuideAudit": {
-      "kind": "secondary",
-      "url": "https://gamewith.jp/nikke/article/show/489727"
+      "kind": "secondary"
     },
     "audit_jan24": {
-      "kind": "media",
-      "url": "https://www.famitsu.com/news/202401/08330426.html"
+      "kind": "media"
     },
     "audit_feb24": {
-      "kind": "media",
-      "url": "https://www.famitsu.com/news/202402/19335005.html"
+      "kind": "media"
     },
     "audit_apr24": {
-      "kind": "media",
-      "url": "https://www.famitsu.com/news/202404/08338910.html"
+      "kind": "media"
     },
     "half24": {
-      "kind": "publisher_press_republication",
-      "url": "https://yoyaku-top10.jp/pc/blogs/MTQwNg"
+      "kind": "publisher_press_republication"
     },
     "dark24": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000193.000084968.html"
+      "kind": "official"
     },
     "garden24": {
-      "kind": "publisher_press_republication",
-      "url": "https://www.4gamer.net/games/456/G045622/20241121005/"
+      "kind": "publisher_press_republication"
     },
     "ice24": {
-      "kind": "publisher_press_republication",
-      "url": "https://appmedia.jp/news/78358334"
+      "kind": "publisher_press_republication"
     },
     "gapAudit_jun24": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/article/202406/8255"
+      "kind": "contemporary_media"
     },
     "gapAudit_oct24": {
-      "kind": "patch_note_republication",
-      "url": "https://earlygg.com/news/goddess-of-victory-nikke-october-updates-revealed"
+      "kind": "patch_note_republication"
     },
     "gapAudit_oct24jp": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000021.000145037.html"
+      "kind": "official"
     },
     "costumeAudit_list": {
-      "kind": "secondary",
-      "url": "https://game8.jp/nikke/492199"
+      "kind": "secondary"
     },
     "costumeAudit_half24": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/april-25-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "costumeAudit_bunny24": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/may-30-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "officialOldTales": {
       "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000026.000145037.html",
       "note": "2024年10月31日公式日本語プレスリリース本文確認"
     },
     "patchOldTales": {
       "kind": "patch_note_republication",
-      "url": "https://nikke.gg/october-31-update-patch-notes/",
       "note": "本文確認。日本語公式発表にない協同作戦・日程を補完"
     },
     "clayOfficial": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000197.000084968.html"
+      "kind": "official"
     },
     "clayPatch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/june-20-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "solo19Cancellation": {
-      "kind": "media_with_official_post",
-      "url": "https://dengekionline.com/article/202411/23031"
+      "kind": "media_with_official_post"
     },
     "solo19Reopen": {
-      "kind": "media_with_official_post",
-      "url": "https://dengekionline.com/article/202411/23996"
+      "kind": "media_with_official_post"
     },
     "oct17Patch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/october-17-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "newyear24Patch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/patch-notes-december-28/"
+      "kind": "patch_note_republication"
     },
     "newyear24JP": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/news/202312/25329370.html"
+      "kind": "contemporary_media"
     },
     "newyear24Prydwen": {
-      "kind": "patch_note_republication",
-      "url": "https://blog.prydwen.gg/2023/12/25/nikke-scarlet-modernia-banners/"
+      "kind": "patch_note_republication"
     },
     "audit24_ny": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000156.000084968.html"
+      "kind": "official"
     },
     "audit24_jan11": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/january-11-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_jan25": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000164.000084968.html"
+      "kind": "official"
     },
     "audit24_jan25detail": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/news/202401/22331965.html"
+      "kind": "contemporary_media"
     },
     "audit24_feb5": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000168.000084968.html"
+      "kind": "official"
     },
     "audit24_feb5detail": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/news/202402/01333242.html"
+      "kind": "contemporary_media"
     },
     "audit24_feb5ade": {
-      "kind": "contemporary_media",
-      "url": "https://www.4gamer.net/games/456/G045622/20240205024/"
+      "kind": "contemporary_media"
     },
     "audit24_dessert": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/february-5-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_feb22": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/february-22-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_mar7": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/march-7-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_reZero": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000174.000084968.html"
+      "kind": "official"
     },
     "audit24_reZeroJP": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/news/202403/18337560.html"
+      "kind": "contemporary_media"
     },
     "audit24_reZeroMini": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/recipe-for-you/"
+      "kind": "patch_note_republication"
     },
     "audit24_reZeroDates": {
-      "kind": "contemporary_media",
-      "url": "https://s.animeanime.jp/article/2024/03/21/83472.html"
+      "kind": "contemporary_media"
     },
     "audit24_fools": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/news/202404/01338465.html"
+      "kind": "contemporary_media"
     },
     "audit24_foolsGuide": {
-      "kind": "contemporary_media",
-      "url": "https://gamewith.jp/nikke/article/show/443502"
+      "kind": "contemporary_media"
     },
     "audit24_apr11": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000182.000084968.html"
+      "kind": "official"
     },
     "audit24_apr11patch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/april-11-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_apr25": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/april-25-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_apr25JP": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/article/202404/3060"
+      "kind": "contemporary_media"
     },
     "audit24_may16": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/may-16-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_may30": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/may-30-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_minisoda": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/gold-coin-rush-lost-relic-locations/"
+      "kind": "patch_note_republication"
     },
     "audit24_jul4": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000200.000084968.html"
+      "kind": "official"
     },
     "audit24_jul4JP": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/article/202407/9468"
+      "kind": "contemporary_media"
     },
     "audit24_jul4Patch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/july-4-2024-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_jul25": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/article/202407/11662"
+      "kind": "contemporary_media"
     },
     "audit24_jul25live": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/article/202407/11975"
+      "kind": "contemporary_media"
     },
     "audit24_jul25Patch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/july-25-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_aug8": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/article/202408/13550"
+      "kind": "contemporary_media"
     },
     "audit24_aug8Patch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/august-8-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_eva": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000014.000145037.html"
+      "kind": "official"
     },
     "audit24_evaIP": {
-      "kind": "contemporary_media",
-      "url": "https://www.eva-info.jp/22269"
+      "kind": "contemporary_media"
     },
     "audit24_evaPatch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/august-22-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_evaJP": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/article/202408/14671"
+      "kind": "contemporary_media"
     },
     "audit24_sep19": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000016.000145037.html"
+      "kind": "official"
     },
     "audit24_sep19JP": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/article/202409/17855"
+      "kind": "contemporary_media"
     },
     "audit24_sep19Guide": {
-      "kind": "contemporary_media",
-      "url": "https://gamewith.jp/nikke/article/show/464346"
+      "kind": "contemporary_media"
     },
     "audit24_oct3": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/article/202410/19845"
+      "kind": "contemporary_media"
     },
     "audit24_oct3Patch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/october-3-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_oct17": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/october-17-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_nov21": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000029.000145037.html"
+      "kind": "official"
     },
     "audit24_volume": {
-      "kind": "official",
-      "url": "https://www.youtube.com/watch?v=9c3-LEc6WUY"
+      "kind": "official"
     },
     "audit24_dec5": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/december-5-update-patch-notes/"
+      "kind": "patch_note_republication"
     },
     "audit24_dec26": {
-      "kind": "official",
-      "url": "https://press.levelinfinite.com/ja-JP/NIKKEFOOTSTEP-WALK-RUN"
+      "kind": "official"
     },
     "audit24_dec26JP": {
-      "kind": "contemporary_media",
-      "url": "https://www.famitsu.com/article/202412/28921"
+      "kind": "contemporary_media"
     },
     "audit24_evaPassDates": {
-      "kind": "contemporary_media",
-      "url": "https://volx.jp/nikke-eva-collaboration-costume-skin/"
+      "kind": "contemporary_media"
     },
     "audit24_iceJP": {
-      "kind": "contemporary_media",
-      "url": "https://dengekionline.com/article/202412/26482"
+      "kind": "contemporary_media"
     },
     "audit24_poli": {
-      "kind": "contemporary_media",
-      "url": "https://volx.jp/nikke-costume-cheer-up-police/"
+      "kind": "contemporary_media"
     },
     "finalPoliTW": {
-      "kind": "official",
-      "url": "https://nikke.hotcool.tw/News_detail-81"
+      "kind": "official"
     },
     "finalPoliGuide": {
-      "kind": "media_with_official_post",
-      "url": "https://volx.jp/nikke-costume-cheer-up-police/"
+      "kind": "media_with_official_post"
     },
     "finalReiJP": {
-      "kind": "media_with_official_post",
-      "url": "https://dengekionline.com/article/202408/14592"
+      "kind": "media_with_official_post"
     },
     "finalMariJP": {
-      "kind": "media_with_official_post",
-      "url": "https://dengekionline.com/article/202408/14614"
+      "kind": "media_with_official_post"
     },
     "finalMariPlay": {
-      "kind": "contemporary_media",
-      "url": "https://dengekionline.com/article/202409/15290"
+      "kind": "contemporary_media"
     },
     "finalEvaIP": {
-      "kind": "official",
-      "url": "https://www.eva-info.jp/22269"
+      "kind": "official"
     },
     "finalUnionTW": {
-      "kind": "official",
-      "url": "https://nikke.hotcool.tw/News_detail-109"
+      "kind": "official"
     },
     "finalUnionPlay": {
-      "kind": "contemporary_gameplay",
-      "url": "https://www.youtube.com/watch?v=r6qvuQRAKLM"
+      "kind": "contemporary_gameplay"
     }
   },
   "entries": [

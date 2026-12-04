@@ -14,125 +14,95 @@
   "sources": {
     "launch": {
       "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000059.000084968.html",
       "date": "2022-11-14"
     },
     "helm": {
-      "kind": "media",
-      "url": "https://www.famitsu.com/news/202211/14282709.html"
+      "kind": "media"
     },
     "noCaller": {
-      "kind": "secondary",
-      "url": "https://gamerch.com/nikke/508472"
+      "kind": "secondary"
     },
     "firstCoop": {
-      "kind": "media_with_official_post",
-      "url": "https://dengekionline.com/articles/159433/"
+      "kind": "media_with_official_post"
     },
     "postpone": {
-      "kind": "media_with_official_post",
-      "url": "https://dengekionline.com/articles/158226/"
+      "kind": "media_with_official_post"
     },
     "nov24": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000063.000084968.html"
+      "kind": "official"
     },
     "nov24detail": {
-      "kind": "media",
-      "url": "https://gameo.jp/nikke/1042"
+      "kind": "media"
     },
     "nov24famitsu": {
-      "kind": "media_with_official_post",
-      "url": "https://www.famitsu.com/news/202211/21283640.html"
+      "kind": "media_with_official_post"
     },
     "dec8": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000066.000084968.html"
+      "kind": "official"
     },
     "dec8detail": {
-      "kind": "media_with_official_post",
-      "url": "https://gameo.jp/nikke/1781"
+      "kind": "media_with_official_post"
     },
     "dec20": {
-      "kind": "media",
-      "url": "https://dengekionline.com/articles/164902/"
+      "kind": "media"
     },
     "dec29": {
-      "kind": "official",
-      "url": "https://prtimes.jp/main/html/rd/p/000000070.000084968.html"
+      "kind": "official"
     },
     "dec29detail": {
-      "kind": "media_with_official_post",
-      "url": "https://www.famitsu.com/news/202212/26288014.html"
+      "kind": "media_with_official_post"
     },
     "julia": {
-      "kind": "media",
-      "url": "https://dengekionline.com/articles/166218/"
+      "kind": "media"
     },
     "timeline": {
-      "kind": "community",
-      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html"
+      "kind": "community"
     },
     "wiki": {
-      "kind": "community",
-      "url": "https://nikke.wikiru.jp/"
+      "kind": "community"
     },
     "noCaller2": {
-      "kind": "community",
-      "url": "https://w.atwiki.jp/nikkegg/pages/205.html"
+      "kind": "community"
     },
     "maxwell": {
-      "kind": "media_with_official_post",
-      "url": "https://www.animatetimes.com/news/details.php?id=1670533724"
+      "kind": "media_with_official_post"
     },
     "diesel": {
-      "kind": "secondary",
-      "url": "https://www.apprentice-prince.net/nikke/45488/"
+      "kind": "secondary"
     },
     "costumes": {
-      "kind": "secondary",
-      "url": "https://game8.jp/nikke/492199"
+      "kind": "secondary"
     },
     "launchRoster": {
-      "kind": "media",
-      "url": "https://www.famitsu.com/news/202211/04281372.html"
+      "kind": "media"
     },
     "miniWiki": {
-      "kind": "community",
-      "url": "https://wikiwiki.jp/kedama-ketsu/minigame"
+      "kind": "community"
     },
     "timelineAudit": {
       "kind": "community",
-      "url": "https://w.atwiki.jp/nikkepedia/pages/356.html",
       "note": "更新履歴の8月10日版を閲覧。衣装は更新期間のみ記載される場合がある。"
     },
     "miniGuideAudit": {
-      "kind": "secondary",
-      "url": "https://gamewith.jp/nikke/article/show/489727"
+      "kind": "secondary"
     },
     "earlyWiki": {
-      "kind": "community",
-      "url": "https://nikke.wikiru.jp/"
+      "kind": "community"
     },
     "launchRosterDates": {
-      "kind": "secondary",
-      "url": "https://gachatracker.app/games/nikke/characters/"
+      "kind": "secondary"
     },
     "launchCount": {
-      "kind": "contemporary_media",
-      "url": "https://dengekionline.com/articles/157223/"
+      "kind": "contemporary_media"
     },
     "launchOfficial": {
-      "kind": "official",
-      "url": "https://tencentjapan.com/pressrelease/893/"
+      "kind": "official"
     },
     "launchCostumeArchive": {
-      "kind": "secondary",
-      "url": "https://npc-jail.pages.dev/nikke/archive/timeline"
+      "kind": "secondary"
     },
     "heroPatch": {
-      "kind": "patch_note_republication",
-      "url": "https://nikke.gg/update-on-november-24/"
+      "kind": "patch_note_republication"
     }
   },
   "entries": [
