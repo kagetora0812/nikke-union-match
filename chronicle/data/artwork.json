@@ -3556,6 +3556,126 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0115-seed-2": {
+      "name": "SIN EDITOR",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/100/145037-100-5c9ccf14cc8664050fceebd227ff62a0-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0115-seed-3": {
+      "name": "レーベル",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/100/145037-100-a2da930063b9810bf914e07e710fafac-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.65,
+        0.27
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0129-seed-4": {
+      "name": "FATAL MAID",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/101/145037-101-eb97bf45938e5409499e25a45d7ae7a8-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0129-seed-5": {
+      "name": "ベルベット",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/101/145037-101-f3b039a43a402d8f5fae500cc26b9dc0-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.46,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0409-seed-14": {
+      "name": "GOOD WORLD",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/113/145037-113-57b726b2ef7e2b5ad3702f9fed26a685-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0409-seed-16": {
+      "name": "シラツル",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/113/145037-113-897becc0521700f4fab2b88c4eb6799c-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.7,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0514-seed-21": {
+      "name": "B-SIDE IDOL",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/121/145037-121-4127f77177f41a7eab81cc7eb06ae20f-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0514-seed-22": {
+      "name": "ミント",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/121/145037-121-7daba392af6db9a69ee7450b0a208a4e-1920x1080.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.77,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0528-seed-23": {
+      "name": "BITTER SPICE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/122/145037-122-52a1f913c54fde09e6729694af59fc25-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0528-seed-24": {
+      "name": "プリカ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/122/145037-122-bad173032dd744553c56470b2d5896d5-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.45,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0611-seed-25": {
+      "name": "ARK RANGER",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/124/145037-124-ad437ddb7f73f0b3e927c83c17b67cdc-1920x1080.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0611-seed-26": {
+      "name": "アークレンジャー・ブラック",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/124/145037-124-56cbe55051923e4179243e41daf79efc-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.4,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
