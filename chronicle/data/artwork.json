@@ -426,8 +426,9 @@
         0.5,
         0.5
       ],
-      "status": "existing_preview_reference_not_rechecked",
-      "usage": "rights_not_confirmed"
+      "status": "image_viewed",
+      "usage": "rights_not_confirmed",
+      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "2026-1029-seed-38": {
       "name": "マリアン：クイーン",
@@ -436,8 +437,9 @@
         0.55,
         0.24
       ],
-      "status": "existing_preview_reference_not_rechecked",
-      "usage": "rights_not_confirmed"
+      "status": "image_viewed",
+      "usage": "rights_not_confirmed",
+      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "2026-1105-seed-40": {
       "name": "紅蓮：神殺",
@@ -446,8 +448,9 @@
         0.69,
         0.34
       ],
-      "status": "existing_preview_reference_not_rechecked",
-      "usage": "rights_not_confirmed"
+      "status": "image_viewed",
+      "usage": "rights_not_confirmed",
+      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "2026-1029-seed-39": {
       "name": "ラプンツェル：サンクチュアリ",
@@ -456,8 +459,9 @@
         0.5,
         0.26
       ],
-      "status": "existing_preview_reference_not_rechecked",
-      "usage": "rights_not_confirmed"
+      "status": "image_viewed",
+      "usage": "rights_not_confirmed",
+      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "2026-1119-seed-41": {
       "name": "SKY ON THE ROCK",
@@ -466,8 +470,9 @@
         0.5,
         0.5
       ],
-      "status": "existing_preview_reference_not_rechecked",
-      "usage": "rights_not_confirmed"
+      "status": "image_viewed",
+      "usage": "rights_not_confirmed",
+      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "2026-1119-seed-42": {
       "name": "スカイ",
@@ -476,8 +481,9 @@
         0.59,
         0.33
       ],
-      "status": "existing_preview_reference_not_rechecked",
-      "usage": "rights_not_confirmed"
+      "status": "image_viewed",
+      "usage": "rights_not_confirmed",
+      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "2026-1203-seed-46": {
       "name": "A.C.P.U.! HO HO HOLD IT!",
@@ -486,8 +492,9 @@
         0.5,
         0.5
       ],
-      "status": "existing_preview_reference_not_rechecked",
-      "usage": "rights_not_confirmed"
+      "status": "image_viewed",
+      "usage": "rights_not_confirmed",
+      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "2026-1203-seed-47": {
       "name": "ブレッディ：サンタシュトーレン",
@@ -496,8 +503,9 @@
         0.78,
         0.19
       ],
-      "status": "existing_preview_reference_not_rechecked",
-      "usage": "rights_not_confirmed"
+      "status": "image_viewed",
+      "usage": "rights_not_confirmed",
+      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "2026-1210-seed-59": {
       "name": "キリ：ブラインドルドルフ",
@@ -506,8 +514,9 @@
         0.55,
         0.3
       ],
-      "status": "existing_preview_reference_not_rechecked",
-      "usage": "rights_not_confirmed"
+      "status": "image_viewed",
+      "usage": "rights_not_confirmed",
+      "note": "2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "2026-1203-seed-50": {
       "name": "ロザンナ：ヴェイルド・ピオニー",
@@ -4249,9 +4258,9 @@
         0.5,
         0.5
       ],
-      "status": "publisher_image_link_verified_display_pending",
+      "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "運営元の2024年3月7日公式告知のイベント画像リンクを確認。画像本体の直接取得に失敗したため表示未確認。"
+      "note": "運営元の2024年3月7日公式告知のイベント画像リンクを確認。画像本体の直接取得に失敗したため表示未確認。 2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "2025-0424-archive-7": {
       "name": "KILL THE LORD（アーカイブ追加）",
@@ -4260,9 +4269,9 @@
         0.5,
         0.5
       ],
-      "status": "publisher_image_link_verified_display_pending",
+      "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "運営元の2024年3月7日公式告知のイベント画像リンクを確認。画像本体の直接取得に失敗したため表示未確認。元イベントの画像を再利用。"
+      "note": "運営元の2024年3月7日公式告知のイベント画像リンクを確認。画像本体の直接取得に失敗したため表示未確認。元イベントの画像を再利用。 2026年12月5日に画像本体のHTTP取得・内容の目視確認済み。"
     },
     "20221104-new_character-roster-audit-1": {
       "name": "アドミ",
