@@ -5632,6 +5632,160 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-1123-audit-006": {
+      "name": "ノワール：ブラックラビット",
+      "url": "https://img.game8.jp/9060398/fcff204abb2151613dcc62eba165a8b5.jpeg/show",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "2026-1203-seed-52": {
+      "name": "ノワール：ブラックラビット",
+      "url": "https://img.game8.jp/9060398/fcff204abb2151613dcc62eba165a8b5.jpeg/show",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "2024-0101-costume-move-010": {
+      "name": "リター：キュートサンフラワー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_47.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "20250424-costume_rerun-costumeaudit-2": {
+      "name": "リター：キュートサンフラワー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_47.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "2023-costume-window-0803-11": {
+      "name": "リター：フィッシュガード",
+      "url": "https://img.atwiki.jp/nikkepedia/attach/227/1494/%E3%83%AA%E3%82%BF%E3%83%BC%EF%BC%9A%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%82%AC%E3%83%BC%E3%83%89.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "20250717-costume_rerun-gapaudit-11": {
+      "name": "リター：フィッシュガード",
+      "url": "https://img.atwiki.jp/nikkepedia/attach/227/1494/%E3%83%AA%E3%82%BF%E3%83%BC%EF%BC%9A%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%82%AC%E3%83%BC%E3%83%89.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "2023-0222-milk-extreme-fighter": {
+      "name": "ミルク：エクストリームファイター",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_17.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "2023-0330-yuni-lovely-pink": {
+      "name": "ユニ：ラブリーピンク",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_21.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "2023-costume-window-0720-10": {
+      "name": "ヤン：サンライズマーケット",
+      "url": "https://static.dotgg.gg/nikke/costumes/201_1.webp",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "20250717-costume_rerun-gapaudit-13": {
+      "name": "ヤン：サンライズマーケット",
+      "url": "https://static.dotgg.gg/nikke/costumes/201_1.webp",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "20260702-costume_rerun-costumeaudit-2": {
+      "name": "ヤン：サンライズマーケット",
+      "url": "https://static.dotgg.gg/nikke/costumes/201_1.webp",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "2022-1208-maiden-costume": {
+      "name": "メイデン：シークレットナース",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_8.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "2024-costume-window-0321-6": {
+      "name": "レム：ピュアブロッサム",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_55.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "2024-costume-window-0321-7": {
+      "name": "レム：ハンディメイド",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_56.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
     }
   }
 }
