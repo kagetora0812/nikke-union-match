@@ -5038,6 +5038,424 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "英語公式XのNIKKEペルソナコラボ新キャラクター紹介画像。元画像を閲覧確認。"
+    },
+    "2022-1104-audit-001": {
+      "name": "ラピ：ホワイトプロミス",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_3.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-costume-window-0706-9": {
+      "name": "ラピ：クラシックバカンス",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_30.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2022-1104-audit-002": {
+      "name": "ネオン：ブリングバレット",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_2.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2022-1208-emma-darling-red": {
+      "name": "エマ：ダーリンレッド",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_5.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2025-1204-winter-audit-3": {
+      "name": "エマ：ダーリンレッド",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_5.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-costume-window-0601-5": {
+      "name": "エマ：オフィスセラピー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_25.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "20260423-costume_rerun-costumeaudit-10": {
+      "name": "エマ：オフィスセラピー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_25.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-0201-privaty-government-normal": {
+      "name": "プリバティ：ガバメントノーマル",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_13.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-1019-audit-003": {
+      "name": "プリバティ：バンケット・プリンセス",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_42.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-0201-signal-dramatic-choco": {
+      "name": "シグナル：ドラマチックチョコ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_14.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2022-1208-exia-costume": {
+      "name": "エクシア：メリー・ナードデー",
+      "url": "https://img.game8.jp/7510413/7aef84c15bb903929138198483e17521.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2024-costume-window-0222-3": {
+      "name": "エクシア：ゲーマーズ",
+      "url": "https://img.game8.jp/9583350/8c375db16f2fc4f974825f05dd873f1a.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2024-costume-window-0321-4": {
+      "name": "エミリア：クラムジーメイド",
+      "url": "https://img.game8.jp/9773160/a59ae4943ef8fb2bde4843835904fe0f.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2024-costume-window-0321-5": {
+      "name": "エミリア：スプリングブリーズ",
+      "url": "https://img.game8.jp/9773155/2d792a82fb5a207be7062d90d4d5d943.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2024-0101-costume-move-009": {
+      "name": "ギロチン：ダークトレーサー",
+      "url": "https://img.game8.jp/9205199/99f210278abecbf45bcef3084863f391.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2026-0101-winter-audit-6": {
+      "name": "ギロチン：ダークトレーサー",
+      "url": "https://img.game8.jp/9205199/99f210278abecbf45bcef3084863f391.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2024-0425-audit-004": {
+      "name": "クラウン：ネイキッドキング",
+      "url": "https://img.game8.jp/9960737/19f0a816f1aa562225229ef1d8c5c75b.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2026-1119-seed-44": {
+      "name": "クラウン：ネイキッドキング",
+      "url": "https://img.game8.jp/9960737/19f0a816f1aa562225229ef1d8c5c75b.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2024-costume-window-0725-10": {
+      "name": "ナガ：エレガンスデート",
+      "url": "https://img.game8.jp/10285243/e032e7a96d26bff77f33950c73f18610.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-0330-novel-penguin-holmes": {
+      "name": "ノベル：ペンギンホームズ",
+      "url": "https://img.game8.jp/7875019/22c835fefcbe0a4d3b4a2383426c54c5.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-costume-window-0921-17": {
+      "name": "ノベル：ディテクティブナース",
+      "url": "https://img.game8.jp/8824533/9bd53e00a28e17fa37a2787c97eec64b.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-costume-window-0427-2": {
+      "name": "バイパー：トキシックラビット",
+      "url": "https://img.game8.jp/7966568/bebabfb34521cef4d303b5315a1724dd.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2022-1208-brid-costume": {
+      "name": "ブリッド：クラシックワーカー",
+      "url": "https://img.game8.jp/7510387/eb38412ce1bac94331f9dabf8f92b49c.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-costume-window-0615-7": {
+      "name": "プリム：レイジーサマー",
+      "url": "https://img.game8.jp/8288620/859e266513142c13d5d72d974fec215f.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "20250717-costume_rerun-gapaudit-12": {
+      "name": "プリム：レイジーサマー",
+      "url": "https://img.game8.jp/8288620/859e266513142c13d5d72d974fec215f.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "20230901-new_costume-nier-1": {
+      "name": "ブリッド：ブラックムーン",
+      "url": "https://img.game8.jp/8593094/0d5868c8c1a8b3036662c9f612783ae8.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "20260423-costume_rerun-costumeaudit-11": {
+      "name": "ブリッド：ブラックムーン",
+      "url": "https://img.game8.jp/8593094/0d5868c8c1a8b3036662c9f612783ae8.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-1207-audit-007": {
+      "name": "ブラン：ホワイトラビット",
+      "url": "https://img.game8.jp/9126167/35d9d0f793242f96975bd228de36d3d4.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2026-1203-seed-53": {
+      "name": "ブラン：ホワイトラビット",
+      "url": "https://img.game8.jp/9126167/35d9d0f793242f96975bd228de36d3d4.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-0101-helm-chandelier-light": {
+      "name": "ヘルム：シャンデリアライト",
+      "url": "https://img.game8.jp/7597376/ceb1ee04bbaf5f8585019c44832f1135.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2026-0101-winter-audit-5": {
+      "name": "ヘルム：シャンデリアライト",
+      "url": "https://img.game8.jp/7597376/ceb1ee04bbaf5f8585019c44832f1135.png/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2023-costume-window-0615-6": {
+      "name": "ペッパー：オーシャンビタミン",
+      "url": "https://img.game8.jp/8201365/43bb9577e60a981b7b9ee31a6a19961c.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "20250717-costume_rerun-gapaudit-10": {
+      "name": "ペッパー：オーシャンビタミン",
+      "url": "https://img.game8.jp/8201365/43bb9577e60a981b7b9ee31a6a19961c.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "20260702-costume_rerun-costumeaudit-1": {
+      "name": "ペッパー：オーシャンビタミン",
+      "url": "https://img.game8.jp/8201365/43bb9577e60a981b7b9ee31a6a19961c.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2024-1205-audit-012": {
+      "name": "ベスティー：アークメイジ",
+      "url": "https://img.game8.jp/10786474/3207e9d84d4b20a8d81ffd54f774db3b.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2025-1204-winter-audit-4": {
+      "name": "ベスティー：アークメイジ",
+      "url": "https://img.game8.jp/10786474/3207e9d84d4b20a8d81ffd54f774db3b.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2022-1208-poli-costume": {
+      "name": "ポリ：スイートホリック",
+      "url": "https://img.game8.jp/7510261/656a58ebbabd340797fe99bc8c76c3a2.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
+    },
+    "2024-costume-window-0411-9": {
+      "name": "ポリ：チアーアップ・ポリス",
+      "url": "https://img.game8.jp/9802316/a08097347fb1ec240e4c724d97225528.jpeg/show",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装一覧の名称と通常時立ち絵を照合。復刻の場合も同一衣装の画像。"
     }
   }
 }
