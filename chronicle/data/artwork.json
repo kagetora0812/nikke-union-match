@@ -4180,6 +4180,28 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "同一衣装の初実装時の公式画像。"
+    },
+    "2024-0307-seed-13": {
+      "name": "KILL THE LORD",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/171/84968-171-fdd05686f5107c5c03ef6ccaed7f889b-609x1083.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "publisher_image_link_verified_display_pending",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "運営元の2024年3月7日公式告知のイベント画像リンクを確認。画像本体の直接取得に失敗したため表示未確認。"
+    },
+    "2025-0424-archive-7": {
+      "name": "KILL THE LORD（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/171/84968-171-fdd05686f5107c5c03ef6ccaed7f889b-609x1083.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "publisher_image_link_verified_display_pending",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "運営元の2024年3月7日公式告知のイベント画像リンクを確認。画像本体の直接取得に失敗したため表示未確認。元イベントの画像を再利用。"
     }
   }
 }
