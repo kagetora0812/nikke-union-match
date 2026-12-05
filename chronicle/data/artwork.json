@@ -9114,6 +9114,17 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2024年12月の公式クリスマス放送で紹介されたハードモードの説明スライド。画像本体を目視確認。"
+    },
+    "2025-1010-coop-supp": {
+      "name": "ゲートキーパー III",
+      "url": "https://i0.wp.com/nikke.gamerstand.net/wp-content/uploads/2025/10/SrlbD-v__KkNBXff.jpglarge.jpg?resize=700%2C394",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "公式Xの2025年10月10日～12日協同作戦告知画像の転載。開催日・ボス名・画像本体を目視確認。"
     }
   }
 }
