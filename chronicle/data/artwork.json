@@ -3807,6 +3807,125 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "同一ミニゲームの元公式画像を再利用。"
+    },
+    "2026-0611-archive-11": {
+      "name": "BOOM！THE GHOST！（アーカイブ追加）",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-2c2ffad0f0283afd20479cfc86186a28-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一イベントの元公式画像を再利用。"
+    },
+    "20260702-costume_rerun-costumeaudit-6": {
+      "name": "トーブ：サンブレイズ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-63ece3b844d164d06160fdf261e882e3-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.8,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一衣装の元公式画像を再利用。"
+    },
+    "20260702-rerun-roster-audit-11": {
+      "name": "ドロシー：セレンディピティ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-bf23a9edb4b6499e070bb98e0d383d14-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.71,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一ニケの元公式画像を再利用。"
+    },
+    "20260709-rerun-roster-audit-12": {
+      "name": "エレグ：ブーム・アンド・ショック",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-945394ec33fb4d5c86b864749e08c8c2-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.65,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一ニケの元公式画像を再利用。"
+    },
+    "20250220-rerun-dec04-8": {
+      "name": "葛城ミサト",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-bdcc80fa296788bdeb1695fb868dd305-1080x1920.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.7,
+        0.21
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一SRキャラクター（ミサト／葛城ミサト）の初出公式画像を再利用。"
+    },
+    "2025-0130-supplement-1": {
+      "name": "PIRATE CAFE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/39/145037-39-6a47459f8b62b1433e889f6ff9558604-1053x2700.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0702-event_minigame-3": {
+      "name": "ISLAND BREAKER",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/126/145037-126-86d7193aa9f079a1276bb975fadc2332-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "公式夏記念SP放送の告知素材。"
+    },
+    "2025-0424-event_minigame-6": {
+      "name": "Bubble March",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/48/145037-48-503c8625f27c446fa4f5cfeb1e930da3-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "公式2.5周年特別生放送の告知素材。"
+    },
+    "2025-1030-event_minigame-8": {
+      "name": "REBUILD : EDEN",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-d0b9b0c22de44aa1fdbebd0a44743e37-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-0409-arcade_addition-1": {
+      "name": "REBUILD : EDEN",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-d0b9b0c22de44aa1fdbebd0a44743e37-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一ミニゲームの元公式画像を再利用。"
+    },
+    "2026-0813-seed-33": {
+      "name": "PERSONA ON FRONTLINE",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/130/145037-130-3b6962f5c91561d4fbaa0ad6ab77de73-2560x1440.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "公式コラボ開催決定告知の画像。"
     }
   }
 }
