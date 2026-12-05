@@ -9191,6 +9191,39 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "NieR:Automataコラボ第3回協同作戦の2023年9月17日掲載攻略記事。ゲートキーパーIIIの開催回ゲーム画面を目視確認。"
+    },
+    "2025-0926-coop-supp": {
+      "name": "ゲートキーパー I Z.E.U.S.",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/4ba038cc-b46a-4384-be7a-6ba4fb4111dc.jpeg?height=1080&width=1920",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "公式コミュニティBlablaLinkの2025年9月26日～28日協同作戦告知。公式投稿・期間・ボス名・画像本体を目視確認。"
+    },
+    "2026-0220-coop-supp": {
+      "name": "ゲートキーパー II",
+      "url": "https://i.ytimg.com/vi/-aoPyQ0dAd8/maxresdefault.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2026年2月22日公開の当該協同作戦プレイ動画のサムネイル（ゲーム画面、投稿者の短い文字入り。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0227-coop-supp": {
+      "name": "ゲートキーパー III",
+      "url": "https://i.ytimg.com/vi/-Yv_QczOlAI/maxresdefault.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2026年2月28日公開の当該協同作戦プレイ動画のサムネイル（ゲーム画面、投稿者の短い文字入り。公式告知ではない）。画像本体を目視確認。"
     }
   }
 }
