@@ -7673,6 +7673,149 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "該当のバースト投票機能のゲーム内画面（実装当時の画面とは限らない）。画像本体を目視確認。"
+    },
+    "2022-1222-audit-004": {
+      "name": "スペシャルアリーナ実装",
+      "url": "https://img.gamewith.jp/img/2bd998b7266ad4ef5042f641a653d004.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "スペシャルアリーナのゲーム内画面。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2024-0111-audit-016": {
+      "name": "シミュレーションルーム：オーバークロック（ベータ）",
+      "url": "https://img.gamewith.jp/img/877288dcf5ae6219f5f5695fa29ca8d9.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "オーバークロックのゲーム内画面。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "20241119-system_update-oldtales-3": {
+      "name": "シミュレーションルーム：オーバークロック（シーズン2）",
+      "url": "https://img.gamewith.jp/img/877288dcf5ae6219f5f5695fa29ca8d9.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "オーバークロックのゲーム内画面。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2024-0425-audit-023": {
+      "name": "クイック面談機能",
+      "url": "https://img.gamewith.jp/img/b1007f4c594c3806bb11c87f0ab60919.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "クイック面談のゲーム内画面。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2024-0822-audit-028": {
+      "name": "企業装備合成装置実装",
+      "url": "https://img.gamewith.jp/img/b933d55701d21c56905622d18aa1380a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "企業装備の再合成機能の画面。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2025-0116-audit-022": {
+      "name": "簡単シミュレーション機能",
+      "url": "https://img.gamewith.jp/img/c8be84401f5fefdba575733979960061.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "クイックシミュレーションのゲーム内画面。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2025-1030-system-10": {
+      "name": "ヘキサコード（ベータ）",
+      "url": "https://img.gamewith.jp/img/1f9edea34a8bd291a1d852140b7e7c9d.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ヘキサコードのボード画面。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2025-1030-system-9": {
+      "name": "地上コンテンツ（ベータ）",
+      "url": "https://img.gamewith.jp/img/bd67f31d874afc24b5e36da8fcf7a5c9.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "地上コンテンツのベータ版探索画面。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2023-0112-audit-012": {
+      "name": "ロストセクター12・13・EX-03追加",
+      "url": "https://img.gamewith.jp/img/79e5dce9ad7182abef18b1b15ce5e01a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当範囲内のセクター12のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2023-0427-audit-013": {
+      "name": "ロストセクター14・15・EX-04・EX-05追加",
+      "url": "https://img.gamewith.jp/img/3094966e035022326bb95908d8e075ac.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当範囲内のセクター14のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2023-0720-audit-014": {
+      "name": "ロストセクター16・17追加",
+      "url": "https://img.gamewith.jp/img/bd2262609189ef6d1a8cbb47514804fd.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当範囲内のセクター16のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2023-1102-audit-015": {
+      "name": "ロストセクター18・EX-06追加",
+      "url": "https://img.gamewith.jp/img/5875335f59f6109477f87491012fb19f.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当範囲内のセクターEX-6のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2025-1030-audit-029": {
+      "name": "ロストセクターEX-13・EX-14追加",
+      "url": "https://img.gamewith.jp/img/4f77b4a9ffd39d368cfb38cde4ca1ac8.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当範囲内のセクターEX-13のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
     }
   }
 }
