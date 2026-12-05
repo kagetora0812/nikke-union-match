@@ -4796,6 +4796,237 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-42": {
+      "name": "ヤン",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/yan_full.webp",
+      "crop": [
+        0.51,
+        0.12
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-43": {
+      "name": "ユルハ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/yulha_full.webp",
+      "crop": [
+        0.53,
+        0.13
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-47": {
+      "name": "デルタ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/delta_full.webp",
+      "crop": [
+        0.48,
+        0.13
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-48": {
+      "name": "エーテル",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/ether_full.webp",
+      "crop": [
+        0.49,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-49": {
+      "name": "ミカ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/mica_full.webp",
+      "crop": [
+        0.5,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-5": {
+      "name": "センチ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/centi_full.webp",
+      "crop": [
+        0.48,
+        0.13
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-50": {
+      "name": "ミハラ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/mihara_full.webp",
+      "crop": [
+        0.5,
+        0.12
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-55": {
+      "name": "iDOLL・オーシャン",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/idoll-ocean_full.webp",
+      "crop": [
+        0.49,
+        0.13
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-56": {
+      "name": "iDOLL・サン",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/idoll-sun_full.webp",
+      "crop": [
+        0.49,
+        0.16
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-57": {
+      "name": "プロダクト08",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/product-08_full.webp",
+      "crop": [
+        0.53,
+        0.13
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-58": {
+      "name": "プロダクト12",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/product-12_full.webp",
+      "crop": [
+        0.46,
+        0.12
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-59": {
+      "name": "プロダクト23",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/product-23_full.webp",
+      "crop": [
+        0.49,
+        0.15
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-6": {
+      "name": "クロウ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/crow_full.webp",
+      "crop": [
+        0.53,
+        0.11
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-60": {
+      "name": "ソルジャーEG",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/soldier-eg_full.webp",
+      "crop": [
+        0.51,
+        0.15
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-61": {
+      "name": "ソルジャーFA",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/soldier-fa_full.webp",
+      "crop": [
+        0.53,
+        0.15
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "20221104-new_character-roster-audit-62": {
+      "name": "ソルジャーOW",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/soldier-ow_full.webp",
+      "crop": [
+        0.5,
+        0.17
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "2023-0112-quency": {
+      "name": "クエンシー",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/quency_full.webp",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "2023-0208-soda": {
+      "name": "ソーダ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/soda_full.webp",
+      "crop": [
+        0.49,
+        0.15
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "2024-0321-seed-16": {
+      "name": "エミリア",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/emilia_full.webp",
+      "crop": [
+        0.55,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "2026-0813-supplement-4": {
+      "name": "新島真（QUEEN）",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/queen-makoto_full.webp",
+      "crop": [
+        0.5,
+        0.14
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "2026-0820-supplement-6": {
+      "name": "天城雪子",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/yukiko_full.webp",
+      "crop": [
+        0.5,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
     }
   }
 }
