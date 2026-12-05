@@ -9378,6 +9378,17 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2025年12月のTERMINUS TICKETイベント攻略記事掲載のゲーム内AZXマップ画像。日本語の「ログインスタンプ」（今日のメニュー）入口を目視確認。TRAIN PAMPHLETの報酬一覧・専用告知バナーそのものではなく、当該イベントのログイン報酬アクセス地点を示す代替実画面。"
+    },
+    "2024-0321-audit-021": {
+      "name": "アリーナクイック戦闘",
+      "url": "https://raw.githubusercontent.com/kagetora0812/nikke-union-match/main/chronicle/assets/artwork/arena-quick.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_game_screen_preview_rights_not_confirmed",
+      "note": "2026年5月25日公開のデイリー実演動画 0DDJQL_xSH0 の02:40プレビュー。SPECIAL ARENAのバトル開始確認画面、青色のクイック切替スイッチ及び戦闘開始ボタンを含む実画面。動画ではアリーナの日課が進行。2024年実装時の告知画像ではなく後年の操作画面。小さなプレビューのため文字は不鮮明。確認画面を切り出し。"
     }
   }
 }
