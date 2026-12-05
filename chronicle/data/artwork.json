@@ -4301,6 +4301,28 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "公式英語Xのサービス開始前の紹介画像。"
+    },
+    "2023-0112-guilty": {
+      "name": "ギルティ",
+      "url": "https://pbs.twimg.com/media/FmzeCYOaMAAELRV.jpg",
+      "crop": [
+        0.5,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "韓国公式X（2023年1月）キャラクター紹介画像。検索結果で画像と配信アカウントを照合。"
+    },
+    "20221104-new_character-roster-audit-9": {
+      "name": "ドレイク",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1594133446900736000/pu/img/_xlKSG8Z0tJMVNHO.jpg",
+      "crop": [
+        0.4,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "英語公式Xのキャラクター紹介動画サムネイル（2022年11月）。検索結果で画像と配信アカウントを照合。"
     }
   }
 }
