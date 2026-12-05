@@ -8696,6 +8696,237 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "第46回ユニオンレイドのボス一覧に掲載されたCrystal Armorの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+    },
+    "2023-0224-coop-gatekeeper": {
+      "name": "ゲートキーパー",
+      "url": "https://lh3.googleusercontent.com/bfp-dni_BKuz5EUwZHpnFnM9OAc3jcMoDxjEY3njp0Ec2X8gxLZjMZ2p3EB9Abf0pIpvWdsymemHDF6fqyYBkzGfh3KPj7UwQBz7H8GD_gk",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "チェンソーマンコラボの協同作戦3日程が同じ告知画像で紹介されているため共用。画像本体を目視確認。"
+    },
+    "2023-0303-coop-gatekeeper": {
+      "name": "ゲートキーパー",
+      "url": "https://lh3.googleusercontent.com/bfp-dni_BKuz5EUwZHpnFnM9OAc3jcMoDxjEY3njp0Ec2X8gxLZjMZ2p3EB9Abf0pIpvWdsymemHDF6fqyYBkzGfh3KPj7UwQBz7H8GD_gk",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "チェンソーマンコラボの協同作戦3日程が同じ告知画像で紹介されているため共用。画像本体を目視確認。"
+    },
+    "2023-0310-coop-gatekeeper": {
+      "name": "ゲートキーパー",
+      "url": "https://lh3.googleusercontent.com/bfp-dni_BKuz5EUwZHpnFnM9OAc3jcMoDxjEY3njp0Ec2X8gxLZjMZ2p3EB9Abf0pIpvWdsymemHDF6fqyYBkzGfh3KPj7UwQBz7H8GD_gk",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "チェンソーマンコラボの協同作戦3日程が同じ告知画像で紹介されているため共用。画像本体を目視確認。"
+    },
+    "2023-1020-coop-media-audit": {
+      "name": "アルトアイゼン「P.S.I.D.」",
+      "url": "https://enikk.app/bosses/full_mbg001_psid.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該作戦で発表されたP.S.I.D.形態のボス代表画像（ゲーム内素材）。画像本体を目視確認。"
+    },
+    "20240614-coop-costumeaudit-2": {
+      "name": "アルトアイゼン P.S.I.D.",
+      "url": "https://enikk.app/bosses/full_mbg001_psid.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該作戦で発表されたP.S.I.D.形態のボス代表画像（ゲーム内素材）。画像本体を目視確認。"
+    },
+    "2023-0112-audit-011": {
+      "name": "解放システム実装",
+      "url": "https://img.gamewith.jp/img/dcebe9a502c8134be104066e9fd86f9a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2024-0307-audit-018": {
+      "name": "プロフィールフレーム機能実装",
+      "url": "https://img.gamewith.jp/img/718ce1c78f5540b7a06d9ee2b88a3e64.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2024-0704-audit-025": {
+      "name": "称号システム実装",
+      "url": "https://www.long-life-tour.com/wp-content/uploads/2024/07/nikke-defeat-blacksmith-within-30seconds_001-461x1024.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2024-0822-audit-027": {
+      "name": "迎撃戦（異常個体）実装",
+      "url": "https://cimg.kgl-systems.io/camion/files/famitsu/14940/ac86f2634ffceba6f4a24db263861e0d0.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2024-0822-audit-029": {
+      "name": "カスタムロックキー実装",
+      "url": "https://volx.jp/wp-content/uploads/2024/08/nikke-custom-lock-key-2.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2024-0919-audit-030": {
+      "name": "面談図鑑システム実装",
+      "url": "https://img.gamewith.jp/img/9c9857c387962bcb1883b7246c68160f.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2024-1031-audit-031": {
+      "name": "BONUS RECRUIT実装",
+      "url": "https://volx.jp/wp-content/uploads/2025/02/nikke-bonus-recruit-4.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2025-0807-audit-027": {
+      "name": "ソロレイドミュージアム実装",
+      "url": "https://img.gamewith.jp/img/8c9b00e8eddd2fe9f3be986b519d07db.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2025-1204-audit-030": {
+      "name": "ストーリーライン実装",
+      "url": "https://cdn.gamemeca.com/trees/0001/784/791/gm691582_261204_nikke_weekly_4.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2026-1029-audit-005": {
+      "name": "VOLT TRIP",
+      "url": "https://img.gamewith.jp/img/1356ce4059c09d236873aff082338a05.PNG",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2026-1029-audit-010": {
+      "name": "チャンピオンアリーナ正式オープン",
+      "url": "https://img.gamewith.jp/img/5505b72e624ac8c2b7ca041b256f6ccf.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
+    },
+    "2024-0222-audit-017": {
+      "name": "ロストセクター19・20追加",
+      "url": "https://i.ytimg.com/vi/bA0vErLjuVc/hqdefault.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
+    },
+    "2024-0725-audit-026": {
+      "name": "ロストセクター22・EX-08追加",
+      "url": "https://i.ytimg.com/vi/qHQl63J3JOw/hqdefault.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
+    },
+    "2024-1031-audit-032": {
+      "name": "ロストセクター23・24追加",
+      "url": "https://i.ytimg.com/vi/vcbpnKj5eAk/hqdefault.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
+    },
+    "2025-0220-audit-023": {
+      "name": "ロストセクター25・EX-09追加",
+      "url": "https://i.ytimg.com/vi/efGGGb63qRw/hqdefault.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
+    },
+    "2025-0807-audit-028": {
+      "name": "ロストセクターEX-11・EX-12追加",
+      "url": "https://i.ytimg.com/vi/Ev9kNh-xmxM/hqdefault.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
     }
   }
 }
