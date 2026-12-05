@@ -4246,6 +4246,61 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "英語公式Xのアーカイブ機能実装告知。"
+    },
+    "2023-0119-viper": {
+      "name": "バイパー",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1615635131082874883/pu/img/NB78WAYMC3ln_Fqq.jpg",
+      "crop": [
+        0.36,
+        0.26
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "公式英語Xのキャラクター紹介動画サムネイル。"
+    },
+    "2023-0112-sin": {
+      "name": "シン",
+      "url": "https://pbs.twimg.com/media/FnTnDH3aYAESn-y.jpg",
+      "crop": [
+        0.27,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "公式英語Xのスキル紹介。"
+    },
+    "2024-0328-seed-18": {
+      "name": "レム",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1769997271981080576/pu/img/UdXn9drKjMMJmvYO.jpg",
+      "crop": [
+        0.42,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "公式英語Xのキャラクター紹介動画サムネイル。"
+    },
+    "2023-0413-seed-4": {
+      "name": "D",
+      "url": "https://pbs.twimg.com/media/FtJ05w9WwAEoDZ0.jpg",
+      "crop": [
+        0.77,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "公式英語Xの募集告知。"
+    },
+    "20221104-new_character-roster-audit-52": {
+      "name": "ネオン",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1504623671381577746/pu/img/sizroaz9KGrKfFW8.jpg",
+      "crop": [
+        0.51,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "公式英語Xのサービス開始前の紹介画像。"
     }
   }
 }
