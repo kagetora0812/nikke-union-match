@@ -9334,6 +9334,39 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2025年2月28日公開の当日協同作戦配信サムネイル。ゲーム内のゲートキーパーII・DAY 01・アブノーマルニケ攻撃力/HP+10%とボス外観を目視確認。配信者のキャラクター・文字を含むため公式告知画像ではない。"
+    },
+    "2023-1102-audit-016": {
+      "name": "ニケ臨時合流機能実装",
+      "url": "https://raw.githubusercontent.com/kagetora0812/nikke-union-match/main/chronicle/assets/artwork/union-trial.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_game_screen_preview_rights_not_confirmed",
+      "note": "2026年8月13日公開の臨時合流ニケ（Maxwell: Ordinary Mechanic）射撃場実演動画 zFysiJdu0Os の00:50プレビュー。実際の射撃場編成画面と臨時合流用青色カードを確認。2023年実装時の画像ではなく、同じ機能の後年の実画面。低解像度。"
+    },
+    "2025-0327-audit-025": {
+      "name": "キャンペーン（ノーマル）クイック戦闘",
+      "url": "https://raw.githubusercontent.com/kagetora0812/nikke-union-match/main/chronicle/assets/artwork/campaign-quick.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_game_screen_preview_rights_not_confirmed",
+      "note": "2026年4月22日公開の韓国語初心者向け解説動画 jeXCXdRCPjY の36:10プレビュー。キャンペーンクイック戦闘の実際の操作画面を含む解説スライドを確認。2025年実装時の画像ではなく、同機能の後年の資料。低解像度。"
+    },
+    "2025-1230-winter-audit-8": {
+      "name": "UNTIL CLOSE",
+      "url": "https://raw.githubusercontent.com/kagetora0812/nikke-union-match/main/chronicle/assets/artwork/until-close.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_game_screen_preview_rights_not_confirmed",
+      "note": "2025年12月30日当日の配信 Kqs1F3kgRCw の03:50プレビューを確認。UNTIL CLOSEのログイン報酬画面と14日分の報酬枠が写る。画面部分のみ切り出し。低解像度。"
     }
   }
 }
