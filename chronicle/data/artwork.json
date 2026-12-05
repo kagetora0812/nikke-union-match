@@ -6969,6 +6969,611 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2023-0106-coop-land-eater": {
+      "name": "ランドイーター",
+      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ランドイーターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2023-0120-coop-nihilister": {
+      "name": "ニヒリスター",
+      "url": "https://img.gamewith.jp/img/fa73f650b6e0aff67c96c98df19fe2d3.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ニヒリスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2023-0519-coop-patch": {
+      "name": "ニヒリスター",
+      "url": "https://img.gamewith.jp/img/fa73f650b6e0aff67c96c98df19fe2d3.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ニヒリスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2025-1121-coop-supp": {
+      "name": "ランドイーター",
+      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ランドイーターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0116-coop-supp": {
+      "name": "ランドイーター",
+      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ランドイーターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0130-coop-supp": {
+      "name": "ジズ",
+      "url": "https://img.gamewith.jp/img/3bc72b8e22b8455e1d32308b3ba6451b.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ジズの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0925-coop-boss": {
+      "name": "ランドイーター",
+      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ランドイーターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1023-coop-supp": {
+      "name": "ニヒリスター",
+      "url": "https://img.gamewith.jp/img/fa73f650b6e0aff67c96c98df19fe2d3.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ニヒリスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1120-coop-supp": {
+      "name": "ランドイーター",
+      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ランドイーターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1204-seed-57": {
+      "name": "クリスタルチャンバー",
+      "url": "https://img.gamewith.jp/img/0cfa182c086e929c9976de4336fda4bf.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "クリスタルチャンバーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1218-seed-61": {
+      "name": "クラーケン",
+      "url": "https://img.gamewith.jp/img/b874d032e92d64a1a2fafc3eec7c0df0.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "クラーケンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2024-0321-seed-17": {
+      "name": "ラム",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/116_cz.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ラムの縦長全身画像。画像本体を目視確認。"
+    },
+    "2025-1204-winter-audit-6": {
+      "name": "AZX Service Time",
+      "url": "https://volx.jp/wp-content/uploads/2025/12/nikke-azx-service-time-kouryaku-2.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム内画面。画像本体を目視確認。"
+    },
+    "2026-0320-solo-35": {
+      "name": "ソロレイド シーズン35",
+      "url": "https://img.gamewith.jp/img/0cfa182c086e929c9976de4336fda4bf.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。クリスタルチャンバーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1210-seed-60": {
+      "name": "鉄甲コード",
+      "url": "https://img.gamewith.jp/img/445e178574b060dfee96495517adb241.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。ノスタルジアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2022-1118-coop-alteisen": {
+      "name": "アルトアイゼンMK.VI",
+      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アルトアイゼンMK.VIの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2022-1209-coop-grave-digger": {
+      "name": "グレイブディガー",
+      "url": "https://img.gamewith.jp/img/125f90c6f2972759a14ba06272bd4d91.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "グレイブディガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2022-1223-coop-storm-bringer": {
+      "name": "ストームブリンガー",
+      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2023-0203-coop-modernia": {
+      "name": "モダニア",
+      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2023-0602-coop-media-audit": {
+      "name": "アルトアイゼン",
+      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "20230616-coop-dec04-1": {
+      "name": "ストームブリンガー",
+      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "20230630-coop-dec04-2": {
+      "name": "トーカティブ",
+      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "トーカティブの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2023-0714-coop-media-audit": {
+      "name": "モダニア",
+      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2023-1006-coop-media-audit": {
+      "name": "ハーベスター",
+      "url": "https://img.gamewith.jp/img/747795e5a9695896660658ddaa375daf.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ハーベスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2023-1229-coop-supp": {
+      "name": "アルトアイゼン",
+      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "20241025-coop-gapaudit-3": {
+      "name": "トーカティブ",
+      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "トーカティブの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "20241122-coop-dec04-4": {
+      "name": "ハーベスター",
+      "url": "https://img.gamewith.jp/img/747795e5a9695896660658ddaa375daf.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ハーベスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "20241206-coop-dec04-6": {
+      "name": "モダニア",
+      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "20241220-coop-dec04-7": {
+      "name": "トーカティブ",
+      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "トーカティブの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2025-0103-coop-patch": {
+      "name": "アルトアイゼン",
+      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2025-0131-coop-supp": {
+      "name": "ブラックスミス",
+      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ブラックスミスの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "20250321-coop-gapaudit-3": {
+      "name": "アルトアイゼン",
+      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "20250725-coop-gapaudit-6": {
+      "name": "ブラックスミス",
+      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ブラックスミスの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "20250905-coop-gapaudit-7": {
+      "name": "ストームブリンガー",
+      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2025-1024-coop-supp": {
+      "name": "モダニア",
+      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2025-1107-coop-supp": {
+      "name": "ブラックスミス",
+      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ブラックスミスの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2025-1205-coop-supp": {
+      "name": "モダニア",
+      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2025-1219-coop-supp": {
+      "name": "ハーベスター",
+      "url": "https://img.gamewith.jp/img/747795e5a9695896660658ddaa375daf.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ハーベスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0102-coop-supp": {
+      "name": "トーカティブ",
+      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "トーカティブの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0206-coop-supp": {
+      "name": "モダニア",
+      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0313-coop-supp": {
+      "name": "ストームブリンガー",
+      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0327-coop-supp": {
+      "name": "トーカティブ",
+      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "トーカティブの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0410-coop-supp": {
+      "name": "ハーベスター",
+      "url": "https://img.gamewith.jp/img/747795e5a9695896660658ddaa375daf.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ハーベスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0424-coop-supp": {
+      "name": "ブラックスミス",
+      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ブラックスミスの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0508-coop-supp": {
+      "name": "アルトアイゼン",
+      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0522-coop-supp": {
+      "name": "ストームブリンガー",
+      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0619-coop-supp": {
+      "name": "モダニア",
+      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0703-coop-supp": {
+      "name": "ブラックスミス",
+      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ブラックスミスの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0717-coop-supp": {
+      "name": "ストームブリンガー",
+      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0731-coop-boss": {
+      "name": "アルトアイゼン",
+      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0911-coop-boss": {
+      "name": "ストームブリンガー",
+      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1009-coop-boss": {
+      "name": "モダニア",
+      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1106-coop-supp": {
+      "name": "ストームブリンガー",
+      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0528-solo-37": {
+      "name": "ソロレイド シーズン37",
+      "url": "https://img.gamewith.jp/img/899cde0d1eb80745e2f7d2fe7c7d75b3.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。ウルトラの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2025-1211-solo-supp": {
+      "name": "第32回 ソロレイド",
+      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
     }
   }
 }
