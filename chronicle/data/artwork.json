@@ -9268,6 +9268,28 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2023年9月10日公開、タイトルに9/8 NieR Collaboration Event 2st round、Gate Keeper IIと明記された協同作戦プレイ動画のゲーム画面サムネイル。開催回と画像本体を目視確認。公式告知ではない。"
+    },
+    "2025-0612-audit-026": {
+      "name": "協同作戦の通常・挑戦モード追加",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/34c74f54-d109-46fd-8394-a2f1ba241a49.png?height=530&width=729",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "実装翌日2025年6月13日の公式コミュニティ一般投稿に掲載されたNormal/Challenge選択のゲーム実機画面。機能と画像本体を目視確認。"
+    },
+    "20241031-system_update-oldtales-5": {
+      "name": "トライブタワー上限拡張（750→850階・企業650→750階）",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/117c5270-5bdb-4bf7-a34d-0e69e83e2c93.jpeg?height=1839&width=1169",
+      "crop": [
+        0.5,
+        0.42
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2026年3月11日公式コミュニティ一般投稿のトライブタワー850階クリア実機画面。2024年10月31日追加対象の850階に対応する後日の代表画像であり、当初の上限拡張告知画像ではない。画像本体を目視確認。"
     }
   }
 }
