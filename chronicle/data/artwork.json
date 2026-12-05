@@ -8135,6 +8135,292 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2月24日開催のボス一覧公式告知画像の転載。画像本体を目視確認。"
+    },
+    "20250321-union-gapaudit-2": {
+      "name": "ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2025/03/unionraid-20250121.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2025-0425-union-supp": {
+      "name": "ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2025/04/unionraid-20250425.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "20250530-union-dec04-4": {
+      "name": "第29回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2025/05/unionraid-20250530.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "20250711-union-dec04-5": {
+      "name": "第30回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2025/07/unionraid-20250711.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "20250808-union-dec04-6": {
+      "name": "第31回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2025/08/unionraid-20250808.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "20250905-union-dec04-7": {
+      "name": "ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2025/09/unionraid-20250905.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2025-1003-union-supp": {
+      "name": "ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2025/10/unionraid-20251003.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2025-1031-union-supp": {
+      "name": "ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2025/11/unionraid-20251031.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2025-1205-union-supp": {
+      "name": "第35回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2025/12/unionraid-20251205.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0102-union-supp": {
+      "name": "第36回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/01/unionraid-20260102.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0130-union-supp": {
+      "name": "第37回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/01/unionraid-20260130.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0306-union-supp": {
+      "name": "第38回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/03/unionraid-20260306.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0410-union-supp": {
+      "name": "第39回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/04/unionraid-20260410.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0515-union-supp": {
+      "name": "第40回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/05/unionraid-20260515.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0612-union-supp": {
+      "name": "第41回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/06/unionraid-20260612.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0710-union-supp": {
+      "name": "第42回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/07/unionraid-20260710.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0731-union-43": {
+      "name": "第43回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/08/unionraid-20260801.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0904-union-44": {
+      "name": "第44回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/09/unionraid-20260904.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1009-union-45": {
+      "name": "第45回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/10/unionraid-20261009.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1204-seed-56": {
+      "name": "第47回 ユニオンレイド",
+      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/12/unionraid-20261204.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+    },
+    "2024-0711-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://enikk.app/bosses/full_bbg004_golden.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第15シーズンのボス名と開催日に照合。ゴールデンクラーケンの画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
+    },
+    "2024-0905-seed-55": {
+      "name": "ソロレイド",
+      "url": "https://enikk.app/bosses/full_eba004.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第17シーズンのボス名と開催日に照合。巨大質量体の画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
+    },
+    "2024-1212-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://enikk.app/bosses/full_mba002_whiteice_psid.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第20シーズンのボス名と開催日に照合。白氷龍の画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
+    },
+    "2025-0306-solo-supp": {
+      "name": "ソロレイド",
+      "url": "https://enikk.app/bosses/full_eba004_dmtr.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第23シーズンのボス名と開催日に照合。巨大質量体Qの画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0716-solo-supp": {
+      "name": "第39回 ソロレイド",
+      "url": "https://enikk.app/bosses/full_ebg001_island_zeus.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第39シーズンのボス名と開催日に照合。アイランドイーターの画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0820-solo-40": {
+      "name": "ソロレイド シーズン40",
+      "url": "https://enikk.app/bosses/full_bbg001_rich_anmi.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第40シーズンのボス名と開催日に照合。ラグジュリアス・スパイダーの画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
     }
   }
 }
