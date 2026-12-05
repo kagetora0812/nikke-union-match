@@ -9367,6 +9367,17 @@
       "status": "image_viewed",
       "usage": "third_party_game_screen_preview_rights_not_confirmed",
       "note": "2025年12月30日当日の配信 Kqs1F3kgRCw の03:50プレビューを確認。UNTIL CLOSEのログイン報酬画面と14日分の報酬枠が写る。画面部分のみ切り出し。低解像度。"
+    },
+    "2025-1204-winter-audit-7": {
+      "name": "TRAIN PAMPHLET",
+      "url": "https://img.gamewith.jp/img/original_318857047f68b210f9ab208c75f3cf98.jpg",
+      "crop": [
+        0.5,
+        0.57
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2025年12月のTERMINUS TICKETイベント攻略記事掲載のゲーム内AZXマップ画像。日本語の「ログインスタンプ」（今日のメニュー）入口を目視確認。TRAIN PAMPHLETの報酬一覧・専用告知バナーそのものではなく、当該イベントのログイン報酬アクセス地点を示す代替実画面。"
     }
   }
 }
