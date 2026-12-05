@@ -9246,6 +9246,17 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2025年3月9日開催回のゲートキーパーIII最終日配信のゲーム画面サムネイル。告知画像ではなく当時のプレイ画面（配信UIを含む）。画像本体を目視確認。"
+    },
+    "2026-1203-winter-audit-11": {
+      "name": "ストーリーライン：A.C.P.U.! HO HO HOLD IT!",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/27f87327a2f53a02/5866c19a-0091-4091-8a31-e7dd9ef1eedb.jpg?height=1920&width=1080",
+      "crop": [
+        0.5,
+        0.35
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "12月1日付の公式コミュニティ一般投稿でストーリーライン追加の項目に掲載された該当イベントの公式縦型キービジュアル。追加対象イベントと画像本体を目視確認。ストーリーラインの実機画面そのものではない。"
     }
   }
 }
