@@ -4202,6 +4202,50 @@
       "status": "publisher_image_link_verified_display_pending",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "運営元の2024年3月7日公式告知のイベント画像リンクを確認。画像本体の直接取得に失敗したため表示未確認。元イベントの画像を再利用。"
+    },
+    "20221104-new_character-roster-audit-1": {
+      "name": "アドミ",
+      "url": "https://pbs.twimg.com/media/FZI5DnYacAYll6r.jpg",
+      "crop": [
+        0.33,
+        0.4
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "韓国公式Xのキャラクター紹介イラスト。"
+    },
+    "2025-0515-seed-30": {
+      "name": "アルカナ",
+      "url": "https://pbs.twimg.com/media/Gq55aoKWAAAUfId.jpg",
+      "crop": [
+        0.3,
+        0.32
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "英語公式Xのスキル紹介画像。"
+    },
+    "20221104-new_character-roster-audit-32": {
+      "name": "プリバティ",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1552942039163195392/pu/img/-PRK6JNCoRqXAl61.jpg",
+      "crop": [
+        0.5,
+        0.29
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "英語公式Xのキャラクター紹介動画サムネイル。"
+    },
+    "2023-0921-seed-36": {
+      "name": "イベントアーカイブ実装",
+      "url": "https://pbs.twimg.com/media/F6dxJBHa4AAez0O.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "英語公式Xのアーカイブ機能実装告知。"
     }
   }
 }
