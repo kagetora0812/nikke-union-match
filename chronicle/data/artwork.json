@@ -9205,25 +9205,47 @@
     },
     "2026-0220-coop-supp": {
       "name": "ゲートキーパー II",
-      "url": "https://i.ytimg.com/vi/-aoPyQ0dAd8/maxresdefault.jpg",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/d2889e77-2975-4f8e-9cad-16f6c1e38ce6.png?height=601&width=1038",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026年2月22日公開の当該協同作戦プレイ動画のサムネイル（ゲーム画面、投稿者の短い文字入り。公式告知ではない）。画像本体を目視確認。"
+      "note": "2026年2月20日～22日の公式日本語協同作戦告知画像。2月22日の公式コミュニティ一般投稿内の転載で、開催日・ボス名・画像本体を目視確認。"
     },
     "2026-0227-coop-supp": {
       "name": "ゲートキーパー III",
-      "url": "https://i.ytimg.com/vi/-Yv_QczOlAI/maxresdefault.jpg",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/b57712d9-c460-4885-b2eb-aca49972b0f0.png?height=1452&width=2556",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026年2月28日公開の当該協同作戦プレイ動画のサムネイル（ゲーム画面、投稿者の短い文字入り。公式告知ではない）。画像本体を目視確認。"
+      "note": "2026年2月27日～3月1日の公式日本語協同作戦告知画像。2月27日の公式コミュニティ一般投稿内の転載で、開催日・ボス名・画像本体を目視確認。"
+    },
+    "2025-1003-coop-supp": {
+      "name": "ゲートキーパー II",
+      "url": "https://i.ytimg.com/vi/C5EtVuvNOaE/maxresdefault.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2025年10月4日の公式コミュニティ投稿に掲載された当該協同作戦プレイ動画のサムネイル。ボス名・開催回・ゲーム画面を目視確認（投稿者の短い文字入り）。"
+    },
+    "20250307-coop-dec04-3": {
+      "name": "ゲートキーパー III",
+      "url": "https://i.ytimg.com/vi/bg6XU6iaZe8/hq3.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2025年3月9日開催回のゲートキーパーIII最終日配信のゲーム画面サムネイル。告知画像ではなく当時のプレイ画面（配信UIを含む）。画像本体を目視確認。"
     }
   }
 }
