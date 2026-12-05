@@ -4064,6 +4064,50 @@
       ],
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "20221104-new_character-roster-audit-38": {
+      "name": "ソリン",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1508405113479921669/pu/img/dl_ejjfTKpxy_y3o?format=jpg&name=medium",
+      "crop": [
+        0.55,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式Xのキャラクター紹介動画サムネイル。"
+    },
+    "20221104-new_character-roster-audit-10": {
+      "name": "エマ",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1570940615076069376/pu/img/M_BvJQpSZVrypHe8.jpg",
+      "crop": [
+        0.55,
+        0.26
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "英語版公式Xのキャラクター紹介動画サムネイル。"
+    },
+    "20221104-new_character-roster-audit-45": {
+      "name": "アニス",
+      "url": "https://pbs.twimg.com/media/FFq5TjyaIAYEy4z.jpg",
+      "crop": [
+        0.54,
+        0.37
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "韓国版公式Xのキャラクター紹介イラスト。"
+    },
+    "20221104-new_character-roster-audit-53": {
+      "name": "ラピ",
+      "url": "https://nikke-jp.com/assets/swiper6_img3.18d00455.jpg",
+      "crop": [
+        0.24,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本公式サイトのゲーム紹介画像。単体紹介素材への差し替え候補。"
     }
   }
 }
