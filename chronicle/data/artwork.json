@@ -7816,6 +7816,325 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "該当範囲内のセクターEX-13のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
+    },
+    "2023-0511-seed-10": {
+      "name": "第1回 ソロレイド",
+      "url": "https://img.gamewith.jp/img/24bdc28ade65ba9d881dd8c4f2ab0a61.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。マザーホエールの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2023-0608-solo-media-audit": {
+      "name": "第2回 ソロレイド",
+      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。ブラックスミスの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2023-0713-solo-media-audit": {
+      "name": "第3回 ソロレイド",
+      "url": "https://img.gamewith.jp/img/747795e5a9695896660658ddaa375daf.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。ハーベスターの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2023-0810-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。アルトアイゼンの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2023-0914-solo-media-audit": {
+      "name": "ソロレイド",
+      "url": "https://nikke.gg/wp-content/uploads/sites/111/2023-09-20-12_13_12-NIKKE.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。9810811510911663の代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2023-1012-solo-media-audit": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。モダニアの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2023-1109-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/899cde0d1eb80745e2f7d2fe7c7d75b3.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。ウルトラの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2023-1214-solo-supp": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。トーカティブの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2024-0104-solo-supp": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/15abfa0bad1f48c17d288da307e31c60.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。マテリアルHの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2024-0209-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/5778e4f602824106db8070f5d6168440.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。クリスタルチャンバーの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2024-0308-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。ストームブリンガーの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2024-0404-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/fa73f650b6e0aff67c96c98df19fe2d3.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。ニヒリスターの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2024-0502-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/1500947ccfdee72fe473349f540d5b92.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。インディビリアの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2024-0606-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/125f90c6f2972759a14ba06272bd4d91.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。グレイブディガーの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2024-0802-solo-supp": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/b8b6132bed15fca8bc99f35f650713e9.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。ミラーコンテナの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2024-1003-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。ランドイーターの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "20250109-solo-gapaudit-1": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。モダニアの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2025-0206-solo-supp": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/15abfa0bad1f48c17d288da307e31c60.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。マテリアルHの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2025-0403-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/07a2ad98e0bb690539ce5467f0188f7d.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。ブラックスネークの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2025-0508-solo-supp": {
+      "name": "ソロレイド",
+      "url": "https://img.gamewith.jp/img/6dea0e279f70d4c59758e7d8ab09afb1.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。グラトニーの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2025-0619-solo-patch": {
+      "name": "ソロレイド",
+      "url": "https://mega-nikke.com/wp-content/uploads/2025/06/1000023430.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第26シーズン・プロビデンスの日本公式告知画像の転載。6/19開始・一時中止後の7/3再開は同一ボス。画像本体を目視確認。"
+    },
+    "20250703-solo-gapaudit-4": {
+      "name": "第26回 ソロレイド",
+      "url": "https://mega-nikke.com/wp-content/uploads/2025/06/1000023430.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第26シーズン・プロビデンスの日本公式告知画像の転載。6/19開始・一時中止後の7/3再開は同一ボス。画像本体を目視確認。"
+    },
+    "20250724-solo-gapaudit-5": {
+      "name": "ソロレイド",
+      "url": "https://i0.wp.com/nikke.gamerstand.net/wp-content/uploads/2025/07/GwH_bQjWEAAWf7E.jpg?fit=1920%2C1080&ssl=1",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第27シーズンの日本公式告知画像の転載。ホログラムクラーケン。画像本体を目視確認。"
+    },
+    "2025-0821-solo-patch": {
+      "name": "第28回 ソロレイド",
+      "url": "https://pbs.twimg.com/media/GyYRClNa4AMvx1P.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "該当シーズンの公式英語X告知画像（告知時日程）。ジズ。画像本体を目視確認。"
+    },
+    "20250916-solo-gapaudit-8": {
+      "name": "第29回 ソロレイド",
+      "url": "https://img.gamewith.jp/img/24bdc28ade65ba9d881dd8c4f2ab0a61.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催回とボス名・内容を照合。マザーホエールの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+    },
+    "2025-1009-solo-supp": {
+      "name": "第30回 ソロレイド",
+      "url": "https://pbs.twimg.com/media/G2UiMWRbMAEizlB.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "該当シーズンの公式英語X告知画像（告知時日程）。冷徹な審判者。画像本体を目視確認。"
+    },
+    "2025-1113-solo-supp": {
+      "name": "第31回 ソロレイド",
+      "url": "https://pbs.twimg.com/media/G5I4YX7bwAAgpRQ.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "該当シーズンの公式英語X告知画像（告知時日程）。クイーン001。画像本体を目視確認。"
+    },
+    "2023-0127-union-01": {
+      "name": "第1回 ユニオンレイド",
+      "url": "https://nikke.gg/wp-content/uploads/sites/111/image-48-scaled.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第1回開催前の当時のユニオンレイド解説告知画像。画像本体を目視確認。"
+    },
+    "2023-0224-union-02": {
+      "name": "第2回 ユニオンレイド",
+      "url": "https://nikke.gg/wp-content/uploads/sites/111/Union-Raid-Season-2-Guide-and-Team-Comps.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2月24日開催のボス一覧公式告知画像の転載。画像本体を目視確認。"
     }
   }
 }
