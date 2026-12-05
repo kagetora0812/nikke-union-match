@@ -9290,6 +9290,17 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2026年3月11日公式コミュニティ一般投稿のトライブタワー850階クリア実機画面。2024年10月31日追加対象の850階に対応する後日の代表画像であり、当初の上限拡張告知画像ではない。画像本体を目視確認。"
+    },
+    "2026-1208-winter-audit-10": {
+      "name": "COZY ROZY X-MAS",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_190.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2026年12月8日開始予定の21日ログインイベント専用報酬、アンカー：イノセントメイド「スクイシーマフラー」の縦長全身画像。公開済み報酬内容と画像本体を照合・目視確認。開催前の代表報酬画像であり、ログイン画面そのものではない。"
     }
   }
 }
