@@ -3926,6 +3926,94 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "公式コラボ開催決定告知の画像。"
+    },
+    "2022-1104-launch": {
+      "name": "サービス開始",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/55/84968-55-922e342345567af3597973b76d0a91bc-1445x813.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "正式リリース当日の公式プレス画像。"
+    },
+    "20221104-new_character-roster-audit-7": {
+      "name": "ディーゼル",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/45/84968-45-c9d5717b87c175a6b6d0f536a54b0ce5-1380x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.16,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "正式サービス開始時の配布を告知した事前登録公式画像。"
+    },
+    "2022-1110-helm": {
+      "name": "ヘルム",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/59/84968-59-d13654337e2e8716ff4699e60f25dc5e-1200x675.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.18,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "公式キャラクター・声優発表画像。"
+    },
+    "2022-1124-laplace": {
+      "name": "ラプラス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/61/84968-61-9896fe62878231172d7a5c984b18f788-1255x706.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.57,
+        0.23
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "初実装の公式告知画像。"
+    },
+    "2023-1102-audit-005": {
+      "name": "ハラン：バンケット・ウィッチ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-cc358d4f05d8a38b9f3bc5188299bfb9-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.68,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "1周年の公式コスチューム紹介画像。"
+    },
+    "2023-1207-seed-51": {
+      "name": "エヌ：ミラクルフェアリー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-d81f3c518b4b95d05c60262ce9ee2776-1372x772.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.65,
+        0.55
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "2023年復刻の公式告知画像。エヌ側を表示。"
+    },
+    "2022-1215-anne-miracle-fairy": {
+      "name": "エヌ：ミラクルフェアリー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-d81f3c518b4b95d05c60262ce9ee2776-1372x772.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.65,
+        0.55
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一ニケの2023年復刻公式告知画像。初実装時の画像ではない。"
+    },
+    "2025-0904-audit-035": {
+      "name": "エヌ：ミラクルフェアリー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-d81f3c518b4b95d05c60262ce9ee2776-1372x772.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.65,
+        0.55
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一ニケの2023年復刻公式告知画像。2025年の告知画像ではない。"
     }
   }
 }
