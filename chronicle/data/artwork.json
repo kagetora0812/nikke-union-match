@@ -4323,6 +4323,270 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "英語公式Xのキャラクター紹介動画サムネイル（2022年11月）。検索結果で画像と配信アカウントを照合。"
+    },
+    "20221104-new_character-roster-audit-2": {
+      "name": "アリス",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/alice_full.webp",
+      "crop": [
+        0.48,
+        0.16
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "2023-0413-seed-5": {
+      "name": "アリス",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/alice_full.webp",
+      "crop": [
+        0.48,
+        0.16
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-3": {
+      "name": "アリア",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/aria_full.webp",
+      "crop": [
+        0.5,
+        0.16
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-4": {
+      "name": "ブリッド",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/brid_full.webp",
+      "crop": [
+        0.47,
+        0.14
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-8": {
+      "name": "ドラー",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/dolla_full.webp",
+      "crop": [
+        0.5,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-11": {
+      "name": "エピネル",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/epinel_full.webp",
+      "crop": [
+        0.56,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-12": {
+      "name": "ウンファ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/eunhwa_full.webp",
+      "crop": [
+        0.55,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-13": {
+      "name": "エクシア",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/exia_full.webp",
+      "crop": [
+        0.48,
+        0.14
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-16": {
+      "name": "ギロチン",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/guillotine_full.webp",
+      "crop": [
+        0.45,
+        0.15
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-17": {
+      "name": "ハラン",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/harran_full.webp",
+      "crop": [
+        0.55,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-21": {
+      "name": "ルドミラ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/ludmilla_full.webp",
+      "crop": [
+        0.47,
+        0.17
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-25": {
+      "name": "ミルク",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/milk_full.webp",
+      "crop": [
+        0.5,
+        0.16
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-26": {
+      "name": "ミランダ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/miranda_full.webp",
+      "crop": [
+        0.47,
+        0.15
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-29": {
+      "name": "ノベル",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/novel_full.webp",
+      "crop": [
+        0.5,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-30": {
+      "name": "ペッパー",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/pepper_full.webp",
+      "crop": [
+        0.5,
+        0.16
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-31": {
+      "name": "ポリ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/poli_full.webp",
+      "crop": [
+        0.45,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-33": {
+      "name": "ラプンツェル",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/rapunzel_full.webp",
+      "crop": [
+        0.52,
+        0.17
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-35": {
+      "name": "紅蓮",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/scarlet_full.webp",
+      "crop": [
+        0.48,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-37": {
+      "name": "スノーホワイト",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/snow-white_full.webp",
+      "crop": [
+        0.52,
+        0.25
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-39": {
+      "name": "シュガー",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/sugar_full.webp",
+      "crop": [
+        0.49,
+        0.17
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-40": {
+      "name": "ベスティー",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/vesti_full.webp",
+      "crop": [
+        0.49,
+        0.19
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-44": {
+      "name": "ユニ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/yuni_full.webp",
+      "crop": [
+        0.5,
+        0.15
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-46": {
+      "name": "ベロータ",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/belorta_full.webp",
+      "crop": [
+        0.46,
+        0.14
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-51": {
+      "name": "N102",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/n102_full.webp",
+      "crop": [
+        0.48,
+        0.16
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
     }
   }
 }
