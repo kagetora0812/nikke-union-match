@@ -9070,6 +9070,50 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2025年4月24日掲載、5x5 Suppliesのゲーム内画面。画像本体を目視確認。"
+    },
+    "20230901-coop-nier-2": {
+      "name": "ゲートキーパー",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/mizu_2017/20230902/20230902014715.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2023年9月2日掲載された開催初回のゲートキーパー戦画面。画像本体を目視確認。"
+    },
+    "20240531-coop-costumeaudit-1": {
+      "name": "ハーベスター H.S.T.A.",
+      "url": "https://cdn.prydwen.gg/images/nikke/ai/harv_8.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ハーベスターH.S.T.A.の戦闘画面（異常個体の戦闘で、同名ボスの代表画像）。画像本体を目視確認。"
+    },
+    "20241108-coop-oldtales-2": {
+      "name": "ランドイーター P.S.I.D.",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/mizu_2017/20231216/20231216012415.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "同名形態P.S.I.D.の2023年12月協同作戦でのボス戦画面を共用（当該日固有の告知ではない）。画像本体を目視確認。"
+    },
+    "2024-1226-audit-034": {
+      "name": "ユニオンレイド新システム（ベータ）",
+      "url": "https://media.esports.gg/uploads/2024/12/image-64-11-1024x574.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2024年12月の公式クリスマス放送で紹介されたハードモードの説明スライド。画像本体を目視確認。"
     }
   }
 }
