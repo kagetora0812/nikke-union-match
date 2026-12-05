@@ -5819,6 +5819,490 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "衣装名と縦長の全身立ち絵（500×900）を目視照合。復刻は同一衣装の画像。"
+    },
+    "2023-0330-audit-001": {
+      "name": "ノイズ：チェリーブロッサム",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_19.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2023-costume-window-0803-12": {
+      "name": "マスト：パイレーツハート",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_33.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2023-costume-window-0901-16": {
+      "name": "A2：ヨルハ制式装束・試作",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_38.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2024-0530-audit-005": {
+      "name": "メアリー：メディカルラビット",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_63.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2024-0530-audit-006": {
+      "name": "フォルクヴァン：モイストラビット",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_64.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2024-0620-audit-007": {
+      "name": "メイデン：アンダー・ザ・サン",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_65.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0130-audit-002": {
+      "name": "トロニー：スイートステップ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_93.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0220-audit-003": {
+      "name": "ヘルム：アフターシャワー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_95.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0220-audit-005": {
+      "name": "式波・アスカ・ラングレー：WILLE：孤海の楽章",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_98.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0220-audit-009": {
+      "name": "式波・アスカ・ラングレー：WILLE：最終決戦：アスカ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_97.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0220-audit-008": {
+      "name": "アヤナミレイ（仮称）：第3村のそっくりさん",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_99.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0220-audit-010": {
+      "name": "マリ：最終決戦：マリ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_101.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0220-audit-006": {
+      "name": "アヤナミレイ（仮称）：霊魂の連結",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_100.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0220-audit-007": {
+      "name": "マリ：神秘の女神",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_102.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0220-audit-004": {
+      "name": "ビスケット：スプリングパピー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_96.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0327-2": {
+      "name": "エード：メイド・イン・スプリング",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_104.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0327-1": {
+      "name": "ティア：スウィートシェフ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_103.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "20250424-costume_rerun-costumeaudit-6": {
+      "name": "ノイズ：チェリーブロッサムステージ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_19.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0529-7": {
+      "name": "ブラン：77番バッター",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_110.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0529-8": {
+      "name": "ノワール：ベースボールチアリーダー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_111.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0529-9": {
+      "name": "モラン：オフ・デューティー・クイーン",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_109.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0612-16": {
+      "name": "センチ：オーシャンリペア",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_118.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0703-17": {
+      "name": "2B：ヨルハ非公式水域活動服・壱",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_120.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0703-18": {
+      "name": "A2：ヨルハ非公式水域活動服・試作",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_121.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0717-22": {
+      "name": "ジュリア：サマーロマンス",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_124.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0807-23": {
+      "name": "ウンファ：タクティカルアップ：デイオフ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_125.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-costume-window-0807-24": {
+      "name": "エクシア：ハッカーラビット",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_126.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0924-audit-043": {
+      "name": "D：キラーワイフ：シークレットポリス",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_133.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-0924-audit-044": {
+      "name": "エイダ：DRESS",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_130.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-1002-audit-045": {
+      "name": "ジル：BATTLE SUIT",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_132.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-1120-audit-016": {
+      "name": "ジャッカル：クラスの問題児",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_140.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-1204-audit-017": {
+      "name": "ブラン：フォーチューンエクスプレス",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_141.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2025-1204-audit-018": {
+      "name": "ブレッディ：フロスティバイト",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_142.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2026-costume-window-0129-1": {
+      "name": "ベルベット：センシュアルラビット",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_146.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2026-costume-window-0319-3": {
+      "name": "ベスティーTU：ピュアビギナー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_154.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2026-costume-window-0319-4": {
+      "name": "バイパー：パンキーストリート",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_153.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2026-costume-window-0319-5": {
+      "name": "ソラ：スプリングフライト",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_156.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2026-costume-window-0319-6": {
+      "name": "クレイ：チアーアップトレーニング",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_157.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "20260702-costume_rerun-costumeaudit-3": {
+      "name": "メイデン：アンダー・ザ・サン",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_65.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "20260702-costume_rerun-costumeaudit-5": {
+      "name": "センチ：オーシャンリペア",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_118.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2026-1201-seed-45": {
+      "name": "デルタ：ニンジャシーフ：アンダーカバーサンタ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_188.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2026-1203-seed-51": {
+      "name": "ポリ：ヒドゥン・バッジ",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_191.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2026-1203-seed-54": {
+      "name": "ブレッディ：フロスティバイト",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_142.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2026-1208-seed-58": {
+      "name": "アンカー：イノセントメイド：スクイシーマフラー",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_190.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
     }
   }
 }
