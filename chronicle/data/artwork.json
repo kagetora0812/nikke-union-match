@@ -6364,6 +6364,611 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "通常時の衣装画像・名称を一覧で照合し、画像本体（500×900）の縦長全身立ち絵を目視確認。復刻は同一衣装。"
+    },
+    "2022-1104-audit-003": {
+      "name": "メインストーリー CHAPTER 1〜16",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter01.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 1のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2022-1124-audit-005": {
+      "name": "HERO ROAD",
+      "url": "https://img.gamewith.jp/img/d43501921e650564a10d155535db9d76.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2022-1124-chapters17-18": {
+      "name": "メインストーリー CHAPTER 17・18",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter17.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 17のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2022-1208-audit-006": {
+      "name": "Gift Factory",
+      "url": "https://img.gamewith.jp/img/df51b29c278b8ae1128228c06a207d5b.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2023-0112-chapters19-20": {
+      "name": "メインストーリー CHAPTER 19・20",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter19.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 19のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2023-0401-seed-1": {
+      "name": "FULL FOOL DAY",
+      "url": "https://img.gamewith.jp/img/e0915bed6a4593e8c814b89d8d89cf20.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+    },
+    "2023-0401-seed-2": {
+      "name": "シフティー",
+      "url": "https://img.gamewith.jp/img/56e6497796b8d5de26593107fc30b395.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当キャラクターのゲーム画面。画像本体を目視確認。縦長の立ち絵ではなくゲーム中のキャラクター表示。"
+    },
+    "2023-0427-seed-7": {
+      "name": "メインストーリー CHAPTER 21・22",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter21.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 21のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2023-0427-supplement-1": {
+      "name": "WHITE MEMORY",
+      "url": "https://img.gamewith.jp/img/64a673525ce25ceb015b4bc74a23122b.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "20230615-event_minigame-dec04-6": {
+      "name": "volt Road",
+      "url": "https://img.gamewith.jp/img/4d4071080dd23a2f9668c54c8f1c433e.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2023-0720-seed-22": {
+      "name": "メインストーリー CHAPTER 23・24",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter23.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 23のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2023-0803-supplement-2": {
+      "name": "BBQ MASTER",
+      "url": "https://img.gamewith.jp/img/dfa63665394527603822bdd376c64d08.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2023-0901-supplement-3": {
+      "name": "HACKING GAME",
+      "url": "https://img.gamewith.jp/img/7aa697e8e05e118cc7ab6a19b1b4fea0.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2023-1102-seed-43": {
+      "name": "メインストーリー CHAPTER 25・26",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter25.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 25のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2023-1102-supplement-4": {
+      "name": "Memory of Goddess",
+      "url": "https://img.gamewith.jp/img/e43243e2cf4f39eef9fc11d63cc49810.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2023-1207-supplement-5": {
+      "name": "Snowfall Oasis",
+      "url": "https://img.gamewith.jp/img/ed6dd354815046cc3bac273a7c491bc1.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2024-0222-seed-11": {
+      "name": "メインストーリー CHAPTER 27・28",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter27.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 27のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2024-0321-supplement-2": {
+      "name": "Re:ADY TO ORDER",
+      "url": "https://img.gamewith.jp/img/d9795259b592ffcd525648ecfcbc946d.jpeg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2024-0401-seed-19": {
+      "name": "LIAR'S END",
+      "url": "https://img.gamewith.jp/img/33cf33b6affc6b70ed825a098ae402c1.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+    },
+    "2024-0401-seed-20": {
+      "name": "シュエン",
+      "url": "https://img.gamewith.jp/img/4d04544ad2920ab76eb83784c9192ef5.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当キャラクターのゲーム画面。画像本体を目視確認。縦長の立ち絵ではなくゲーム中のキャラクター表示。"
+    },
+    "2024-0401-seed-21": {
+      "name": "シフティー",
+      "url": "https://img.gamewith.jp/img/56e6497796b8d5de26593107fc30b395.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当キャラクターのゲーム画面。画像本体を目視確認。縦長の立ち絵ではなくゲーム中のキャラクター表示。"
+    },
+    "2024-0411-seed-23": {
+      "name": "SECOND AFFECTION",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_storyline_sidestory_secondaffection.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当サイドストーリーのゲーム内タイトルサムネイル。画像本体を目視確認。"
+    },
+    "2024-0425-seed-26": {
+      "name": "メインストーリー CHAPTER 29・30",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter29.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 29のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2024-0704-supplement-5": {
+      "name": "CORAL ISLAND ADVENTURE",
+      "url": "https://img.gamewith.jp/img/68ed7adbf84dd7c729055a9064d04d5a.jpeg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2024-0725-seed-44": {
+      "name": "メインストーリー CHAPTER 31・32",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter31.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 31のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2024-0822-supplement-6": {
+      "name": "BATTLE SIMULATOR",
+      "url": "https://img.gamewith.jp/img/7bc94078c58a28779fb3f41d5436dd13.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2024-0919-seed-57": {
+      "name": "Nonsense Red",
+      "url": "https://img.gamewith.jp/img/217802295b4d7d3ad10dbabd89bb0a37.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+    },
+    "2024-1017-seed-63": {
+      "name": "WORDLESS",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_storyline_sidestory_wordless.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当サイドストーリーのゲーム内タイトルサムネイル。画像本体を目視確認。"
+    },
+    "2024-1031-supplement-7": {
+      "name": "IN THE MIRROR",
+      "url": "https://img.gamewith.jp/img/9638e2127145d79de880e3217c6aafc7.jpeg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2025-0220-seed-9": {
+      "name": "メインストーリー CHAPTER 35・36",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter35.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 35のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2025-0220-supplement-2": {
+      "name": "EVANGELION RedSea Scout",
+      "url": "https://img.gamewith.jp/img/c3169bc3c94806f4422c2be99ec9d8d5.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2025-0313-archive-3": {
+      "name": "FULL FOOL DAY（アーカイブ追加）",
+      "url": "https://img.gamewith.jp/img/e0915bed6a4593e8c814b89d8d89cf20.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+    },
+    "2025-0313-archive-4": {
+      "name": "LIAR'S END（アーカイブ追加）",
+      "url": "https://img.gamewith.jp/img/33cf33b6affc6b70ed825a098ae402c1.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+    },
+    "2025-0401-seed-20": {
+      "name": "FOOL BURST DAY",
+      "url": "https://img.gamewith.jp/img/923f4d1de18faba2b75e1112d4b0104c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+    },
+    "2025-0410-seed-22": {
+      "name": "MUDFISH",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_storyline_sidestory_mudfish.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当サイドストーリーのゲーム内タイトルサムネイル。画像本体を目視確認。"
+    },
+    "2025-0424-seed-25": {
+      "name": "メインストーリー CHAPTER 37・38",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter37.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 37のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2025-0717-event_minigame-7": {
+      "name": "BFG CLEAN UP!",
+      "url": "https://img.gamewith.jp/img/6b1e2f0e1b3b64ed8ee4ca1ed162fd51.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2025-0807-seed-45": {
+      "name": "メインストーリー CHAPTER 39・40",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter39.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 39のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2025-1016-seed-49": {
+      "name": "EDEN SPEAR",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_storyline_sidestory_edenspear.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当サイドストーリーのゲーム内タイトルサムネイル。画像本体を目視確認。"
+    },
+    "2025-1030-seed-51": {
+      "name": "メインストーリー CHAPTER 41・42",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter41.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 41のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2026-0115-archive-1": {
+      "name": "Nonsense Red（アーカイブ追加）",
+      "url": "https://img.gamewith.jp/img/217802295b4d7d3ad10dbabd89bb0a37.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+    },
+    "2026-0115-archive-2": {
+      "name": "OUT OF UNIFORM（アーカイブ追加）",
+      "url": "https://img.gamewith.jp/img/f5b186105a2687dddb33d100c5f3d2f6.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+    },
+    "2026-0212-seed-7": {
+      "name": "メインストーリー CHAPTER 43・44",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter43.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 43のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2026-0319-archive-6": {
+      "name": "FOOL BURST DAY（アーカイブ追加）",
+      "url": "https://img.gamewith.jp/img/923f4d1de18faba2b75e1112d4b0104c.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+    },
+    "2026-0401-audit-002": {
+      "name": "メカミシフティー",
+      "url": "https://img.gamewith.jp/img/3052514048099dbb5cb7efdba66ab7b3.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当キャラクターのゲーム画面。画像本体を目視確認。縦長の立ち絵ではなくゲーム中のキャラクター表示。"
+    },
+    "2026-0401-supplement-2": {
+      "name": "FOOL METAL PANIC!",
+      "url": "https://img.gamewith.jp/img/f3e9ad00b4f7925e8ce171acfe3a09fc.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当イベントの告知・ゲーム画面。アーカイブは同一イベント。画像本体を目視確認。"
+    },
+    "2026-0409-seed-15": {
+      "name": "PRETTY STAR",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_storyline_sidestory_prettystar.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当サイドストーリーのゲーム内タイトルサムネイル。画像本体を目視確認。"
+    },
+    "2026-0423-seed-18": {
+      "name": "メインストーリー CHAPTER 45・46",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter45.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 45のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2026-0423-supplement-1": {
+      "name": "TRACING THE STARS",
+      "url": "https://img.gamewith.jp/img/0a09b6e60decd010a3c9af8ae28a9e72.PNG",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2026-0611-arcade_addition-2": {
+      "name": "BFG CLEAN UP!",
+      "url": "https://img.gamewith.jp/img/6b1e2f0e1b3b64ed8ee4ca1ed162fd51.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "20260611-event_minigame-roster-audit-2": {
+      "name": "FIGHT! ARK RANGER!",
+      "url": "https://img.gamewith.jp/img/552dd8ab4c6491651049f20d9dd61f46.PNG",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2026-0813-audit-001": {
+      "name": "メインストーリー CHAPTER 47・48",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter47.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 47のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2026-1029-audit-003": {
+      "name": "メインストーリー CHAPTER 49・50",
+      "url": "https://nikke.projektark.net/wp-content/uploads/img_album_chapter49.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "対象範囲内のCHAPTER 49のゲーム内章サムネイル（代表画像）。画像本体を目視確認。"
+    },
+    "2026-1029-audit-004": {
+      "name": "FADING AFFECTION",
+      "url": "https://img.gamewith.jp/img/5bbd6895441445a6f9c462f206acbc17.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
+    },
+    "2026-1203-seed-55": {
+      "name": "MECHA PATROL DRIFT",
+      "url": "https://img.gamewith.jp/img/d9e3c0fcfea376e5198f1fa4d7b3c0a3.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
     }
   }
 }
