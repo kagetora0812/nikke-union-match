@@ -15,13 +15,14 @@
     },
     "2023-0427-seed-8": {
       "name": "ドロシー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-7dd471b39d2ae67b2d0237c3f7c5c48e-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/83_cz.jpg",
       "crop": [
-        0.69,
-        0.35
+        0.55,
+        0.18
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ドロシーの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0427-seed-9": {
       "name": "ライ",
@@ -56,13 +57,14 @@
     },
     "2023-1102-seed-44": {
       "name": "レッドフード",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-41b2c849d723d69b2a6ca2b9a6b330f9-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/102_cz.jpg",
       "crop": [
-        0.85,
-        0.28
+        0.47,
+        0.12
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "レッドフードの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-1102-seed-45": {
       "name": "スノーホワイト：イノセントデイズ",
@@ -97,13 +99,14 @@
     },
     "2024-0425-seed-27": {
       "name": "クラウン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-c996edd19b6baebc9ea0dac3611c821b-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/118_cz.jpg",
       "crop": [
-        0.51,
-        0.22
+        0.44,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "クラウンの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2024-0425-seed-28": {
       "name": "キロ",
@@ -583,23 +586,25 @@
     },
     "2024-0101-seed-1": {
       "name": "紅蓮：ブラックシャドウ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-1635c8a70ce917cf0095aa2ab1845d25-1379x776.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/107_cz.jpg",
       "crop": [
-        0.75,
-        0.27
+        0.46,
+        0.18
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "紅蓮：ブラックシャドウの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2024-0101-seed-2": {
       "name": "モダニア",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-a9c576c68e06f6e088d3dcfcb01cbae2-1386x780.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/68_cz.jpg",
       "crop": [
-        0.76,
-        0.59
+        0.48,
+        0.15
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "モダニアの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2024-0101-costume-move-008": {
       "name": "ノイズ：クラシックディーバ",
@@ -698,13 +703,14 @@
     },
     "2023-0101-modernia": {
       "name": "モダニア",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/70/84968-70-7ef0d686d866aab70e403d0c3718a834-1248x699.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/68_cz.jpg",
       "crop": [
-        0.55,
-        0.28
+        0.48,
+        0.15
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "モダニアの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2022-1124-hightech-toy": {
       "name": "HIGHTECH TOY",
@@ -852,13 +858,14 @@
     },
     "2023-0112-jackal": {
       "name": "ジャッカル",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/73/84968-73-1df80f971683df8a975140757a266f5e-1228x691.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/69_cz.jpg",
       "crop": [
-        0.68,
-        0.25
+        0.44,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ジャッカルの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0201-maid-in-valentine": {
       "name": "Maid in Valentine",
@@ -883,13 +890,14 @@
     },
     "2023-0201-cocoa": {
       "name": "ココア",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/77/84968-77-551387c0be852ab9c9c38fff30e81a90-1330x748.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/74_cz.jpg",
       "crop": [
-        0.68,
-        0.25
+        0.53,
+        0.3
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ココアの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0315-bow-wow-paradise": {
       "name": "BOW-WOW PARADISE",
@@ -914,23 +922,25 @@
     },
     "2023-0315-biscuit": {
       "name": "ビスケット",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/86/84968-86-fa66ed11a9931ba564b4836c05fd1668-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/79_cz.jpg",
       "crop": [
-        0.7,
-        0.3
+        0.49,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ビスケットの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0330-sakura": {
       "name": "サクラ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/90/84968-90-c9e711a86abf90740b3867afd982ab1e-1375x773.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/81_cz.jpg",
       "crop": [
-        0.73,
-        0.28
+        0.5,
+        0.15
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "サクラの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0330-nihilister": {
       "name": "ニヒリスター",
@@ -1656,13 +1666,14 @@
     },
     "2024-0411-seed-24": {
       "name": "ベイ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/182/84968-182-d68ad21ac47226478448bf2dd1eef9e4-1371x771.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/117_cz.jpg",
       "crop": [
-        0.65,
-        0.33
+        0.51,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ベイの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2024-0125-seed-5": {
       "name": "DIRTY BACKYARD",
@@ -1749,13 +1760,14 @@
     },
     "2023-0518-seed-12": {
       "name": "ブラン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/99/84968-99-3775e34c4519056053b328cd1ca3083d-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/85_cz.jpg",
       "crop": [
-        0.71,
-        0.31
+        0.42,
+        0.11
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ブランの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0525-seed-13": {
       "name": "ノワール",
@@ -1800,89 +1812,91 @@
     },
     "2023-0803-seed-25": {
       "name": "アニス：スパークリングサマー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-91cf4f605ddeca8d1e8fe93ea3fbd038-1406x791.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/92_cz.jpg",
       "crop": [
-        0.76,
-        0.31
+        0.6,
+        0.18
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アニス：スパークリングサマーの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2024-0725-seed-46": {
       "name": "アニス：スパークリングサマー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-91cf4f605ddeca8d1e8fe93ea3fbd038-1406x791.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/92_cz.jpg",
       "crop": [
-        0.76,
-        0.31
+        0.6,
+        0.18
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アニス：スパークリングサマーの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2025-0904-audit-036": {
       "name": "アニス：スパークリングサマー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-91cf4f605ddeca8d1e8fe93ea3fbd038-1406x791.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/92_cz.jpg",
       "crop": [
-        0.76,
-        0.31
+        0.6,
+        0.18
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アニス：スパークリングサマーの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "20260611-rerun-roster-audit-5": {
       "name": "アニス：スパークリングサマー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-91cf4f605ddeca8d1e8fe93ea3fbd038-1406x791.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/92_cz.jpg",
       "crop": [
-        0.76,
-        0.31
+        0.6,
+        0.18
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アニス：スパークリングサマーの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0810-seed-27": {
       "name": "ヘルム：アクアマリン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-3805ccf50ced1381029de0efbcfc030b-1398x786.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/93_cz.jpg",
       "crop": [
-        0.7,
-        0.31
+        0.51,
+        0.14
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ヘルム：アクアマリンの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2024-0725-seed-47": {
       "name": "ヘルム：アクアマリン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-3805ccf50ced1381029de0efbcfc030b-1398x786.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/93_cz.jpg",
       "crop": [
-        0.7,
-        0.31
+        0.51,
+        0.14
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ヘルム：アクアマリンの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2025-0904-audit-037": {
       "name": "ヘルム：アクアマリン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-3805ccf50ced1381029de0efbcfc030b-1398x786.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/93_cz.jpg",
       "crop": [
-        0.7,
-        0.31
+        0.51,
+        0.14
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ヘルム：アクアマリンの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "20260611-rerun-roster-audit-6": {
       "name": "ヘルム：アクアマリン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/116/84968-116-3805ccf50ced1381029de0efbcfc030b-1398x786.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/93_cz.jpg",
       "crop": [
-        0.7,
-        0.31
+        0.51,
+        0.14
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ヘルム：アクアマリンの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0803-seed-26": {
       "name": "アンカー",
@@ -1937,66 +1951,69 @@
     },
     "2023-0901-seed-31": {
       "name": "2B",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-de34649e86b4da364ee96292f42b9873-1470x827.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/95_cz.jpg",
       "crop": [
-        0.71,
-        0.23
+        0.44,
+        0.17
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2Bの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2025-0703-seed-40": {
       "name": "2B",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-de34649e86b4da364ee96292f42b9873-1470x827.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/95_cz.jpg",
       "crop": [
-        0.71,
-        0.23
+        0.44,
+        0.17
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2Bの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0908-seed-33": {
       "name": "A2",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-367f42d2524aaea227485f14da09a1fd-1443x812.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/96_cz.jpg",
       "crop": [
-        0.71,
-        0.28
+        0.5,
+        0.15
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "A2の500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2025-0703-seed-41": {
       "name": "A2",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-367f42d2524aaea227485f14da09a1fd-1443x812.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/96_cz.jpg",
       "crop": [
-        0.71,
-        0.28
+        0.5,
+        0.15
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "A2の500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0901-seed-32": {
       "name": "パスカル",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-4e0a398a6dfe21f697b3258014c07501-1464x824.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/97_cz.jpg",
       "crop": [
-        0.61,
-        0.19
+        0.36,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "パスカルの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2025-0703-seed-42": {
       "name": "パスカル",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-4e0a398a6dfe21f697b3258014c07501-1464x824.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/97_cz.jpg",
       "crop": [
-        0.61,
-        0.19
+        0.36,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "パスカルの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-costume-window-0901-14": {
       "name": "2B：ヨルハ制式装束・壱",
@@ -2054,45 +2071,47 @@
     },
     "2023-1207-seed-49": {
       "name": "ルドミラ：ウィンターオーナー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-96906d676cb1f94c237525ad8d2e48f1-1403x789.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/105_cz.jpg",
       "crop": [
-        0.68,
-        0.28
+        0.57,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ルドミラ：ウィンターオーナーの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2024-1205-seed-75": {
       "name": "ルドミラ：ウィンターオーナー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-96906d676cb1f94c237525ad8d2e48f1-1403x789.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/105_cz.jpg",
       "crop": [
-        0.68,
-        0.28
+        0.57,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ルドミラ：ウィンターオーナーの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-1214-seed-52": {
       "name": "ミカ：スノーバディ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-9949ce822abf4e6ef2a68be7c948ab5c-1434x807.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/106_cz.jpg",
       "crop": [
-        0.67,
-        0.3
+        0.47,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ミカ：スノーバディの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2024-1212-seed-77": {
       "name": "ミカ：スノーバディ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/149/84968-149-9949ce822abf4e6ef2a68be7c948ab5c-1434x807.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/106_cz.jpg",
       "crop": [
-        0.67,
-        0.3
+        0.47,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ミカ：スノーバディの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2025-0130-seed-5": {
       "name": "ROMANTIC VALENTINE",
@@ -2324,14 +2343,14 @@
     },
     "2025-0101-seed-2": {
       "name": "紅蓮：ブラックシャドウ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-1635c8a70ce917cf0095aa2ab1845d25-1379x776.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/107_cz.jpg",
       "crop": [
-        0.75,
-        0.27
+        0.46,
+        0.18
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "紅蓮：ブラックシャドウの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2025-0220-seed-12": {
       "name": "アスカ",
@@ -2488,13 +2507,14 @@
     },
     "2023-0601-seed-15": {
       "name": "ロザンナ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/101/84968-101-e27a0387a08060b9e83dd099ebceae6e-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/87_cz.jpg",
       "crop": [
-        0.69,
-        0.3
+        0.49,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ロザンナの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-costume-window-0601-4": {
       "name": "サクラ：黒夜密行",
@@ -2549,13 +2569,14 @@
     },
     "2023-0720-seed-23": {
       "name": "マスト",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/113/84968-113-a52cceb411106b2f3904f738bf702f6a-1333x750.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/91_cz.jpg",
       "crop": [
-        0.7,
-        0.34
+        0.55,
+        0.18
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "マストの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0921-seed-34": {
       "name": "SCHOOL OF LOCK",
@@ -3022,13 +3043,14 @@
     },
     "2024-1003-seed-60": {
       "name": "クエンシー：エスケープクイーン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/19/145037-19-75abdb04041f8e733fb0fbfd7eeb1c57-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/134_cz.jpg",
       "crop": [
-        0.66,
-        0.38
+        0.38,
+        0.26
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "クエンシー：エスケープクイーンの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2024-1010-seed-61": {
       "name": "ファントム",
@@ -3156,13 +3178,14 @@
     },
     "2023-0706-seed-20": {
       "name": "ネロ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/109/84968-109-29c3d06b55e1f0f82ae0e307d67011a5-1376x774.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/90_cz.jpg",
       "crop": [
-        0.75,
-        0.3
+        0.5,
+        0.18
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ネロの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-costume-window-0706-8": {
       "name": "ドレイク：ヴィランレーサー",
@@ -4003,36 +4026,36 @@
     },
     "20221104-new_character-roster-audit-7": {
       "name": "ディーゼル",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/45/84968-45-c9d5717b87c175a6b6d0f536a54b0ce5-1380x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/26_cz.jpg",
       "crop": [
-        0.16,
-        0.23
+        0.49,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "正式サービス開始時の配布を告知した事前登録公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ディーゼルの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2022-1110-helm": {
       "name": "ヘルム",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/59/84968-59-d13654337e2e8716ff4699e60f25dc5e-1200x675.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://static.inven.co.kr/image_2011/site_image/nikke/charaimage/6401_cos_image.jpg?v=221128a",
       "crop": [
-        0.18,
-        0.25
+        0.48,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "公式キャラクター・声優発表画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ヘルムの500×815縦型ゲームキャラクター画像。INVENの2022年通常衣装画像（後年の宝ものイラストと区別）を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2022-1124-laplace": {
       "name": "ラプラス",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/61/84968-61-9896fe62878231172d7a5c984b18f788-1255x706.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/41_cz.jpg",
       "crop": [
-        0.57,
-        0.23
+        0.53,
+        0.17
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "初実装の公式告知画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ラプラスの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-1102-audit-005": {
       "name": "ハラン：バンケット・ウィッチ",
@@ -4156,14 +4179,14 @@
     },
     "20221104-new_character-roster-audit-45": {
       "name": "アニス",
-      "url": "https://pbs.twimg.com/media/FFq5TjyaIAYEy4z.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/16_cz.jpg",
       "crop": [
-        0.54,
-        0.37
+        0.57,
+        0.17
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "韓国版公式Xのキャラクター紹介イラスト。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アニスの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "20221104-new_character-roster-audit-53": {
       "name": "ラピ",
@@ -4275,25 +4298,25 @@
     },
     "20221104-new_character-roster-audit-1": {
       "name": "アドミ",
-      "url": "https://pbs.twimg.com/media/FZI5DnYacAYll6r.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/40_cz.jpg",
       "crop": [
-        0.33,
-        0.4
+        0.52,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "韓国公式Xのキャラクター紹介イラスト。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アドミの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2025-0515-seed-30": {
       "name": "アルカナ",
-      "url": "https://pbs.twimg.com/media/Gq55aoKWAAAUfId.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/155_cz.jpg",
       "crop": [
-        0.3,
-        0.32
+        0.5,
+        0.16
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "英語公式Xのスキル紹介画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アルカナの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "20221104-new_character-roster-audit-32": {
       "name": "プリバティ",
@@ -4319,47 +4342,47 @@
     },
     "2023-0119-viper": {
       "name": "バイパー",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1615635131082874883/pu/img/NB78WAYMC3ln_Fqq.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/70_cz.jpg",
       "crop": [
-        0.36,
-        0.26
+        0.51,
+        0.15
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式英語Xのキャラクター紹介動画サムネイル。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "バイパーの500×901縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0112-sin": {
       "name": "シン",
-      "url": "https://pbs.twimg.com/media/FnTnDH3aYAESn-y.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/72_cz.jpg",
       "crop": [
-        0.27,
-        0.28
+        0.52,
+        0.21
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式英語Xのスキル紹介。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "シンの500×899縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2024-0328-seed-18": {
       "name": "レム",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1769997271981080576/pu/img/UdXn9drKjMMJmvYO.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/115_cz.jpg",
       "crop": [
-        0.42,
-        0.3
+        0.48,
+        0.17
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式英語Xのキャラクター紹介動画サムネイル。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "レムの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2023-0413-seed-4": {
       "name": "D",
-      "url": "https://pbs.twimg.com/media/FtJ05w9WwAEoDZ0.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/82_cz.jpg",
       "crop": [
-        0.77,
-        0.31
+        0.49,
+        0.17
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式英語Xの募集告知。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "Dの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "20221104-new_character-roster-audit-52": {
       "name": "ネオン",
@@ -4385,14 +4408,14 @@
     },
     "20221104-new_character-roster-audit-9": {
       "name": "ドレイク",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1594133446900736000/pu/img/_xlKSG8Z0tJMVNHO.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/37_cz.jpg",
       "crop": [
-        0.4,
-        0.23
+        0.51,
+        0.13
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "英語公式Xのキャラクター紹介動画サムネイル（2022年11月）。検索結果で画像と配信アカウントを照合。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ドレイクの500×900縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "20221104-new_character-roster-audit-2": {
       "name": "アリス",
@@ -5100,14 +5123,14 @@
     },
     "2026-0813-supplement-5": {
       "name": "アイギス",
-      "url": "https://pbs.twimg.com/media/HPFuENebQAAwa23.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/199_cz.jpg",
       "crop": [
-        0.8,
-        0.32
+        0.66,
+        0.24
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "英語公式XのNIKKEペルソナコラボ新キャラクター紹介画像。元画像を閲覧確認。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "アイギスの859×1419縦型ゲームキャラクター画像。GameWithの該当キャラクター個別ページの全身画像を取得・目視照合。横長の告知画像から縦型立ち絵へ変更。初出告知画像ではない。"
     },
     "2022-1104-audit-001": {
       "name": "ラピ：ホワイトプロミス",
