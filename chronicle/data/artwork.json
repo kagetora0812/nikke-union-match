@@ -4014,6 +4014,56 @@
       "status": "image_viewed",
       "usage": "publisher_press_material_rights_not_confirmed",
       "note": "同一ニケの2023年復刻公式告知画像。2025年の告知画像ではない。"
+    },
+    "2023-0215-pc-release": {
+      "name": "PC版リリース",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/80/84968-80-cd08365e87107231052f32d7ef258b11-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-1029-audit-006": {
+      "name": "スノーホワイト：ヘビーアームズ：ラクリモーサ",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/147/145037-147-ad04d1a8633cff9bad4194316be0f589-2048x1152.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.77,
+        0.3
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-1029-audit-007": {
+      "name": "マリアン：クイーン：ラスト・アフェクション",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/147/145037-147-16e0a475544d5af2fb797d344b5b7f5e-2048x1152.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.79,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-1029-audit-008": {
+      "name": "ナユタ：三毒",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/147/145037-147-1768dcfd1c05c0f34fb938173148878e-2048x1152.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.73,
+        0.31
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2026-1101-audit-009": {
+      "name": "ネオン：ビジョン・アイ：ディアグレイス",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/147/145037-147-f1aed520924f457c7d08b510b5f29f96-2048x1148.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.68,
+        0.26
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
     }
   }
 }
