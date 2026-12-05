@@ -9125,6 +9125,50 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "公式Xの2025年10月10日～12日協同作戦告知画像の転載。開催日・ボス名・画像本体を目視確認。"
+    },
+    "2026-0814-coop-boss": {
+      "name": "ゲートキーパー I",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2087853190587015168/img/TwBENdqfG8w889d-.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_game_artwork_rights_not_confirmed",
+      "note": "公式X（2026年8月14日）の協同作戦告知動画サムネイル。日付・ボス名・画像本体を目視確認。"
+    },
+    "2026-0828-coop-boss": {
+      "name": "ゲートキーパー III",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2093164533796028416/img/SpheOH12APRZMYA7.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_game_artwork_rights_not_confirmed",
+      "note": "公式X（2026年8月28日）の協同作戦告知動画サムネイル。日付・ボス名・画像本体を目視確認。"
+    },
+    "2026-0213-coop-supp": {
+      "name": "ゲートキーパー I",
+      "url": "https://img.gamewith.jp/img/f75cf8f7d625b020573c542d44c32d94.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "リコリス・リコイルコラボの協同作戦プレイレビュー掲載画像。ゲートキーパーIの開催回ゲーム画面を目視確認。"
+    },
+    "2026-0821-coop-boss": {
+      "name": "ゲートキーパー II",
+      "url": "https://i0.wp.com/news.seagm.com/wp-content/uploads/2026/08/Nikke-the-Gatekeeper.jpg?fit=1024%2C576&ssl=1",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "PERSONA ON FRONTLINE専用協同作戦3日程を紹介する記事の共通ボス画像。ゲートキーパーIIの金色系外観と一致する代表画像。開催日別の告知ではない。画像本体を目視確認。"
     }
   }
 }
