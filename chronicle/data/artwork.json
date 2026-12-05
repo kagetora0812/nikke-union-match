@@ -7574,6 +7574,105 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "開催日・シーズンとボス名の照合済み。アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1112-solo-43": {
+      "name": "ソロレイド シーズン43",
+      "url": "https://img.gamewith.jp/img/110e5c0b0879fc1d873f120a6a78e522.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。勝利の女神の代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-1015-solo-supp": {
+      "name": "第42回 ソロレイド",
+      "url": "https://img.gamewith.jp/img/9e2a3f1049264ef317d37a9f4ccc67ab.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。アルトルイアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0219-solo-supp": {
+      "name": "第34回 ソロレイド",
+      "url": "https://img.gamewith.jp/img/9e2a3f1049264ef317d37a9f4ccc67ab.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。アルトルイアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0924-solo-41": {
+      "name": "ソロレイド シーズン41",
+      "url": "https://img.gamewith.jp/img/08225cadc43fef1bc5f678ad1467d489.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。リバーレリオ・ボディの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0618-solo-38": {
+      "name": "ソロレイド シーズン38",
+      "url": "https://img.gamewith.jp/img/80d365afede0c91932c40a52d534e185.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。アニヒリオの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0703-solo-38-reopen": {
+      "name": "ソロレイド シーズン38（再開）",
+      "url": "https://img.gamewith.jp/img/80d365afede0c91932c40a52d534e185.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。アニヒリオの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0430-solo-supp": {
+      "name": "第36回 ソロレイド",
+      "url": "https://img.gamewith.jp/img/40f161ff5bb328922a7a10626d166cd7.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。エゴビスタの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2026-0108-solo-supp": {
+      "name": "第33回 ソロレイド",
+      "url": "https://img.gamewith.jp/img/915fa152bf9074009014a03dafc551f7.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催日・シーズンとボス名の照合済み。オンリーワンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+    },
+    "2024-0307-audit-020": {
+      "name": "協同作戦バースト投票機能",
+      "url": "https://img.gamewith.jp/img/bb448ef5d25753ac7e68d200a72a776f.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "該当のバースト投票機能のゲーム内画面（実装当時の画面とは限らない）。画像本体を目視確認。"
     }
   }
 }
