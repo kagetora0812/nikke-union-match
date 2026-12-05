@@ -9180,6 +9180,17 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "4周年公式生放送のジオラマおよびロビーデザイン枠追加の紹介スライド（英語版、転載）。画像本体を目視確認。"
+    },
+    "20230915-coop-nier-4": {
+      "name": "ゲートキーパー",
+      "url": "https://nikke.gg/wp-content/uploads/sites/111/2023-09-17-00_36_50-NIKKE.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "NieR:Automataコラボ第3回協同作戦の2023年9月17日掲載攻略記事。ゲートキーパーIIIの開催回ゲーム画面を目視確認。"
     }
   }
 }
