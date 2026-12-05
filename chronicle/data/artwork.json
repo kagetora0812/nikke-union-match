@@ -9257,6 +9257,17 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "12月1日付の公式コミュニティ一般投稿でストーリーライン追加の項目に掲載された該当イベントの公式縦型キービジュアル。追加対象イベントと画像本体を目視確認。ストーリーラインの実機画面そのものではない。"
+    },
+    "20230908-coop-nier-3": {
+      "name": "ゲートキーパー",
+      "url": "https://i.ytimg.com/vi/zqEmiBJRE4o/hq3.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2023年9月10日公開、タイトルに9/8 NieR Collaboration Event 2st round、Gate Keeper IIと明記された協同作戦プレイ動画のゲーム画面サムネイル。開催回と画像本体を目視確認。公式告知ではない。"
     }
   }
 }
