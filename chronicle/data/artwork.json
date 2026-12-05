@@ -4108,6 +4108,78 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "日本公式サイトのゲーム紹介画像。単体紹介素材への差し替え候補。"
+    },
+    "2024-0425-audit-001": {
+      "name": "モダニア：セカンド・アフェクション",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-7941675bb83034bc17117fde6dc6879a-1380x777.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.73,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0425-audit-002": {
+      "name": "スノーホワイト：ホワイトナイト",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-2fe3eb94bd2ce84e77970544caa1b4ad-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.75,
+        0.24
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0425-audit-003": {
+      "name": "ディーゼル：ミッドナイトストロベリー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-b25ddee09f3e18daf5ebc57343cf9103-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.73,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0425-supplement-3": {
+      "name": "FOR THE KING",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-d93deb6536beb5e7e5e5077627a678fe-1367x769.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.29,
+        0.46
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "2024-0425-audit-022": {
+      "name": "ロストセクター21・EX-07追加",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-fb376e3994322a9a65dfcfaf7ac643bb-1377x775.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.48,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed"
+    },
+    "20260423-costume_rerun-costumeaudit-9": {
+      "name": "ディーゼル：ミッドナイトストロベリー",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-b25ddee09f3e18daf5ebc57343cf9103-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.73,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一衣装の初実装時の公式画像。"
+    },
+    "2026-1119-seed-43": {
+      "name": "モダニア：セカンド・アフェクション",
+      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-7941675bb83034bc17117fde6dc6879a-1380x777.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "crop": [
+        0.73,
+        0.28
+      ],
+      "status": "image_viewed",
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "同一衣装の初実装時の公式画像。"
     }
   }
 }
