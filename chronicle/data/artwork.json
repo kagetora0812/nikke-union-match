@@ -9312,6 +9312,17 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2026年12月3日開始の21日ログインイベント専用バナー。イベント名・開催期間・画像本体を目視確認。"
+    },
+    "2024-0620-clay-audit-login": {
+      "name": "THE DAILY FIGHT",
+      "url": "https://img.gamewith.jp/img/74348b2831e915b99a4794a3764bb62d.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "Visually verified original NIKKE promotional graphic for CLAY, MORE! 7 DAYS LOGIN, including June 20 to July 3 date and seven daily rewards. Recovered from GameWith guide archived 2024-06-19; no nonofficial navigation link."
     }
   }
 }
