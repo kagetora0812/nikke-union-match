@@ -4587,6 +4587,72 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。初出告知画像ではない。"
+    },
+    "20221104-new_character-roster-audit-54": {
+      "name": "iDOLL・フラワー",
+      "url": "https://cdn.prydwen.gg/images/nikke/characters/idoll-flower_full.webp",
+      "crop": [
+        0.45,
+        0.18
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "通常衣装のゲーム立ち絵。"
+    },
+    "2022-1110-no-caller-id": {
+      "name": "NO CALLER ID",
+      "url": "https://img.game8.jp/7427135/2920c3822985df29ad4bfb7902866809.png/show",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "元イベントの開催画像。"
+    },
+    "2023-0921-archive-1": {
+      "name": "NO CALLER ID（アーカイブ追加）",
+      "url": "https://img.game8.jp/7427135/2920c3822985df29ad4bfb7902866809.png/show",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "元イベントの開催画像を再利用。画像内日付は初回開催時のもの。"
+    },
+    "2023-0413-seed-3": {
+      "name": "LICENSE TO KILL",
+      "url": "https://img.gamewith.jp/img/f202325870f9674a3a5a30a1b58840af.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "元イベントの開催画像。"
+    },
+    "2023-1102-archive-4": {
+      "name": "LICENSE TO KILL（アーカイブ追加）",
+      "url": "https://img.gamewith.jp/img/f202325870f9674a3a5a30a1b58840af.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "元イベントの開催画像を再利用。画像内日付は初回開催時のもの。"
+    },
+    "2025-0515-seed-29": {
+      "name": "ARCANE ARCHIVE",
+      "url": "https://img.atwiki.jp/nikkepedia/attach/441/1129/GqvCdwUbMAATwHB.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "元イベントの開催画像。"
     }
   }
 }
