@@ -9293,14 +9293,25 @@
     },
     "2026-1208-winter-audit-10": {
       "name": "COZY ROZY X-MAS",
-      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_190.jpg",
+      "url": "https://img.gamewith.jp/img/0ddd62801ab63d379800e392f7deff38.jpeg",
       "crop": [
         0.5,
-        0.2
+        0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026年12月8日開始予定の21日ログインイベント専用報酬、アンカー：イノセントメイド「スクイシーマフラー」の縦長全身画像。公開済み報酬内容と画像本体を照合・目視確認。開催前の代表報酬画像であり、ログイン画面そのものではない。"
+      "note": "2026年12月8日開始予定の21日ログインイベント専用バナー。イベント名・開催期間・画像本体を目視確認。"
+    },
+    "2026-1203-winter-audit-9": {
+      "name": "CHRISTMAS VILLAGE MAP",
+      "url": "https://img.gamewith.jp/img/dbc9b316da961920ab182ebb459b967a.jpeg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2026年12月3日開始の21日ログインイベント専用バナー。イベント名・開催期間・画像本体を目視確認。"
     }
   }
 }
