@@ -5786,6 +5786,39 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "衣装画像を閲覧し名称と照合。復刻の場合は同一衣装の画像。"
+    },
+    "2024-costume-window-0321-8": {
+      "name": "ロザンナ：ミス・デンジャラス",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_57.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装名と縦長の全身立ち絵（500×900）を目視照合。復刻は同一衣装の画像。"
+    },
+    "2024-costume-window-0919-21": {
+      "name": "ミランダ：シーフ・オブ・ジャスティス",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_82.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装名と縦長の全身立ち絵（500×900）を目視照合。復刻は同一衣装の画像。"
+    },
+    "20260423-costume_rerun-costumeaudit-12": {
+      "name": "ロザンナ：ミス・デンジャラス",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_57.jpg",
+      "crop": [
+        0.5,
+        0.2
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "衣装名と縦長の全身立ち絵（500×900）を目視照合。復刻は同一衣装の画像。"
     }
   }
 }
