@@ -5027,6 +5027,17 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "キャラクター図鑑の通常衣装のゲーム立ち絵。個別ギャラリーの画像を閲覧確認。"
+    },
+    "2026-0813-supplement-5": {
+      "name": "アイギス",
+      "url": "https://pbs.twimg.com/media/HPFuENebQAAwa23.jpg",
+      "crop": [
+        0.8,
+        0.32
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "英語公式XのNIKKEペルソナコラボ新キャラクター紹介画像。元画像を閲覧確認。"
     }
   }
 }
