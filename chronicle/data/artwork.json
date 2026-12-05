@@ -9169,6 +9169,17 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "PERSONA ON FRONTLINE専用協同作戦3日程を紹介する記事の共通ボス画像。ゲートキーパーIIの金色系外観と一致する代表画像。開催日別の告知ではない。画像本体を目視確認。"
+    },
+    "2026-1029-audit-011": {
+      "name": "ジオラマロビー追加",
+      "url": "https://nikke.gg/wp-content/uploads/sites/111/2026/10/image-43-1024x576.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "4周年公式生放送のジオラマおよびロビーデザイン枠追加の紹介スライド（英語版、転載）。画像本体を目視確認。"
     }
   }
 }
