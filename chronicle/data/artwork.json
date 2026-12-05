@@ -35,13 +35,14 @@
     },
     "2023-costume-window-0427-1": {
       "name": "アリス：スイートホーム",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-3945f568ef97ad3087be6347e8ec4fe2-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_22.jpg",
       "crop": [
-        0.72,
-        0.33
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2023-1102-seed-42": {
       "name": "RED ASH",
@@ -75,13 +76,14 @@
     },
     "2023-1102-audit-004": {
       "name": "ドロシー：ノスタルジア",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-71675155bd92b0d797bb009a52ac751c-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_43.jpg",
       "crop": [
-        0.68,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0425-seed-25": {
       "name": "LAST KINGDOM",
@@ -155,43 +157,47 @@
     },
     "2024-costume-window-1031-23": {
       "name": "シンデレラ：ガラスのプリンセス",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-613661a9b5825821dab4c36d88274ddc-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_85.jpg",
       "crop": [
-        0.8,
-        0.26
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-costume-window-1031-26": {
       "name": "紅蓮：ブラックシャドウ：ロンギングフラワー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-59f9b5f3824c7ad990af52fe0dd74a08-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_84.jpg",
       "crop": [
-        0.79,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-costume-window-1031-25": {
       "name": "イサベル：ハネムーンパーティー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-42e5aaeaa96a5fedf26bd79a05b267b1-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_86.jpg",
       "crop": [
-        0.78,
-        0.29
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-costume-window-1031-24": {
       "name": "D：キラーワイフ：シークレットパーティークリーナー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/26/145037-26-a9950777fcbafa128adcba8ca53d2631-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_87.jpg",
       "crop": [
-        0.76,
-        0.29
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-0424-seed-24": {
       "name": "UNBREAKABLE SPHERE",
@@ -235,43 +241,47 @@
     },
     "2025-costume-window-0424-3": {
       "name": "リトルマーメイド：アビスフラワー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-9e4a1ac01349610584e4bc65c6b25c91-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_105.jpg",
       "crop": [
-        0.79,
-        0.32
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-costume-window-0424-5": {
       "name": "グレイブ：ビューティフル・ユー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-7a3030f18610670c3020cc1b9543e104-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_107.jpg",
       "crop": [
-        0.76,
-        0.23
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-costume-window-0424-6": {
       "name": "シンデレラ：ビューティフル・ミー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-849245fbc7b82253e96c5d5d72ac23be-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_108.jpg",
       "crop": [
-        0.74,
-        0.27
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-costume-window-0424-4": {
       "name": "ミハラ：ボンディングチェーン：ペインイーター",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/49/145037-49-ce249687a36ea6f82c7a4a4f5a2076b0-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_106.jpg",
       "crop": [
-        0.85,
-        0.24
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-1030-seed-50": {
       "name": "GODDESS FALL",
@@ -315,43 +325,47 @@
     },
     "2025-1030-audit-013": {
       "name": "レッドフード：レトロデイズ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-716283380a7d557efd57ba72964537c5-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_136.jpg",
       "crop": [
-        0.72,
-        0.27
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-1030-audit-012": {
       "name": "ナユタ：無為",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-83ff74d9d24abb0f16a816ca593d7e0e-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_139.jpg",
       "crop": [
-        0.73,
-        0.25
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-1030-audit-015": {
       "name": "クラウン：グロリアスフラワー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-1c60c373a965aea8dde8bcae1ddfd3f4-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_137.jpg",
       "crop": [
-        0.7,
-        0.27
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-1030-audit-014": {
       "name": "リトルマーメイド：ビューティフルバブル",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/86/145037-86-f2fd3839c95a1598a9020b52c47b8eae-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_138.jpg",
       "crop": [
-        0.76,
-        0.29
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-0423-seed-17": {
       "name": "STAR ANIS",
@@ -385,23 +399,25 @@
     },
     "2026-0430-supplement-3": {
       "name": "アニス：スター：スターライト",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-98a71c8ae5890ce84e73abfda02703b9-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_159.jpg",
       "crop": [
-        0.79,
-        0.29
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-0430-costume-tt-star": {
       "name": "アニス：スター：T.T. STAR",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/118/145037-118-28de41326f1b1855e014e2f03566cd09-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_158.jpg",
       "crop": [
-        0.28,
-        0.25
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-1029-seed-37": {
       "name": "MARIA-n",
@@ -495,13 +511,14 @@
     },
     "2026-1203-seed-50": {
       "name": "ロザンナ：ヴェイルド・ピオニー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/150/145037-150-bd368df4f864e4653da3872165a04f80-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_189.jpg",
       "crop": [
-        0.82,
-        0.18
+        0.5,
+        0.2
       ],
-      "status": "existing_preview_reference_not_rechecked",
-      "usage": "rights_not_confirmed"
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "20241031-solo-oldtales-1": {
       "name": "第19回 ソロレイド（ベヒモス）",
@@ -577,13 +594,14 @@
     },
     "2024-0101-costume-move-008": {
       "name": "ノイズ：クラシックディーバ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/156/84968-156-21b5c99cb1321d61c10e833f4f76b4fc-1379x776.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_49.jpg",
       "crop": [
-        0.68,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2023-1228-archive-7": {
       "name": "NYA NYA PARADISE（アーカイブ追加）",
@@ -773,13 +791,14 @@
     },
     "2023-0302-makima-coat-off": {
       "name": "マキマ：コートオフ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/84/84968-84-ccb7833d997e88557b13e1c26f7a9c68-1920x1080.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_16.jpg",
       "crop": [
-        0.22,
-        0.21
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2023-1123-seed-46": {
       "name": "ALONE SURVIVOR",
@@ -1007,33 +1026,36 @@
     },
     "2026-0101-winter-audit-2": {
       "name": "アリス：メルヘンドリーム",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-65f0b93c64e4956faef77d932d78be50-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_143.jpg",
       "crop": [
-        0.28,
-        0.3
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-0101-winter-audit-3": {
       "name": "クエンシー：エスケープクイーン：マスカレードスワン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-d41591627c3a574c4d42ba2bde08f2db-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_144.jpg",
       "crop": [
-        0.23,
-        0.29
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-0101-winter-audit-4": {
       "name": "エマ：タクティカルアップ：シークレットセラピー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/98/145037-98-add0a6579ed493743e06433c37c36a8c-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_145.jpg",
       "crop": [
-        0.24,
-        0.18
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0321-seed-15": {
       "name": "Re:CIPE FOR YOU",
@@ -1097,13 +1119,14 @@
     },
     "2024-costume-window-0822-13": {
       "name": "アスカ：テスト用プラグスーツ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-bed9073a379941ca39efda9a5f7f98d0-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_79.jpg",
       "crop": [
-        0.83,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-costume-window-0822-14": {
       "name": "アスカ：シニカルストリート",
@@ -1117,13 +1140,14 @@
     },
     "2024-costume-window-0822-15": {
       "name": "アスカ：アスカの制服",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-2a90b58b62129b0ca1d29501882dd6a9-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_73.jpg",
       "crop": [
-        0.28,
-        0.25
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-costume-window-0822-16": {
       "name": "レイ：ピースフルバカンス",
@@ -1137,13 +1161,14 @@
     },
     "2024-costume-window-0822-17": {
       "name": "レイ：レイの制服",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-c85b373f9272032be74dd14a527a7c23-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_74.jpg",
       "crop": [
-        0.3,
-        0.18
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-costume-window-0822-18": {
       "name": "マリ：レジャートラベル",
@@ -1157,13 +1182,14 @@
     },
     "2024-costume-window-0822-19": {
       "name": "マリ：マリの制服",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/14/145037-14-4ec206e06abaae28050b4871639cd34d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_75.jpg",
       "crop": [
-        0.3,
-        0.18
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-0612-seed-33": {
       "name": "MEMORIES TELLER",
@@ -1207,63 +1233,69 @@
     },
     "2025-costume-window-0612-11": {
       "name": "イヴ：スキンスーツ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-de4349419ca943ed95d1384ecf0e8a4a-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_114.jpg",
       "crop": [
-        0.71,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-costume-window-0612-12": {
       "name": "イヴ：ニューロリンクスーツ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-a56e09971781d3b22661eb9597ce562f-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_113.jpg",
       "crop": [
-        0.79,
-        0.27
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-costume-window-0612-13": {
       "name": "イヴ：キーホールドレス",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-ffef22ed2261848b1feb1cf692c789d8-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_112.jpg",
       "crop": [
-        0.21,
-        0.18
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-costume-window-0612-14": {
       "name": "レイヴン：ミッドサマーアリス",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-ea8b65ab8dc8720bdf7c4849fa86bdaa-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_116.jpg",
       "crop": [
-        0.77,
-        0.32
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-costume-window-0612-15": {
       "name": "レイヴン：プラネットダイブスーツ（第6）V2",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-07d81a95a7091756eb3363acf9fefaaa-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_115.jpg",
       "crop": [
-        0.19,
-        0.23
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-costume-window-0612-10": {
       "name": "紅蓮：レーサーズハイ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/55/145037-55-a07aef671d1a203abff0d7dcbef75dbc-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_117.jpg",
       "crop": [
-        0.78,
-        0.27
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0620-seed-35": {
       "name": "CLAY, MORE!",
@@ -1478,54 +1510,58 @@
     },
     "2024-0704-audit-008": {
       "name": "バイパー：シャイン・オブ・ラブ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-74a4c04a56a3b603f89fab5b6b45efbf-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_67.jpg",
       "crop": [
-        0.78,
-        0.25
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0704-audit-009": {
       "name": "ギルティ：ディスビリーフウェーブ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-0f4c3d5d1a0d082694f2fd7c33fc0e9a-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_66.jpg",
       "crop": [
-        0.85,
-        0.24
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "20260702-costume_rerun-costumeaudit-4": {
       "name": "ギルティ：ディスビリーフウェーブ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-0f4c3d5d1a0d082694f2fd7c33fc0e9a-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_66.jpg",
       "crop": [
-        0.85,
-        0.24
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0704-audit-010": {
       "name": "マスト：マスト・ザ・ダイバー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-6820d4fe8dcc26c284bf0a2dfb416689-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_68.jpg",
       "crop": [
-        0.78,
-        0.25
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0704-audit-011": {
       "name": "アンカー：アンカー・ザ・ダイバー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/200/84968-200-3966a16e38674e82773504e1a4fa521c-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_69.jpg",
       "crop": [
-        0.81,
-        0.29
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0704-seed-38": {
       "name": "Aegis The Diver",
@@ -1955,33 +1991,36 @@
     },
     "2023-costume-window-0901-14": {
       "name": "2B：ヨルハ制式装束・壱",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-df295ffbdbd008d6fe108fc70c73b1c2-1470x827.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_36.jpg",
       "crop": [
-        0.73,
-        0.27
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2023-costume-window-0901-13": {
       "name": "2B：中破状態",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-fc79bf323943f7827c18ab622ca1216f-1473x829.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_37.jpg",
       "crop": [
-        0.19,
-        0.18
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2023-costume-window-0901-15": {
       "name": "A2：中破状態",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/123/84968-123-58237108b97d465a10646c84c99865f0-1470x827.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_39.jpg",
       "crop": [
-        0.17,
-        0.18
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2023-1207-seed-48": {
       "name": "NEVERLAND",
@@ -2331,14 +2370,14 @@
     },
     "20250424-costume_rerun-costumeaudit-1": {
       "name": "アリス：スイートホーム",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/96/84968-96-3945f568ef97ad3087be6347e8ec4fe2-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_22.jpg",
       "crop": [
-        0.72,
-        0.33
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-0904-audit-034": {
       "name": "ルピー：ウィンターショッパー",
@@ -2408,14 +2447,14 @@
     },
     "20260723-costume_rerun-roster-audit-13": {
       "name": "ドロシー：ノスタルジア",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-71675155bd92b0d797bb009a52ac751c-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_43.jpg",
       "crop": [
-        0.68,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一キャラクター・衣装の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2023-0601-seed-14": {
       "name": "Queen's Order",
@@ -2645,13 +2684,14 @@
     },
     "2024-costume-window-0919-20": {
       "name": "レッドフード：ナンセンスレッド",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/16/145037-16-49d14745395d5f321e5e51ff592d5eb0-1299x731.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C75&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_81.jpg",
       "crop": [
-        0.65,
-        0.22
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-1017-seed-62": {
       "name": "LIFE AGAIN",
@@ -2748,13 +2788,14 @@
     },
     "2025-0101-costume-naga": {
       "name": "ナガ：ラストガールフッド",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/33/145037-33-8c0790a5930009002cc1974e94754cd9-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_92.jpg",
       "crop": [
-        0.76,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-0723-seed-30": {
       "name": "PROJECT MATIS",
@@ -3033,23 +3074,25 @@
     },
     "2025-0924-audit-046": {
       "name": "エイダ：SEPARATE WAYS",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-b14750108ddebab7f3811ea86fc422d8-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_129.jpg",
       "crop": [
-        0.22,
-        0.15
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-1002-audit-047": {
       "name": "ジル：CLASSIC",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/78/145037-78-c6204af0cb191be837d0790ee9d7a5ea-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_131.jpg",
       "crop": [
-        0.2,
-        0.15
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0530-supplement-4": {
       "name": "LET'S PLAY SODA!",
@@ -3114,13 +3157,14 @@
     },
     "2023-costume-window-0706-8": {
       "name": "ドレイク：ヴィランレーサー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/109/84968-109-4fe07e1d805ce4f180df5075416e75e6-1343x756.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_29.jpg",
       "crop": [
-        0.72,
-        0.27
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0808-seed-48": {
       "name": "COLORLESS",
@@ -3155,13 +3199,14 @@
     },
     "2024-costume-window-0808-12": {
       "name": "マルチャーナ：スクールデイズ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/9/145037-9-2181f9290922b3b17a5f376bbfc86bcd-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_72.jpg",
       "crop": [
-        0.77,
-        0.29
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-0529-seed-31": {
       "name": "LORD, FOR JUSTICE",
@@ -3196,23 +3241,25 @@
     },
     "2025-0101-costume-zwei": {
       "name": "ツバイ：ファーストフェスタ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/32/145037-32-df59be5677e4a1e63d3178e27d096b94-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_90.jpg",
       "crop": [
-        0.24,
-        0.19
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-1226-audit-014": {
       "name": "アイン：ハンドメイドフェスタ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/32/145037-32-09ade733da95e1fc7c053c263a14f97e-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_91.jpg",
       "crop": [
-        0.23,
-        0.17
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0725-seed-43": {
       "name": "JUVENILE DAYS",
@@ -3399,23 +3446,25 @@
     },
     "20260702-new_costume-costumeaudit-7": {
       "name": "リトルマーメイド：シェルプリンセス",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-00c61ada9ac693c19fc61ae121c6f98d-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_169.jpg",
       "crop": [
-        0.78,
-        0.35
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "20260702-new_costume-costumeaudit-8": {
       "name": "ティア：シー・リジー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/127/145037-127-39f7e64e794c51a1961c07cddf80e753-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_170.jpg",
       "crop": [
-        0.74,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-0410-seed-21": {
       "name": "TRUE FLAVOR",
@@ -3499,13 +3548,14 @@
     },
     "2026-costume-window-0319-2": {
       "name": "プリバティ：シャープレッスン",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/109/145037-109-190bbabf8decbcd73bd4b5df9ffb9c22-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_155.jpg",
       "crop": [
-        0.71,
-        0.19
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-0903-seed-34": {
       "name": "GREAT VILLAIN UNION",
@@ -3709,23 +3759,25 @@
     },
     "2025-costume-window-0717-20": {
       "name": "ラピ：レッドフード：レッドフレーバー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-ba4d9f910a795bf5dccd5fe6688b7562-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_123.jpg",
       "crop": [
-        0.71,
-        0.25
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-costume-window-0717-21": {
       "name": "トーブ：サンブレイズ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-63ece3b844d164d06160fdf261e882e3-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_122.jpg",
       "crop": [
-        0.8,
-        0.29
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-0703-seed-39": {
       "name": "ソラ",
@@ -3739,13 +3791,14 @@
     },
     "2025-costume-window-0703-19": {
       "name": "プリバティ：青い絆",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/56/145037-56-bfdcab30ed3a534e596e20320f1a16e6-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_119.jpg",
       "crop": [
-        0.77,
-        0.25
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-1008-seed-36": {
       "name": "LITTLE WITCH TRICK",
@@ -3789,13 +3842,14 @@
     },
     "2025-1016-audit-011": {
       "name": "ラピ：レッドフード：チェリッシュレッド",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/81/145037-81-208161cce41cf99d898cc9dce5b53d17-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_135.jpg",
       "crop": [
-        0.17,
-        0.22
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2025-0116-audit-031": {
       "name": "Dessert Rush",
@@ -3821,14 +3875,14 @@
     },
     "20260702-costume_rerun-costumeaudit-6": {
       "name": "トーブ：サンブレイズ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/58/145037-58-63ece3b844d164d06160fdf261e882e3-1920x1080.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_122.jpg",
       "crop": [
-        0.8,
-        0.29
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一衣装の元公式画像を再利用。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "20260702-rerun-roster-audit-11": {
       "name": "ドロシー：セレンディピティ",
@@ -3973,14 +4027,14 @@
     },
     "2023-1102-audit-005": {
       "name": "ハラン：バンケット・ウィッチ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/142/84968-142-cc358d4f05d8a38b9f3bc5188299bfb9-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_44.jpg",
       "crop": [
-        0.68,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "1周年の公式コスチューム紹介画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2023-1207-seed-51": {
       "name": "エヌ：ミラクルフェアリー",
@@ -4027,43 +4081,47 @@
     },
     "2026-1029-audit-006": {
       "name": "スノーホワイト：ヘビーアームズ：ラクリモーサ",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/147/145037-147-ad04d1a8633cff9bad4194316be0f589-2048x1152.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_184.jpg",
       "crop": [
-        0.77,
-        0.3
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-1029-audit-007": {
       "name": "マリアン：クイーン：ラスト・アフェクション",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/147/145037-147-16e0a475544d5af2fb797d344b5b7f5e-2048x1152.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_186.jpg",
       "crop": [
-        0.79,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-1029-audit-008": {
       "name": "ナユタ：三毒",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/147/145037-147-1768dcfd1c05c0f34fb938173148878e-2048x1152.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_185.jpg",
       "crop": [
-        0.73,
-        0.31
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-1101-audit-009": {
       "name": "ネオン：ビジョン・アイ：ディアグレイス",
-      "url": "https://prcdn.freetls.fastly.net/release_image/145037/147/145037-147-f1aed520924f457c7d08b510b5f29f96-2048x1148.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_187.jpg",
       "crop": [
-        0.68,
-        0.26
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "20221104-new_character-roster-audit-38": {
       "name": "ソリン",
@@ -4111,33 +4169,36 @@
     },
     "2024-0425-audit-001": {
       "name": "モダニア：セカンド・アフェクション",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-7941675bb83034bc17117fde6dc6879a-1380x777.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_61.jpg",
       "crop": [
-        0.73,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0425-audit-002": {
       "name": "スノーホワイト：ホワイトナイト",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-2fe3eb94bd2ce84e77970544caa1b4ad-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_59.jpg",
       "crop": [
-        0.75,
-        0.24
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0425-audit-003": {
       "name": "ディーゼル：ミッドナイトストロベリー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-b25ddee09f3e18daf5ebc57343cf9103-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_60.jpg",
       "crop": [
-        0.73,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0425-supplement-3": {
       "name": "FOR THE KING",
@@ -4161,25 +4222,25 @@
     },
     "20260423-costume_rerun-costumeaudit-9": {
       "name": "ディーゼル：ミッドナイトストロベリー",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-b25ddee09f3e18daf5ebc57343cf9103-1379x776.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_60.jpg",
       "crop": [
-        0.73,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一衣装の初実装時の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2026-1119-seed-43": {
       "name": "モダニア：セカンド・アフェクション",
-      "url": "https://prcdn.freetls.fastly.net/release_image/84968/189/84968-189-7941675bb83034bc17117fde6dc6879a-1380x777.png?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/sz_61.jpg",
       "crop": [
-        0.73,
-        0.28
+        0.5,
+        0.2
       ],
       "status": "image_viewed",
-      "usage": "publisher_press_material_rights_not_confirmed",
-      "note": "同一衣装の初実装時の公式画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "横長告知画像から、名称と画像本体を照合した縦長衣装イラストへ差し替え。復刻は同一衣装。"
     },
     "2024-0307-seed-13": {
       "name": "KILL THE LORD",
