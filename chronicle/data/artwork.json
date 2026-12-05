@@ -8927,6 +8927,149 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
+    },
+    "2023-1215-coop-media-audit": {
+      "name": "ランドイーター[P.S.I.D.]",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/mizu_2017/20231216/20231216012415.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "開催中の2023年12月16日に掲載されたランドイーター協同作戦の実戦画面。画像本体を目視確認。"
+    },
+    "2024-0112-coop-media-audit": {
+      "name": "ニヒリスター「H.S.T.A.」",
+      "url": "https://static.dotgg.gg/nikke/monsters/full_mba002.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "Nihilister H.S.T.A.と明記されたゲーム内ボス画像。画像本体を目視確認。"
+    },
+    "20240517-coop-dec04-3": {
+      "name": "トーカティブ「H.S.T.A.」",
+      "url": "https://img.gamewith.jp/img/8dce36c32477a51b81f2f3e1b9cbb831.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "5月17日～19日の協同作戦告知画像。画像本体を目視確認。"
+    },
+    "20240503-coop-dec04-1": {
+      "name": "協同作戦",
+      "url": "https://enikk.app/bosses/full_mbg004.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2024年5月3～5日の協同作戦でモダニアが登場した記録と照合した代表ボス画像。画像本体を目視確認。"
+    },
+    "20250221-coop-dec04-1": {
+      "name": "ゲートキーパー I",
+      "url": "https://img.gamewith.jp/img/8b56c812685ffe9b54e555ac96b01950.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2月21日～23日の協同作戦告知画像。画像本体を目視確認。"
+    },
+    "20230901-system_update-nier-5": {
+      "name": "ニケのボイス閲覧機能追加",
+      "url": "https://i0.wp.com/nikke.gg/wp-content/uploads/image-512.png?resize=683%2C983&ssl=1",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "VIEW MODEのボイス再生画面の例（実装初日の画像ではない）。画像本体を目視確認。"
+    },
+    "2024-0307-audit-019": {
+      "name": "遺失物探索機能実装",
+      "url": "https://img.gamewith.jp/img/original_3bd8589ad4174ad6607d64f02579d597.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "遺失物探索の表示がある実際の探索画面。画像本体を目視確認。"
+    },
+    "20241031-system_update-oldtales-4": {
+      "name": "交換ショップ実装",
+      "url": "https://cdn.prydwen.gg/images/nikke/generic/1782625167162-d32e68e5a85afb39dc75ecc9991cdf6c.webp",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "交換ショップの取引画面（英語版、初回実装時とは限らない）。画像本体を目視確認。"
+    },
+    "2024-1226-audit-033": {
+      "name": "オーバースペック区分追加",
+      "url": "https://www.4gamer.net/games/456/G045622/20241225002/SS/016.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2024年12月26日実装のオーバースペック区分を紹介する掲載画像。画像本体を目視確認。"
+    },
+    "2025-0327-audit-024": {
+      "name": "チャンピオンアリーナ実装",
+      "url": "https://stat.ameba.jp/user_images/20250411/07/kururinpa0325/50/84/j/o1024102415565020955.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2025年4月11日のチャンピオンアリーナ画面、ベータ開催時のもの。画像本体を目視確認。"
+    },
+    "20250424-system_update-costumeaudit-7": {
+      "name": "ROAD TO VILLAIN",
+      "url": "https://cow-snake.github.io/nikke-mg/media/drakedroadtovillain.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ROAD TO VILLAINの実際のミッション画面（英語版）。画像本体を目視確認。"
+    },
+    "2025-1030-system-11": {
+      "name": "キャンペーン ストーリーモード",
+      "url": "https://pbs.twimg.com/media/G4ZZwkpaEAEvfEV.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "公式Xのストーリーモード新機能紹介画像。画像本体を目視確認。"
+    },
+    "20250424-event_activity-costumeaudit-8": {
+      "name": "5x5 Supplies",
+      "url": "https://i.imgur.com/srxlxqA.jpeg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2025年4月24日掲載、5x5 Suppliesのゲーム内画面。画像本体を目視確認。"
     }
   }
 }
