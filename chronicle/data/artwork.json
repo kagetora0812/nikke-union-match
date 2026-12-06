@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -7025,105 +7025,6 @@
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "該当ミニゲームのゲーム画面または告知画像。画像本体を目視確認。"
     },
-    "2023-0106-coop-land-eater": {
-      "name": "ランドイーター",
-      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ランドイーターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2023-0120-coop-nihilister": {
-      "name": "ニヒリスター",
-      "url": "https://img.gamewith.jp/img/fa73f650b6e0aff67c96c98df19fe2d3.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ニヒリスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2023-0519-coop-patch": {
-      "name": "ニヒリスター",
-      "url": "https://img.gamewith.jp/img/fa73f650b6e0aff67c96c98df19fe2d3.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ニヒリスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2025-1121-coop-supp": {
-      "name": "ランドイーター",
-      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ランドイーターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0116-coop-supp": {
-      "name": "ランドイーター",
-      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ランドイーターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0130-coop-supp": {
-      "name": "ジズ",
-      "url": "https://img.gamewith.jp/img/3bc72b8e22b8455e1d32308b3ba6451b.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ジズの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0925-coop-boss": {
-      "name": "ランドイーター",
-      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ランドイーターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-1023-coop-supp": {
-      "name": "ニヒリスター",
-      "url": "https://img.gamewith.jp/img/fa73f650b6e0aff67c96c98df19fe2d3.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ニヒリスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-1120-coop-supp": {
-      "name": "ランドイーター",
-      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ランドイーターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
     "2026-1204-seed-57": {
       "name": "クリスタルチャンバー",
       "url": "https://img.gamewith.jp/img/0cfa182c086e929c9976de4336fda4bf.png",
@@ -7170,14 +7071,14 @@
     },
     "2026-0320-solo-35": {
       "name": "ソロレイド シーズン35",
-      "url": "https://img.gamewith.jp/img/0cfa182c086e929c9976de4336fda4bf.png",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/b780de45-ba22-4ffd-86aa-76663fd84ba5.jpeg?height=1080&width=1920",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。クリスタルチャンバーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+      "note": "2026-03-20開始・ソロレイド第35シーズン「クリスタルチャンバー」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2026-1210-seed-60": {
       "name": "鉄甲コード",
@@ -7190,588 +7091,41 @@
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "開催日・シーズンとボス名の照合済み。ノスタルジアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
     },
-    "2022-1118-coop-alteisen": {
-      "name": "アルトアイゼンMK.VI",
-      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アルトアイゼンMK.VIの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2022-1209-coop-grave-digger": {
-      "name": "グレイブディガー",
-      "url": "https://img.gamewith.jp/img/125f90c6f2972759a14ba06272bd4d91.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "グレイブディガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2022-1223-coop-storm-bringer": {
-      "name": "ストームブリンガー",
-      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2023-0203-coop-modernia": {
-      "name": "モダニア",
-      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2023-0602-coop-media-audit": {
-      "name": "アルトアイゼン",
-      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "20230616-coop-dec04-1": {
-      "name": "ストームブリンガー",
-      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "20230630-coop-dec04-2": {
-      "name": "トーカティブ",
-      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "トーカティブの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2023-0714-coop-media-audit": {
-      "name": "モダニア",
-      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2023-1006-coop-media-audit": {
-      "name": "ハーベスター",
-      "url": "https://img.gamewith.jp/img/747795e5a9695896660658ddaa375daf.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ハーベスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2023-1229-coop-supp": {
-      "name": "アルトアイゼン",
-      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "20241025-coop-gapaudit-3": {
-      "name": "トーカティブ",
-      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "トーカティブの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "20241122-coop-dec04-4": {
-      "name": "ハーベスター",
-      "url": "https://img.gamewith.jp/img/747795e5a9695896660658ddaa375daf.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ハーベスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "20241206-coop-dec04-6": {
-      "name": "モダニア",
-      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "20241220-coop-dec04-7": {
-      "name": "トーカティブ",
-      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "トーカティブの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2025-0103-coop-patch": {
-      "name": "アルトアイゼン",
-      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2025-0131-coop-supp": {
-      "name": "ブラックスミス",
-      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ブラックスミスの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "20250321-coop-gapaudit-3": {
-      "name": "アルトアイゼン",
-      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "20250725-coop-gapaudit-6": {
-      "name": "ブラックスミス",
-      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ブラックスミスの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "20250905-coop-gapaudit-7": {
-      "name": "ストームブリンガー",
-      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2025-1024-coop-supp": {
-      "name": "モダニア",
-      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2025-1107-coop-supp": {
-      "name": "ブラックスミス",
-      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ブラックスミスの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2025-1205-coop-supp": {
-      "name": "モダニア",
-      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2025-1219-coop-supp": {
-      "name": "ハーベスター",
-      "url": "https://img.gamewith.jp/img/747795e5a9695896660658ddaa375daf.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ハーベスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0102-coop-supp": {
-      "name": "トーカティブ",
-      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "トーカティブの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0206-coop-supp": {
-      "name": "モダニア",
-      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0313-coop-supp": {
-      "name": "ストームブリンガー",
-      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0327-coop-supp": {
-      "name": "トーカティブ",
-      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "トーカティブの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0410-coop-supp": {
-      "name": "ハーベスター",
-      "url": "https://img.gamewith.jp/img/747795e5a9695896660658ddaa375daf.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ハーベスターの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0424-coop-supp": {
-      "name": "ブラックスミス",
-      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ブラックスミスの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0508-coop-supp": {
-      "name": "アルトアイゼン",
-      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0522-coop-supp": {
-      "name": "ストームブリンガー",
-      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0619-coop-supp": {
-      "name": "モダニア",
-      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0703-coop-supp": {
-      "name": "ブラックスミス",
-      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ブラックスミスの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0717-coop-supp": {
-      "name": "ストームブリンガー",
-      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0731-coop-boss": {
-      "name": "アルトアイゼン",
-      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0911-coop-boss": {
-      "name": "ストームブリンガー",
-      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-1009-coop-boss": {
-      "name": "モダニア",
-      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "モダニアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-1106-coop-supp": {
-      "name": "ストームブリンガー",
-      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ストームブリンガーの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0528-solo-37": {
-      "name": "ソロレイド シーズン37",
-      "url": "https://img.gamewith.jp/img/899cde0d1eb80745e2f7d2fe7c7d75b3.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。ウルトラの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2025-1211-solo-supp": {
-      "name": "第32回 ソロレイド",
-      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。アルトアイゼンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-1112-solo-43": {
-      "name": "ソロレイド シーズン43",
-      "url": "https://img.gamewith.jp/img/110e5c0b0879fc1d873f120a6a78e522.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。勝利の女神の代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-1015-solo-supp": {
-      "name": "第42回 ソロレイド",
-      "url": "https://img.gamewith.jp/img/9e2a3f1049264ef317d37a9f4ccc67ab.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。アルトルイアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
     "2026-0219-solo-supp": {
       "name": "第34回 ソロレイド",
-      "url": "https://img.gamewith.jp/img/9e2a3f1049264ef317d37a9f4ccc67ab.png",
+      "url": "https://pbs.twimg.com/media/HBBDrNXbMAAzVNa.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。アルトルイアの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0924-solo-41": {
-      "name": "ソロレイド シーズン41",
-      "url": "https://img.gamewith.jp/img/08225cadc43fef1bc5f678ad1467d489.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。リバーレリオ・ボディの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0618-solo-38": {
-      "name": "ソロレイド シーズン38",
-      "url": "https://img.gamewith.jp/img/80d365afede0c91932c40a52d534e185.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。アニヒリオの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0703-solo-38-reopen": {
-      "name": "ソロレイド シーズン38（再開）",
-      "url": "https://img.gamewith.jp/img/80d365afede0c91932c40a52d534e185.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。アニヒリオの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/2024318028348084501",
+      "note": "2026-02-19開始・ソロレイド第34シーズン「アルトルイア」の公式日本語ボス紹介ポスター（日本公式X）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2026-0430-solo-supp": {
       "name": "第36回 ソロレイド",
-      "url": "https://img.gamewith.jp/img/40f161ff5bb328922a7a10626d166cd7.png",
+      "url": "https://pbs.twimg.com/media/HGpw-h-acAAbh8k.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。エゴビスタの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/2049685556637118769",
+      "note": "2026-04-30開始・ソロレイド第36シーズン「エゴビスタ」の公式日本語ボス紹介ポスター（日本公式X）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2026-0108-solo-supp": {
       "name": "第33回 ソロレイド",
-      "url": "https://img.gamewith.jp/img/915fa152bf9074009014a03dafc551f7.png",
+      "url": "https://pbs.twimg.com/media/G9ietxWboAAg6L-.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催日・シーズンとボス名の照合済み。オンリーワンの代表ゲーム内画像（当該開催回の専用告知ではない）。画像本体を目視確認。"
-    },
-    "2024-0307-audit-020": {
-      "name": "協同作戦バースト投票機能",
-      "url": "https://img.gamewith.jp/img/bb448ef5d25753ac7e68d200a72a776f.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当のバースト投票機能のゲーム内画面（実装当時の画面とは限らない）。画像本体を目視確認。"
-    },
-    "2022-1222-audit-004": {
-      "name": "スペシャルアリーナ実装",
-      "url": "https://img.gamewith.jp/img/2bd998b7266ad4ef5042f641a653d004.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "スペシャルアリーナのゲーム内画面。実装当時の告知画像ではない。画像本体を目視確認。"
-    },
-    "2024-0111-audit-016": {
-      "name": "シミュレーションルーム：オーバークロック（ベータ）",
-      "url": "https://img.gamewith.jp/img/877288dcf5ae6219f5f5695fa29ca8d9.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "オーバークロックのゲーム内画面。実装当時の告知画像ではない。画像本体を目視確認。"
-    },
-    "20241119-system_update-oldtales-3": {
-      "name": "シミュレーションルーム：オーバークロック（シーズン2）",
-      "url": "https://img.gamewith.jp/img/877288dcf5ae6219f5f5695fa29ca8d9.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "オーバークロックのゲーム内画面。実装当時の告知画像ではない。画像本体を目視確認。"
-    },
-    "2024-0425-audit-023": {
-      "name": "クイック面談機能",
-      "url": "https://img.gamewith.jp/img/b1007f4c594c3806bb11c87f0ab60919.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "クイック面談のゲーム内画面。実装当時の告知画像ではない。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://x.com/NIKKE_japan/status/2006998903074259075",
+      "note": "2026-01-08開始・ソロレイド第33シーズン「オンリーワン」の公式日本語ボス紹介ポスター（日本公式X）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2024-0822-audit-028": {
       "name": "企業装備合成装置実装",
@@ -7783,17 +7137,6 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "企業装備の再合成機能の画面。実装当時の告知画像ではない。画像本体を目視確認。"
-    },
-    "2025-0116-audit-022": {
-      "name": "簡単シミュレーション機能",
-      "url": "https://img.gamewith.jp/img/c8be84401f5fefdba575733979960061.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "クイックシミュレーションのゲーム内画面。実装当時の告知画像ではない。画像本体を目視確認。"
     },
     "2025-1030-system-10": {
       "name": "ヘキサコード（ベータ）",
@@ -7817,280 +7160,82 @@
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "地上コンテンツのベータ版探索画面。実装当時の告知画像ではない。画像本体を目視確認。"
     },
-    "2023-0112-audit-012": {
-      "name": "ロストセクター12・13・EX-03追加",
-      "url": "https://img.gamewith.jp/img/79e5dce9ad7182abef18b1b15ce5e01a.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当範囲内のセクター12のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
-    },
-    "2023-0427-audit-013": {
-      "name": "ロストセクター14・15・EX-04・EX-05追加",
-      "url": "https://img.gamewith.jp/img/3094966e035022326bb95908d8e075ac.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当範囲内のセクター14のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
-    },
-    "2023-0720-audit-014": {
-      "name": "ロストセクター16・17追加",
-      "url": "https://img.gamewith.jp/img/bd2262609189ef6d1a8cbb47514804fd.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当範囲内のセクター16のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
-    },
-    "2023-1102-audit-015": {
-      "name": "ロストセクター18・EX-06追加",
-      "url": "https://img.gamewith.jp/img/5875335f59f6109477f87491012fb19f.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当範囲内のセクターEX-6のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
-    },
-    "2025-1030-audit-029": {
-      "name": "ロストセクターEX-13・EX-14追加",
-      "url": "https://img.gamewith.jp/img/4f77b4a9ffd39d368cfb38cde4ca1ac8.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当範囲内のセクターEX-13のゲーム内画面（代表）。実装当時の告知画像ではない。画像本体を目視確認。"
-    },
-    "2023-0511-seed-10": {
-      "name": "第1回 ソロレイド",
-      "url": "https://img.gamewith.jp/img/24bdc28ade65ba9d881dd8c4f2ab0a61.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。マザーホエールの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2023-0608-solo-media-audit": {
-      "name": "第2回 ソロレイド",
-      "url": "https://img.gamewith.jp/img/7b10b5e738150ea0019a615a25098af9.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。ブラックスミスの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2023-0713-solo-media-audit": {
-      "name": "第3回 ソロレイド",
-      "url": "https://img.gamewith.jp/img/747795e5a9695896660658ddaa375daf.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。ハーベスターの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2023-0810-solo-patch": {
-      "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/687b8967ac16230ffd725e3ab722cdce.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。アルトアイゼンの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2023-0914-solo-media-audit": {
-      "name": "ソロレイド",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/2023-09-20-12_13_12-NIKKE.webp",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。9810811510911663の代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2023-1012-solo-media-audit": {
-      "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。モダニアの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2023-1109-solo-patch": {
-      "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/899cde0d1eb80745e2f7d2fe7c7d75b3.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。ウルトラの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2023-1214-solo-supp": {
-      "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/cd70773642bc78587c2badbee1676e59.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。トーカティブの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2024-0104-solo-supp": {
-      "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/15abfa0bad1f48c17d288da307e31c60.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。マテリアルHの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2024-0209-solo-patch": {
-      "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/5778e4f602824106db8070f5d6168440.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。クリスタルチャンバーの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2024-0308-solo-patch": {
-      "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/1f7e8045141b3554a90e4f9f395a2f2a.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。ストームブリンガーの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2024-0404-solo-patch": {
-      "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/fa73f650b6e0aff67c96c98df19fe2d3.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。ニヒリスターの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
     "2024-0502-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/1500947ccfdee72fe473349f540d5b92.png",
+      "url": "https://assets.st-note.com/img/1714906574421-1EvXhXtQnk.jpg?fit=bounds&height=2000&quality=85&width=2000",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。インディビリアの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
-    },
-    "2024-0606-solo-patch": {
-      "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/125f90c6f2972759a14ba06272bd4d91.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。グレイブディガーの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+      "note": "2024-05-02開始・ソロレイド第13シーズン「インディビリア」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2024-0802-solo-supp": {
       "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/b8b6132bed15fca8bc99f35f650713e9.png",
+      "url": "https://assets.st-note.com/img/1722662108252-izP3AC1ynF.jpg?fit=bounds&height=2000&quality=85&width=2000",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。ミラーコンテナの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+      "note": "2024-08-02開始・ソロレイド第16シーズン「ミラーコンテナ」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2024-1003-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/ba29e3230cefd6f6e325839b9a2762b5.png",
+      "url": "https://assets.st-note.com/production/uploads/images/155896700/picture_pc_90d10732c4a107a9dd84398f4f5181a3.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。ランドイーターの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+      "note": "2024-10-03開始・ソロレイド第18シーズン「ランドイーター」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "20250109-solo-gapaudit-1": {
       "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/36d54baa2c306c870270fb323bf6741c.png",
+      "url": "https://assets.st-note.com/production/uploads/images/170366017/rectangle_large_type_2_44b755040a727540c86ea751dd73ac1c.jpeg?fit=bounds&quality=85&width=1280",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。モダニアの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+      "note": "2025-01-09開始・ソロレイド第21シーズン「モダニア」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2025-0206-solo-supp": {
       "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/15abfa0bad1f48c17d288da307e31c60.png",
+      "url": "https://assets.st-note.com/production/uploads/images/174487032/rectangle_large_type_2_38c0508da05427ce75d18e0ddb6618fe.jpeg?fit=bounds&quality=85&width=1280",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。マテリアルHの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+      "note": "2025-02-06開始・ソロレイド第22シーズン「マテリアルH」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2025-0403-solo-patch": {
       "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/07a2ad98e0bb690539ce5467f0188f7d.png",
+      "url": "https://assets.st-note.com/production/uploads/images/183825324/rectangle_large_type_2_3e47918189bf848107f77d9a8c336db6.jpeg?fit=bounds&quality=85&width=1280",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。ブラックスネークの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+      "note": "2025-04-03開始・ソロレイド第24シーズン「ブラックスネーク」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2025-0508-solo-supp": {
       "name": "ソロレイド",
-      "url": "https://img.gamewith.jp/img/6dea0e279f70d4c59758e7d8ab09afb1.png",
+      "url": "https://assets.st-note.com/production/uploads/images/189268767/picture_pc_def286185216a781768db5baef131e0f.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。グラトニーの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+      "note": "2025-05-08開始・ソロレイド第25シーズン「グラトニー」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2025-0619-solo-patch": {
       "name": "ソロレイド",
@@ -8138,14 +7283,14 @@
     },
     "20250916-solo-gapaudit-8": {
       "name": "第29回 ソロレイド",
-      "url": "https://img.gamewith.jp/img/24bdc28ade65ba9d881dd8c4f2ab0a61.png",
+      "url": "https://assets.st-note.com/img/1758312202-vMA7j5xD0PHYG2QSCUhnKBrf.jpg?fit=bounds&height=2000&quality=85&width=2000",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催回とボス名・内容を照合。マザーホエールの代表画像（開催回固有の告知とは限らない）。画像本体を目視確認。"
+      "note": "2025-09-16開始・ソロレイド第29シーズン「マザーホエール」の公式日本語ボス紹介ポスター（公式画像の転載、転載先リンクは非掲載）。画像検索で開催日・シーズン・ボス名・日本語表記を照合し、画像URLの応答を確認。"
     },
     "2025-1009-solo-supp": {
       "name": "第30回 ソロレイド",
@@ -8411,72 +7556,6 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "2026年12月4日開催の第47回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。シニスター・ヘビーメタル・マザーホエール・リビルドスプーキー・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式X投稿ID: 2126225048285659513。"
-    },
-    "2024-0711-solo-patch": {
-      "name": "ソロレイド",
-      "url": "https://enikk.app/bosses/full_bbg004_golden.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第15シーズンのボス名と開催日に照合。ゴールデンクラーケンの画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
-    },
-    "2024-0905-seed-55": {
-      "name": "ソロレイド",
-      "url": "https://enikk.app/bosses/full_eba004.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第17シーズンのボス名と開催日に照合。巨大質量体の画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
-    },
-    "2024-1212-solo-patch": {
-      "name": "ソロレイド",
-      "url": "https://enikk.app/bosses/full_mba002_whiteice_psid.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第20シーズンのボス名と開催日に照合。白氷龍の画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
-    },
-    "2025-0306-solo-supp": {
-      "name": "ソロレイド",
-      "url": "https://enikk.app/bosses/full_eba004_dmtr.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第23シーズンのボス名と開催日に照合。巨大質量体Qの画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0716-solo-supp": {
-      "name": "第39回 ソロレイド",
-      "url": "https://enikk.app/bosses/full_ebg001_island_zeus.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第39シーズンのボス名と開催日に照合。アイランドイーターの画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
-    },
-    "2026-0820-solo-40": {
-      "name": "ソロレイド シーズン40",
-      "url": "https://enikk.app/bosses/full_bbg001_rich_anmi.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第40シーズンのボス名と開催日に照合。ラグジュリアス・スパイダーの画像（ゲーム中のボス素材、公式告知ではない）。画像本体を目視確認。"
     },
     "2023-0331-union-03": {
       "name": "第3回 ユニオンレイド",
@@ -8786,28 +7865,6 @@
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "チェンソーマンコラボの協同作戦3日程が同じ告知画像で紹介されているため共用。画像本体を目視確認。"
     },
-    "2023-1020-coop-media-audit": {
-      "name": "アルトアイゼン「P.S.I.D.」",
-      "url": "https://enikk.app/bosses/full_mbg001_psid.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "当該作戦で発表されたP.S.I.D.形態のボス代表画像（ゲーム内素材）。画像本体を目視確認。"
-    },
-    "20240614-coop-costumeaudit-2": {
-      "name": "アルトアイゼン P.S.I.D.",
-      "url": "https://enikk.app/bosses/full_mbg001_psid.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "当該作戦で発表されたP.S.I.D.形態のボス代表画像（ゲーム内素材）。画像本体を目視確認。"
-    },
     "2023-0112-audit-011": {
       "name": "解放システム実装",
       "url": "https://img.gamewith.jp/img/dcebe9a502c8134be104066e9fd86f9a.png",
@@ -8929,83 +7986,6 @@
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "該当機能・コンテンツを紹介する記事に掲載されたゲーム内画面または告知画像。初回実装時の画像とは限らない。画像本体を目視確認。"
     },
-    "2024-0222-audit-017": {
-      "name": "ロストセクター19・20追加",
-      "url": "https://i.ytimg.com/vi/bA0vErLjuVc/hqdefault.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
-    },
-    "2024-0725-audit-026": {
-      "name": "ロストセクター22・EX-08追加",
-      "url": "https://i.ytimg.com/vi/qHQl63J3JOw/hqdefault.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
-    },
-    "2024-1031-audit-032": {
-      "name": "ロストセクター23・24追加",
-      "url": "https://i.ytimg.com/vi/vcbpnKj5eAk/hqdefault.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
-    },
-    "2025-0220-audit-023": {
-      "name": "ロストセクター25・EX-09追加",
-      "url": "https://i.ytimg.com/vi/efGGGb63qRw/hqdefault.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
-    },
-    "2025-0807-audit-028": {
-      "name": "ロストセクターEX-11・EX-12追加",
-      "url": "https://i.ytimg.com/vi/Ev9kNh-xmxM/hqdefault.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "該当セクターの攻略動画のサムネイル（実際のゲーム内画面、同日追加の一方を代表）。画像本体を目視確認。"
-    },
-    "2023-1215-coop-media-audit": {
-      "name": "ランドイーター[P.S.I.D.]",
-      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/mizu_2017/20231216/20231216012415.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "開催中の2023年12月16日に掲載されたランドイーター協同作戦の実戦画面。画像本体を目視確認。"
-    },
-    "2024-0112-coop-media-audit": {
-      "name": "ニヒリスター「H.S.T.A.」",
-      "url": "https://static.dotgg.gg/nikke/monsters/full_mba002.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "Nihilister H.S.T.A.と明記されたゲーム内ボス画像。画像本体を目視確認。"
-    },
     "20240517-coop-dec04-3": {
       "name": "トーカティブ「H.S.T.A.」",
       "url": "https://img.gamewith.jp/img/8dce36c32477a51b81f2f3e1b9cbb831.png",
@@ -9016,17 +7996,6 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "5月17日～19日の協同作戦告知画像。画像本体を目視確認。"
-    },
-    "20240503-coop-dec04-1": {
-      "name": "協同作戦",
-      "url": "https://enikk.app/bosses/full_mbg004.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年5月3～5日の協同作戦でモダニアが登場した記録と照合した代表ボス画像。画像本体を目視確認。"
     },
     "20250221-coop-dec04-1": {
       "name": "ゲートキーパー I",
@@ -9127,39 +8096,6 @@
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2025年4月24日掲載、5x5 Suppliesのゲーム内画面。画像本体を目視確認。"
     },
-    "20230901-coop-nier-2": {
-      "name": "ゲートキーパー",
-      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/mizu_2017/20230902/20230902014715.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2023年9月2日掲載された開催初回のゲートキーパー戦画面。画像本体を目視確認。"
-    },
-    "20240531-coop-costumeaudit-1": {
-      "name": "ハーベスター H.S.T.A.",
-      "url": "https://cdn.prydwen.gg/images/nikke/ai/harv_8.webp",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "ハーベスターH.S.T.A.の戦闘画面（異常個体の戦闘で、同名ボスの代表画像）。画像本体を目視確認。"
-    },
-    "20241108-coop-oldtales-2": {
-      "name": "ランドイーター P.S.I.D.",
-      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/mizu_2017/20231216/20231216012415.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "同名形態P.S.I.D.の2023年12月協同作戦でのボス戦画面を共用（当該日固有の告知ではない）。画像本体を目視確認。"
-    },
     "2024-1226-audit-034": {
       "name": "ユニオンレイド新システム（ベータ）",
       "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-hardmode-20241226.jpg",
@@ -9204,28 +8140,6 @@
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "公式X（2026年8月28日）の協同作戦告知動画サムネイル。日付・ボス名・画像本体を目視確認。"
     },
-    "2026-0213-coop-supp": {
-      "name": "ゲートキーパー I",
-      "url": "https://img.gamewith.jp/img/f75cf8f7d625b020573c542d44c32d94.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "リコリス・リコイルコラボの協同作戦プレイレビュー掲載画像。ゲートキーパーIの開催回ゲーム画面を目視確認。"
-    },
-    "2026-0821-coop-boss": {
-      "name": "ゲートキーパー II",
-      "url": "https://i0.wp.com/news.seagm.com/wp-content/uploads/2026/08/Nikke-the-Gatekeeper.jpg?fit=1024%2C576&ssl=1",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "PERSONA ON FRONTLINE専用協同作戦3日程を紹介する記事の共通ボス画像。ゲートキーパーIIの金色系外観と一致する代表画像。開催日別の告知ではない。画像本体を目視確認。"
-    },
     "2026-1029-audit-011": {
       "name": "ジオラマロビー追加",
       "url": "https://nikke.gg/wp-content/uploads/sites/111/2026/10/image-43-1024x576.webp",
@@ -9236,17 +8150,6 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "4周年公式生放送のジオラマおよびロビーデザイン枠追加の紹介スライド（英語版、転載）。画像本体を目視確認。"
-    },
-    "20230915-coop-nier-4": {
-      "name": "ゲートキーパー",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/2023-09-17-00_36_50-NIKKE.webp",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "NieR:Automataコラボ第3回協同作戦の2023年9月17日掲載攻略記事。ゲートキーパーIIIの開催回ゲーム画面を目視確認。"
     },
     "2025-0926-coop-supp": {
       "name": "ゲートキーパー I Z.E.U.S.",
@@ -9281,28 +8184,6 @@
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2026年2月27日～3月1日の公式日本語協同作戦告知画像。2月27日の公式コミュニティ一般投稿内の転載で、開催日・ボス名・画像本体を目視確認。"
     },
-    "2025-1003-coop-supp": {
-      "name": "ゲートキーパー II",
-      "url": "https://i.ytimg.com/vi/C5EtVuvNOaE/maxresdefault.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2025年10月4日の公式コミュニティ投稿に掲載された当該協同作戦プレイ動画のサムネイル。ボス名・開催回・ゲーム画面を目視確認（投稿者の短い文字入り）。"
-    },
-    "20250307-coop-dec04-3": {
-      "name": "ゲートキーパー III",
-      "url": "https://i.ytimg.com/vi/bg6XU6iaZe8/hq3.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2025年3月9日開催回のゲートキーパーIII最終日配信のゲーム画面サムネイル。告知画像ではなく当時のプレイ画面（配信UIを含む）。画像本体を目視確認。"
-    },
     "2026-1203-winter-audit-11": {
       "name": "ストーリーライン：A.C.P.U.! HO HO HOLD IT!",
       "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/27f87327a2f53a02/5866c19a-0091-4091-8a31-e7dd9ef1eedb.jpg?height=1920&width=1080",
@@ -9313,28 +8194,6 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "12月1日付の公式コミュニティ一般投稿でストーリーライン追加の項目に掲載された該当イベントの公式縦型キービジュアル。追加対象イベントと画像本体を目視確認。ストーリーラインの実機画面そのものではない。"
-    },
-    "20230908-coop-nier-3": {
-      "name": "ゲートキーパー",
-      "url": "https://i.ytimg.com/vi/zqEmiBJRE4o/hq3.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2023年9月10日公開、タイトルに9/8 NieR Collaboration Event 2st round、Gate Keeper IIと明記された協同作戦プレイ動画のゲーム画面サムネイル。開催回と画像本体を目視確認。公式告知ではない。"
-    },
-    "2025-0612-audit-026": {
-      "name": "協同作戦の通常・挑戦モード追加",
-      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/34c74f54-d109-46fd-8394-a2f1ba241a49.png?height=530&width=729",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "実装翌日2025年6月13日の公式コミュニティ一般投稿に掲載されたNormal/Challenge選択のゲーム実機画面。機能と画像本体を目視確認。"
     },
     "20241031-system_update-oldtales-5": {
       "name": "トライブタワー上限拡張（750→850階・企業650→750階）",
@@ -9380,50 +8239,6 @@
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "Visually verified original NIKKE promotional graphic for CLAY, MORE! 7 DAYS LOGIN, including June 20 to July 3 date and seven daily rewards. Recovered from GameWith guide archived 2024-06-19; no nonofficial navigation link."
     },
-    "20250228-coop-dec04-2": {
-      "name": "ゲートキーパー II",
-      "url": "https://i.ytimg.com/vi/wY4Tg68Q8Co/maxresdefault.jpg",
-      "crop": [
-        0.7,
-        0.38
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2025年2月28日公開の当日協同作戦配信サムネイル。ゲーム内のゲートキーパーII・DAY 01・アブノーマルニケ攻撃力/HP+10%とボス外観を目視確認。配信者のキャラクター・文字を含むため公式告知画像ではない。"
-    },
-    "2023-1102-audit-016": {
-      "name": "ニケ臨時合流機能実装",
-      "url": "https://raw.githubusercontent.com/kagetora0812/nikke-union-match/main/chronicle/assets/artwork/union-trial.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_game_screen_preview_rights_not_confirmed",
-      "note": "2026年8月13日公開の臨時合流ニケ（Maxwell: Ordinary Mechanic）射撃場実演動画 zFysiJdu0Os の00:50プレビュー。実際の射撃場編成画面と臨時合流用青色カードを確認。2023年実装時の画像ではなく、同じ機能の後年の実画面。低解像度。"
-    },
-    "2025-0327-audit-025": {
-      "name": "キャンペーン（ノーマル）クイック戦闘",
-      "url": "https://raw.githubusercontent.com/kagetora0812/nikke-union-match/main/chronicle/assets/artwork/campaign-quick.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_game_screen_preview_rights_not_confirmed",
-      "note": "2026年4月22日公開の韓国語初心者向け解説動画 jeXCXdRCPjY の36:10プレビュー。キャンペーンクイック戦闘の実際の操作画面を含む解説スライドを確認。2025年実装時の画像ではなく、同機能の後年の資料。低解像度。"
-    },
-    "2025-1230-winter-audit-8": {
-      "name": "UNTIL CLOSE",
-      "url": "https://raw.githubusercontent.com/kagetora0812/nikke-union-match/main/chronicle/assets/artwork/until-close.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_game_screen_preview_rights_not_confirmed",
-      "note": "2025年12月30日当日の配信 Kqs1F3kgRCw の03:50プレビューを確認。UNTIL CLOSEのログイン報酬画面と14日分の報酬枠が写る。画面部分のみ切り出し。低解像度。"
-    },
     "2025-1204-winter-audit-7": {
       "name": "TRAIN PAMPHLET",
       "url": "https://img.gamewith.jp/img/original_318857047f68b210f9ab208c75f3cf98.jpg",
@@ -9434,17 +8249,6 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2025年12月のTERMINUS TICKETイベント攻略記事掲載のゲーム内AZXマップ画像。日本語の「ログインスタンプ」（今日のメニュー）入口を目視確認。TRAIN PAMPHLETの報酬一覧・専用告知バナーそのものではなく、当該イベントのログイン報酬アクセス地点を示す代替実画面。"
-    },
-    "2024-0321-audit-021": {
-      "name": "アリーナクイック戦闘",
-      "url": "https://raw.githubusercontent.com/kagetora0812/nikke-union-match/main/chronicle/assets/artwork/arena-quick.jpg",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_game_screen_preview_rights_not_confirmed",
-      "note": "2026年5月25日公開のデイリー実演動画 0DDJQL_xSH0 の02:40プレビュー。SPECIAL ARENAのバトル開始確認画面、青色のクイック切替スイッチ及び戦闘開始ボタンを含む実画面。動画ではアリーナの日課が進行。2024年実装時の告知画像ではなく後年の操作画面。小さなプレビューのため文字は不鮮明。確認画面を切り出し。"
     }
   }
 }
