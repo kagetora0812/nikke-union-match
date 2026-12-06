@@ -8512,36 +8512,36 @@
     },
     "20230630-union-dec04-3": {
       "name": "第6回 ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_ebg001.png",
+      "url": "https://i.imgur.com/K73IyDD_d.webp?maxwidth=760&fidelity=grand",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第6回ユニオンレイドのボス一覧に掲載されたLand Eaterの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "note": "2023年6月30日開催の日本語版ユニオンレイド敵リスト。公式告知画像の転載、675×900。画像本体を目視確認。公式X投稿は https://twitter.com/NIKKE_japan/status/1673873852550742017 。"
     },
     "2023-0728-union-media-audit": {
       "name": "ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_bbg002.png",
+      "url": "https://pbs.twimg.com/media/F2B_nC4aAAEnj9o.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第7回ユニオンレイドのボス一覧に掲載されたChatterboxの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2023年7月28日開催の日本語版ユニオンレイド敵リスト。公式X投稿（https://twitter.com/NIKKE_japan/status/1684488881184595968）の添付画像、900×1200。画像本体を目視確認。"
     },
     "20230825-union-dec04-4": {
       "name": "第8回 ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_mcg004_re.png",
+      "url": "https://pbs.twimg.com/media/F4WU2X6bgAAz0Eu.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第8回ユニオンレイドのボス一覧に掲載されたRebuild Vulcan Rの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "note": "2023年8月25日開催の日本語版ユニオンレイド敵リスト。X画像CDN、900×1200。公式告知と同形式の5体掲載画像を目視確認。"
     },
     "20230929-union-gapaudit-1": {
       "name": "第9回 ユニオンレイド",
