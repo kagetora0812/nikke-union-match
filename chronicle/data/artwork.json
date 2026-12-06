@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -8348,6 +8348,39 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "第43シーズン、勝利の女神、2026年11月12日～19日。日本語公式ボス紹介ポスターの転載。1920×1080の画像本体を目視確認し、シーズン・ボス名・期間を照合。"
+    },
+    "2023-1006-coop-media-audit": {
+      "name": "ハーベスター",
+      "url": "https://i0.wp.com/nikke.gamerstand.net/wp-content/uploads/2024/11/TyszVkoycQW7wqiy.jpglarge.jpg?resize=700%2C394",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "日本語公式協同作戦告知画像を目視確認。ハーベスター、10/6〜10/8。"
+    },
+    "2023-1229-coop-supp": {
+      "name": "アルトアイゼン",
+      "url": "https://img.gamewith.jp/img/cc0ac89c2bef26f7d8ae471afaab9fce.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "日本語公式協同作戦告知画像を目視確認。アルトアイゼン、12/29〜12/31。"
+    },
+    "2025-1205-coop-supp": {
+      "name": "モダニア",
+      "url": "https://img.gamewith.jp/img/2a3fb688c5ab37ab71fdbfd1f7723c73.png",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "日本語公式協同作戦告知画像を目視確認。モダニア、12/5〜12/7。"
     }
   }
 }
