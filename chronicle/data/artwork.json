@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像22点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -8149,14 +8149,14 @@
     },
     "2025-1009-solo-supp": {
       "name": "第30回 ソロレイド",
-      "url": "https://pbs.twimg.com/media/G2UiMWRbMAEizlB.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/solo-raid-20251009.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "該当シーズンの公式英語X告知画像（告知時日程）。冷徹な審判者。画像本体を目視確認。"
+      "note": "2025年10月9日開催告知のソロレイド第30シーズンボス情報（ユーザー提供の公式日本語版、969×545）。冷徹な審判者と告知時の開催期間10/9 12:00〜10/16 04:59を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2025-1113-solo-supp": {
       "name": "第31回 ソロレイド",
@@ -8171,25 +8171,26 @@
     },
     "2023-0127-union-01": {
       "name": "第1回 ユニオンレイド",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/image-48-scaled.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20230127-01.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第1回開催前の当時のユニオンレイド解説告知画像。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2023年1月27日開催の第1回ユニオンレイド。ユーザー提供の公式日本語版ガイド2枚（01・02：529×955、03・04：428×954）を順番に並べて1開催分として表示。参加方法・遊び方・戦闘方法・コツを目視確認。原画像をサイト内に保存。公式投稿URL未確認。",
+      "secondaryUrl": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20230127-02.jpg"
     },
     "2023-0224-union-02": {
       "name": "第2回 ユニオンレイド",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/Union-Raid-Season-2-Guide-and-Team-Comps.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20230224.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2月24日開催のボス一覧公式告知画像の転載。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2023年2月24日開催の第2回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミット・ビッグマウス・ブラックスミス・プレート・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "20250321-union-gapaudit-2": {
       "name": "ユニオンレイド",
