@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -8249,6 +8249,61 @@
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
       "note": "2025年12月のTERMINUS TICKETイベント攻略記事掲載のゲーム内AZXマップ画像。日本語の「ログインスタンプ」（今日のメニュー）入口を目視確認。TRAIN PAMPHLETの報酬一覧・専用告知バナーそのものではなく、当該イベントのログイン報酬アクセス地点を示す代替実画面。"
+    },
+    "2025-0306-solo-supp": {
+      "name": "ソロレイド",
+      "url": "https://assets.st-note.com/production/uploads/images/179400548/rectangle_large_type_2_70d24d295b3e180834aca20edeb9d689.jpeg?width=1280",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第23シーズン、巨大質量体Q、2025年3月6日～13日。日本語公式ボス紹介ポスターの転載。1280×670の画像本体を目視確認。"
+    },
+    "2025-1211-solo-supp": {
+      "name": "第32回 ソロレイド",
+      "url": "https://mega-nikke.com/wp-content/uploads/2025/12/1000028505.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第32シーズン、アルトアイゼン、2025年12月11日～18日。公式X告知と日本語公式ボス紹介ポスターの転載を照合し、1920×1080の画像本体を目視確認。"
+    },
+    "2026-0528-solo-37": {
+      "name": "ソロレイド シーズン37",
+      "url": "https://mega-nikke.com/wp-content/uploads/2026/05/1000034191.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第37シーズン、ウルトラ、2026年5月28日～6月4日。公式X告知と日本語公式ボス紹介ポスターの転載を照合し、1920×1080の画像本体を目視確認。"
+    },
+    "2026-0618-solo-38": {
+      "name": "ソロレイド シーズン38",
+      "url": "https://mega-nikke.com/wp-content/uploads/2026/06/1000035273.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第38シーズン、アニヒリオ、2026年6月18日開催当初の告知期間6月25日まで。公式X告知と日本語公式ボス紹介ポスターの転載を照合し、1920×1080の画像本体を目視確認。7月3日再開分とは区別。"
+    },
+    "2026-0820-solo-40": {
+      "name": "ソロレイド シーズン40",
+      "url": "https://mega-nikke.com/wp-content/uploads/2026/08/1000036686.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "第40シーズン、ラグジュリアス・スパイダー、2026年8月20日～27日。公式X告知と日本語公式ボス紹介ポスターの転載を照合し、1920×1080の画像本体を目視確認。"
     }
   }
 }
