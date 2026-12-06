@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -8480,6 +8480,61 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "日本語公式BlablaLink告知（ストームブリンガー、9/11〜9/13）の画像。日本語・ボス名・開催期間を目視照合。"
+    },
+    "2026-0821-coop-boss": {
+      "name": "ゲートキーパー II",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/65e7f783-b4bf-4899-98d6-a6cda51203cc.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式BlablaLink告知（ゲートキーパーⅡ、8/21〜8/23）の画像。日本語・ボス名・開催期間を拡大表示で目視照合。"
+    },
+    "2026-0731-coop-boss": {
+      "name": "アルトアイゼン",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/e5146286-7de7-4757-9d5b-06fb34de1fb7.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式BlablaLink告知（アルトアイゼン、7/31〜8/2）の画像。日本語・ボス名・開催期間を拡大表示で目視照合。"
+    },
+    "2026-0717-coop-supp": {
+      "name": "ストームブリンガー",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/16def1f3-814f-4da7-aa64-92d283618b97.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式BlablaLink告知（ストームブリンガー、7/17〜7/19）の画像。日本語・ボス名・開催期間を拡大表示で目視照合。"
+    },
+    "2026-0703-coop-supp": {
+      "name": "ブラックスミス",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/3a1a5cb1-f366-4936-a51b-c4ec579bc12f.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式BlablaLink告知（ブラックスミス、7/3〜7/5）の画像。日本語・ボス名・開催期間を拡大表示で目視照合。"
+    },
+    "2026-0703-solo-38-reopen": {
+      "name": "ソロレイド シーズン38（再開）",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/be55070b-872a-402a-afe1-75adf0f3d2f8.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式BlablaLink告知（ソロレイド第38シーズン再開、アニヒリオ、7/3〜7/8）の画像。日本語・ボス名・開催期間を拡大表示で目視照合。"
     }
   }
 }
