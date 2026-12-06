@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "note": "画像参照台帳。画像本体は未保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。",
   "assets": {
     "2023-0427-seed-6": {
@@ -4180,25 +4180,25 @@
     },
     "20221104-new_character-roster-audit-38": {
       "name": "ソリン",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1508405113479921669/pu/img/dl_ejjfTKpxy_y3o?format=jpg&name=medium",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/25_cz.jpg",
       "crop": [
-        0.55,
-        0.23
+        0.54,
+        0.22
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "日本公式Xのキャラクター紹介動画サムネイル。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ソリンの通常衣装500×900縦型ゲームキャラクター画像。GameWithの個別ページの全身画像を目視照合。紹介動画サムネイルから縦型立ち絵に変更。初出告知画像ではない。"
     },
     "20221104-new_character-roster-audit-10": {
       "name": "エマ",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1570940615076069376/pu/img/M_BvJQpSZVrypHe8.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/19_cz.jpg",
       "crop": [
-        0.55,
-        0.26
+        0.51,
+        0.19
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "英語版公式Xのキャラクター紹介動画サムネイル。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "エマの通常衣装500×900縦型ゲームキャラクター画像。GameWithの個別ページの全身画像を目視照合。紹介動画サムネイルから縦型立ち絵に変更。初出告知画像ではない。"
     },
     "20221104-new_character-roster-audit-45": {
       "name": "アニス",
@@ -4343,14 +4343,14 @@
     },
     "20221104-new_character-roster-audit-32": {
       "name": "プリバティ",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1552942039163195392/pu/img/-PRK6JNCoRqXAl61.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/20_cz.jpg",
       "crop": [
-        0.5,
-        0.29
+        0.54,
+        0.21
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "英語公式Xのキャラクター紹介動画サムネイル。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "プリバティの通常衣装500×900縦型ゲームキャラクター画像。GameWithの個別ページの全身画像を目視照合。紹介動画サムネイルから縦型立ち絵に変更。初出告知画像ではない。"
     },
     "2023-0921-seed-36": {
       "name": "イベントアーカイブ実装",
@@ -4409,14 +4409,14 @@
     },
     "20221104-new_character-roster-audit-52": {
       "name": "ネオン",
-      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1504623671381577746/pu/img/sizroaz9KGrKfFW8.jpg",
+      "url": "https://img.gamewith.jp/article_tools/nikke/gacha/11_cz.jpg",
       "crop": [
-        0.51,
-        0.25
+        0.53,
+        0.22
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "公式英語Xのサービス開始前の紹介画像。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "ネオンの通常衣装500×900縦型ゲームキャラクター画像。GameWithの個別ページの全身画像を目視照合。紹介動画サムネイルから縦型立ち絵に変更。初出告知画像ではない。"
     },
     "2023-0112-guilty": {
       "name": "ギルティ",
@@ -8127,14 +8127,14 @@
     },
     "2025-0821-solo-patch": {
       "name": "第28回 ソロレイド",
-      "url": "https://pbs.twimg.com/media/GyYRClNa4AMvx1P.jpg",
+      "url": "https://assets.st-note.com/img/1755926289-KLqCQuPeVt7FwI9rsJd8ZTh4.jpg?fit=bounds&height=2000&quality=85&width=2000",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "該当シーズンの公式英語X告知画像（告知時日程）。ジズ。画像本体を目視確認。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2025年8月23日国内記事に掲載された第28シーズン日本語公式告知画像（1920×1080）。ジズ、8月21日～28日を目視照合。英語版から日本語版に変更。"
     },
     "20250916-solo-gapaudit-8": {
       "name": "第29回 ソロレイド",
@@ -8160,14 +8160,14 @@
     },
     "2025-1113-solo-supp": {
       "name": "第31回 ソロレイド",
-      "url": "https://pbs.twimg.com/media/G5I4YX7bwAAgpRQ.jpg",
+      "url": "https://mega-nikke.com/wp-content/uploads/2025/11/1000027463.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "該当シーズンの公式英語X告知画像（告知時日程）。クイーン001。画像本体を目視確認。"
+      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
+      "note": "2025年11月7日日本公式Xの第31シーズン告知画像（国内記事転載、1920×1080）。クイーン001、11月13日～20日を目視照合。英語版から日本語版に変更。"
     },
     "2023-0127-union-01": {
       "name": "第1回 ユニオンレイド",
@@ -8391,14 +8391,14 @@
     },
     "2026-1009-union-45": {
       "name": "第45回 ユニオンレイド",
-      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/10/unionraid-20261009.jpg",
+      "url": "https://imgeucdn.gamespress.com/cdn/files/LevelInfinite/2026/10/130612-1f0bfeef/09.jpeg?bgcolor=black&format=jpg&mode=max&otf=y&quality=90&sky=385dd648643c864c8d99340c01e4938bd1f827ece2e4546d3837b286831d5806&w=600",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "Level Infinite日本語版LITTLE WITCH TRICK公式プレスリリースのユニオンレイド敵リスト。10月9日開始、ドリアン・フィンガーズ・クリスタルチャンバー・リビルドバルカンR・クラーケンを目視照合。二次制作サムネイルから公式告知に変更。"
     },
     "2026-1204-seed-56": {
       "name": "第47回 ユニオンレイド",
