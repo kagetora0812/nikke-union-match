@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06",
-  "note": "画像参照台帳。画像本体は未保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像2点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -8193,14 +8193,14 @@
     },
     "20250321-union-gapaudit-2": {
       "name": "ユニオンレイド",
-      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2025/03/unionraid-20250121.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20250321.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2025年3月21日開催のユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・プレート・ストームブリンガー・リビルドビッグアームズ・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2025-0425-union-supp": {
       "name": "ユニオンレイド",
@@ -8369,14 +8369,14 @@
     },
     "2026-0731-union-43": {
       "name": "第43回 ユニオンレイド",
-      "url": "https://ore-game.com/nikke/wp/wp-content/uploads/2026/08/unionraid-20260801.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20260731.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "当該開催回のユニオンレイド記録記事のタイトル画像（ゲーム内ボス一覧等を用いた二次制作サムネイル。公式告知ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2026年7月31日開催の第43回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・プレート・トーカティブ・リビルドフィンガーズ・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2026-0904-union-44": {
       "name": "第44回 ユニオンレイド",
