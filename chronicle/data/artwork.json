@@ -8479,14 +8479,14 @@
     },
     "2023-0331-union-03": {
       "name": "第3回 ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_mba002.png",
+      "url": "https://pbs.twimg.com/media/FsYXTw4aEAAuIfI?format=jpg&name=4096x4096",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第3回ユニオンレイドのボス一覧に掲載されたNihilisterの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "note": "2023年3月31日開催の日本語版ユニオンレイド敵リスト。5体を掲載した公式告知画像のX上の転載（元の公式投稿URL未確認）。1920×2560、画像本体を目視確認。"
     },
     "2023-0428-union-supp": {
       "name": "第4回 ユニオンレイド",
@@ -8699,14 +8699,14 @@
     },
     "20241122-union-dec04-5": {
       "name": "ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_bba001.png",
+      "url": "https://prcdn.freetls.fastly.net/release_image/145037/29/145037-29-1398307c2d7e23a369734be858f18913-1920x2560.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第23回ユニオンレイドのボス一覧に掲載されたMother Whaleの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "usage": "publisher_press_material_rights_not_confirmed",
+      "note": "2024年11月22日開催の日本語版ユニオンレイド敵リスト。5体を掲載した一枚の告知画像。PR TIMES配信画像CDN、1013×1350、画像本体を目視確認。"
     },
     "2024-1227-union-patch": {
       "name": "ユニオンレイド",
