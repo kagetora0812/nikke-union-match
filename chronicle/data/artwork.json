@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -8436,6 +8436,50 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "日本語公式BlablaLink告知（2026/10/22投稿、ニヒリスター、10/23〜10/25）を拡大表示し、ボス名・開催期間・日本語を目視確認。"
+    },
+    "2026-0206-coop-supp": {
+      "name": "モダニア",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/a399801d-ae7c-4812-afc2-75f0b9196ef3.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1600x%3E/quality/80/format/webp/interlace/0",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式BlablaLink告知（モダニア、2/6〜2/8）の画像。日本語・ボス名・開催期間を目視照合。 公式投稿: https://www.blablalink.com/post/detail?post_uuid=4754581126065522992"
+    },
+    "2026-1009-coop-boss": {
+      "name": "モダニア",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/498794c8-91ee-4f6b-bd66-3898f1583737.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式BlablaLink告知（モダニア、10/9〜10/11）の画像。日本語・ボス名・開催期間を目視照合。"
+    },
+    "2026-0925-coop-boss": {
+      "name": "ランドイーター",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/83976aeb-0ece-4d34-bb81-f87a1af92ec0.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式BlablaLink告知（ランドイーター、9/25〜9/27）の画像。日本語・ボス名・開催期間を目視照合。"
+    },
+    "2026-0911-coop-boss": {
+      "name": "ストームブリンガー",
+      "url": "https://sg-cdn.blablalink.com/standalonesite/ugc/public/image/87c428be-1a91-48ca-be33-c0be50927e94.jpeg?height=1080&width=1920&imageMogr2/thumbnail/1423x%3E/quality/80/format/webp/interlace/0",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "日本語公式BlablaLink告知（ストームブリンガー、9/11〜9/13）の画像。日本語・ボス名・開催期間を目視照合。"
     }
   }
 }
