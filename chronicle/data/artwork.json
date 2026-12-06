@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像12点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像22点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -8204,25 +8204,25 @@
     },
     "2025-0425-union-supp": {
       "name": "ユニオンレイド",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/Goz6omOWYAA0YJQ-768x1024.jpeg",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20250425.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2025/4/25開催の公式英語版ユニオンレイド敵リスト（768×1024、Nikke.ggのアップデート告知記事に転載された公式告知画像）。開催日・出現ボスと画像本体を目視照合。日本語版未取得。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2025年4月25日開催の第28回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。デュアルリング・ドクター・マテリアルH・リビルドキューカンバー・トーカティブと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "20250530-union-dec04-4": {
       "name": "第29回 ユニオンレイド",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/GrnmxG-WUAAOcVV-768x1024.jpeg",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20250530.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2025/5/30開催の公式英語版ユニオンレイド敵リスト（768×1024、Nikke.ggのアップデート告知記事に転載された公式告知画像）。開催日・出現ボスと画像本体を目視照合。日本語版未取得。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2025年5月30日開催の第29回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。ドリアン・ヘビーメタル・ランドイーター・リビルドスプーキー・アルトアイゼンと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "20250711-union-dec04-5": {
       "name": "第30回 ユニオンレイド",
@@ -8237,25 +8237,25 @@
     },
     "20250808-union-dec04-6": {
       "name": "第31回 ユニオンレイド",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/image-1332-768x1024.png",
-      "crop": [
-        0.5,
-        0.5
-      ],
-      "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2025/8/8開催の公式英語版ユニオンレイド敵リスト（768×1024、Nikke.ggのアップデート告知記事に転載された公式告知画像）。開催日・出現ボスと画像本体を目視照合。日本語版未取得。"
-    },
-    "20250905-union-dec04-7": {
-      "name": "ユニオンレイド",
-      "url": "https://pbs.twimg.com/media/GzgqyqXbkAUzGED.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20250808.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025/9/5開催のユニオンレイド公式英語X告知の敵リスト（900×1200）。開始日・ボス（サーミットβ、クリスタルアーマー、ニヒリスター、リビルドオベリスク、モダニア）および画像本体を目視照合。日本語版未取得。"
+      "note": "2025年8月8日開催の第31回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・ビッグトルソー・マテリアルH・リビルドスプーキー・トーカティブと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
+    },
+    "20250905-union-dec04-7": {
+      "name": "ユニオンレイド",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20250905.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2025年9月5日開催の第32回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミットB・クリスタルアーマー・ニヒリスター・リビルドオベリスク・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2025-1003-union-supp": {
       "name": "ユニオンレイド",
@@ -8281,36 +8281,36 @@
     },
     "2025-1205-union-supp": {
       "name": "第35回 ユニオンレイド",
-      "url": "https://pbs.twimg.com/media/G608ykBa0AAH32X.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20251205.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2025/12/5開催のユニオンレイド公式英語X告知の敵リスト（900×1200）。開始日・ボス（ダブルリング、スプレッド、ストームブリンガー、リビルドフィンガーズ、マテリアルH）および画像本体を目視照合。日本語版未取得。"
+      "note": "2025年12月5日開催の第35回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。デュアルリング・スプレッド・ストームブリンガー・リビルドフィンガーズ・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2026-0102-union-supp": {
       "name": "第36回 ユニオンレイド",
-      "url": "https://pbs.twimg.com/media/G9FjRnlasAEX99n.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20260102.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2026/1/2開催のユニオンレイド公式英語X告知の敵リスト（900×1200）。開始日・ボス（ドクター、ヘビーメタル、クラーケン、リビルドオベリスク、モダニア）および画像本体を目視照合。日本語版未取得。"
+      "note": "2026年1月2日開催の第36回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。ドクター・ヘビーメタル・クラーケン・リビルドオベリスク・モダニアと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2026-0130-union-supp": {
       "name": "第37回 ユニオンレイド",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/image-1468-768x1024.png",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20260130.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026/1/30開催の公式英語版ユニオンレイド敵リスト（768×1024、Nikke.ggのアップデート告知記事に転載された公式告知画像）。開催日・出現ボスと画像本体を目視照合。日本語版未取得。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2026年1月30日開催の第37回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・フィンガーズ・グレイブディガー・リビルドビッグトルソー・ブラックスミスと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2026-0306-union-supp": {
       "name": "第38回 ユニオンレイド",
@@ -8325,14 +8325,14 @@
     },
     "2026-0410-union-supp": {
       "name": "第39回 ユニオンレイド",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/image-1515-768x1024.png",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20260410.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026/4/10開催の公式英語版ユニオンレイド敵リスト（768×1024、Nikke.ggのアップデート告知記事に転載された公式告知画像）。開催日・出現ボスと画像本体を目視照合。日本語版未取得。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2026年4月10日開催の第39回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。スプレッド・クリスタルアーマー・クラーケン・リビルドキューカンバー・ストームブリンガーと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2026-0515-union-supp": {
       "name": "第40回 ユニオンレイド",
@@ -8347,14 +8347,14 @@
     },
     "2026-0612-union-supp": {
       "name": "第41回 ユニオンレイド",
-      "url": "https://pbs.twimg.com/media/HKCsnxAbIAAAzaP.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20260612.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
-      "note": "2026/6/12開催のユニオンレイド公式英語X告知の敵リスト（900×1200）。開始日・ボス（シニスター、レプリカレッドシューズ、ニヒリスター、リビルドビッグトルソー、ウルトラ）および画像本体を目視照合。日本語版未取得。"
+      "note": "2026年6月12日開催の第41回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。シニスター・レッドシューズ・レプリカ・ニヒリスター・リビルドビッグトルソー・ウルトラと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2026-0710-union-supp": {
       "name": "第42回 ユニオンレイド",
@@ -8380,14 +8380,14 @@
     },
     "2026-0904-union-44": {
       "name": "第44回 ユニオンレイド",
-      "url": "https://nikke.gg/wp-content/uploads/sites/111/2026/08/image-28.webp",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20260904.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2026/9/4開催の公式英語版ユニオンレイド敵リスト（1920×2560、Nikke.ggのアップデート告知記事に転載された公式告知画像）。開催日・出現ボスと画像本体を目視照合。日本語版未取得。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2026年9月4日開催の第44回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・トゥームストーン・モダニア・リビルドビッグトルソー・アニヒリオと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2026-1009-union-45": {
       "name": "第45回 ユニオンレイド",
