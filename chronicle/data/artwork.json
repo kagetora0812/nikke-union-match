@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像4点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像12点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -8545,14 +8545,14 @@
     },
     "20230929-union-gapaudit-1": {
       "name": "第9回 ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_ebg002_dmtr.png",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20230929.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第9回ユニオンレイドのボス一覧に掲載されたMaterial Hの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2023年9月29日開催の第9回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。オベリスク・ドリアン・ニヒリスター・リビルドキューカンバー・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2023-1025-union-media-audit": {
       "name": "ユニオンレイド",
@@ -8567,14 +8567,14 @@
     },
     "20231124-union-dec04-5": {
       "name": "ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_ebg002.png",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20231124.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第11回ユニオンレイドのボス一覧に掲載されたMaterial Hの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2023年11月24日開催の第11回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・ドリアン・マテリアルH・リビルドビッグトルソー・マザーホエールと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2023-1229-union-supp": {
       "name": "ユニオンレイド",
@@ -8666,36 +8666,36 @@
     },
     "2024-0823-union-supp": {
       "name": "ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_bbg006_zeus.png",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20240823.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第20回ユニオンレイドのボス一覧に掲載されたUltraの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2024年8月23日開催の第20回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。タイピース・エンジェルリング・ニヒリスター・リビルドビッグトルソー・ウルトラと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2024-0920-union-patch": {
       "name": "ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_mcg001_re.png",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20240920.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第21回ユニオンレイドのボス一覧に掲載されたRebuild Spookの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2024年9月20日開催の第21回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。サンバス・ビッグトルソー・トーカティブ・リビルドスプーキー・ストームブリンガーと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "20241018-union-gapaudit-2": {
       "name": "ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_bcg001_re.png",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20241018.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第22回ユニオンレイドのボス一覧に掲載されたRebuild Cucumberの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2024年10月18日開催の第22回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミットB・ヘビーメタル・ブラックスミス・リビルドキューカンバー・マテリアルHと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "20241122-union-dec04-5": {
       "name": "ユニオンレイド",
@@ -8710,36 +8710,36 @@
     },
     "2024-1227-union-patch": {
       "name": "ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_ecg004_re.png",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20241227.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第24回ユニオンレイドのボス一覧に掲載されたRebuild Armstrongの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2024年12月27日開催の第24回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レッドシューズ・ランウェイ・ブラックスミス・リビルドビッグアームズ・アルトアイゼンと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2025-0124-union-patch": {
       "name": "ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_eca001_re.png",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20250124.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第25回ユニオンレイドのボス一覧に掲載されたRebuild Obeliskの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2025年1月24日開催の第25回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。レイタンス・ヘビーメタル・ニヒリスター・リビルドオベリスク・グレイブディガーと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2025-0221-union-supp": {
       "name": "ユニオンレイド",
-      "url": "https://enikk.app/bosses/full_mca003_re.png",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-20250221.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "第26回ユニオンレイドのボス一覧に掲載されたRebuild Fingersの代表画像（ゲーム内ボス素材、開催告知画像ではない）。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2025年2月21日開催の第26回ユニオンレイド敵リスト（ユーザー提供の公式日本語版、904×1205）。テルミットB・ドリアン・アルトアイゼン・リビルドフィンガーズ・ハーベスターと開催日を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2026-1030-union-46": {
       "name": "第46回 ユニオンレイド",
@@ -9161,14 +9161,14 @@
     },
     "2024-1226-audit-034": {
       "name": "ユニオンレイド新システム（ベータ）",
-      "url": "https://media.esports.gg/uploads/2024/12/image-64-11-1024x574.jpg",
+      "url": "https://kagetora0812.github.io/nikke-union-match/chronicle/assets/union-raid-hardmode-20241226.jpg",
       "crop": [
         0.5,
         0.5
       ],
       "status": "image_viewed",
-      "usage": "third_party_hosted_game_artwork_rights_not_confirmed",
-      "note": "2024年12月の公式クリスマス放送で紹介されたハードモードの説明スライド。画像本体を目視確認。"
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "note": "2024年12月の公式日本語版今後のアップデート告知画像（ユーザー提供、556×1463）。ユニオンレイドハードモード追加を含む4項目を目視確認。画像本体をサイト内に保存。公式投稿URL未確認。"
     },
     "2025-1010-coop-supp": {
       "name": "ゲートキーパー III",
