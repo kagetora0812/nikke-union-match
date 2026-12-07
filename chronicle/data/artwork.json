@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-06",
-  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。",
+  "note": "画像参照台帳。画像は原則外部参照、ユーザー提供のユニオンレイド告知画像25点、ソロレイド告知画像1点とアップデート告知画像1点はサイト内に保存。閲覧確認済みと利用許諾確認済みは異なる。公開利用条件は別途確認。公式サイト・公式X以外の出典リンクは撤去済み。 第三者の攻略動画サムネイル・後年の操作画像・当該開催回の告知ではない代用画像（109件）を品質確認のため表示対象外にし、公式画像未収集扱いに変更。ソロレイドの日本語公式ボス紹介ポスター12件を差し替え。年表記録は維持。 追加調査で日本語ソロレイド告知ポスター5件（第23・32・37・38・40シーズン）を復元。 第39・41・42・43シーズンの日本語ポスター4件を追加復元。 日本語公式協同作戦告知の転載画像3件を開催日・ボス名まで目視照合して復元。 トーカティブ1/2開催の日本語公式告知を復元。 初回ソロレイドの公式実装紹介スライドを復元。 日本語公式BlablaLink掲載の協同作戦告知画像を3件追加。 公式BlablaLink協同作戦告知4件を追補。 公式BlablaLinkの協同作戦4件とソロレイド38再開告知を追補。 公式BlablaLinkの2026年4〜6月協同作戦告知4件を追補。 公式BlablaLinkの2026年2〜4月協同作戦告知4件を追補。 公式BlablaLinkの2026年1月協同作戦告知2件を追補。 2025年12月19日協同作戦の日本語公式画像を追補。 2025年11月21日協同作戦の日本語公式画像を追補。 2022〜2023年日本公式Xの過去投稿を照合し、協同作戦11件（公式告知ポスター9件、公式の説明・開催画面2件）、ソロレイド第2・3回の公式予告2件、スペシャルアリーナ開放1件を追補。",
   "assets": {
     "2023-0427-seed-6": {
       "name": "OVER ZONE",
@@ -8667,6 +8667,174 @@
       "status": "image_viewed",
       "usage": "official_promotional_material_rights_not_confirmed",
       "note": "日本語公式BlablaLink告知（2025/11/21投稿、ランドイーター、11/21〜11/23）の画像。日本語・ボス名・開催期間を目視照合。"
+    },
+    "2022-1118-coop-alteisen": {
+      "name": "アルトアイゼンMK.VI",
+      "url": "https://pbs.twimg.com/media/Fh0N6QFacAE21Ka.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1593445903616339973",
+      "note": "初開催11/18の日本公式協同作戦イベント紹介。アルトアイゼンMK.VIの編成・参加方法を掲載した公式説明画像。 公式投稿と画像を目視確認。"
+    },
+    "2022-1209-coop-grave-digger": {
+      "name": "グレイブディガー",
+      "url": "https://pbs.twimg.com/media/FjgWfMWUUAAh77G.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1601055443182227457",
+      "note": "12/9日本公式X掲載の開催告知画像。協同作戦メニューにボス名を明記。運営掲載の画面画像であり第三者のプレイ画像ではない。 公式投稿と画像を目視確認。"
+    },
+    "2022-1223-coop-storm-bringer": {
+      "name": "ストームブリンガー",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1605131221561810945/pu/img/XSXBw4pSpmzCorhT.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1605760034553692165",
+      "note": "12/23〜25開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+    },
+    "2023-0106-coop-land-eater": {
+      "name": "ランドイーター",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1610592960705605635/pu/img/qRjOrIVfBrLj0GWl.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1610833593399386114",
+      "note": "1/6〜8開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+    },
+    "2023-0120-coop-nihilister": {
+      "name": "ニヒリスター",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1615314183184343040/pu/img/Dkqpb0NwYOrS4Nmc.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1615906904902930432",
+      "note": "1/20〜22開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+    },
+    "2023-0203-coop-modernia": {
+      "name": "モダニア",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1620784941821739008/pu/img/K5xTQNp1HAR5Po0n.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1621010527773138945",
+      "note": "2/3〜5開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+    },
+    "2023-0519-coop-patch": {
+      "name": "ニヒリスター",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1658430212860968965/pu/img/uZPCPabMFYm7-iHI.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1658668662163644417",
+      "note": "5/19〜21開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+    },
+    "2023-0602-coop-media-audit": {
+      "name": "アルトアイゼン",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1663870896812204033/pu/img/Ljla1tN_S_VdthPw.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1664074281926684672",
+      "note": "6/2〜4開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+    },
+    "20230616-coop-dec04-1": {
+      "name": "ストームブリンガー",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1668579868832059394/pu/img/n-FqTmhJDGKXueaf.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1668815524753735681",
+      "note": "6/16〜18開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+    },
+    "20230630-coop-dec04-2": {
+      "name": "トーカティブ",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1674241319307464704/pu/img/6HRj6IYQ7CPFkiJI.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1674251351726116864",
+      "note": "6/30〜7/2開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+    },
+    "2023-0714-coop-media-audit": {
+      "name": "モダニア",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1678336674315784194/pu/img/u6vs9MxcRWd0dKLY.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1678584894824275968",
+      "note": "7/14〜16開催の日本公式X動画の告知用静止画（ボス名・弱点・開催期間が印刷された公式ポスター）。実際に画像を開いて一致を確認。"
+    },
+    "2022-1222-audit-004": {
+      "name": "スペシャルアリーナ実装",
+      "url": "https://pbs.twimg.com/media/FkaRsn3UEAARpIU.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1605367451943702528",
+      "note": "12/22開放の日本公式予告ポスター。公式投稿本文の開放日を照合。 公式投稿と画像を目視確認。"
+    },
+    "2023-0608-solo-media-audit": {
+      "name": "第2回 ソロレイド",
+      "url": "https://pbs.twimg.com/media/FxiYms5aIAk1dKO.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1664466877324619778",
+      "note": "6/8〜15開催の第二シーズン日本公式予告画像。画像自体は共通デザインでボス名・開催日なし、該当回公式投稿の本文で照合。 公式投稿と画像を目視確認。"
+    },
+    "2023-0713-solo-media-audit": {
+      "name": "第3回 ソロレイド",
+      "url": "https://pbs.twimg.com/media/F0Zhpk4aYAEaxW0.jpg",
+      "crop": [
+        0.5,
+        0.5
+      ],
+      "status": "image_viewed",
+      "usage": "official_promotional_material_rights_not_confirmed",
+      "source": "https://twitter.com/NIKKE_japan/status/1677135480935305217",
+      "note": "7/13〜20開催の第三シーズン日本公式予告画像。画像自体は共通デザインでボス名・開催日なし、該当回公式投稿の本文で照合。 公式投稿と画像を目視確認。"
     }
   }
 }
