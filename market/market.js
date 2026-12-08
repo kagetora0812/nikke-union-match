@@ -215,7 +215,7 @@ function togglePeriod(open){$('periodPanel').hidden=!open;$('periodToggle').setA
 $('periodToggle').onclick=()=>togglePeriod($('periodPanel').hidden);
 $('periodClose').onclick=()=>togglePeriod(false);
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.period-menu'))togglePeriod(false)});
-async function loadData(){if(rotating)return;try{const r=await fetch('data.json',{cache:'no-cache'});if(!r.ok)throw Error('data');const next=await r.json();if(next.version!==1||!Array.isArray(next.months)||!next.months.length)throw Error('schema');const changed=JSON.stringify(next)!==JSON.stringify(snapshot);snapshot=next;if(changed)setupPeriods();$('snapshot').textContent=`集計 ${snapshot.asOf} 時点`;$('status').textContent='' }catch(e){$('status').textContent=snapshot?'集計更新に失敗（前回値を表示）':'集計データを読み込めません'}}
+async function loadData(){if(rotating)return;try{const r=await fetch('/nikke-union-market-data/data.json',{cache:'no-cache'});if(!r.ok)throw Error('data');const next=await r.json();if(next.version!==1||!Array.isArray(next.months)||!next.months.length)throw Error('schema');const changed=JSON.stringify(next)!==JSON.stringify(snapshot);snapshot=next;if(changed)setupPeriods();$('snapshot').textContent=`集計 ${snapshot.asOf} 時点`;$('status').textContent='' }catch(e){$('status').textContent=snapshot?'集計更新に失敗（前回値を表示）':'集計データを読み込めません'}}
 let character=null,paused=reduce,rotating=false;const idle=$('idle');
 const characterBox=document.querySelector('.character'),characterCanvas=$('characterCanvas');
 const appleMobile=/iPad|iPhone|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
