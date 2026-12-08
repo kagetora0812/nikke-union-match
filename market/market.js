@@ -11,7 +11,7 @@ const N=groups.length,TAU=Math.PI*2,reduce=matchMedia('(prefers-reduced-motion: 
 // Single cylinder with staggered vertical levels. Empty front at zero angle.
 const slots=[{tier:0,a:40,y:8},{tier:2,a:91,y:-4},{tier:0,a:143,y:0},{tier:1,a:194,y:20},{tier:2,a:246,y:6},{tier:1,a:297,y:-23},{tier:2,a:320,y:-3}];
 const rad=d=>d*Math.PI/180;let angle=0,target=0;
-const cards=groups.map((g,i)=>{const b=document.createElement('button');b.className='card-hit';b.type='button';b.setAttribute('aria-label',g[1]);b.onclick=()=>{if(!suppressClick)choose(i)};ring.append(b);return b});
+const cards=groups.map((g,i)=>{const b=document.createElement('button');b.className='card-hit';b.type='button';b.setAttribute('aria-label',g[1]);b.onclick=e=>{if(!suppressClick||e.detail===0)choose(i)};ring.append(b);return b});
 const dots=groups.map((g,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',g[1]);b.onclick=()=>selectCard(i,detailMode);$('dots').append(b);return b});
 function data(){if(!snapshot)return null;if(mode!=='TOTAL')return snapshot.months.find(d=>d.id===mode)||null;const [a,b]=fullPeriod();return !a||!b?null:a.id===b.id?a:snapshot.ranges[a.id+':'+b.id]||null}
 function monthlyTotal(d){return mode==='TOTAL'&&d?.aggregationMode==='monthly_sum'}
@@ -58,6 +58,7 @@ const renderers=[renderer($('backCanvas')),renderer($('frontCanvas'))];
 function isPhoneLayout(w,h){
   return w<600 || (!document.documentElement.classList.contains('tablet-device') && matchMedia('(pointer: coarse)').matches && Math.min(w,h)<480);
 }
+const stripSamples=Array.from({length:33},(_,j)=>j/32);
 function layout(){
   const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;
   const mobile=isPhoneLayout(w,h),r=mobile?Math.min(w*.45,h*.48):Math.min(Math.max(w*.39,h*.38),h*.62,580);
@@ -71,7 +72,7 @@ function layout(){
       const depth=zz*cp+yy*sp,vertical=yy*cp-zz*sp,p=cam/(cam-depth);
       return{x:w/2+xx*p,y:cy-vertical*p,k:(cam-depth)/cam};
     };
-    const span=half*TW/CW,left=a-span,right=a+span,ts=Array.from({length:65},(_,j)=>j/64);
+    const span=half*TW/CW,left=a-span,right=a+span,ts=mobile?stripSamples.slice():stripSamples;
     if(mobile){ // Add exact intersections of the cylinder with the character's depth plane.
       for(let k=Math.ceil((left-Math.PI/2)/Math.PI);k<=Math.floor((right-Math.PI/2)/Math.PI);k++){
         const t=(Math.PI/2+k*Math.PI-left)/(right-left);if(t>1e-7&&t<1-1e-7)ts.push(t);
@@ -106,7 +107,7 @@ function layout(){
 function nearest(a,old){return a+Math.round((old-a)/TAU)*TAU}
 function animate(onSettled){
   cancelAnimationFrame(raf);
-  const from=angle,start=performance.now(),duration=reduce?0:420;
+  const from=angle,start=performance.now(),duration=reduce?0:230;
   const tick=()=>{
     const t=duration?Math.min(1,(performance.now()-start)/duration):1;
     angle=from+(target-from)*(1-Math.pow(1-t,3));
@@ -277,24 +278,28 @@ const pageZoomed=()=> (window.visualViewport?.scale||1)>1.01;
 const syncPageZoom=()=>document.documentElement.classList.toggle('page-pinch-zoomed',pageZoomed());
 window.visualViewport?.addEventListener('resize',syncPageZoom,{passive:true});
 syncPageZoom();
-let lastWheel=0;stage.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey||pageZoomed())return;if(e.target.closest('.detail-wrap .card')&&Math.abs(e.deltaY)>Math.abs(e.deltaX)&&e.target.closest('.card').scrollHeight>e.target.closest('.card').clientHeight)return;e.preventDefault();if(performance.now()-lastWheel<230)return;lastWheel=performance.now();const d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX;if(d)browse(d>0?1:-1)},{passive:false});
+let lastWheel=-Infinity;stage.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey||pageZoomed())return;if(e.target.closest('.detail-wrap .card')&&Math.abs(e.deltaY)>Math.abs(e.deltaX)&&e.target.closest('.card').scrollHeight>e.target.closest('.card').clientHeight)return;e.preventDefault();if(performance.now()-lastWheel<150)return;lastWheel=performance.now();const d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX;if(d)browse(d>0?1:-1)},{passive:false});
+document.addEventListener('pointerdown',e=>{
+  if(e.pointerType==='touch'&&!e.isPrimary){drag=null;suppressClick=true}
+},true);
 stage.addEventListener('pointerdown',e=>{
-  if(e.pointerType==='touch'&&(!e.isPrimary||pageZoomed())){drag=null;return}
+  if(!e.isPrimary)return;
+  suppressClick=false;
   if(e.button!==0||e.target.closest('#closeCard'))return;
   drag={x:e.clientX,y:e.clientY,id:e.pointerId,card:e.target.closest('.detail-wrap .card')};
 });
 stage.addEventListener('pointermove',e=>{
-  if(e.pointerType==='touch'&&pageZoomed()){drag=null;return}
   if(!drag||drag.id!==e.pointerId||drag.card)return;
   if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>12){try{stage.setPointerCapture(e.pointerId)}catch{}}
 });
 stage.addEventListener('pointerup',e=>{
-  if(e.pointerType==='touch'&&pageZoomed()){drag=null;return}
   if(!drag||drag.id!==e.pointerId)return;
   const d=drag;drag=null;const dx=e.clientX-d.x,dy=e.clientY-d.y;
   if(d.card&&Math.abs(dy)>Math.abs(dx)&&d.card.scrollHeight>d.card.clientHeight)return;
+  const touch=e.pointerType==='touch';
+  if(touch&&pageZoomed()&&Math.abs(dy)>Math.abs(dx))return;
   const delta=Math.abs(dx)>=Math.abs(dy)?dx:dy;
-  if(Math.abs(delta)>45){suppressClick=true;setTimeout(()=>suppressClick=false,250);browse(delta<0?1:-1)}
+  if(Math.abs(delta)*(touch?(window.visualViewport?.scale||1):1)>(touch?24:32)){suppressClick=true;browse(delta<0?1:-1)}
 });
 stage.addEventListener('pointercancel',()=>drag=null);
 document.addEventListener('keydown',e=>{if(e.target.matches('select,input,textarea')||document.body.classList.contains('menu-open')||e.target.closest('#umSharedNavigation'))return;if(e.key==='ArrowRight')browse(1);else if(e.key==='ArrowLeft')browse(-1);else if(e.key==='Escape')closeCard()});new ResizeObserver(layout).observe(stage);if(paused)$('motion').textContent='▶';loadData();loadCharacter();setInterval(loadData,60000);document.addEventListener('visibilitychange',()=>{if(document.hidden){pauseMotion()}else{loadData();resumeMotion()}});
