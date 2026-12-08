@@ -75,9 +75,9 @@ box-shadow:0 24px 48px rgba(42,48,54,.13),0 6px 16px rgba(38,47,54,.06),inset 0 
 .scene.has-many-links .socials{justify-content:flex-end;width:100%}
 @media(prefers-reduced-motion:reduce){.scene.is-open .plate::after{animation:none}}
 /* Closed presentation: figure and name only; no duplicated footer icon or SNS. */
-.caption{position:absolute;z-index:2;left:0;bottom:14px;min-height:40px;width:100%;text-align:center;display:flex;justify-content:center;align-items:center;pointer-events:none;opacity:1;transition:opacity 260ms ease}
+.caption{position:absolute;z-index:2;left:0;bottom:26px;width:100%;text-align:center;display:flex;flex-direction:column;gap:3px;align-items:center;pointer-events:none;opacity:1;transition:opacity 260ms ease}
 .caption strong{display:block;color:#222428;font:700 17px/1.5 "Zen Maru Gothic","Noto Sans JP",sans-serif;text-wrap:balance;overflow-wrap:anywhere;max-width:min(440px,86vw)}
-.caption-kicker{position:absolute;bottom:calc(50% + 15px);left:0;width:100%;color:#94999d;font:600 11px/1 "Teko",sans-serif;letter-spacing:.05em;white-space:nowrap}
+.caption-kicker{width:100%;color:#94999d;font:600 11px/1 "Teko",sans-serif;letter-spacing:.05em;white-space:nowrap}
 .scene:not([data-slot="0"]) .caption,.scene.is-open .caption{opacity:0;visibility:hidden}
 @media(max-width:1024px){
  .scene{width:90vw}
@@ -85,7 +85,7 @@ box-shadow:0 24px 48px rgba(42,48,54,.13),0 6px 16px rgba(38,47,54,.06),inset 0 
 }
 @media(max-width:600px){
  .scene{width:94vw}
- .caption{bottom:15px}
+ .caption{bottom:27px}
  .caption strong{font-size:15px}
  .plate{top:49%;max-height:calc(100% - 18px);border-radius:23px}
  .plate-body{padding:22px 19px 19px}
@@ -279,7 +279,9 @@ function figureGeometry(w,h,sw,sh,info,target,offset){
  const half=measured?width*faceWidth/2:Math.min(w*.45,visibleWidth/2),limit=Math.max(0,w/2-half-4),desired=(offset-.5)*sw;
  const center=sw/2+Math.max(-limit,Math.min(limit,desired));
  const left=center-width*anchor;
- return {width,height,left,top:(sh-h)/2+floor-height*foot,itemLeft:left+width*b[0],itemRight:left+width*b[2]};
+ // Lift the figure without scaling or clipping its visible top.
+ const lift=Math.min(12,Math.max(0,floor-height*(foot-b[1])-6));
+ return {width,height,left,top:(sh-h)/2+floor-height*foot-lift,itemLeft:left+width*b[0],itemRight:left+width*b[2]};
 }
 function fitFigure(el,w,h,sw,sh,info,target){
  if(!info)return {itemLeft:sw*.3,itemRight:sw*.7};
