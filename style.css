@@ -4286,7 +4286,7 @@ body:not(.register-mode):not(.manage-mode) #listPage {
     top: 0 !important;
     padding-top: var(--index-header-height) !important;
     padding-bottom:
-      calc(76px + env(safe-area-inset-bottom)) !important;
+      calc(var(--um-nav-footer-space) + 8px) !important;
   }
 }
 
@@ -4559,18 +4559,6 @@ html.tablet-device body:not(.register-mode):not(.manage-mode) #listPage {
   height: auto !important;
 }
 
-/* Wide iPad landscape may exceed 1024px; keep the tablet footer available. */
-
-
-
-
-
-
-html.tablet-device body.register-mode .mobile-scroll-shell,
-html.tablet-device body.manage-mode .mobile-scroll-shell {
-  padding-bottom: calc(76px + env(safe-area-inset-bottom)) !important;
-}
-
 /* =========================================================
    v42 TABLET REGISTER / MANAGE FRAME LOCK
    2026-09-30
@@ -4597,7 +4585,7 @@ html.tablet-device body.manage-mode .mobile-scroll-shell {
   min-height: 0 !important;
   max-height: none !important;
   padding-top: var(--index-header-height) !important;
-  padding-bottom: calc(var(--um-nav-bar-height) + env(safe-area-inset-bottom)) !important;
+  padding-bottom: var(--um-nav-footer-space) !important;
   overflow-x: hidden !important;
   overflow-y: auto !important;
   overscroll-behavior-y: none !important;
@@ -4623,7 +4611,7 @@ html.tablet-device body.manage-mode .mobile-scroll-shell {
     min-height: 0 !important;
     max-height: none !important;
     padding-top: var(--index-header-height) !important;
-    padding-bottom: calc(var(--um-nav-bar-height) + env(safe-area-inset-bottom)) !important;
+    padding-bottom: var(--um-nav-footer-space) !important;
     overflow-x: hidden !important;
     overflow-y: auto !important;
     overscroll-behavior-y: none !important;
