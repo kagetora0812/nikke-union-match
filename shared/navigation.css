@@ -4,8 +4,8 @@
 
 /* Preserve each page's existing content scroll model. */
 body:is(.um-creators-page,.um-union-list-page,.um-guide-page) { padding-top:var(--index-header-height); }
-@media (max-width:1366px) { :root { --um-nav-footer-space:calc(var(--um-nav-bar-height) + env(safe-area-inset-bottom)); } }
-html.tablet-device { --um-nav-footer-space:calc(var(--um-nav-bar-height) + env(safe-area-inset-bottom)); }
+@media (max-width:1366px) { :root { --um-nav-footer-space:var(--um-nav-bar-height); } }
+html.tablet-device { --um-nav-footer-space:var(--um-nav-bar-height); }
 body:is(.um-creators-page,.um-union-list-page,.um-guide-page) { padding-bottom:var(--um-nav-footer-space); }
 /* INDEX previously reserved a sticky header row at tablet/browser widths.
    Keep exactly that layout space while the shared header remains fixed. */
@@ -123,19 +123,20 @@ html.tablet-device .um-shared-footer { display:flex; }
 .um-shared-footer {
   position:fixed; left:0; right:0; bottom:0; z-index:220;
   box-sizing:border-box; width:100%; height:var(--um-nav-footer-space);
-  padding:0 0 env(safe-area-inset-bottom); align-items:stretch; justify-content:space-between;
+  padding:0; align-items:stretch; justify-content:space-between;
   border:0; border-top:1px solid rgba(255,255,255,.12);
   background:var(--um-nav-surface); box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none;
 }
 .um-shared-footer > .um-footer-item {
   display:flex; flex:1 1 25%; flex-direction:column; align-items:center; justify-content:center;
   box-sizing:border-box; width:25%; max-width:none; min-width:0; height:100%; min-height:0;
-  margin:0; padding:6px 4px; gap:4px; color:rgba(255,255,255,.9);
+  /* Keep the full cell tappable and its contents above the home indicator. */
+  margin:0; padding:0 4px env(safe-area-inset-bottom,0px); gap:4px; color:rgba(255,255,255,.9);
   border:0; background:transparent; text-align:center; text-decoration:none;
   font:500 10px/1.2 "Noto Sans JP",sans-serif; cursor:pointer;
 }
 .um-shared-footer > .um-footer-item:is(.active,:hover) { color:#fff; }
-.um-shared-footer > .um-footer-item svg { display:block; width:21px; height:21px; flex:0 0 21px; margin:0; }
+.um-shared-footer > .um-footer-item svg { display:block; width:21px; height:21px; min-height:0; flex:0 1 21px; margin:0; }
 .um-shared-footer > .um-footer-item:first-child svg { width:19px; height:19px; }
 .um-shared-footer > .um-footer-item span { display:block; margin:0; font:inherit; line-height:1.2; }
 
