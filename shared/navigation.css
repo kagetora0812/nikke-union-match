@@ -135,6 +135,10 @@ html.tablet-device .um-shared-footer { display:flex; }
   border:0; background:transparent; text-align:center; text-decoration:none;
   font:500 10px/1.2 "Noto Sans JP",sans-serif; cursor:pointer;
 }
+/* Tablet browser chrome already reserves the system bottom area. Center the footer cells without changing standalone layouts. */
+@media (display-mode: browser) {
+  html.tablet-device .um-shared-footer > .um-footer-item { padding-bottom:0; }
+}
 .um-shared-footer > .um-footer-item:is(.active,:hover) { color:#fff; }
 .um-shared-footer > .um-footer-item svg { display:block; width:21px; height:21px; min-height:0; flex:0 1 21px; margin:0; }
 .um-shared-footer > .um-footer-item:first-child svg { width:19px; height:19px; }
