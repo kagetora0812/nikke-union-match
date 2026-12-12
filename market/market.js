@@ -181,9 +181,8 @@ function commanderProfile(d){
  const count=v=>Number.isSafeInteger(v)&&v>=0?v:null;
  const row=(label,v)=>{const n=count(v);return '<div class="profile-row"><span>'+label+'</span><b>'+fmt(n)+(n==null?'':'<small>名</small>')+'</b></div>';};
  const tendency=[['所属ユニオンの解散・活動停止',d.disbandN],['リアル事情による移籍',d.timeConstraintN],['初心者（自己申告）',d.begin],['復帰勢（自己申告）',d.returning]].map(([label,v])=>row(label,v)).join('');
- const combat=[['ユニオンレイド総ダメージ',d.raidDamageN],['戦闘力',d.powerN],['ソロレイド戦績',d.soloN],['属性特化型',d.elementN]].map(([label,v])=>row(label,v)).join('');
- const elements=['灼熱','水冷','鉄甲','電撃','風圧'].map(label=>row(label,Array.isArray(d.elementDetails)?d.elementDetails.find(r=>Array.isArray(r)&&r[0]===label)?.[1]:null)).join('');
- return '<div class="profile-grid"><div class="profile-column">'+section('指揮官の募集傾向','<div class="profile-rows">'+tendency+'</div>')+section('加入希望の内訳',membershipStack(d))+'</div><div class="profile-column">'+section('戦力情報',row('戦力情報の記載総数',d.battleN)+'<div class="profile-rows">'+combat+'</div>')+section('属性特化の内訳','<div class="profile-elements">'+elements+'</div>')+'</div></div>';
+ const combat=[['ユニオンレイド総ダメージ',d.raidDamageN],['戦闘力',d.powerN],['ソロレイド戦績',d.soloN]].map(([label,v])=>row(label,v)).join('');
+ return '<div class="profile-grid"><div class="profile-column">'+section('指揮官の募集傾向','<div class="profile-rows">'+tendency+'</div>')+section('加入希望の内訳',membershipNumbers(d,row))+'</div><div class="profile-column">'+section('戦力情報',row('戦力情報の記載総数',d.battleN)+'<div class="profile-rows">'+combat+'</div>')+'</div></div>';
 }
 function detail(d){if(!d)return empty;const n=d.n,known=d.known,combined=monthlyTotal(d);
 switch(index){case 0:{const repeated=Number.isSafeInteger(d.saved)&&Number.isSafeInteger(n)&&n>=0&&d.saved>=n?d.saved-n:null;return section('X募集投稿の内訳',metrics([['複数回目の応募投稿数（初回を除く）',fmt(repeated),repeated==null?'':'件'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名']])+timingMetrics(d)+metrics([[d.avgApprox?'平均シンクロLV（概算）':'平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">集計対象の募集投稿${fmt(d.saved)}件をもとに集計しています。${combined?' 月別集計の合算（延べ人数）です。':''}${d.timing?' 曜日・時間帯はX投稿時刻（日本時間、判明'+fmt(d.timing.hours.reduce((a,b)=>a+b,0))+'件）。':''}</p>`;}

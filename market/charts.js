@@ -1,5 +1,5 @@
 "use strict";
-const fmt=n=>n==null?'—':Number(n).toLocaleString('ja-JP'), pct=(n,d)=>n==null||!d?'—':(100*n/d).toFixed(1);
+const fmt=n=>n==null?'—':Number(n).toLocaleString('ja-JP');
 function metric(l,v,u='',note=''){return `<div class="metric"><span class="key">${l}</span><strong>${v}${u?`<small>${u}</small>`:''}</strong>${note?`<p class="hint">${note}</p>`:''}</div>`}
 function metrics(rows){return `<div class="metrics">${rows.map(r=>metric(...r)).join('')}</div>`}
 function section(t,h){return `<section class="section"><h2>${t}</h2>${h}</section>`}
@@ -14,7 +14,7 @@ function postingTimeCount(d){
  return n===t.weekdays.reduce((a,b)=>a+b,0)?n:null;
 }
 function postingBarChart(labels,vals,maxValue,peakValue,hourly=false){
- const w=hourly?320:640,h=132,left=hourly?24:34,right=w-8,top=20,base=105,step=(right-left)/vals.length,bw=Math.min(45,step*.68);
+ const w=hourly?320:640,h=hourly?110:132,left=hourly?24:34,right=w-8,top=20,base=hourly?85:105,step=(right-left)/vals.length,bw=Math.min(45,step*.68);
  const tick=Math.max(1,Math.ceil(maxValue/4)),max=tick*4;
  let s=`<svg class="chart timing-chart${hourly?' timing-hour-chart':''}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${labels.map((l,i)=>l+(hourly?'時':'')+' '+vals[i]+'件').join('、')}">`;
  for(let i=0;i<=4;i++){const y=base-(base-top)*i/4;s+=`<line class="gridline" x1="${left}" x2="${right}" y1="${y}" y2="${y}"/><text x="${left-6}" y="${y+4}" text-anchor="end">${tick*i}</text>`;}
@@ -46,19 +46,17 @@ function slvChart(d){
  return s+(!complete?'<p class="hint">当時のLV帯内訳が未確定：'+fmt(missing)+'名'+(minimum.size?'（＋は最低人数）':'')+'</p>':'');
 }
 
-// Card 04: only published membership counts enter the stacked bar.
-function membershipStack(d){
- const groups=[{label:'長期',keys:['長期','長期加入'],kind:'long'},{label:'短期',keys:['短期','短期加入'],kind:'short'},{label:'傭兵',keys:['傭兵'],kind:'mercenary'},{label:'不明',keys:['不明'],kind:'unknown'}];
+// Commander profile: show published membership counts without percentages.
+function membershipNumbers(d,row){
+ const groups=[{label:'長期',keys:['長期','長期加入']},{label:'短期',keys:['短期','短期加入']},{label:'傭兵',keys:['傭兵']},{label:'不明',keys:['不明']}];
  const rows=Array.isArray(d.membership)?d.membership:[];
  const values=groups.map(g=>{const match=rows.find(r=>Array.isArray(r)&&g.keys.includes(r[0])&&Number.isSafeInteger(r[1])&&r[1]>=0);return {...g,n:match?match[1]:null};});
  const total=values.reduce((sum,g)=>sum+(g.n??0),0);
  const invalid=Number.isSafeInteger(d.n)&&total>d.n;
  if(invalid){for(const g of values)g.n=null;}
  const size=invalid?0:total;
- const legend=values.map(g=>'<div class="membership-key"><span><i class="membership-color '+g.kind+'"></i>'+g.label+'</span><b>'+fmt(g.n)+(g.n==null?'':'<small class="membership-unit">名</small>')+'</b><small>'+(size&&g.n!=null?pct(g.n,size)+'%':'—')+'</small></div>').join('');
- const bar=size?values.filter(g=>g.n>0).map(g=>'<div class="membership-segment '+g.kind+'" style="width:'+(100*g.n/size)+'%" title="'+g.label+' '+fmt(g.n)+'名（'+pct(g.n,size)+'%）">'+(g.n/size>=.12?fmt(g.n):'')+'</div>').join(''):'';
  const countLabel=Number.isSafeInteger(d.n)&&d.n>=0?'内訳集計：'+(size?fmt(size)+'名':'—')+' / '+fmt(d.n)+'名':'内訳集計：'+(size?fmt(size)+'名':'—');
- return '<div class="membership-stack"><div class="membership-track" role="img" aria-label="'+values.map(g=>g.label+' '+(g.n==null?'未集計':fmt(g.n)+'名')).join('、')+'">'+bar+'</div><div class="membership-legend">'+legend+'</div><p class="hint">'+countLabel+'</p></div>';
+ return '<div class="profile-rows membership-values">'+values.map(g=>row(g.label,g.n)).join('')+'</div><p class="hint">'+countLabel+'</p>';
 }
 
 // Card 05: conditionDetails contains independent aggregate [label, count] pairs per category.
