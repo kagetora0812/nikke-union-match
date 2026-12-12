@@ -6,7 +6,30 @@ function section(t,h){return `<section class="section"><h2>${t}</h2>${h}</sectio
 function hbars(labels,vals){const max=Math.max(...vals,1);return `<div class="hbars">${labels.map((l,i)=>`<div class="hbar"><span>${l}</span><div class="track"><i style="width:${100*vals[i]/max}%"></i></div><b>${fmt(vals[i])}名</b></div>`).join('')}</div>`}
 function chart(labels,vals,dates=[]){const w=640,h=dates.length?245:208,left=38,right=628,top=24,base=dates.length?184:168,peak=Math.max(...vals,1),step0=peak>100?40:peak>40?20:10,max=Math.max(step0*4,Math.ceil(peak/step0)*step0),step=(right-left)/vals.length,bw=Math.min(48,step*.62);let s=`<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="${labels.map((l,i)=>l.join('')+' '+vals[i]).join('、')}">`;for(let i=0;i<=4;i++){let y=base-(base-top)*i/4;s+=`<line class="gridline" x1="${left}" x2="${right}" y1="${y}" y2="${y}"/><text x="29" y="${y+4}" text-anchor="end">${Math.round(max*i/4)}</text>`}vals.forEach((v,i)=>{const x=left+step*(i+.5),bh=(base-top)*(v??0)/max;s+=`<rect class="bar" x="${x-bw/2}" y="${base-bh}" width="${bw}" height="${bh}" rx="3"/><text class="val" x="${x}" y="${base-bh-7}" text-anchor="middle">${v==null?"—":v}</text><text class="phase" x="${x}" y="${base+19}" text-anchor="middle">${labels[i].map((l,j)=>`<tspan x="${x}" dy="${j?16:0}">${l}</tspan>`).join('')}</text>${dates.length?`<text class="date" x="${x}" y="${base+51}" text-anchor="middle">${dates[i]}</text>`:''}`});return s+'</svg>'}
 
-// Card 03: separate scales for the LV distribution and the unknown share.
+// Posting patterns use the already-published original X timestamp histograms.
+function postingTimeCount(d){
+ const t=d?.timing,valid=(a,n)=>Array.isArray(a)&&a.length===n&&a.every(v=>Number.isSafeInteger(v)&&v>=0);
+ if(!valid(t?.weekdays,7)||!valid(t?.hours,24))return null;
+ const n=t.hours.reduce((a,b)=>a+b,0);
+ return n===t.weekdays.reduce((a,b)=>a+b,0)?n:null;
+}
+function postingBarChart(labels,vals,maxValue,peakValue){
+ const w=640,h=166,left=34,right=630,top=26,base=138,step=(right-left)/vals.length,bw=Math.min(45,step*.68);
+ const tick=Math.max(1,Math.ceil(maxValue/4)),max=tick*4;
+ let s=`<svg class="chart timing-chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="${labels.map((l,i)=>l+' '+vals[i]+'件').join('、')}">`;
+ for(let i=0;i<=4;i++){const y=base-(base-top)*i/4;s+=`<line class="gridline" x1="${left}" x2="${right}" y1="${y}" y2="${y}"/><text x="26" y="${y+4}" text-anchor="end">${tick*i}</text>`;}
+ vals.forEach((v,i)=>{const x=left+step*(i+.5),bh=(base-top)*v/max;s+=`<rect class="bar${v>0&&v===peakValue?' is-peak':''}" x="${x-bw/2}" y="${base-bh}" width="${bw}" height="${bh}" rx="3"/><text class="val" x="${x}" y="${base-bh-6}" text-anchor="middle">${v}</text><text class="phase" x="${x}" y="${base+19}" text-anchor="middle">${labels[i]}</text>`;});
+ return s+'</svg>';
+}
+function postingTimeCharts(d){
+ const n=postingTimeCount(d);if(n==null||n===0)return '<p class="empty">投稿時刻の集計データなし</p>';
+ const days=['日','月','火','水','木','金','土'],week=[d.timing.weekdays[6],...d.timing.weekdays.slice(0,6)],hours=d.timing.hours;
+ const weekPeak=Math.max(...week),hourPeak=Math.max(...hours);
+ const hourLabels=Array.from({length:24},(_,i)=>i+'時');
+ return section('時間帯別の投稿数（日本時間）',postingBarChart(hourLabels.slice(0,12),hours.slice(0,12),hourPeak,hourPeak)+postingBarChart(hourLabels.slice(12),hours.slice(12),hourPeak,hourPeak))+section('曜日別の投稿数',postingBarChart(days,week,weekPeak,weekPeak))+`<p class="hint">実際のX投稿時刻が確認できた募集投稿${fmt(n)}件を集計しています。${Number.isSafeInteger(d.saved)&&d.saved>n?' 投稿時刻不明：'+fmt(d.saved-n)+'件。':''}</p>`;
+}
+
+// Card 04: separate scales for the LV distribution and the unknown share.
 function slvChart(d){
  const known=d.known,n=d.n;if(!Number.isSafeInteger(known)||!Number.isSafeInteger(n)||known<0||n<known)return '<p class="empty">集計データなし</p>';
  const valid=v=>Number.isInteger(v)&&v>=1&&v<=1200,band=v=>Math.floor(v/100)*100;

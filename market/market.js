@@ -1,8 +1,8 @@
 "use strict";
 const $=id=>document.getElementById(id);
-const groups=[['X RECRUITMENT','X募集投稿数','取得した募集総数'],['RECRUITMENT TIMELINE','募集投稿時期の推移','取得した募集総数'],['SYNCHRO LEVEL','シンクロレベル分布','平均シンクロLV'],['MEMBERSHIP TYPE','加入希望タイプ','募集指揮官総数'],['UNION PREFERENCES','希望するユニオン条件','条件記載の総数'],['COMBAT DATA','戦力情報','戦力情報の記載総数'],['EXTRA','番外編','該当指揮官総数']];
+const groups=[['X RECRUITMENT','X募集投稿数','取得した募集総数'],['RECRUITMENT TIMELINE','募集投稿時期の推移','取得した募集総数'],['POSTING PATTERNS','時間帯・曜日','投稿時刻確認件数'],['SYNCHRO LEVEL','シンクロレベル分布','平均シンクロLV'],['COMMANDER PROFILE','指揮官プロフィール','募集指揮官総数'],['UNION PREFERENCES','希望するユニオン条件','条件記載の総数'],['EXTRA','番外編','該当指揮官総数']];
 const labels=groups.map(g=>g.slice(0,2));
-const icons=[['M11 50V45Q11 34 24 34T37 45V50','M40 36Q53 36 53 47V50','M24 28A8 8 0 1 0 24 12A8 8 0 1 0 24 28','M43 28A7 7 0 1 0 43 14'],['M10 52V43M23 52V35M36 52V27M49 52V17M9 33Q31 29 51 9M39 9H51V21'],['M11 22L32 11L53 22L32 33Z','M11 32L32 43L53 32','M11 42L32 53L53 42'],['M11 31A21 21 0 0 1 48 17L53 22','M53 10V22H41','M53 33A21 21 0 0 1 16 47L11 42','M11 54V42H23'],['M10 15H54M10 32H54M10 49H54','M22 10V20M43 27V37M27 44V54'],['M8 32H20L26 15L36 48L43 32H56'],['M32 8L39 24L56 26L43 38L46 55L32 47L18 55L21 38L8 26L25 24Z']];
+const icons=[['M11 50V45Q11 34 24 34T37 45V50','M40 36Q53 36 53 47V50','M24 28A8 8 0 1 0 24 12A8 8 0 1 0 24 28','M43 28A7 7 0 1 0 43 14'],['M10 52V43M23 52V35M36 52V27M49 52V17M9 33Q31 29 51 9M39 9H51V21'],['M32 8A24 24 0 1 0 32 56A24 24 0 1 0 32 8','M32 18V32L43 39'],['M11 22L32 11L53 22L32 33Z','M11 32L32 43L53 32','M11 42L32 53L53 42'],['M11 31A21 21 0 0 1 48 17L53 22','M53 10V22H41','M53 33A21 21 0 0 1 16 47L11 42','M11 54V42H23'],['M10 15H54M10 32H54M10 49H54','M22 10V20M43 27V37M27 44V54'],['M32 8L39 24L56 26L43 38L46 55L32 47L18 55L21 38L8 26L25 24Z']];
 
 let snapshot=null,mode=null,index=-1,raf=0,drag=null,suppressClick=false;
 // Preserve initial automatic detail mode; closing a card switches to compact browsing.
@@ -15,7 +15,7 @@ const cards=groups.map((g,i)=>{const b=document.createElement('button');b.classN
 const dots=groups.map((g,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',g[1]);b.onclick=()=>selectCard(i,detailMode);$('dots').append(b);return b});
 function data(){if(!snapshot)return null;if(mode!=='TOTAL')return snapshot.months.find(d=>d.id===mode)||null;const [a,b]=fullPeriod();return !a||!b?null:a.id===b.id?a:snapshot.ranges[a.id+':'+b.id]||null}
 function monthlyTotal(d){return mode==='TOTAL'&&d?.aggregationMode==='monthly_sum'}
-function value(i){const d=data();return fmt(d?[d.sum,d.sum,d.avg,d.n,d.conditionN,d.battleN,d.extraN][i]:null)}
+function value(i){const d=data();return fmt(d?[d.sum,d.sum,postingTimeCount(d),d.avg,d.n,d.conditionN,d.extraN][i]:null)}
 const TW=768,TH=324,margin=14,CW=740,CH=296;
 function rr(c,x,y,w,h,r){c.beginPath();if(c.roundRect)c.roundRect(x,y,w,h,r);else{c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}}
 function texture(i){const c=document.createElement('canvas');c.width=TW;c.height=TH;const x=c.getContext('2d');x.translate(margin,margin);
@@ -177,16 +177,21 @@ function timingMetrics(d){
  const days=['月','火','水','木','金','土','日'];
  return '<div class="metrics timing-metrics">'+[peakMetric(d),timingMetric('多い曜日',d.timing?.weekdays,i=>days[i]+'曜日'),timingMetric('多い時間帯',d.timing?.hours,i=>`${i}〜${i+1}時`)].map(r=>metric(...r)).join('')+'</div>';
 }
+function commanderProfile(d){
+ const count=v=>Number.isSafeInteger(v)&&v>=0?v:null;
+ const row=(label,v)=>{const n=count(v);return '<div class="profile-row"><span>'+label+'</span><b>'+fmt(n)+(n==null?'':'名')+'</b></div>';};
+ const tendency=[['所属ユニオンの解散・活動停止',d.disbandN],['リアル事情による移籍',d.timeConstraintN],['初心者（自己申告）',d.begin],['復帰勢（自己申告）',d.returning]].map(([label,v])=>row(label,v)).join('');
+ const combat=[['ユニオンレイド総ダメージ',d.raidDamageN],['戦闘力',d.powerN],['ソロレイド戦績',d.soloN],['属性特化型',d.elementN]].map(([label,v])=>row(label,v)).join('');
+ const elements=['灼熱','水冷','鉄甲','電撃','風圧'].map(label=>row(label,Array.isArray(d.elementDetails)?d.elementDetails.find(r=>Array.isArray(r)&&r[0]===label)?.[1]:null)).join('');
+ return '<div class="profile-grid"><div class="profile-column">'+section('指揮官の募集傾向','<div class="profile-rows">'+tendency+'</div>')+section('加入希望の内訳',membershipStack(d))+'</div><div class="profile-column">'+section('戦力情報',row('戦力情報の記載総数',d.battleN)+'<div class="profile-rows">'+combat+'</div>')+section('属性特化の内訳','<div class="profile-elements">'+elements+'</div>')+'</div></div>';
+}
 function detail(d){if(!d)return empty;const n=d.n,known=d.known,combined=monthlyTotal(d);
 switch(index){case 0:{const repeated=Number.isSafeInteger(d.saved)&&Number.isSafeInteger(n)&&n>=0&&d.saved>=n?d.saved-n:null;return section('X募集投稿の内訳',metrics([['複数回目の応募投稿数（初回を除く）',fmt(repeated),repeated==null?'':'件'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名']])+timingMetrics(d)+metrics([[d.avgApprox?'平均シンクロLV（概算）':'平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">集計対象の募集投稿${fmt(d.saved)}件をもとに集計しています。${combined?' 月別集計の合算（延べ人数）です。':''}${d.timing?' 曜日・時間帯はX投稿時刻（日本時間、判明'+fmt(d.timing.hours.reduce((a,b)=>a+b,0))+'件）。':''}</p>`;}
 case 1:return chart([['レイド準備'],['ハード攻略'],['報酬配布'],['レイド後']],d.counts,d.dates||[])+`<section class="guide"><dl>${names.map((n,i)=>{const date=d.dates?.[i];const label=typeof date==='string'&&/^(?:\d{1,2}\/\d{1,2})(?:～\d{1,2}\/\d{1,2})?$/.test(date)?date:date==='未集計'?'未集計':'';return `<div class="guide-row"><dt>${n}${label?`<span class="guide-period">（${label}）</span>`:''}</dt><dd>${guide[i]}</dd></div>`}).join('')}</dl></section>`;
-case 2:return '<section class="section">'+slvChart(d)+metrics([['最低LV',fmt(d.min)],['中央値',fmt(d.median)],['最高LV',fmt(d.max)],['SLV確認人数',fmt(known),'名',`集計対象：${fmt(n)}名`]])+(combined&&d.median==null?'<p class="hint">TOTALの中央値は月別統計から算出できないため未表示です。</p>':'')+'</section>';
-case 3:return section('指揮官の募集傾向',metrics([['所属ユニオンの解散・活動停止',fmt(d.disbandN),d.disbandN==null?'':'名'],['リアル事情による移籍',fmt(d.timeConstraintN),d.timeConstraintN==null?'':'名'],['初心者（自己申告）',fmt(d.begin),d.begin==null?'':'名'],['復帰勢（自己申告）',fmt(d.returning),d.returning==null?'':'名']]))+section('加入希望の内訳',membershipStack(d));
-case 4:return '<section class="section">'+conditionBreakdown(d)+'</section>';
-case 5:{const count=v=>Number.isSafeInteger(v)&&v>=0?v:null,show=v=>fmt(count(v)),unit=v=>count(v)==null?'':'名';
- const left=[['ユニオンレイド総ダメージ',d.raidDamageN],['戦闘力',d.powerN],['ソロレイド戦績',d.soloN]].map(([label,v])=>metric(label,show(v),unit(v))).join('');
- const elements=['灼熱','水冷','鉄甲','電撃','風圧'].map(label=>{const v=Array.isArray(d.elementDetails)?d.elementDetails.find(r=>Array.isArray(r)&&r[0]===label)?.[1]:null;return '<div class="combat-element"><span>'+label+'</span><b>'+show(v)+unit(v)+'</b></div>'}).join('');
- return '<section class="combat-grid"><div class="combat-column">'+left+'</div><div class="combat-column combat-special">'+metric('属性特化型',show(d.elementN),unit(d.elementN))+'<div class="combat-elements">'+elements+'</div></div></section>';}
+case 2:return postingTimeCharts(d);
+case 3:return '<section class="section">'+slvChart(d)+metrics([['最低LV',fmt(d.min)],['中央値',fmt(d.median)],['最高LV',fmt(d.max)],['SLV確認人数',fmt(known),'名',`集計対象：${fmt(n)}名`]])+(combined&&d.median==null?'<p class="hint">TOTALの中央値は月別統計から算出できないため未表示です。</p>':'')+'</section>';
+case 4:return commanderProfile(d);
+case 5:return '<section class="section">'+conditionBreakdown(d)+'</section>';
 case 6:{
  const rows=['ユーモア・ネタ募集','推しキャラへの愛','複数人での移籍','お試し加入','ユニオン運営経験者','間接的な募集投稿'].map(label=>{
   const v=Array.isArray(d.extraDetails)?d.extraDetails.find(r=>Array.isArray(r)&&r[0]===label)?.[1]:null;
@@ -194,7 +199,7 @@ case 6:{
   return [label,fmt(n),n==null?'':'名'];
  });
  return '<section class="section">'+metrics(rows)+'</section>';}}}
-function render(){if(index<0||!detailMode)return;const d=data(),g=groups[index];$('card').innerHTML=`<button type="button" id="closeCard" class="close" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="card-top"><div class="brand">${periodLabel()}${d?.partial?'（集計途中）':''}</div><div class="count">${String(index+1).padStart(2,'0')} / 07</div></div><div class="data"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 64 64">${icons[index].map(p=>`<path d="${p}"/>`).join('')}</svg></div><div class="labels"><div class="en">${g[0]}</div><div class="ja">${g[1]}</div></div><div class="total"><div class="number">${value(index)}${d&&value(index)!=='—'?(index<2?'<small>件</small>':index===3?'<small>名</small>':''):''}</div><div class="total-label">${monthlyTotal(d)&&index===3?'延べ指揮官数':index===2&&d?.avgApprox?'平均シンクロLV（概算）':g[2]}</div></div></div>${detail(d)}<div class="foot"><span>UNION MARKET</span><span>${snapshot?.asOf||''}</span></div>`;$('closeCard').onclick=closeCard;$('card').scrollTop=0}
+function render(){if(index<0||!detailMode)return;const d=data(),g=groups[index];$('card').innerHTML=`<button type="button" id="closeCard" class="close" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="card-top"><div class="brand">${periodLabel()}${d?.partial?'（集計途中）':''}</div><div class="count">${String(index+1).padStart(2,'0')} / ${String(N).padStart(2,'0')}</div></div><div class="data"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 64 64">${icons[index].map(p=>`<path d="${p}"/>`).join('')}</svg></div><div class="labels"><div class="en">${g[0]}</div><div class="ja">${g[1]}</div></div><div class="total"><div class="number">${value(index)}${d&&value(index)!=='—'?(index<3?'<small>件</small>':index===4?'<small>名</small>':''):''}</div><div class="total-label">${monthlyTotal(d)&&index===4?'延べ指揮官数':index===3&&d?.avgApprox?'平均シンクロLV（概算）':g[2]}</div></div></div>${detail(d)}<div class="foot"><span>UNION MARKET</span><span>${snapshot?.asOf||''}</span></div>`;$('closeCard').onclick=closeCard;$('card').scrollTop=0}
 // Use the recorded ADMIN phase labels; for an open period end at the snapshot date.
 function periodDates(m){
   if(!m)return {start:'',end:'',partial:false};
