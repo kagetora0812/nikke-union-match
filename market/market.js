@@ -167,19 +167,19 @@ function peakMetric(d){
  const [y,m,day]=p.date.split('-').map(Number);
  return ['応募投稿のピーク',fmt(p.count),'件',`${y}/${m}/${day}${p.ties>1?`（同率${p.ties}日・最初の日）`:''}`];
 }
-function timingMetric(label,values,format){
+function timingMetric(label,values,format,unit){
  if(!Array.isArray(values)||!values.length||!values.every(n=>Number.isSafeInteger(n)&&n>=0))return [label,'—',''];
  const count=Math.max(...values);if(!count)return [label,'—',''];
  const indices=values.map((n,i)=>n===count?i:-1).filter(i=>i>=0);
- return [label,format(indices[0]),'',`${fmt(count)}件${indices.length>1?`（同率${indices.length}）`:''}`];
+ return [label,format(indices[0]),unit,`${fmt(count)}件${indices.length>1?`（同率${indices.length}）`:''}`];
 }
 function timingMetrics(d){
  const days=['月','火','水','木','金','土','日'];
- return '<div class="metrics timing-metrics">'+[peakMetric(d),timingMetric('多い曜日',d.timing?.weekdays,i=>days[i]+'曜日'),timingMetric('多い時間帯',d.timing?.hours,i=>`${i}〜${i+1}時`)].map(r=>metric(...r)).join('')+'</div>';
+ return '<div class="metrics timing-metrics">'+[peakMetric(d),timingMetric('多い曜日',d.timing?.weekdays,i=>days[i],'曜日'),timingMetric('多い時間帯',d.timing?.hours,i=>`${i}〜${i+1}`,'時')].map(r=>metric(...r)).join('')+'</div>';
 }
 function commanderProfile(d){
  const count=v=>Number.isSafeInteger(v)&&v>=0?v:null;
- const row=(label,v)=>{const n=count(v);return '<div class="profile-row"><span>'+label+'</span><b>'+fmt(n)+(n==null?'':'名')+'</b></div>';};
+ const row=(label,v)=>{const n=count(v);return '<div class="profile-row"><span>'+label+'</span><b>'+fmt(n)+(n==null?'':'<small>名</small>')+'</b></div>';};
  const tendency=[['所属ユニオンの解散・活動停止',d.disbandN],['リアル事情による移籍',d.timeConstraintN],['初心者（自己申告）',d.begin],['復帰勢（自己申告）',d.returning]].map(([label,v])=>row(label,v)).join('');
  const combat=[['ユニオンレイド総ダメージ',d.raidDamageN],['戦闘力',d.powerN],['ソロレイド戦績',d.soloN],['属性特化型',d.elementN]].map(([label,v])=>row(label,v)).join('');
  const elements=['灼熱','水冷','鉄甲','電撃','風圧'].map(label=>row(label,Array.isArray(d.elementDetails)?d.elementDetails.find(r=>Array.isArray(r)&&r[0]===label)?.[1]:null)).join('');

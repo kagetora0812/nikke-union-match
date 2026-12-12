@@ -93,25 +93,31 @@ html.page-pinch-zoomed .period-panel{touch-action:auto}
 
 /* Compact unified commander profile, replacing the separate combat card. */
 .profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px;align-items:start}
-.profile-column{min-width:0;display:grid;gap:14px}
+.profile-column{min-width:0;display:grid;gap:12px}
 .profile-column .section{gap:8px}
 .profile-column .section+.section{padding-top:12px}
-.profile-rows,.profile-elements{display:grid;gap:8px}
+.profile-rows,.profile-elements{display:grid;gap:4px}
 .profile-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
-.profile-row b{white-space:nowrap;color:var(--ink);font-family:"Teko","Noto Sans JP",sans-serif;font-size:clamp(17px,3.2cqw,26px);line-height:1.15;font-variant-numeric:tabular-nums;font-weight:600}
+.profile-row b{white-space:nowrap;color:var(--ink);font-family:"Teko","Noto Sans JP",sans-serif;font-size:clamp(21px,4.6cqw,34px);letter-spacing:-.035em;line-height:1.1;font-variant-numeric:tabular-nums;font-weight:600}
+.profile-row b small,.membership-key b .membership-unit{font-family:"Noto Sans JP",sans-serif;font-size:12px;font-weight:400;color:var(--muted);margin-left:4px;letter-spacing:0}
 .profile-elements{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
 .profile-column .membership-stack{gap:7px}
 .profile-column .membership-track{height:22px}
 .profile-column .membership-legend{gap:6px}
 @media(max-width:600px){.profile-grid{grid-template-columns:1fr;gap:14px}.profile-row{font-size:12px}.profile-column{gap:12px}}
-@media(min-width:901px) and (pointer:fine){html:not(.tablet-device) .profile-row{font-size:15px}}
+@media(min-width:901px) and (pointer:fine){html:not(.tablet-device) .profile-row{font-size:15px}html:not(.tablet-device) .profile-row b{font-size:clamp(26px,4.6cqw,40px)}}
 
 /* Recruitment peak and posting-time metrics only. Preserve other card layouts. */
 .metrics.timing-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.detail-wrap .card .metrics.timing-metrics .metric strong{font-size:clamp(18px,4cqw,30px);white-space:nowrap}
-@media(max-width:600px){.metrics.timing-metrics{gap:8px}.detail-wrap .card .metrics.timing-metrics .metric strong{font-size:clamp(16px,4.5cqw,23px)}}
+.detail-wrap .card .metrics.timing-metrics .metric strong{white-space:nowrap}
+@media(max-width:600px){.metrics.timing-metrics{gap:8px}}
 
 /* Weekday/hour distributions: keep the existing chart palette and emphasize peaks. */
 .chart.timing-chart .bar.is-peak{fill:var(--active);stroke:var(--active);fill-opacity:1}
-.chart.timing-chart .phase{font-size:17px}
-.chart.timing-chart .val{font-size:20px}
+.chart.timing-chart .phase{font-size:13px}
+.chart.timing-chart .val{font-size:17px}
+.posting-hour-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.chart.timing-hour-chart text{font-size:10px}
+.chart.timing-hour-chart .phase{font-size:11px}
+.chart.timing-hour-chart .val{font-size:13px}
+@media(max-width:600px),(pointer:coarse) and (max-height:480px){.posting-hour-grid{grid-template-columns:1fr;gap:4px}}
