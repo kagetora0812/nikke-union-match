@@ -175,7 +175,7 @@ function timingMetric(label,values,format,unit){
 }
 function timingMetrics(d){
  const days=['月','火','水','木','金','土','日'];
- return '<div class="metrics timing-metrics">'+[peakMetric(d),timingMetric('多い曜日',d.timing?.weekdays,i=>days[i],'曜日'),timingMetric('多い時間帯',d.timing?.hours,i=>`${i}〜${i+1}`,'時')].map(r=>metric(...r)).join('')+'</div>';
+ return '<div class="metrics timing-metrics">'+[peakMetric(d),timingMetric('多い曜日',d.timing?.weekdays,i=>'<span class="weekday-glyph">'+days[i]+'</span>','曜日'),timingMetric('多い時間帯',d.timing?.hours,i=>`${i}〜${i+1}`,'時')].map(r=>metric(...r)).join('')+'</div>';
 }
 function commanderProfile(d){
  const count=v=>Number.isSafeInteger(v)&&v>=0?v:null;

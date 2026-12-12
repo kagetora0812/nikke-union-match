@@ -110,6 +110,7 @@ html.page-pinch-zoomed .period-panel{touch-action:auto}
 /* Recruitment peak and posting-time metrics only. Preserve other card layouts. */
 .metrics.timing-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .detail-wrap .card .metrics.timing-metrics .metric strong{white-space:nowrap}
+.timing-metrics .weekday-glyph{font-size:.75em}
 @media(max-width:600px){.metrics.timing-metrics{gap:8px}}
 
 /* Weekday/hour distributions: keep the existing chart palette and emphasize peaks. */
