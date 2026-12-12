@@ -89,16 +89,19 @@ html.page-pinch-zoomed .period-panel{touch-action:auto}
 .preference-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}.preference-group{min-width:0;border-bottom:1px solid var(--line);padding:0 0 8px;display:grid;align-content:start;gap:5px}.preference-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px;font-size:12px;color:var(--ink)}.preference-head b{font-weight:600;overflow-wrap:anywhere}.preference-values{display:grid;gap:7px}.preference-value{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;font-size:12px;color:var(--ink);align-items:baseline}.preference-value span{overflow-wrap:anywhere}.preference-value b{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}@media(min-width:901px) and (pointer:fine){html:not(.tablet-device) .preference-head,html:not(.tablet-device) .preference-value{font-size:14px}}
 
 /* Compact unified commander profile, replacing the separate combat card. */
-.profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px;align-items:start}
+.profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;align-items:start}
 .profile-column{min-width:0;display:grid;gap:12px}
 .profile-column .section{gap:8px}
-.profile-column .section+.section{padding-top:12px}
+.profile-combat{grid-column:2;grid-row:1}
+.profile-membership{grid-column:1/-1;grid-row:2;border-top:1px solid var(--line);padding-top:12px}
 .profile-rows{display:grid;gap:4px}
 .profile-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
 .profile-row b{white-space:nowrap;color:var(--ink);font-family:"Teko","Noto Sans JP",sans-serif;font-size:clamp(21px,4.6cqw,34px);letter-spacing:-.035em;line-height:1.1;font-variant-numeric:tabular-nums;font-weight:600}
 .profile-row b small{font-family:"Noto Sans JP",sans-serif;font-size:12px;font-weight:400;color:var(--muted);margin-left:4px;letter-spacing:0}
-.membership-values{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
-@media(max-width:600px){.profile-grid{grid-template-columns:1fr;gap:14px}.profile-row{font-size:12px}.profile-column{gap:12px}}
+.membership-values{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:16px}
+.membership-values .profile-row{flex-direction:column;align-items:flex-start;gap:4px}
+@media(max-width:600px){.profile-grid{grid-template-columns:1fr;gap:12px}.profile-combat{grid-column:1;grid-row:3}.profile-row{font-size:12px}.profile-column{gap:12px}.membership-values{grid-template-columns:repeat(2,minmax(0,1fr))}.membership-values .profile-row{flex-direction:row;align-items:baseline;gap:12px}}
+@media(min-width:601px) and (pointer:coarse) and (max-height:480px){html:not(.tablet-device) .membership-values{grid-template-columns:repeat(2,minmax(0,1fr))}html:not(.tablet-device) .membership-values .profile-row{flex-direction:row;align-items:baseline;gap:12px}}
 @media(min-width:901px) and (pointer:fine){html:not(.tablet-device) .profile-row{font-size:15px}html:not(.tablet-device) .profile-row b{font-size:clamp(26px,4.6cqw,40px)}}
 
 /* Recruitment peak and posting-time metrics only. Preserve other card layouts. */
