@@ -161,8 +161,14 @@ const guide=['公式Xでの開催発表から、レイド初日（ノーマル�
 const empty='<p class="empty">集計データなし</p>';
 const monthLabel=id=>id.replace(/^(\d{4})-(\d{2})$/,(_,y,m)=>`${y}年${Number(m)}月`);
 function periodLabel(){if(!mode)return '—';if(mode==='TOTAL')return `TOTAL${monthlyTotal(data())?'（月別合算）':''} / ${rangeMonthLabel(...fullPeriod())}`;const m=snapshot?.months.find(d=>d.id===mode);return monthLabel(mode)+(m?` ／ 第${m.raid}回ユニオンレイド`:'')}
+function peakMetric(d){
+ const p=d.peak;
+ if(!p||!/^\d{4}-\d{2}-\d{2}$/.test(p.date)||!Number.isSafeInteger(p.count)||p.count<1)return ['応募投稿のピーク','—',''];
+ const [y,m,day]=p.date.split('-').map(Number);
+ return ['応募投稿のピーク',fmt(p.count),'件',`${y}/${m}/${day}${p.ties>1?`（同率${p.ties}日・最初の日）`:''}`];
+}
 function detail(d){if(!d)return empty;const n=d.n,known=d.known,combined=monthlyTotal(d);
-switch(index){case 0:{const repeated=Number.isSafeInteger(d.saved)&&Number.isSafeInteger(n)&&n>=0&&d.saved>=n?d.saved-n:null;return section('X募集投稿の内訳',metrics([['複数回目の応募投稿数（初回を除く）',fmt(repeated),repeated==null?'':'件'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名'],['応募投稿のピーク','—',''],[d.avgApprox?'平均シンクロLV（概算）':'平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">集計対象の募集投稿${fmt(d.saved)}件をもとに集計しています。${combined?' 月別集計の合算（延べ人数）です。':''}</p>`;}
+switch(index){case 0:{const repeated=Number.isSafeInteger(d.saved)&&Number.isSafeInteger(n)&&n>=0&&d.saved>=n?d.saved-n:null;return section('X募集投稿の内訳',metrics([['複数回目の応募投稿数（初回を除く）',fmt(repeated),repeated==null?'':'件'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名'],peakMetric(d),[d.avgApprox?'平均シンクロLV（概算）':'平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">集計対象の募集投稿${fmt(d.saved)}件をもとに集計しています。${combined?' 月別集計の合算（延べ人数）です。':''}</p>`;}
 case 1:return chart([['レイド準備'],['ハード攻略'],['報酬配布'],['レイド後']],d.counts,d.dates||[])+`<section class="guide"><dl>${names.map((n,i)=>{const date=d.dates?.[i];const label=typeof date==='string'&&/^(?:\d{1,2}\/\d{1,2})(?:～\d{1,2}\/\d{1,2})?$/.test(date)?date:date==='未集計'?'未集計':'';return `<div class="guide-row"><dt>${n}${label?`<span class="guide-period">（${label}）</span>`:''}</dt><dd>${guide[i]}</dd></div>`}).join('')}</dl></section>`;
 case 2:return '<section class="section">'+slvChart(d)+metrics([['最低LV',fmt(d.min)],['中央値',fmt(d.median)],['最高LV',fmt(d.max)],['SLV確認人数',fmt(known),'名',`集計対象：${fmt(n)}名`]])+(combined&&d.median==null?'<p class="hint">TOTALの中央値は月別統計から算出できないため未表示です。</p>':'')+'</section>';
 case 3:return section('指揮官の募集傾向',metrics([['所属ユニオンの解散・活動停止',fmt(d.disbandN),d.disbandN==null?'':'名'],['リアル事情による移籍',fmt(d.timeConstraintN),d.timeConstraintN==null?'':'名'],['初心者（自己申告）',fmt(d.begin),d.begin==null?'':'名'],['復帰勢（自己申告）',fmt(d.returning),d.returning==null?'':'名']]))+section('加入希望の内訳',membershipStack(d));
