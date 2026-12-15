@@ -11,13 +11,62 @@
   <title>NIKKE CHRONICLE</title>
   <style>
     html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #080b12; }
-    iframe { display: block; width: 100%; height: 100%; border: 0; }
+    #loading { margin: 0; padding: 24px; color: #fff; font: 400 14px/1.6 sans-serif; }
   </style>
 </head>
 <body>
-  <iframe title="NIKKE CHRONICLE" id="chronicle"></iframe>
+  <p id="loading" role="status">読み込み中…</p>
   <script>
-    document.getElementById('chronicle').src = '/nikke-union-chronicle/' + location.search + location.hash;
+    // Render the canonical Chronicle document in this app's top-level page.
+    // Keep its data, assets and year-rollover updates in the original repository.
+    (async () => {
+      const source = new URL('/nikke-union-chronicle/', location.origin);
+      const response = await fetch(new URL('index.html', source), {cache: 'no-cache'});
+      if (!response.ok) throw new Error('Chronicle HTTP ' + response.status);
+      const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+      if (!page.querySelector('#umSharedNavigation') || !page.querySelector('#stage #canvas')) {
+        throw new Error('Chronicle document is incomplete');
+      }
+      const base = page.createElement('base');
+      base.href = source.href;
+      page.head.prepend(base);
+      // DOMParser scripts are inert. Activate each original script in order
+      // after adopting the page, so navigation and notification setup still run.
+      const scripts = [...page.querySelectorAll('script')].map(node => {
+        const marker = page.createComment('chronicle-script');
+        node.replaceWith(marker);
+        return {node, marker};
+      });
+      const styles = [...page.querySelectorAll('link[rel="stylesheet"]')].map(link =>
+        new Promise(resolve => {
+          link.addEventListener('load', resolve, {once: true});
+          link.addEventListener('error', resolve, {once: true});
+        })
+      );
+      document.head.replaceWith(page.head);
+      document.body.replaceWith(page.body);
+      // Like parser-loaded scripts, wait for the preceding stylesheet links.
+      await Promise.all(styles);
+      for (const {node, marker} of scripts) {
+        const script = document.createElement('script');
+        for (const attr of node.attributes) script.setAttribute(attr.name, attr.value);
+        script.textContent = node.textContent;
+        let loaded = Promise.resolve();
+        if (node.hasAttribute('src')) {
+          script.async = false;
+          loaded = new Promise((resolve, reject) => {
+            script.onload = resolve;
+            script.onerror = () => reject(new Error('Chronicle script: ' + script.src));
+          });
+        }
+        marker.replaceWith(script);
+        await loaded;
+      }
+    })().catch(error => {
+      console.error('Chronicle:', error);
+      const message = document.getElementById('loading') || document.getElementById('legend');
+      if (message) message.textContent = '年表の読み込みに失敗しました。ページを開き直してください。';
+    });
   </script>
 </body>
 </html>

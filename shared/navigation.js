@@ -64,11 +64,6 @@
       ${item('button','type="button" data-um-menu-open',icons[3],'メニュー')}
     </nav>`;
 
-  // Embedded Chronicle keeps UNION MATCH navigation in the top-level PWA window.
-  if (host.dataset.umPage === 'chronicle' && window.parent !== window) {
-    host.querySelectorAll('a[href]').forEach(anchor => { anchor.target = '_top'; });
-  }
-
   const drawer = host.querySelector('#siteMenuDrawer');
   const backdrop = host.querySelector('#siteMenuBackdrop');
   const toggle = host.querySelector('#siteMenuButton');
