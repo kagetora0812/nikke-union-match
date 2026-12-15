@@ -3,14 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#08090c">
+  <link rel="canonical" href="https://kagetora0812.github.io/nikke-union-chronicle/">
   <title>NIKKE CHRONICLE</title>
-  <script>
-    location.replace("/nikke-union-chronicle/" + location.search + location.hash);
-  </script>
-  <meta http-equiv="refresh" content="0; url=/nikke-union-chronicle/">
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+    iframe { display: block; width: 100%; height: 100%; border: 0; }
+  </style>
 </head>
 <body>
-  <a href="/nikke-union-chronicle/">NIKKE CHRONICLEを開く</a>
+  <iframe title="NIKKE CHRONICLE" id="chronicle"></iframe>
+  <script>
+    document.getElementById('chronicle').src = '/nikke-union-chronicle/' + location.search + location.hash;
+  </script>
 </body>
 </html>
