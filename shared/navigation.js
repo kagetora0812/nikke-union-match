@@ -56,6 +56,7 @@
       <button type="button" class="um-notification-menu-entry" data-um-notification-open>プッシュ通知設定</button>
       <a href="${href(isIndex ? 'bot.html?um_source=index' : 'bot.html')}">Discord BOT</a>
       <a href="${href('creators.html')}">応援クリエイター</a>
+      <a href="https://kagetora0812.github.io/nikke-union-chronicle/">NIKKEの歴史</a>
       <div class="um-shared-disclaimer">このサイトはSHIFT UPが提供する「勝利の女神：NIKKE」の公式サイトではありません。<br>ファンサイトです。</div>
     </aside>
     <nav id="bottomNav" class="um-shared-footer${isIndex ? ' um-index-footer' : ''}" aria-label="フッターメニュー">
