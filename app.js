@@ -2111,9 +2111,9 @@ function updateCountdowns() {
             !currentBadge
           ) {
 
-            badgeWrap
+            element
               .insertAdjacentHTML(
-                "beforeend",
+                "beforebegin",
                 '<span class="deadline-badge">締切間近</span>'
               );
 
@@ -2587,8 +2587,8 @@ function buildXCollectedCard(item, kind = "commander") {
     <article class="card x-collected-card" data-listed-at="${escapeHtml(item.listed_at)}">
       <div class="card-head card-head-minimal">
         <div class="card-head-status">
-          <div class="countdown x-listed-countdown" data-x-listed-expires="${expiresAt}">${formatXListedRemaining(expiresAt)}</div>
           ${newBadge}
+          <div class="countdown x-listed-countdown" data-x-listed-expires="${expiresAt}">${formatXListedRemaining(expiresAt)}</div>
         </div>
         <span class="x-listed-badge">● X LISTED</span>
       </div>
@@ -3006,7 +3006,10 @@ const deadlineBadge =
               >
 
                 <div class="card-head card-head-minimal">
-<div class="card-head-status"><div
+<div class="card-head-status">
+${newBadge}
+${deadlineBadge}
+<div
                   class="countdown ${remaining.className}"
                   data-expires="${escapeHtml(
                     item.expires_at
@@ -3016,8 +3019,7 @@ const deadlineBadge =
                   ${remaining.text}
 
                 </div>
-${newBadge}
-${deadlineBadge}</div>
+</div>
 <div class="type-with-new"><span class="recruitment-type">● 指揮官</span></div>
 </div>
 
@@ -3217,7 +3219,10 @@ const deadlineBadge =
               >
 
                 <div class="card-head card-head-minimal">
-<div class="card-head-status"><div
+<div class="card-head-status">
+${newBadge}
+${deadlineBadge}
+<div
                   class="countdown ${remaining.className}"
                   data-expires="${escapeHtml(
                     item.expires_at
@@ -3227,8 +3232,7 @@ const deadlineBadge =
                   ${remaining.text}
 
                 </div>
-${newBadge}
-${deadlineBadge}</div>
+</div>
 <div class="type-with-new"><span class="recruitment-type">● ユニオン</span></div>
 </div>
 
@@ -4086,7 +4090,7 @@ async function showRegistrationPreview() {
   host.innerHTML = `
     <article class="card ${cardClass}">
       <div class="card-head card-head-minimal">
-        <div class="card-head-status"><div class="countdown">残り14日</div><span class="new-badge">NEW</span></div>
+        <div class="card-head-status"><span class="new-badge">NEW</span><div class="countdown">残り14日</div></div>
         <div class="type-with-new"><span class="recruitment-type">${typeLabel}</span></div>
       </div>
 

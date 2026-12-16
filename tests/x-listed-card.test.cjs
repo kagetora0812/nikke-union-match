@@ -24,8 +24,8 @@ const ctx=vm.createContext({
  showEmpty:message=>{emptyMessage=message},
  currentSearchType:'commander'
 });
-const helpers=['escapeHtml','getRecruitmentPlatform','isXRecruitmentUrl','getXPostId','isNewRecruitment','buildXCollectedTextHtml','buildXListedSourceLink','getXCollectedTextHtml','showXEmbedFallback','getXListedPeriod','isPublicXListedCandidate','formatXListedRemaining','updateXListedCountdowns','buildXCollectedCard'];
-vm.runInContext('const X_LISTED_HOURS=48;const forceNewBadge=false;const X_EMBED_RECOVERY_INTERVAL_MS=1800000;'+
+const helpers=['escapeHtml','getRecruitmentPlatform','isXRecruitmentUrl','getXPostId','isNewRecruitment','buildXCollectedTextHtml','buildXListedSourceLink','getXCollectedTextHtml','showXEmbedFallback','getXListedPeriod','isPublicXListedCandidate','formatXListedRemaining','updateXListedCountdowns','buildXCollectedCard','getRemainingTime','updateCountdowns'];
+vm.runInContext('const X_LISTED_HOURS=48;const forceNewBadge=false;const forceDeadlineBadge=false;const X_EMBED_RECOVERY_INTERVAL_MS=1800000;'+
 'let xListedExpiryTimer=null;'+helpers.map(n=>fn(source,n)).join('\n'),ctx);
 const originalItem={listed_at:new Date(base).toISOString(),source_url:'https://x.com/example/status/123456789',text_excerpt:'PRIVATE_TEST_BODY',author_handle:'test',slv:770};
 const union={...originalItem,expires_at:new Date(base+72*3600000).toISOString(),source_url:'https://x.com/example/status/987654321'};
@@ -43,7 +43,7 @@ assert.match(commanderHtml,/⌛ 残り 1日 23時間 0分/);
 assert.match(unionHtml,/⌛ 残り 2日 23時間 0分/);
 assert.doesNotMatch(commanderHtml + unionHtml, /x-listed-period|x-collected-card-head|掲載：|掲載終了：/);
 for (const html of [commanderHtml, unionHtml]) {
-  assert.match(html, /class="card-head card-head-minimal">\s*<div class="card-head-status">\s*<div class="countdown x-listed-countdown"[^>]*>[^<]*<\/div>\s*<span class="new-badge">NEW<\/span>\s*<\/div>\s*<span class="x-listed-badge">/);
+  assert.match(html, /class="card-head card-head-minimal">\s*<div class="card-head-status">\s*<span class="new-badge">NEW<\/span>\s*<div class="countdown x-listed-countdown"[^>]*>[^<]*<\/div>\s*<\/div>\s*<span class="x-listed-badge">/);
 }
 assert.match(commanderHtml,/PRIVATE_TEST_BODY/);
 assert.doesNotMatch(unionHtml,/PRIVATE_TEST_BODY|data-text-excerpt|data-slv|data-author-handle/);
@@ -79,4 +79,27 @@ assert.equal(ctx.buildXCollectedCard(union,'union'),'');
 assert.equal((source.match(/loadPublicXListedCandidates\(\)/g)||[]).length,2);
 assert.equal((source.match(/buildXCollectedCard\(item, "commander"\)/g)||[]).length,1);
 assert.equal((source.match(/buildXCollectedCard\(item, "union"\)/g)||[]).length,0);
-console.log('X_LISTED_CARD_OFFLINE_TEST_OK: countdown only, 48h commander, explicit union expiry, NEW 24h, minute countdown, exact timer, empty state, fallback isolation, manual untouched, no union live connection');
+// Both manual card templates and the registration preview show status first.
+assert.equal((source.match(/<div class="card-head-status">\s*\$\{newBadge\}\s*\$\{deadlineBadge\}\s*<div\s+class="countdown \$\{remaining\.className\}"/g)||[]).length,2);
+assert.match(source, /<div class="card-head-status"><span class="new-badge">NEW<\/span><div class="countdown">残り14日<\/div>/);
+// The existing minute tick inserts "締切間近" before the timer, even after the card was rendered.
+let manualBadge=null,insertions=0;
+const badgeWrap={querySelector:()=>manualBadge};
+const manualCountdown={
+  dataset:{expires:new Date(now+2*3600000).toISOString()},
+  closest:()=>({querySelector:()=>badgeWrap}),
+  insertAdjacentHTML(position,html){
+    assert.equal(position,'beforebegin');
+    assert.match(html,/締切間近/);
+    insertions++;
+    manualBadge={remove(){manualBadge=null}};
+  }
+};
+ctx.document.querySelectorAll=()=>[manualCountdown];
+ctx.updateCountdowns();
+ctx.updateCountdowns();
+assert.equal(insertions,1);
+manualCountdown.dataset.expires=new Date(now+48*3600000).toISOString();
+ctx.updateCountdowns();
+assert.equal(manualBadge,null);
+console.log('X_LISTED_CARD_OFFLINE_TEST_OK: badges first in all listing headers, minute insertion, 48h commander, explicit union expiry, NEW 24h, exact timer, empty state, fallback isolation, no union live connection');
