@@ -2477,11 +2477,6 @@ function isPublicXListedCandidate(item) {
   return getXListedPeriod(item, "commander") !== null;
 }
 
-const xListedDateFormat = new Intl.DateTimeFormat("ja-JP", {
-  timeZone: "Asia/Tokyo", month: "numeric", day: "numeric",
-  hour: "2-digit", minute: "2-digit", hourCycle: "h23"
-});
-
 function formatXListedRemaining(expiresAt, now = Date.now()) {
   const diff = expiresAt - now;
   if (!Number.isFinite(diff) || diff <= 0) return "";
@@ -2575,7 +2570,7 @@ async function loadPublicXListedCandidates() {
 function buildXCollectedCard(item, kind = "commander") {
   const period = getXListedPeriod(item, kind);
   if (!period) return "";
-  const { url, listedAt, expiresAt } = period;
+  const { url, expiresAt } = period;
   const newBadge = isNewRecruitment(item.listed_at)
     ? '<span class="new-badge">NEW</span>'
     : "";
@@ -2593,10 +2588,6 @@ function buildXCollectedCard(item, kind = "commander") {
       <div class="card-head x-collected-card-head">
         <div class="type-with-new">${newBadge}</div>
         <span class="x-listed-badge">● X LISTED</span>
-      </div>
-      <div class="x-listed-period">
-        <span>掲載：<time datetime="${new Date(listedAt).toISOString()}">${xListedDateFormat.format(listedAt)}</time></span>
-        <span>掲載終了：<time datetime="${new Date(expiresAt).toISOString()}">${xListedDateFormat.format(expiresAt)}</time></span>
       </div>
       <div class="x-listed-countdown" data-x-listed-expires="${expiresAt}">${formatXListedRemaining(expiresAt)}</div>
       <div class="x-post-area">

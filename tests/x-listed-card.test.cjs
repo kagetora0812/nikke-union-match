@@ -26,7 +26,7 @@ const ctx=vm.createContext({
 });
 const helpers=['escapeHtml','getRecruitmentPlatform','isXRecruitmentUrl','getXPostId','isNewRecruitment','buildXCollectedTextHtml','buildXListedSourceLink','getXCollectedTextHtml','showXEmbedFallback','getXListedPeriod','isPublicXListedCandidate','formatXListedRemaining','updateXListedCountdowns','buildXCollectedCard'];
 vm.runInContext('const X_LISTED_HOURS=48;const forceNewBadge=false;const X_EMBED_RECOVERY_INTERVAL_MS=1800000;'+
-source.slice(source.indexOf('const xListedDateFormat'),source.indexOf('function formatXListedRemaining'))+'let xListedExpiryTimer=null;'+helpers.map(n=>fn(source,n)).join('\n'),ctx);
+'let xListedExpiryTimer=null;'+helpers.map(n=>fn(source,n)).join('\n'),ctx);
 const originalItem={listed_at:new Date(base).toISOString(),source_url:'https://x.com/example/status/123456789',text_excerpt:'PRIVATE_TEST_BODY',author_handle:'test',slv:770};
 const union={...originalItem,expires_at:new Date(base+72*3600000).toISOString(),source_url:'https://x.com/example/status/987654321'};
 const get=ctx.getXListedPeriod;
@@ -39,9 +39,9 @@ assert.equal(get({...union,listed_at:new Date(now+1000).toISOString()},'union'),
 assert.equal(get({...union,source_url:'https://example.com/1'},'union'),null);
 const commanderHtml=ctx.buildXCollectedCard(originalItem,'commander');
 const unionHtml=ctx.buildXCollectedCard(union,'union');
-assert.match(commanderHtml,/12\/16 23:00/);
-assert.match(commanderHtml,/12\/18 23:00/);
-assert.match(unionHtml,/12\/19 23:00/);
+assert.match(commanderHtml,/⌛ 残り 1日 23時間 0分/);
+assert.match(unionHtml,/⌛ 残り 2日 23時間 0分/);
+assert.doesNotMatch(commanderHtml + unionHtml, /x-listed-period|掲載：|掲載終了：/);
 assert.match(commanderHtml,/PRIVATE_TEST_BODY/);
 assert.doesNotMatch(unionHtml,/PRIVATE_TEST_BODY|data-text-excerpt|data-slv|data-author-handle/);
 assert.match(unionHtml,/Xで元の投稿を開く/);
@@ -76,4 +76,4 @@ assert.equal(ctx.buildXCollectedCard(union,'union'),'');
 assert.equal((source.match(/loadPublicXListedCandidates\(\)/g)||[]).length,2);
 assert.equal((source.match(/buildXCollectedCard\(item, "commander"\)/g)||[]).length,1);
 assert.equal((source.match(/buildXCollectedCard\(item, "union"\)/g)||[]).length,0);
-console.log('X_LISTED_CARD_OFFLINE_TEST_OK: JST, 48h commander, explicit union expiry, NEW 24h, minute countdown, exact timer, empty state, fallback isolation, manual untouched, no union live connection');
+console.log('X_LISTED_CARD_OFFLINE_TEST_OK: countdown only, 48h commander, explicit union expiry, NEW 24h, minute countdown, exact timer, empty state, fallback isolation, manual untouched, no union live connection');

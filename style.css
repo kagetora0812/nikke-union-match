@@ -5369,9 +5369,7 @@ body.manage-mode #managePage #loadManageRecruitmentBtn:disabled,
 #listPage #recruitmentList.cards article.card.x-collected-card::after { content:none !important; display:none !important; }
 #listPage #recruitmentList.cards article.card.x-collected-card .x-collected-card-head .type-with-new { margin:0; justify-content:flex-start; }
 #listPage #recruitmentList.cards article.card.x-collected-card .x-listed-badge { margin-left:auto; padding:0 !important; border:0 !important; background:none !important; color:#7C3AED !important; font:600 11px/1.4 "Noto Sans JP",sans-serif !important; }
-#listPage #recruitmentList.cards article.card.x-collected-card .x-listed-period { display:flex; flex-wrap:wrap; column-gap:10px; row-gap:2px; margin-top:8px; color:#777; font-size:11px; line-height:1.5; font-weight:500; font-variant-numeric:tabular-nums; }
-#listPage #recruitmentList.cards article.card.x-collected-card .x-listed-period > span { white-space:nowrap; }
-#listPage #recruitmentList.cards article.card.x-collected-card .x-listed-countdown { margin-top:3px; color:#777; font-size:11px; line-height:1.5; font-weight:500; font-variant-numeric:tabular-nums; }
+#listPage #recruitmentList.cards article.card.x-collected-card .x-listed-countdown { margin-top:8px; color:#777; font-size:11px; line-height:1.5; font-weight:500; font-variant-numeric:tabular-nums; }
 #listPage #recruitmentList.cards article.card.x-collected-card .x-listed-source-link { font-size:12px; text-align:center; padding:10px 0; }
 #listPage #recruitmentList.cards article.card.x-collected-card .x-listed-source-link a { color:#555; text-decoration:underline; }
 
