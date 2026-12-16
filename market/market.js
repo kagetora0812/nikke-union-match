@@ -184,6 +184,16 @@ function commanderProfile(d){
  const combat=[['ユニオンレイド総ダメージ',d.raidDamageN],['戦闘力',d.powerN],['ソロレイド戦績',d.soloN]].map(([label,v])=>row(label,v)).join('');
  return '<div class="profile-grid"><div class="profile-column">'+section('指揮官の募集傾向','<div class="profile-rows">'+tendency+'</div>')+'</div><div class="profile-column profile-membership">'+section('加入希望の内訳',membershipNumbers(d,row))+'</div><div class="profile-column profile-combat">'+section('戦力情報',row('戦力情報の記載総数',d.battleN)+'<div class="profile-rows">'+combat+'</div>')+'</div></div>';
 }
+function recruitmentWordDetails(d){
+ const stats=d.wordStats;
+ if(!stats||stats.version!==1||!Number.isSafeInteger(stats.known)||stats.known<0||stats.known>d.saved)return section('募集表現・ハッシュタグ',empty);
+ const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const list=(title,values)=>{
+  const rows=Array.isArray(values)?values.filter(r=>Array.isArray(r)&&typeof r[0]==='string'&&Number.isSafeInteger(r[1])&&r[1]>0&&r[1]<=stats.known).sort((a,b)=>b[1]-a[1]):[];
+  return '<div class="preference-group"><div class="preference-head"><b>'+title+'</b></div>'+(rows.length?'<div class="preference-values">'+rows.map(([label,count])=>'<div class="preference-value"><span>'+escape(label)+'</span><b>'+fmt(count)+'件</b></div>').join('')+'</div>':empty)+'</div>';
+ };
+ return '<section class="section recruitment-words"><div class="preference-grid recruitment-word-grid">'+list('よく使われる募集表現',stats.expressions)+list('募集関連ハッシュタグ',stats.hashtags)+'</div><p class="hint">本文確認 '+fmt(stats.known)+'／'+fmt(d.saved)+'件（保存本文・最大240文字、複数該当あり）</p></section>';
+}
 function detail(d){if(!d)return empty;const n=d.n,known=d.known,combined=monthlyTotal(d);
 switch(index){case 0:{const repeated=Number.isSafeInteger(d.saved)&&Number.isSafeInteger(n)&&n>=0&&d.saved>=n?d.saved-n:null;return section('X募集投稿の内訳',metrics([['複数回目の応募投稿数（初回を除く）',fmt(repeated),repeated==null?'':'件'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名']])+timingMetrics(d)+metrics([[d.avgApprox?'平均シンクロLV（概算）':'平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">集計対象の募集投稿${fmt(d.saved)}件をもとに集計しています。${combined?' 月別集計の合算（延べ人数）です。':''}${d.timing?' 曜日・時間帯はX投稿時刻（日本時間、判明'+fmt(d.timing.hours.reduce((a,b)=>a+b,0))+'件）。':''}</p>`;}
 case 1:return chart([['レイド準備'],['ハード攻略'],['報酬配布'],['レイド後']],d.counts,d.dates||[])+`<section class="guide"><dl>${names.map((n,i)=>{const date=d.dates?.[i];const label=typeof date==='string'&&/^(?:\d{1,2}\/\d{1,2})(?:～\d{1,2}\/\d{1,2})?$/.test(date)?date:date==='未集計'?'未集計':'';return `<div class="guide-row"><dt>${n}${label?`<span class="guide-period">（${label}）</span>`:''}</dt><dd>${guide[i]}</dd></div>`}).join('')}</dl></section>`;
@@ -197,7 +207,7 @@ case 6:{
   const n=Number.isSafeInteger(v)&&v>=0&&(!Number.isSafeInteger(d.n)||v<=d.n)?v:null;
   return [label,fmt(n),n==null?'':'名'];
  });
- return '<section class="section">'+metrics(rows)+'</section>';}}}
+  return '<section class="section">'+metrics(rows)+'</section>'+recruitmentWordDetails(d);}}}
 function render(){if(index<0||!detailMode)return;const d=data(),g=groups[index];$('card').innerHTML=`<button type="button" id="closeCard" class="close" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="card-top"><div class="brand">${periodLabel()}${d?.partial?'（集計途中）':''}</div><div class="count">${String(index+1).padStart(2,'0')} / ${String(N).padStart(2,'0')}</div></div><div class="data"><div class="symbol" aria-hidden="true"><svg viewBox="0 0 64 64">${icons[index].map(p=>`<path d="${p}"/>`).join('')}</svg></div><div class="labels"><div class="en">${g[0]}</div><div class="ja">${g[1]}</div></div><div class="total"><div class="number">${value(index)}${d&&value(index)!=='—'?(index<3?'<small>件</small>':index===4?'<small>名</small>':''):''}</div><div class="total-label">${monthlyTotal(d)&&index===4?'延べ指揮官数':index===3&&d?.avgApprox?'平均シンクロLV（概算）':g[2]}</div></div></div>${detail(d)}<div class="foot"><span>UNION MARKET</span><span>${snapshot?.asOf||''}</span></div>`;$('closeCard').onclick=closeCard;$('card').scrollTop=0}
 // Use the recorded ADMIN phase labels; for an open period end at the snapshot date.
 function periodDates(m){
