@@ -41,7 +41,10 @@ const commanderHtml=ctx.buildXCollectedCard(originalItem,'commander');
 const unionHtml=ctx.buildXCollectedCard(union,'union');
 assert.match(commanderHtml,/⌛ 残り 1日 23時間 0分/);
 assert.match(unionHtml,/⌛ 残り 2日 23時間 0分/);
-assert.doesNotMatch(commanderHtml + unionHtml, /x-listed-period|掲載：|掲載終了：/);
+assert.doesNotMatch(commanderHtml + unionHtml, /x-listed-period|x-collected-card-head|掲載：|掲載終了：/);
+for (const html of [commanderHtml, unionHtml]) {
+  assert.match(html, /class="card-head card-head-minimal">\s*<div class="card-head-status">\s*<div class="countdown x-listed-countdown"[^>]*>[^<]*<\/div>\s*<span class="new-badge">NEW<\/span>\s*<\/div>\s*<span class="x-listed-badge">/);
+}
 assert.match(commanderHtml,/PRIVATE_TEST_BODY/);
 assert.doesNotMatch(unionHtml,/PRIVATE_TEST_BODY|data-text-excerpt|data-slv|data-author-handle/);
 assert.match(unionHtml,/Xで元の投稿を開く/);

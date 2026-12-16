@@ -2585,11 +2585,13 @@ function buildXCollectedCard(item, kind = "commander") {
 
   return `
     <article class="card x-collected-card" data-listed-at="${escapeHtml(item.listed_at)}">
-      <div class="card-head x-collected-card-head">
-        <div class="type-with-new">${newBadge}</div>
+      <div class="card-head card-head-minimal">
+        <div class="card-head-status">
+          <div class="countdown x-listed-countdown" data-x-listed-expires="${expiresAt}">${formatXListedRemaining(expiresAt)}</div>
+          ${newBadge}
+        </div>
         <span class="x-listed-badge">● X LISTED</span>
       </div>
-      <div class="x-listed-countdown" data-x-listed-expires="${expiresAt}">${formatXListedRemaining(expiresAt)}</div>
       <div class="x-post-area">
         <div class="x-embed x-collected-embed"
           data-x-listing-kind="${kind}"
