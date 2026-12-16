@@ -120,7 +120,6 @@ html.page-pinch-zoomed .period-panel{touch-action:auto}
 .chart.timing-chart .val{font-size:17px;font-weight:600}
 /* Extra section: text-only word and hashtag counts, no additional chart. */
 .recruitment-word-grid{align-items:start}
-@media(max-width:600px),(pointer:coarse) and (max-height:480px){.recruitment-word-grid{grid-template-columns:1fr}}
 .posting-hour-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
 @media(min-width:901px) and (pointer:fine){html:not(.tablet-device) :is(.posting-hour-grid,.chart.timing-chart:not(.timing-hour-chart)){max-width:733.94px}}
 /* Stacked hour SVGs have half the reference viewBox width, so halve their text units. */
