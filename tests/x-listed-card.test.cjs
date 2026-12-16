@@ -24,8 +24,8 @@ const ctx=vm.createContext({
  showEmpty:message=>{emptyMessage=message},
  currentSearchType:'commander'
 });
-const helpers=['escapeHtml','getRecruitmentPlatform','isXRecruitmentUrl','getXPostId','isNewRecruitment','buildXCollectedTextHtml','buildXListedSourceLink','getXCollectedTextHtml','showXEmbedFallback','getXListedPeriod','isPublicXListedCandidate','formatXListedRemaining','updateXListedCountdowns','buildXCollectedCard','getRemainingTime','updateCountdowns'];
-vm.runInContext('const X_LISTED_HOURS=48;const forceNewBadge=false;const forceDeadlineBadge=false;const X_EMBED_RECOVERY_INTERVAL_MS=1800000;'+
+const helpers=['escapeHtml','getRecruitmentPlatform','isXRecruitmentUrl','getXPostId','isNewRecruitment','buildXCollectedTextHtml','buildXListedSourceLink','getXCollectedTextHtml','showXEmbedFallback','getXListedPeriod','isPublicXListedCandidate','getXListedRemaining','updateXListedCountdowns','buildXCollectedCard','getRemainingTime','updateCountdowns'];
+vm.runInContext('const X_LISTED_HOURS=48;const forceNewBadge=false;let forceExpiryWarning=false;const X_EMBED_RECOVERY_INTERVAL_MS=1800000;'+
 'let xListedExpiryTimer=null;'+helpers.map(n=>fn(source,n)).join('\n'),ctx);
 const originalItem={listed_at:new Date(base).toISOString(),source_url:'https://x.com/example/status/123456789',text_excerpt:'PRIVATE_TEST_BODY',author_handle:'test',slv:770};
 const union={...originalItem,expires_at:new Date(base+72*3600000).toISOString(),source_url:'https://x.com/example/status/987654321'};
@@ -55,7 +55,7 @@ assert.doesNotMatch(target.innerHTML,/PRIVATE_TEST_BODY/);
 assert.match(target.innerHTML,/https:\/\/x.com\/example\/status\/987654321/);
 const add=(expiry)=>{
  const card={dataset:{listedAt:originalItem.listed_at},removed:false,newBadge:true,querySelector(){return this.newBadge?{remove:()=>{this.newBadge=false}}:null},remove(){this.removed=true}};
- const e={card,dataset:{xListedExpires:String(expiry)},textContent:'',closest:()=>card};
+ const e={card,dataset:{xListedExpires:String(expiry)},textContent:'',closest:()=>card,classList:{toggle:(name,value)=>{assert.equal(name,'deadline-near');e.warning=value}}};
  cards.push(card);elements.push(e);return e;
 };
 const commander=add(base+48*3600000);
@@ -66,40 +66,47 @@ assert.equal(commander.textContent,'⌛ 残り 1日 23時間 0分');
 assert.equal(timers.size,1);
 assert.equal([...timers.values()][0].ms,47*3600000);
 now=base+24*3600000;ctx.updateXListedCountdowns();assert.equal(commander.card.newBadge,false);
+now=base+42*3600000-1;ctx.updateXListedCountdowns();
+assert.equal(commander.warning,false);
+now+=1;ctx.updateXListedCountdowns();
+assert.equal(commander.warning,true);assert.equal(unionElem.warning,false);
+assert.equal(commander.textContent,'⚠ 残り 6時間 0分');
+assert.match(ctx.buildXCollectedCard(originalItem,'commander'),/class="countdown x-listed-countdown deadline-near"[^>]*>⚠ 残り 6時間 0分/);
 now=base+48*3600000-500;ctx.updateXListedCountdowns();
-assert.equal(commander.textContent,'⌛ 残り 1分未満');
+assert.equal(commander.textContent,'⚠ 残り 1分未満');
 assert.equal([...timers.values()][0].ms,500);
 now+=500;[...timers.values()][0].f();
 assert.equal(commander.card.removed,true);assert.equal(unionElem.card.removed,false);assert.equal(manual.removed,false);
 now=base+72*3600000;ctx.updateXListedCountdowns();assert.equal(unionElem.card.removed,true);assert.equal(manual.removed,false);
 manual.removed=true;const last=add(now+500);ctx.updateXListedCountdowns();now+=500;ctx.updateXListedCountdowns();assert.equal(last.card.removed,true);assert.match(emptyMessage,/指揮官/);
-assert.equal(ctx.formatXListedRemaining(NaN),'');
+assert.equal(ctx.getXListedRemaining(NaN),null);
 assert.equal(ctx.buildXCollectedCard(originalItem,'commander'),'');
 assert.equal(ctx.buildXCollectedCard(union,'union'),'');
 assert.equal((source.match(/loadPublicXListedCandidates\(\)/g)||[]).length,2);
 assert.equal((source.match(/buildXCollectedCard\(item, "commander"\)/g)||[]).length,1);
 assert.equal((source.match(/buildXCollectedCard\(item, "union"\)/g)||[]).length,0);
 // Both manual card templates and the registration preview show status first.
-assert.equal((source.match(/<div class="card-head-status">\s*\$\{newBadge\}\s*\$\{deadlineBadge\}\s*<div\s+class="countdown \$\{remaining\.className\}"/g)||[]).length,2);
+assert.equal((source.match(/<div class="card-head-status">\s*\$\{newBadge\}\s*<div\s+class="countdown \$\{remaining\.className\}"/g)||[]).length,2);
 assert.match(source, /<div class="card-head-status"><span class="new-badge">NEW<\/span><div class="countdown">残り14日<\/div>/);
-// The existing minute tick inserts "締切間近" before the timer, even after the card was rendered.
-let manualBadge=null,insertions=0;
-const badgeWrap={querySelector:()=>manualBadge};
+// Manual expiry warning keeps the existing 24-hour threshold and never inserts a badge.
+assert.doesNotMatch(source, /deadline-badge|deadlineBadge|締切間近/);
 const manualCountdown={
-  dataset:{expires:new Date(now+2*3600000).toISOString()},
-  closest:()=>({querySelector:()=>badgeWrap}),
-  insertAdjacentHTML(position,html){
-    assert.equal(position,'beforebegin');
-    assert.match(html,/締切間近/);
-    insertions++;
-    manualBadge={remove(){manualBadge=null}};
-  }
+  dataset:{expires:new Date(now+24*3600000+1).toISOString()},
+  closest:()=>({remove(){manualCountdown.removed=true}})
 };
 ctx.document.querySelectorAll=()=>[manualCountdown];
 ctx.updateCountdowns();
-ctx.updateCountdowns();
-assert.equal(insertions,1);
+assert.doesNotMatch(manualCountdown.textContent,/⚠/);
+now+=1;ctx.updateCountdowns();
+assert.equal(manualCountdown.className,'countdown deadline-near');
+assert.equal(manualCountdown.textContent,'⚠ 残り 1日 0時間 0分');
 manualCountdown.dataset.expires=new Date(now+48*3600000).toISOString();
 ctx.updateCountdowns();
-assert.equal(manualBadge,null);
-console.log('X_LISTED_CARD_OFFLINE_TEST_OK: badges first in all listing headers, minute insertion, 48h commander, explicit union expiry, NEW 24h, exact timer, empty state, fallback isolation, no union live connection');
+assert.doesNotMatch(manualCountdown.className,/deadline-near/);
+assert.equal(ctx.getXListedRemaining(now+7*3600000).warning,false);
+vm.runInContext('forceExpiryWarning=true',ctx);
+assert.equal(ctx.getRemainingTime(manualCountdown.dataset.expires).text,'⚠ 残り 2日 0時間 0分');
+assert.equal(ctx.getXListedRemaining(now+7*3600000).text,'⚠ 残り 7時間 0分');
+assert.equal(ctx.getXListedRemaining(now),null);
+assert.equal(ctx.getRemainingTime(new Date(now).toISOString()).expired,true);
+console.log('X_LISTED_CARD_OFFLINE_TEST_OK: NEW first, manual 24h warning, X 6h warning, no legacy badge, test display only, exact X expiry, fallback isolation, no union live connection');

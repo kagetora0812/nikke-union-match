@@ -1016,9 +1016,9 @@ function formatDate(date) {
 
 // ========================================
 // 表示テストモード
-// ?badgeTest=1    → NEW + 締切間近を両方表示
+// ?badgeTest=1    → NEW + 期限警告を両方表示
 // ?newTest=1      → NEWだけ強制表示
-// ?deadlineTest=1 → 締切間近だけ強制表示
+// ?deadlineTest=1 → 期限警告だけ強制表示
 // ※本番の判定ロジックには影響しません
 // ========================================
 
@@ -1032,7 +1032,7 @@ const forceNewBadge =
   ||
   displayTestParams.get("newTest") === "1";
 
-const forceDeadlineBadge =
+const forceExpiryWarning =
   displayTestParams.get("badgeTest") === "1"
   ||
   displayTestParams.get("deadlineTest") === "1";
@@ -1875,164 +1875,35 @@ let countdownTimer =
   null;
 
 
-function getRemainingTime(
-  expiresAt
-) {
+function getRemainingTime(expiresAt) {
+  const diff = new Date(expiresAt).getTime() - Date.now();
 
-  const diff =
-    new Date(
-      expiresAt
-    ).getTime()
-    -
-    Date.now();
-
-
-  if (
-    diff <=
-    0
-  ) {
-
-    return {
-
-      expired:
-        true,
-
-      text:
-        "掲載終了",
-
-      className:
-        "danger",
-
-      deadlineNear:
-        false
-
-    };
-
+  if (diff <= 0) {
+    return { expired: true, text: "掲載終了", className: "danger" };
   }
 
+  const totalMinutes = Math.floor(diff / 60000);
+  const days = Math.floor(totalMinutes / 1440);
+  const hours = Math.floor(totalMinutes % 1440 / 60);
+  const minutes = totalMinutes % 60;
 
-  // ======================================
-  // 締切間近 表示テスト
-  // 実際の期限を変更せず、見た目だけ強制表示
-  // ======================================
-  if (forceDeadlineBadge) {
-
-    return {
-
-      expired:
-        false,
-
-      text:
-        "⚠ 残り 23時間 59分",
-
-      className:
-        "deadline-near",
-
-      deadlineNear:
-        true
-
-    };
-
+  // 通常登録：残り24時間以内。表示テストでも実際の残り時間を維持する。
+  if (forceExpiryWarning || diff <= 24 * 60 * 60 * 1000) {
+    const remaining = totalMinutes === 0
+      ? "1分未満"
+      : `${days ? days + "日 " : ""}${hours}時間 ${minutes}分`;
+    return { expired: false, text: `⚠ 残り ${remaining}`, className: "deadline-near" };
   }
 
-
-  const totalMinutes =
-    Math.floor(
-      diff / 60000
-    );
-
-
-  const days =
-    Math.floor(
-      totalMinutes /
-      1440
-    );
-
-
-  const hours =
-    Math.floor(
-      (
-        totalMinutes %
-        1440
-      )
-      /
-      60
-    );
-
-
-  const minutes =
-    totalMinutes %
-    60;
-
-
-  // ======================================
-  // 締切間近：残り24時間以内
-  // ======================================
-  const deadlineNear =
-    diff <=
-    24 * 60 * 60 * 1000;
-
-
-  if (deadlineNear) {
-
-    return {
-
-      expired:
-        false,
-
-      text:
-        `⚠ 残り ${hours}時間 ${minutes}分`,
-
-      className:
-        "deadline-near",
-
-      deadlineNear:
-        true
-
-    };
-
-  }
-
-
-  let className =
-    "";
-
-
-  if (
-    days <=
-    2
-  ) {
-
-    className =
-      "danger";
-
-
-  } else if (
-    days <=
-    6
-  ) {
-
-    className =
-      "warning";
-
-  }
-
+  let className = "";
+  if (days <= 2) className = "danger";
+  else if (days <= 6) className = "warning";
 
   return {
-
-    expired:
-      false,
-
-    text:
-      `⏳ 残り ${days}日 ${hours}時間 ${minutes}分`,
-
-    className,
-
-    deadlineNear:
-      false
-
+    expired: false,
+    text: `⏳ 残り ${days}日 ${hours}時間 ${minutes}分`,
+    className
   };
-
 }
 
 
@@ -2080,51 +1951,6 @@ function updateCountdowns() {
 
         element.className =
           `countdown ${result.className}`;
-
-
-        // ======================================
-        // 締切間近バッジを1分ごとに同期
-        // ======================================
-        const card =
-          element.closest(
-            ".card"
-          );
-
-        const badgeWrap =
-          card
-            ?.querySelector(
-              ".card-head-status"
-            );
-
-        const currentBadge =
-          badgeWrap
-            ?.querySelector(
-              ".deadline-badge"
-            );
-
-        if (
-          result.deadlineNear
-        ) {
-
-          if (
-            badgeWrap &&
-            !currentBadge
-          ) {
-
-            element
-              .insertAdjacentHTML(
-                "beforebegin",
-                '<span class="deadline-badge">締切間近</span>'
-              );
-
-          }
-
-        } else {
-
-          currentBadge
-            ?.remove();
-
-        }
 
       }
     );
@@ -2477,15 +2303,20 @@ function isPublicXListedCandidate(item) {
   return getXListedPeriod(item, "commander") !== null;
 }
 
-function formatXListedRemaining(expiresAt, now = Date.now()) {
+function getXListedRemaining(expiresAt, now = Date.now()) {
   const diff = expiresAt - now;
-  if (!Number.isFinite(diff) || diff <= 0) return "";
+  if (!Number.isFinite(diff) || diff <= 0) return null;
   const totalMinutes = Math.floor(diff / 60000);
   const days = Math.floor(totalMinutes / 1440);
   const hours = Math.floor(totalMinutes % 1440 / 60);
   const minutes = totalMinutes % 60;
-  if (totalMinutes === 0) return "⌛ 残り 1分未満";
-  return `⌛ 残り ${days ? days + "日 " : ""}${hours}時間 ${minutes}分`;
+  // X自動掲載：残り6時間以内。
+  const warning = forceExpiryWarning || diff <= 6 * 60 * 60 * 1000;
+  const icon = warning ? "⚠" : "⌛";
+  const remaining = totalMinutes === 0
+    ? "1分未満"
+    : `${days ? days + "日 " : ""}${hours}時間 ${minutes}分`;
+  return { text: `${icon} 残り ${remaining}`, warning };
 }
 
 // 既存の1分おきのカウントダウンを共有。直近の自動掲載期限だけ
@@ -2501,13 +2332,14 @@ function updateXListedCountdowns() {
   if (!list) return;
   for (const element of list.querySelectorAll("[data-x-listed-expires]")) {
     const expiresAt = Number(element.dataset.xListedExpires);
-    const text = formatXListedRemaining(expiresAt, now);
-    if (!text) {
+    const remaining = getXListedRemaining(expiresAt, now);
+    if (!remaining) {
       const card = element.closest(".x-collected-card");
       if (card) { card.remove(); removed = true; }
       continue;
     }
-    if (element.textContent !== text) element.textContent = text;
+    if (element.textContent !== remaining.text) element.textContent = remaining.text;
+    element.classList.toggle("deadline-near", remaining.warning);
     nextExpiry = Math.min(nextExpiry, expiresAt);
     const card = element.closest(".x-collected-card");
     const newBadge = card?.querySelector(".new-badge");
@@ -2571,6 +2403,8 @@ function buildXCollectedCard(item, kind = "commander") {
   const period = getXListedPeriod(item, kind);
   if (!period) return "";
   const { url, expiresAt } = period;
+  const remaining = getXListedRemaining(expiresAt);
+  if (!remaining) return "";
   const newBadge = isNewRecruitment(item.listed_at)
     ? '<span class="new-badge">NEW</span>'
     : "";
@@ -2588,7 +2422,7 @@ function buildXCollectedCard(item, kind = "commander") {
       <div class="card-head card-head-minimal">
         <div class="card-head-status">
           ${newBadge}
-          <div class="countdown x-listed-countdown" data-x-listed-expires="${expiresAt}">${formatXListedRemaining(expiresAt)}</div>
+          <div class="countdown x-listed-countdown${remaining.warning ? " deadline-near" : ""}" data-x-listed-expires="${expiresAt}">${remaining.text}</div>
         </div>
         <span class="x-listed-badge">● X LISTED</span>
       </div>
@@ -2995,10 +2829,6 @@ const newBadge =
     ? '<span class="new-badge">NEW</span>'
     : "";
 
-const deadlineBadge =
-  remaining.deadlineNear
-    ? '<span class="deadline-badge">締切間近</span>'
-    : "";
             return `
 
               <article
@@ -3008,7 +2838,6 @@ const deadlineBadge =
                 <div class="card-head card-head-minimal">
 <div class="card-head-status">
 ${newBadge}
-${deadlineBadge}
 <div
                   class="countdown ${remaining.className}"
                   data-expires="${escapeHtml(
@@ -3207,10 +3036,6 @@ const newBadge =
     ? '<span class="new-badge">NEW</span>'
     : "";
 
-const deadlineBadge =
-  remaining.deadlineNear
-    ? '<span class="deadline-badge">締切間近</span>'
-    : "";
             
             return `
 
@@ -3221,7 +3046,6 @@ const deadlineBadge =
                 <div class="card-head card-head-minimal">
 <div class="card-head-status">
 ${newBadge}
-${deadlineBadge}
 <div
                   class="countdown ${remaining.className}"
                   data-expires="${escapeHtml(
