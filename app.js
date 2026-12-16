@@ -1281,7 +1281,10 @@ function retryFailedXCollectedEmbeds() {
 // DOMの簡単な状態確認だけを1分ごとに実施。埋め込み通信は失敗カードのみ30分に1回。
 setInterval(retryFailedXCollectedEmbeds, 60 * 1000);
 document.addEventListener("visibilitychange", () => {
-  if (!document.hidden) retryFailedXCollectedEmbeds();
+  if (!document.hidden) {
+    updateXListedCountdowns();
+    retryFailedXCollectedEmbeds();
+  }
 });
 
 // X LISTEDはカード作成時点で保存済み本文を表示。埋め込みは非表示の領域で検査し、
@@ -1299,7 +1302,14 @@ function buildXCollectedTextHtml(url, excerpt, author, slv) {
     </div>`;
 }
 
+function buildXListedSourceLink(url) {
+  return `<div class="x-listed-source-link"><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">Xで元の投稿を開く ↗</a></div>`;
+}
+
 function getXCollectedTextHtml(target) {
+  if (target.dataset.xListingKind === "union") {
+    return buildXListedSourceLink(target.dataset.recruitmentUrl || "");
+  }
   return buildXCollectedTextHtml(
     target.dataset.recruitmentUrl || "",
     target.dataset.textExcerpt || "",
@@ -1341,8 +1351,8 @@ function renderXCollectedEmbed(target, attempt = 0, recovery = false) {
   const token = (target._xEmbedToken || 0) + 1;
   target._xEmbedToken = token;
   const current = () => target.isConnected && target._xEmbedToken === token;
-  // X LISTEDはカード生成時から保存済み本文を表示。公式iframeが完成するまで消さない。
-  if (!target.querySelector(".x-saved-text, .x-embed-error")) {
+  // 指揮官は既存の保存本文、ユニオンは元投稿リンクを維持し、公式iframe完成後だけ切り替える。
+  if (!target.querySelector(".x-saved-text, .x-embed-error, .x-listed-source-link")) {
     target.innerHTML = getXCollectedTextHtml(target);
   }
   target.style.position = "relative";
@@ -1355,10 +1365,10 @@ function renderXCollectedEmbed(target, attempt = 0, recovery = false) {
     if (settled || !current()) return;
     settled = true;
     stage.remove();
-    // 失敗した時点で保存本文を表示。再試行中も情報を隠さない。
+    // 失敗時も指揮官の保存本文またはユニオンの元投稿リンクを維持する。
     if (!recovery) target.innerHTML = getXCollectedTextHtml(target);
     if (attempt === 0) {
-      // 最初の失敗時は本文を維持したまま一度だけ再試行。
+      // 最初の失敗時は現在の表示を維持したまま一度だけ再試行。
       setTimeout(() => { if (current()) renderXCollectedEmbed(target, 1, true); }, 3000);
     } else {
       showXEmbedFallback(target);
@@ -1379,7 +1389,7 @@ function renderXCollectedEmbed(target, attempt = 0, recovery = false) {
     if (!current() || settled) return;
     if (!tweetElement) { fail(); return; }
     // 正常なiframeは高さが確定し次第すぐ表示する。
-    // まだ小さい場合のみ最大2.5秒待ち、Not found疑いなら本文を維持する。
+    // まだ小さい場合のみ最大2.5秒待ち、Not found疑いなら現在の表示を維持する。
     const verifyEmbed = (elapsed = 0) => {
       if (!current() || settled) return;
       const iframe = stage.querySelector("iframe");
@@ -2027,6 +2037,7 @@ function getRemainingTime(
 
 
 function updateCountdowns() {
+  updateXListedCountdowns();
 
   document
     .querySelectorAll(
@@ -2445,30 +2456,74 @@ function updateXListedTopCount(count) {
 }
 
 
+// 指揮官は既存の48時間。ユニオンは公開側から渡された明示的な期限のみ。
+// ユニオンの掲載期間をここで決めたり、指揮官の値にフォールバックしたりしない。
+function getXListedPeriod(item, kind, now = Date.now()) {
+  if (kind !== "commander" && kind !== "union") return null;
+  const url = String(item?.source_url || "").trim();
+  if (!url || !isXRecruitmentUrl(url)) return null;
+
+  const listedAt = Date.parse(item?.listed_at);
+  const expiresAt = kind === "commander"
+    ? listedAt + X_LISTED_HOURS * 60 * 60 * 1000
+    : Date.parse(item?.expires_at);
+
+  if (!Number.isFinite(listedAt) || !Number.isFinite(expiresAt) ||
+      listedAt > now || expiresAt <= now || expiresAt <= listedAt) return null;
+  return { url, listedAt, expiresAt };
+}
+
 function isPublicXListedCandidate(item) {
+  return getXListedPeriod(item, "commander") !== null;
+}
 
-  const url =
-    String(item?.source_url || "").trim();
+const xListedDateFormat = new Intl.DateTimeFormat("ja-JP", {
+  timeZone: "Asia/Tokyo", month: "numeric", day: "numeric",
+  hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+});
 
-  if (!url || !isXRecruitmentUrl(url)) {
-    return false;
+function formatXListedRemaining(expiresAt, now = Date.now()) {
+  const diff = expiresAt - now;
+  if (!Number.isFinite(diff) || diff <= 0) return "";
+  const totalMinutes = Math.floor(diff / 60000);
+  const days = Math.floor(totalMinutes / 1440);
+  const hours = Math.floor(totalMinutes % 1440 / 60);
+  const minutes = totalMinutes % 60;
+  if (totalMinutes === 0) return "⌛ 残り 1分未満";
+  return `⌛ 残り ${days ? days + "日 " : ""}${hours}時間 ${minutes}分`;
+}
+
+// 既存の1分おきのカウントダウンを共有。直近の自動掲載期限だけ
+// 追加のローカルタイマーで処理し、通信・全一覧の再生成は行わない。
+let xListedExpiryTimer = null;
+function updateXListedCountdowns() {
+  clearTimeout(xListedExpiryTimer);
+  xListedExpiryTimer = null;
+  const now = Date.now();
+  let nextExpiry = Infinity;
+  let removed = false;
+  const list = document.getElementById("recruitmentList");
+  if (!list) return;
+  for (const element of list.querySelectorAll("[data-x-listed-expires]")) {
+    const expiresAt = Number(element.dataset.xListedExpires);
+    const text = formatXListedRemaining(expiresAt, now);
+    if (!text) {
+      const card = element.closest(".x-collected-card");
+      if (card) { card.remove(); removed = true; }
+      continue;
+    }
+    if (element.textContent !== text) element.textContent = text;
+    nextExpiry = Math.min(nextExpiry, expiresAt);
+    const card = element.closest(".x-collected-card");
+    const newBadge = card?.querySelector(".new-badge");
+    if (newBadge && !isNewRecruitment(card.dataset.listedAt)) newBadge.remove();
   }
-
-  const listedTime =
-    new Date(item?.listed_at).getTime();
-
-  if (!Number.isFinite(listedTime)) {
-    return false;
+  if (removed && !list.querySelector(":scope > article.card")) {
+    showEmpty(currentSearchType === "union" ? "現在募集中のユニオンはいません。" : "現在募集中の指揮官はいません。");
   }
-
-  const age =
-    Date.now() - listedTime;
-
-  return (
-    age >= 0
-    &&
-    age < X_LISTED_HOURS * 60 * 60 * 1000
-  );
+  if (Number.isFinite(nextExpiry)) {
+    xListedExpiryTimer = setTimeout(updateXListedCountdowns, Math.min(2147483647, Math.max(1, nextExpiry - now)));
+  }
 }
 
 
@@ -2515,38 +2570,42 @@ async function loadPublicXListedCandidates() {
 }
 
 
-function buildXCollectedCard(item) {
-
-  const url =
-    String(item?.source_url || "").trim();
-
-  if (!isPublicXListedCandidate(item)) {
-    return "";
-  }
-
-  // XのNEWは「掲載開始日時」から24時間。掲載自体は48時間。
-  const newBadge =
-    isNewRecruitment(
-      item.listed_at
-    )
-      ? '<span class="new-badge">NEW</span>'
-      : "";
+// 表示テンプレートのみ共通化。ユニオンは別の公開判定を経たデータのみ利用し、
+// 現時点ではユニオンの取得・一覧への接続は行わない。
+function buildXCollectedCard(item, kind = "commander") {
+  const period = getXListedPeriod(item, kind);
+  if (!period) return "";
+  const { url, listedAt, expiresAt } = period;
+  const newBadge = isNewRecruitment(item.listed_at)
+    ? '<span class="new-badge">NEW</span>'
+    : "";
+  const commanderData = kind === "commander"
+    ? `data-text-excerpt="${escapeHtml(item.text_excerpt || "")}"
+       data-author-handle="${escapeHtml(item.author_handle || "")}"
+       data-slv="${escapeHtml(item.slv || "")}"`
+    : "";
+  const initialContent = kind === "commander"
+    ? buildXCollectedTextHtml(url, item.text_excerpt || "", item.author_handle || "", item.slv || "")
+    : buildXListedSourceLink(url);
 
   return `
-    <article class="card x-collected-card">
+    <article class="card x-collected-card" data-listed-at="${escapeHtml(item.listed_at)}">
       <div class="card-head x-collected-card-head">
         <div class="type-with-new">${newBadge}</div>
         <span class="x-listed-badge">● X LISTED</span>
       </div>
-
+      <div class="x-listed-period">
+        <span>掲載：<time datetime="${new Date(listedAt).toISOString()}">${xListedDateFormat.format(listedAt)}</time></span>
+        <span>掲載終了：<time datetime="${new Date(expiresAt).toISOString()}">${xListedDateFormat.format(expiresAt)}</time></span>
+      </div>
+      <div class="x-listed-countdown" data-x-listed-expires="${expiresAt}">${formatXListedRemaining(expiresAt)}</div>
       <div class="x-post-area">
         <div class="x-embed x-collected-embed"
-          data-post-id="${escapeHtml(getXPostId(url) || "")}" 
+          data-x-listing-kind="${kind}"
+          data-post-id="${escapeHtml(getXPostId(url) || "")}"
           data-recruitment-url="${escapeHtml(url)}"
-          data-text-excerpt="${escapeHtml(item.text_excerpt || "")}" 
-          data-author-handle="${escapeHtml(item.author_handle || "")}" 
-          data-slv="${escapeHtml(item.slv || "")}">
-          ${buildXCollectedTextHtml(url, item.text_excerpt || "", item.author_handle || "", item.slv || "")}
+          ${commanderData}>
+          ${initialContent}
         </div>
       </div>
     </article>
@@ -3048,9 +3107,7 @@ ${deadlineBadge}</div>
       list.insertAdjacentHTML(
         "beforeend",
         filteredX
-          .map(
-            buildXCollectedCard
-          )
+          .map(item => buildXCollectedCard(item, "commander"))
           .join("")
       );
     }
