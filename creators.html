@@ -3,10 +3,11 @@
 <link rel="stylesheet" href="./subpage-nav.css?v=20261203-showcase-width-v2">
 <link rel="stylesheet" href="./shared/navigation.css?v=20261203-nav-single-source-v3">
 <link rel="stylesheet" href="./push-notifications/notification-ui.css?v=20261121-visual-align-v2">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Teko:wght@500;600;700&family=Zen+Maru+Gothic:wght@700&display=swap" media="print" onload="this.media='all'">
 <style>
 
 
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Teko:wght@500;600;700&family=Zen+Maru+Gothic:wght@700&display=swap");
+
 :root{--ink:#193c53;--muted:#6c90a4;--ease:cubic-bezier(.22,.82,.19,1)}
 *{box-sizing:border-box}
 html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#080b12}
@@ -149,14 +150,23 @@ html.page-pinch-zoomed .gallery,html.page-pinch-zoomed .cr-description{touch-act
 <div class="gallery-backdrop" aria-hidden="true"></div>
 <main id="creatorGallery" class="gallery" aria-label="応援クリエイターのご紹介。左右スワイプまたはマウスホイールで切り替えます"></main>
 <p id="galleryStatus" role="status" style="position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);color:#496477;font:700 13px 'Noto Sans JP',sans-serif">読み込み中…</p>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const SVG_YOUTUBE = `<svg viewBox="0 0 24 24" role="img" aria-label="YouTube"><path fill="#FF0033" d="M23.5 6.2a3.04 3.04 0 0 0-2.13-2.14C19.49 3.55 12 3.55 12 3.55s-7.49 0-9.37.51A3.04 3.04 0 0 0 .5 6.2C0 8.08 0 12 0 12s0 3.92.5 5.8a3.04 3.04 0 0 0 2.13 2.14c1.88.51 9.37.51 9.37.51s7.49 0 9.37-.51a3.04 3.04 0 0 0 2.13-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.8Z"/><path fill="#fff" d="M9.55 15.57V8.43L15.82 12Z"/></svg>`;
 const SVG_X = `<svg viewBox="0 0 24 24" role="img" aria-label="X"><path fill="#000" d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.94Zm-1.29 19.49h2.04L6.49 3.24H4.3Z"/></svg>`;
 const ICON_CLOSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
 const SUPABASE_URL='https://igoekrvpgnjberppiawf.supabase.co';
 const SUPABASE_ANON_KEY='sb_publishable_xSjnNTnh667o9IesU5g5Kw_xcdg9bbh';
-const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
+function loadSupabase(){
+ if(window.supabase?.createClient)return Promise.resolve(window.supabase);
+ return new Promise((resolve,reject)=>{
+  const script=document.createElement('script');
+  const finish=error=>{clearTimeout(deadline);script.onload=script.onerror=null;if(error){script.remove();reject(error)}else resolve(window.supabase)};
+  const deadline=setTimeout(()=>finish(Error('Supabase SDK timeout')),15000);
+  script.onload=()=>finish(window.supabase?.createClient?null:Error('Supabase SDK unavailable'));
+  script.onerror=()=>finish(Error('Supabase SDK load failed'));
+  script.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';document.head.append(script);
+ });
+}
 const stage=document.querySelector('#creatorGallery');
 const status=document.querySelector('#galleryStatus');
 let nodes=[],current=0,expanded=true,hover=false,timer=null,touchStart=null,skipClick=0,lastWheel=0,wheelTotal=0,stepAt=-Infinity;
@@ -206,8 +216,8 @@ function makeCard(d,i){
  const offset=Number(d.gallery_offset_x??50);el.dataset.figureX=String(Number.isFinite(offset)?Math.max(0,Math.min(100,offset))/100:.5);
  const face=faceReferences[d.recruit?'recruitment':d.id];
  if(face&&art.length===face.length){el.dataset.faceX=face.x;el.dataset.faceWidth=face.width;el.dataset.faceHeight=face.height;el.dataset.footY=face.foot;el.dataset.faceScale=face.scale??1}
- const image=art?`<img src="${esc(art)}" class="${pending?'figure-pending':''}" draggable="false" alt="" loading="${i<2?'eager':'lazy'}">`:'';
- const avatar=safeUrl(d.icon_url)?`<img class="avatar" src="${esc(safeUrl(d.icon_url))}" alt="" draggable="false">`:`<span class="avatar-fallback" aria-hidden="true">${d.recruit?'✦':'C'}</span>`;
+ const image=art?`<img data-src="${esc(art)}" class="${pending?'figure-pending':''}" draggable="false" alt="" decoding="async">`:'';
+ const avatar=safeUrl(d.icon_url)?`<img class="avatar" data-src="${esc(safeUrl(d.icon_url))}" alt="" draggable="false" decoding="async">`:`<span class="avatar-fallback" aria-hidden="true">${d.recruit?'✦':'C'}</span>`;
  const customLinksCount=Array.isArray(d.extra_links)?d.extra_links.length:0;
  if(!d.recruit && customLinksCount >= 3)el.classList.add('has-many-links');
  const socials=d.recruit?`<a class="social" href="https://x.com/KAGETORA_Z00" target="_blank" rel="noopener noreferrer" aria-label="Xで掲載について問い合わせる">${SVG_X}</a>`:socialMarkup(d);
@@ -252,7 +262,7 @@ function stageSpace(h){
 }
 function figureInfo(el){
  const img=el.querySelector('.figure img');
- if(!img?.naturalWidth||!img.naturalHeight)return null;
+ if(!img?.complete||!img.naturalWidth||!img.naturalHeight)return null;
  const b=visibleBounds(img),ratio=img.naturalWidth/img.naturalHeight;
  const pending=img.classList.contains('figure-pending'),faceWidth=Number(el.dataset.faceWidth)||0;
  const faceX=Number(el.dataset.faceX),foot=Number(el.dataset.footY),faceHeight=Number(el.dataset.faceHeight)||0;
@@ -312,13 +322,43 @@ function startAuto(){stopAuto();if(!expanded&&!hover&&!document.hidden&&!matchMe
 function resetTilt(){nodes.forEach(n=>{n.style.removeProperty('--tiltX');n.style.removeProperty('--tiltY')})}
 function open(){if(expanded)return;expanded=true;resetTilt();position();stopAuto()}
 function close(){if(!expanded)return;expanded=false;resetTilt();position();startAuto()}
-function go(i){if(!nodes.length)return;const next=(i+nodes.length)%nodes.length;if(next===current)return;resetTilt();current=next;position();startAuto()}
+let galleryLayoutFrame=0;
+function scheduleGalleryLayout(){
+ if(!galleryLayoutFrame)galleryLayoutFrame=requestAnimationFrame(()=>{galleryLayoutFrame=0;position()});
+}
+function startGalleryImages(el,priority){
+ for(const img of el.querySelectorAll('img')){
+  if(!img.dataset.src){if(priority==='high')img.fetchPriority='high';continue}
+  img.fetchPriority=priority;
+  if(img.closest('.figure')){
+   img.addEventListener('load',scheduleGalleryLayout,{once:true});
+   img.addEventListener('error',scheduleGalleryLayout,{once:true});
+  }
+  img.src=img.dataset.src;delete img.dataset.src;
+ }
+}
+function prioritizeGallery(){
+ if(!nodes.length)return;
+ startGalleryImages(nodes[current],'high');
+ for(const i of new Set([(current+1)%nodes.length,(current+nodes.length-1)%nodes.length]))
+  if(i!==current)startGalleryImages(nodes[i],'auto');
+}
+function go(i){if(!nodes.length)return;const next=(i+nodes.length)%nodes.length;if(next===current)return;resetTilt();current=next;prioritizeGallery();position();startAuto()}
 async function load(){try{
- const [r,s]=await Promise.all([sb.from('creators').select('id,creator_name,icon_url,youtube_url,x_url,union_match_video_url,union_match_x_url,description,display_order,created_at,gallery_image_url,gallery_role,gallery_offset_x,extra_links').eq('is_public',true).order('display_order',{ascending:true}).order('created_at',{ascending:false}),sb.from('creator_gallery_settings').select('image_url,offset_x').eq('id','recruitment').maybeSingle()]);
+ const sdk=await loadSupabase(),sb=sdk.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
+ const controller=new AbortController();
+ let deadline,r,s;
+ const timeout=new Promise((_,reject)=>{deadline=setTimeout(()=>{controller.abort();reject(Error('Creator data timeout'))},15000)});
+ try{
+ [r,s]=await Promise.race([timeout,Promise.all([sb.from('creators').select('id,creator_name,icon_url,youtube_url,x_url,union_match_video_url,union_match_x_url,description,display_order,created_at,gallery_image_url,gallery_role,gallery_offset_x,extra_links').eq('is_public',true).order('display_order',{ascending:true}).order('created_at',{ascending:false}).abortSignal(controller.signal),sb.from('creator_gallery_settings').select('image_url,offset_x').eq('id','recruitment').maybeSingle().abortSignal(controller.signal)])]);
+ }finally{clearTimeout(deadline)}
  if(r.error)throw r.error;if(s.error)throw s.error;
  const data=[...(r.data||[]),{recruit:true,creator_name:'応援クリエイター募集中',gallery_image_url:s.data?.image_url||'',gallery_offset_x:s.data?.offset_x??50}];
- nodes=data.map(makeCard);stage.replaceChildren(...nodes);const images=nodes.map(el=>el.querySelector('.figure img')).filter(Boolean);
- await Promise.all(images.map(im=>im.decode().catch(()=>{})));expanded=true;position();requestAnimationFrame(position);status.hidden=true;stopAuto();
+ nodes=data.map(makeCard);stage.replaceChildren(...nodes);
+ prioritizeGallery();expanded=true;position();status.hidden=true;stopAuto();scheduleGalleryLayout();
+ // The active profile is usable before hidden artwork finishes. Warm the remaining
+ // cards after the first frame; late images only schedule a layout on arrival.
+ requestAnimationFrame(()=>setTimeout(()=>{for(const el of nodes)startGalleryImages(el,'low')},0));
  }catch(e){console.error('CREATORS_GALLERY_LOAD_ERROR',e);status.textContent='クリエイター情報を読み込めませんでした。';status.hidden=false}}
 const pageZoomed=()=> (window.visualViewport?.scale||1)>1.01;
 const syncPageZoom=()=>document.documentElement.classList.toggle('page-pinch-zoomed',pageZoomed());

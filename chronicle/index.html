@@ -21,9 +21,15 @@
     // Keep its data, assets and year-rollover updates in the original repository.
     (async () => {
       const source = new URL('/nikke-union-chronicle/', location.origin);
-      const response = await fetch(new URL('index.html', source), {cache: 'no-cache'});
-      if (!response.ok) throw new Error('Chronicle HTTP ' + response.status);
-      const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+      const controller = new AbortController();
+      const deadline = setTimeout(() => controller.abort(), 20000);
+      let html;
+      try {
+        const response = await fetch(new URL('index.html', source), {cache: 'no-cache', signal: controller.signal});
+        if (!response.ok) throw new Error('Chronicle HTTP ' + response.status);
+        html = await response.text();
+      } finally { clearTimeout(deadline); }
+      const page = new DOMParser().parseFromString(html, 'text/html');
       if (!page.querySelector('#umSharedNavigation') || !page.querySelector('#stage #canvas')) {
         throw new Error('Chronicle document is incomplete');
       }
@@ -35,9 +41,9 @@
       const scripts = [...page.querySelectorAll('script')].map(node => {
         const marker = page.createComment('chronicle-script');
         node.replaceWith(marker);
-        return {node, marker};
+        return {node, marker, inHead: page.head.contains(marker)};
       });
-      const styles = [...page.querySelectorAll('link[rel="stylesheet"]')].map(link =>
+      const styles = [...page.querySelectorAll('link[rel="stylesheet"]:not([media="print"])')].map(link =>
         new Promise(resolve => {
           link.addEventListener('load', resolve, {once: true});
           link.addEventListener('error', resolve, {once: true});
@@ -45,19 +51,29 @@
       );
       document.head.replaceWith(page.head);
       document.body.replaceWith(page.body);
-      // Like parser-loaded scripts, wait for the preceding stylesheet links.
-      await Promise.all(styles);
-      for (const {node, marker} of scripts) {
+      // Start head scripts (including JSON downloads) without waiting on CSS.
+      // The optional font stylesheet and notification script must not gate the timeline.
+      let layoutReady = false;
+      for (const {node, marker, inHead} of scripts) {
+        if (!inHead && !layoutReady) {
+          await Promise.race([Promise.all(styles), new Promise(resolve => setTimeout(resolve, 2000))]);
+          layoutReady = true;
+        }
         const script = document.createElement('script');
         for (const attr of node.attributes) script.setAttribute(attr.name, attr.value);
         script.textContent = node.textContent;
         let loaded = Promise.resolve();
-        if (node.hasAttribute('src')) {
+        if (node.hasAttribute('src') && !node.hasAttribute('defer') && !node.hasAttribute('async')) {
           script.async = false;
-          loaded = new Promise((resolve, reject) => {
-            script.onload = resolve;
-            script.onerror = () => reject(new Error('Chronicle script: ' + script.src));
+          loaded = new Promise(resolve => {
+            const timer = setTimeout(resolve, 8000);
+            script.onload = script.onerror = () => { clearTimeout(timer); resolve(); };
           });
+        } else if (node.type === 'module') {
+          script.onerror = () => {
+            const legend = document.getElementById('legend');
+            if (legend && !legend.hidden) legend.textContent = '年表の読み込みに失敗しました。ページを開き直してください。';
+          };
         }
         marker.replaceWith(script);
         await loaded;
