@@ -31,6 +31,120 @@
   <meta property="og:site_name" content="NIKKE UNION MATCH">
 
 
+  <!-- TEMPORARY: local iPhone standalone startup geometry measurement. Remove after diagnosis. -->
+  <script id="um-iphone-startup-diagnostic">
+  (() => {
+    'use strict';
+    if (!/iPhone|iPod/.test(navigator.userAgent) ||
+        !(navigator.standalone === true ||
+          window.matchMedia('(display-mode: standalone)').matches ||
+          window.matchMedia('(display-mode: fullscreen)').matches)) return;
+
+    // Read-only geometry measurements; no network, storage, layout overrides or personal data.
+    const rows = [], marks = [], watchers = [];
+    const started = performance.now();
+    const round = value => Number.isFinite(value) ? Math.round(value * 10) / 10 : '-';
+    const elements = {};
+    const element = (key, selector) => elements[key] ||
+      (elements[key] = document.querySelector(selector));
+    const rect = (key, selector) => element(key, selector)?.getBoundingClientRect();
+    const recordMark = name => {
+      if (marks.length < 40) marks.push(Math.round(performance.now()) + ':' + name);
+    };
+    const watch = (target, event, handler, options) => {
+      if (!target) return;
+      target.addEventListener(event, handler, options);
+      watchers.push(() => target.removeEventListener(event, handler, options));
+    };
+    watch(window, 'resize', () => recordMark('window.resize'), { passive: true });
+    watch(window.visualViewport, 'resize', () => recordMark('visualViewport.resize'), { passive: true });
+    watch(document.fonts, 'loadingdone', () => recordMark('fonts.loadingdone'));
+    watch(document, 'loadeddata', event => {
+      if (event.target.id === 'heroBackgroundVideo') recordMark('video.loadeddata');
+    }, true);
+    watch(document, 'playing', event => {
+      if (event.target.id === 'heroBackgroundVideo') recordMark('video.playing');
+    }, true);
+
+    let previous = '', firstHero = null, frame = 0, raf = 0, done = false, timer = 0;
+    function finish() {
+      if (done) return;
+      done = true;
+      cancelAnimationFrame(raf);
+      clearTimeout(timer);
+      watchers.forEach(remove => remove());
+      recordMark('trace.end');
+    }
+    function sample() {
+      if (done) return;
+      const now = performance.now();
+      const hero = rect('hero', '#videoHero');
+      if (hero && firstHero === null) firstHero = now;
+      const hot = firstHero === null || now - firstHero < 750;
+      if (hot || frame % 4 === 0) {
+        const shell = rect('shell', '#mobileScrollShell');
+        const video = rect('video', '#heroBackgroundVideo');
+        const scroll = rect('scroll', '#videoScrollButton > span');
+        const rail = rect('rail', '#umTopRailStats');
+        const label = rect('label', '#umTopRailStats .um-top-rail-label');
+        const header = rect('header', '.um-shared-header');
+        const vv = window.visualViewport;
+        const values = [
+          round(window.innerHeight), round(vv?.height), round(vv?.offsetTop),
+          round(document.documentElement.clientHeight),
+          round(shell?.top), round(shell?.height),
+          round(hero?.top), round(hero?.height),
+          round(video?.top), round(video?.height),
+          round(scroll?.bottom), round(rail?.top), round(rail?.bottom),
+          round(parseFloat(elements.rail?.style.bottom)), round(label?.top),
+          round(label?.height), round(header?.top), round(header?.height),
+          document.fonts?.status || '-'
+        ];
+        const key = values.join(',');
+        if (key !== previous) {
+          previous = key;
+          const line = [Math.round(now), ...values].join(',');
+          if (rows.length < 80) rows.push(line);
+          else rows[79] = line;
+        }
+      }
+      frame++;
+      if (now - started >= 12000 || (firstHero !== null && now - firstHero >= 2500)) finish();
+      else raf = requestAnimationFrame(sample);
+    }
+    timer = setTimeout(finish, 12000);
+    sample();
+
+    function report() {
+      return [
+        'UM STARTUP TRACE v1 | CSS px | iPhone standalone',
+        'screen=' + screen.width + 'x' + screen.height + ', DPR=' + devicePixelRatio,
+        't,innerH,vvH,vvTop,docH,shellTop,shellH,heroTop,heroH,videoTop,videoH,scrollB,railT,railB,railCSSBottom,labelT,labelH,headerTop,headerH,fontStatus',
+        ...rows,
+        'events: ' + marks.join(' | '),
+        'recording=' + (done ? 'finished' : 'in progress')
+      ].join('\n');
+    }
+    // Only a deliberate triple-tap on the existing MENU heading exposes the local trace.
+    let taps = 0, lastTap = 0;
+    document.addEventListener('click', event => {
+      if (!event.target.closest?.('#siteMenuDrawer .um-shared-drawer-head > span')) return;
+      const now = performance.now();
+      taps = now - lastTap < 1200 ? taps + 1 : 1;
+      lastTap = now;
+      if (taps < 3) return;
+      taps = 0;
+      const value = report();
+      const fallback = () => window.prompt('起動診断結果をコピーして送ってください', value);
+      if (!navigator.clipboard?.writeText) { fallback(); return; }
+      navigator.clipboard.writeText(value).then(
+        () => window.alert('起動診断結果をコピーしました。ChatGPTに貼り付けてください。'),
+        fallback
+      );
+    });
+  })();
+  </script>
+
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&amp;family=Noto+Sans+JP:wght@400;500;600;700;800;900&amp;display=swap">
   <link
     rel="stylesheet"
