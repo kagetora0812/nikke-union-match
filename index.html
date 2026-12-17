@@ -33,9 +33,9 @@
 
   <link
     rel="stylesheet"
-    href="./style.css?v=20261216-recruitment-expiry-warning-v5"
+    href="./style.css?v=20261217-fonts-v1"
   >
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;600;700;800;900&display=swap">
+  <script async src="./shared/fonts.js" data-um-fonts="recruitment"></script>
   <link rel="stylesheet" href="./subpage-nav.css?v=20261121-visual-align-v2">
   <link rel="stylesheet" href="./shared/navigation.css?v=20261203-nav-single-source-v3">
 
@@ -1707,6 +1707,7 @@
       const countObserver = new MutationObserver(requestUpdate);
       counts.forEach(el => countObserver.observe(el, { childList: true, characterData: true, subtree: true }));
       document.fonts?.ready.then(requestUpdate);
+      document.fonts?.addEventListener('loadingdone', requestUpdate);
     })();
   </script>
 
