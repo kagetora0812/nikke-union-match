@@ -31,11 +31,12 @@
   <meta property="og:site_name" content="NIKKE UNION MATCH">
 
 
-  <script src="./shared/fonts.js?v=20261217-index-startup-v2" data-um-fonts="index"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&amp;family=Noto+Sans+JP:wght@400;500;600;700;800;900&amp;display=swap">
   <link
     rel="stylesheet"
     href="./style.css?v=20261217-fonts-v1"
   >
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;600;700;800;900&display=swap">
   <link rel="stylesheet" href="./subpage-nav.css?v=20261121-visual-align-v2">
   <link rel="stylesheet" href="./shared/navigation.css?v=20261203-nav-single-source-v3">
 
@@ -1367,7 +1368,6 @@
       background-size: var(--um-rule-width, 200px) 1px;
       background-position: left bottom;
     }
-    #videoHero .um-top-rail-stats strong:empty::before { content: '—'; }
     #videoHero .um-top-rail-number {
       display: block;
       margin: 0;
@@ -1627,18 +1627,18 @@
     <!-- TOP statistics: selected SIDE RAIL layout; IDs remain unchanged for app.js. -->
     <div class="um-top-rail-stats" id="umTopRailStats">
       <div class="um-top-rail-group">
-        <strong class="um-top-rail-number" id="commanderCountTop"></strong>
+        <strong class="um-top-rail-number" id="commanderCountTop">0</strong>
         <span class="um-top-rail-label">COMMANDERS</span>
         <span class="um-top-rail-note">SEARCHING</span>
       </div>
       <div class="um-top-rail-group">
-        <strong class="um-top-rail-number" id="unionCountTop"></strong>
+        <strong class="um-top-rail-number" id="unionCountTop">0</strong>
         <span class="um-top-rail-label">UNIONS</span>
         <span class="um-top-rail-note">RECRUITING</span>
       </div>
       <div class="um-top-rail-totals">
-        <span>MATCHED <strong id="graduatedCommanderCountTop"></strong></span>
-        <span>TOTAL UNIONS <strong id="totalUnionCountTop"></strong></span>
+        <span>MATCHED <strong id="graduatedCommanderCountTop">0</strong></span>
+        <span>TOTAL UNIONS <strong id="totalUnionCountTop">0</strong></span>
       </div>
     </div>
 
@@ -1708,7 +1708,6 @@
       const countObserver = new MutationObserver(requestUpdate);
       counts.forEach(el => countObserver.observe(el, { childList: true, characterData: true, subtree: true }));
       document.fonts?.ready.then(requestUpdate);
-      document.fonts?.addEventListener('loadingdone', requestUpdate);
     })();
   </script>
 
