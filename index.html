@@ -31,8 +31,6 @@
   <meta property="og:site_name" content="NIKKE UNION MATCH">
 
 
-  <link rel="preload" as="image" href="./assets/index-mob-poster.webp" media="(max-width: 1024px)">
-  <link rel="preload" as="image" href="./assets/index-pc-poster.webp" media="(min-width: 1025px)">
   <script src="./shared/fonts.js?v=20261217-index-startup-v1" data-um-fonts="index"></script>
   <link
     rel="stylesheet"
@@ -1623,11 +1621,6 @@
         type="video/mp4"
       >
     </video>
-    <script>
-      // Match the existing video source breakpoint. Native poster stays until playback.
-      document.getElementById('heroBackgroundVideo').poster = matchMedia('(min-width: 1025px)').matches
-        ? './assets/index-pc-poster.webp' : './assets/index-mob-poster.webp';
-    </script>
 
     <div class="video-hero-shade"></div>
 
