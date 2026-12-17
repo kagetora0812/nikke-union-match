@@ -31,11 +31,13 @@
   <meta property="og:site_name" content="NIKKE UNION MATCH">
 
 
+  <link rel="preload" as="image" href="./assets/index-mob-poster.webp" media="(max-width: 1024px)">
+  <link rel="preload" as="image" href="./assets/index-pc-poster.webp" media="(min-width: 1025px)">
+  <script src="./shared/fonts.js?v=20261217-index-startup-v1" data-um-fonts="index"></script>
   <link
     rel="stylesheet"
     href="./style.css?v=20261217-fonts-v1"
   >
-  <script async src="./shared/fonts.js" data-um-fonts="recruitment"></script>
   <link rel="stylesheet" href="./subpage-nav.css?v=20261121-visual-align-v2">
   <link rel="stylesheet" href="./shared/navigation.css?v=20261203-nav-single-source-v3">
 
@@ -1367,6 +1369,7 @@
       background-size: var(--um-rule-width, 200px) 1px;
       background-position: left bottom;
     }
+    #videoHero .um-top-rail-stats strong:empty::before { content: '—'; }
     #videoHero .um-top-rail-number {
       display: block;
       margin: 0;
@@ -1620,24 +1623,29 @@
         type="video/mp4"
       >
     </video>
+    <script>
+      // Match the existing video source breakpoint. Native poster stays until playback.
+      document.getElementById('heroBackgroundVideo').poster = matchMedia('(min-width: 1025px)').matches
+        ? './assets/index-pc-poster.webp' : './assets/index-mob-poster.webp';
+    </script>
 
     <div class="video-hero-shade"></div>
 
     <!-- TOP statistics: selected SIDE RAIL layout; IDs remain unchanged for app.js. -->
     <div class="um-top-rail-stats" id="umTopRailStats">
       <div class="um-top-rail-group">
-        <strong class="um-top-rail-number" id="commanderCountTop">0</strong>
+        <strong class="um-top-rail-number" id="commanderCountTop"></strong>
         <span class="um-top-rail-label">COMMANDERS</span>
         <span class="um-top-rail-note">SEARCHING</span>
       </div>
       <div class="um-top-rail-group">
-        <strong class="um-top-rail-number" id="unionCountTop">0</strong>
+        <strong class="um-top-rail-number" id="unionCountTop"></strong>
         <span class="um-top-rail-label">UNIONS</span>
         <span class="um-top-rail-note">RECRUITING</span>
       </div>
       <div class="um-top-rail-totals">
-        <span>MATCHED <strong id="graduatedCommanderCountTop">0</strong></span>
-        <span>TOTAL UNIONS <strong id="totalUnionCountTop">0</strong></span>
+        <span>MATCHED <strong id="graduatedCommanderCountTop"></strong></span>
+        <span>TOTAL UNIONS <strong id="totalUnionCountTop"></strong></span>
       </div>
     </div>
 
