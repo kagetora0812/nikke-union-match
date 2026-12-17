@@ -64,7 +64,16 @@
     + (teko ? '&family=Teko:wght@' + teko : '')
     + (zen ? '&family=Zen+Maru+Gothic:wght@' + zen : '')
     + '&display=swap';
-  fonts.media = 'print';
+  // Preserve the pre-optimization first-paint order on installed iPhones only.
+  // The normal browser and every other page keep asynchronous font loading.
+  const installedPhoneIndex = useLocalTeko && /iPhone|iPod/.test(navigator.userAgent) &&
+    (navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches);
+  if (installedPhoneIndex) {
+    fonts.setAttribute('blocking', 'render');
+    fonts.media = 'all';
+  } else {
+    fonts.media = 'print';
+  }
   fonts.addEventListener('load', () => {
     fonts.media = 'all';
     window.dispatchEvent(new Event('um:fontstylesready'));
