@@ -1,0 +1,126 @@
+name: INDEX startup browser check (review only)
+on:
+  push:
+    branches: [index-startup-browser-test-20261217]
+permissions:
+  contents: read
+concurrency:
+  group: index-startup-review-only
+  cancel-in-progress: true
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        test: [chromium-mobile, chromium-desktop, webkit-mobile]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: index-startup-fix-review-20261217
+          fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /index.html
+            /shared/fonts.js
+            /shared/fonts/
+            /assets/index-mob-poster.webp
+            /assets/index-pc-poster.webp
+          path: site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: |
+          npm install --no-save playwright pngjs
+          if [ "${{ matrix.test }}" = webkit-mobile ]; then npx playwright install --with-deps webkit; else npx playwright install --with-deps chromium; fi
+      - name: Verify first screen while video is deliberately delayed
+        env:
+          TEST: ${{ matrix.test }}
+        run: |
+          cat > startup-check.cjs <<'NODE'
+          const { chromium, webkit, devices }=require('playwright');
+          const { PNG }=require('pngjs');
+          const fs=require('node:fs'),assert=require('node:assert/strict');
+          const {execFileSync}=require('node:child_process');
+          const base='https://kagetora0812.github.io/nikke-union-match/';
+          const desktop=process.env.TEST.endsWith('desktop');
+          const engine=process.env.TEST.startsWith('webkit')?webkit:chromium;
+          const options=desktop?{viewport:{width:1440,height:900},deviceScaleFactor:1}:{...devices['iPhone 13'],defaultBrowserType:undefined};
+          const changed=['index.html','shared/fonts.js','shared/fonts/teko-latin.woff2','shared/fonts/teko-latin-ext.woff2','shared/fonts/teko-devanagari.woff2','assets/index-mob-poster.webp','assets/index-pc-poster.webp'];
+          const old={};
+          for(const f of changed.slice(0,2))old[f]=execFileSync('git',['-C','site','show','HEAD^:'+f],{maxBuffer:4e6});
+          const updates=Object.fromEntries(changed.map(f=>[f,fs.readFileSync('site/'+f)]));
+          function mime(f){return f.endsWith('.html')?'text/html; charset=utf-8':f.endsWith('.js')?'text/javascript; charset=utf-8':f.endsWith('.woff2')?'font/woff2':'image/webp'}
+          function litFraction(image){
+            const png=PNG.sync.read(image);let total=0,lit=0;
+            for(let y=Math.round(png.height*.18);y<png.height*.65;y+=4)for(let x=Math.round(png.width*.22);x<png.width*.78;x+=4){
+              const p=(y*png.width+x)*4;total++;if(png.data[p]+png.data[p+1]+png.data[p+2]>100)lit++;
+            }
+            return lit/total;
+          }
+          (async()=>{
+            const browser=await engine.launch();
+            const results={};
+            try{
+              for(const variant of ['before','after']){
+                const ctx=await browser.newContext({...options,serviceWorkers:'block'});
+                const page=await ctx.newPage();
+                const errors=[],requests=[];
+                page.on('pageerror',e=>errors.push(String(e)));
+                page.on('request',r=>requests.push(r.url()));
+                await page.route('**/*',async route=>{
+                  const req=route.request();
+                  if(!['GET','HEAD','OPTIONS'].includes(req.method()))return route.abort();
+                  const u=req.url();
+                  if(u.startsWith(base)){
+                    const f=new URL(u).pathname.slice(new URL(base).pathname.length)||'index.html';
+                    if(/assets\/(mob|pc)\.mp4$/.test(f)){
+                      await new Promise(r=>setTimeout(r,30000));
+                      try{return await route.abort()}catch{return}
+                    }
+                    const body=(variant==='after'?updates:old)[f];
+                    if(body)return route.fulfill({status:200,body,contentType:mime(f)});
+                  }
+                  return route.continue();
+                });
+                try{
+                  await page.goto(base,{waitUntil:'domcontentloaded',timeout:45000});
+                  await page.waitForFunction(()=>document.querySelector('#um-font-styles')?.media==='all',{timeout:30000});
+                  const metrics=await page.evaluate(async()=>{
+                    const sample='0123456789 COMMANDERS UNIONS';
+                    const widths={};
+                    const canvas=document.createElement('canvas').getContext('2d');
+                    for(const weight of [500,600,700]){
+                      const loaded=await document.fonts.load(weight+' 48px Teko',sample);
+                      if(!loaded.length)throw Error('Teko not loaded');
+                      canvas.font=weight+' 48px Teko';widths[weight]=canvas.measureText(sample).width;
+                    }
+                    const video=document.querySelector('#heroBackgroundVideo');
+                    if(video.getAttribute('poster')){
+                      const img=new Image();img.src=video.poster;await img.decode();
+                    }
+                    const hero=document.querySelector('#videoHero').getBoundingClientRect();
+                    return {widths,poster:video.getAttribute('poster'),readyState:video.readyState,hero:{width:hero.width,height:hero.height},bodyWidth:document.body.scrollWidth,viewport:innerWidth,localStyle:[...document.styleSheets].some(s=>{try{return [...s.cssRules].some(r=>r.cssText.includes('teko-latin.woff2')&&r.cssText.includes('font-display: block'))}catch{return false}})};
+                  });
+                  const screenshot=await page.screenshot({timeout:15000,animations:'disabled'});
+                  const fraction=litFraction(screenshot);
+                  results[variant]={...metrics,litFraction:fraction,requests:requests.filter(u=>u.includes('teko')||u.includes('fonts.googleapis.com/css2')||u.includes('poster.webp')),errors};
+                  console.log(variant,JSON.stringify(results[variant]));
+                }finally{await ctx.close()}
+              }
+              const {before,after}=results;
+              assert.deepEqual(after.widths,before.widths,'Teko widths changed');
+              assert.deepEqual(after.hero,before.hero,'Hero geometry changed');
+              assert.equal(after.bodyWidth,before.bodyWidth);
+              assert(after.localStyle);
+              assert(after.requests.some(u=>u.includes('/shared/fonts/teko-latin.woff2')));
+              assert(!after.requests.some(u=>u.includes('fonts.googleapis.com/css2')&&u.includes('family=Teko')));
+              assert(after.poster.endsWith(desktop?'index-pc-poster.webp':'index-mob-poster.webp'));
+              assert(after.litFraction>before.litFraction+.05,'Poster not visible while video unavailable');
+              assert(after.errors.every(e=>before.errors.includes(e)),'New JS errors: '+after.errors.filter(e=>!before.errors.includes(e)).join(';'));
+              console.log('INDEX_STARTUP_TEST_OK',process.env.TEST);
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          NODE
+          node startup-check.cjs
