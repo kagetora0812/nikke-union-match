@@ -2,6 +2,9 @@ name: Font loading browser check (review only)
 on:
   push:
     branches: [font-loader-browser-test-20261217]
+concurrency:
+  group: font-loader-review-only
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -78,7 +81,7 @@ jobs:
               data.after[key]=fs.readFileSync(key);
             }
           }
-          const browser = await chromium.launch();
+          let browser;
           async function sample(target, version) {
             const context=await browser.newContext({...options,serviceWorkers:'block'});
             const page=await context.newPage();
@@ -127,6 +130,7 @@ jobs:
             } finally {await context.close()}
           }
           (async()=>{
+            browser=await chromium.launch();
             let failed=false;
             try {
               for(const target of targets) {
