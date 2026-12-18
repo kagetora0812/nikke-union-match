@@ -1334,6 +1334,15 @@
     html.um-top-viewport-pending #videoHero .video-scroll-button {
       visibility: hidden;
     }
+    /* Installed iPad: withhold the TOP picture and text until their viewport agrees. */
+    html.um-tablet-top-viewport-pending #videoHero .hero-background-video {
+      opacity: 0 !important;
+      transition: none !important;
+    }
+    html.um-tablet-top-viewport-pending #videoHero .um-top-rail-stats,
+    html.um-tablet-top-viewport-pending #videoHero .video-scroll-button {
+      visibility: hidden;
+    }
     /* Deliberately NEW scoped class names: old style.css video-hero-stats rules
        are not applied or layered on top of this replacement. */
     #videoHero .um-top-rail-stats {
@@ -1605,6 +1614,17 @@
     (() => {
       const installed = navigator.standalone === true ||
         window.matchMedia('(display-mode: standalone)').matches;
+      const iPad = /iPad/i.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (installed && iPad &&
+          !document.body.classList.contains('register-mode') &&
+          !document.body.classList.contains('manage-mode')) {
+        const root = document.documentElement;
+        root.classList.add('um-tablet-top-viewport-pending');
+        // Bound the initial concealment even on unusual window sizes or script failure.
+        setTimeout(() => root.classList.remove('um-tablet-top-viewport-pending'), 650);
+        return;
+      }
       if (!installed || !/iPhone|iPod/.test(navigator.userAgent) ||
           !window.matchMedia('(max-width: 600px) and (orientation: portrait)').matches ||
           document.body.classList.contains('register-mode') ||
@@ -1731,6 +1751,47 @@
         pending = true;
         requestAnimationFrame(() => { pending = false; update(); });
       };
+      if (document.documentElement.classList.contains('um-tablet-top-viewport-pending')) {
+        const video = document.getElementById('heroBackgroundVideo');
+        if (video) {
+          function settleTabletStartup(root, hero, video, update, viewport, raf, now) {
+            const started = now();
+            let stableSince = started;
+            let previous = '';
+            const check = () => {
+              if (!root.classList.contains('um-tablet-top-viewport-pending')) return;
+              const t = now();
+              const v = viewport();
+              const h = hero.getBoundingClientRect();
+              const b = video.getBoundingClientRect();
+              const signature = [v.width,v.height,v.visibleWidth,v.visibleHeight,v.offsetTop,root.clientHeight,h.top,h.width,h.height,b.top,b.width,b.height].map(n => Math.round(n)).join(',');
+              if (signature !== previous) {
+                previous = signature;
+                stableSince = t;
+              }
+              const aligned = v.height > 0 && h.height > 0 &&
+                Math.abs(v.visibleHeight - v.height) <= 1 &&
+                Math.abs(root.clientHeight - v.height) <= 1 &&
+                Math.abs(h.height - v.height) <= 1 &&
+                Math.abs(b.height - h.height) <= 1;
+              if (aligned && t - started >= 300 && t - stableSince >= 150) {
+                update();
+                root.classList.remove('um-tablet-top-viewport-pending');
+                return;
+              }
+              raf(check);
+            };
+            raf(check);
+          }
+          settleTabletStartup(document.documentElement, hero, video, update, () => ({
+            width: window.innerWidth,
+            height: window.innerHeight,
+            visibleWidth: window.visualViewport?.width ?? window.innerWidth,
+            visibleHeight: window.visualViewport?.height ?? window.innerHeight,
+            offsetTop: window.visualViewport?.offsetTop ?? 0
+          }), cb => requestAnimationFrame(cb), () => performance.now());
+        }
+      }
       requestUpdate();
       window.addEventListener('resize', requestUpdate, { passive: true });
       window.visualViewport?.addEventListener('resize', requestUpdate, { passive: true });
