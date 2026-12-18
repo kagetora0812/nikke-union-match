@@ -29,7 +29,7 @@ body:is(.um-creators-page,.um-union-list-page,.um-guide-page) { padding-bottom:v
 }
 .um-shared-brand img {
   display:block; width:clamp(154px,18vw,238px); max-width:46vw;
-  height:auto; max-height:54px; object-fit:contain; object-position:left center;
+  height:auto; max-height:34px; object-fit:contain; object-position:left center;
   pointer-events:none; transform:none;
 }
 .um-shared-actions { display:flex; align-items:center; justify-content:flex-end; height:100%; gap:0; }
@@ -158,7 +158,7 @@ body.form-keyboard-open .um-index-footer { visibility:hidden!important; pointer-
   .um-shared-header .um-notification-bell { right:66px; }
 }
 @media (max-width:600px) {
-  .um-shared-brand img { width:clamp(90px,27vw,116px); max-width:29vw; max-height:40px; }
+  .um-shared-brand img { width:clamp(90px,27vw,116px); max-width:29vw; max-height:25.5px; }
   .um-shared-menu-toggle { flex-basis:34px; width:34px; height:34px; }
   .um-shared-menu-toggle span { width:24px; }
   .um-shared-header .um-notification-bell { right:58px; }

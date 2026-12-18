@@ -19,7 +19,7 @@
     svg('<circle cx="7.5" cy="12" r="4"/><path d="M11.5 12H21m-4 0v3m3-3v3"/>'),
     svg('<path d="M4 6h16M4 12h16M4 18h16"/>')
   ];
-  const logo = `<img src="${href('assets/union-match-logo-white.png')}" alt="UNION MATCH">`;
+  const logo = `<img src="${href('assets/union-match-logo-white.png?v=20261218-logo-v1')}" alt="UNION MATCH">`;
   const brand = isIndex
     ? `<button id="videoTopSwitch" class="um-shared-brand" type="button" aria-label="動画トップへ戻る" title="TOP">${logo}</button>`
     : `<a class="um-shared-brand" href="${href('index.html#videoHero')}" aria-label="UNION MATCH TOPへ戻る">${logo}</a>`;
