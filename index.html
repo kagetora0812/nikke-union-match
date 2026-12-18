@@ -1645,13 +1645,28 @@
     <video
       id="heroBackgroundVideo"
       class="hero-background-video"
-      autoplay
       muted
       loop
       playsinline
       preload="metadata"
       aria-hidden="true"
     >
+      <script>
+        (() => {
+          const video = document.getElementById("heroBackgroundVideo");
+          const phone = /iPhone|iPod/i.test(navigator.userAgent) ||
+            (/Android/i.test(navigator.userAgent) && /Mobile/i.test(navigator.userAgent));
+          if (!phone) { video.autoplay = true; return; }
+          video.preload = "auto";
+          const start = () => setTimeout(() => {
+            video.muted = true;
+            video.play().catch(() => {});
+          }, 500);
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", start, { once: true });
+          } else { start(); }
+        })();
+      </script>
       <source
         src="./assets/pc.mp4"
         type="video/mp4"
