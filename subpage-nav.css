@@ -1,5 +1,4 @@
 /* Content-specific page invariants. Navigation dimensions and controls live ONLY in shared/navigation.css. */
-html:has(body.um-index-page) { background-color:#000; }
 body.um-index-page:not(.register-mode):not(.manage-mode) { background:#000; }
 body.um-index-page:not(.register-mode):not(.manage-mode) .video-hero { background:#000; }
 @media (min-width:1367px) {
