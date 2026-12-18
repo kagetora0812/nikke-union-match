@@ -1657,14 +1657,49 @@
           const phone = /iPhone|iPod/i.test(navigator.userAgent) ||
             (/Android/i.test(navigator.userAgent) && /Mobile/i.test(navigator.userAgent));
           if (!phone) { video.autoplay = true; return; }
+          // Load the first frame with playback paused; only then hold that frame.
           video.preload = "auto";
-          const start = () => setTimeout(() => {
+          let started = false;
+          let holding = false;
+          let loadTimeout;
+          const start = () => {
+            if (started) return;
+            started = true;
+            clearTimeout(loadTimeout);
+            video.removeEventListener("loadeddata", holdFirstFrame);
+            video.removeEventListener("canplay", holdFirstFrame);
             video.muted = true;
-            video.play().catch(() => {});
-          }, 500);
-          if (document.readyState === "loading") {
-            document.addEventListener("DOMContentLoaded", start, { once: true });
-          } else { start(); }
+            video.autoplay = true;
+            if (video.paused) video.play().catch(() => {});
+          };
+          function holdFirstFrame() {
+            if (started || holding || video.readyState < 2) return;
+            holding = true;
+            clearTimeout(loadTimeout);
+            // If the user already started playback, do not interrupt it.
+            if (!video.paused) { start(); return; }
+            video.pause();
+            const showFrame = () => {
+              if (started) return;
+              // Respect the existing installed-iPhone viewport reveal.
+              if (document.documentElement.classList.contains("um-top-viewport-pending")) {
+                requestAnimationFrame(showFrame);
+                return;
+              }
+              // Let the browser paint the paused video before starting the hold.
+              requestAnimationFrame(() => setTimeout(start, 500));
+            };
+            requestAnimationFrame(showFrame);
+          }
+          video.addEventListener("loadeddata", holdFirstFrame);
+          video.addEventListener("canplay", holdFirstFrame);
+          // Some mobile browsers withhold frame data until playback is requested.
+          // In that case, resume the normal autoplay path instead of staying black.
+          loadTimeout = setTimeout(() => {
+            if (video.readyState >= 2) holdFirstFrame();
+            else start();
+          }, 2500);
+          holdFirstFrame();
         })();
       </script>
       <source
