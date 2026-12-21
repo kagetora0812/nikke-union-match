@@ -57,10 +57,11 @@
     const text = (value + '='.repeat((4 - value.length % 4) % 4)).replace(/-/g, '+').replace(/_/g, '/');
     return Uint8Array.from(atob(text), ch => ch.charCodeAt(0));
   }
-  async function postSettings(subscription, action, notifyX, notifySite) {
-    const response = await fetch(SETTINGS_API, {method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,subscription:subscription.toJSON(),notify_x:notifyX,notify_site:notifySite,notify_expiry:false})});
+  async function postSettings(subscription, action, notifyX, notifySite, notifyXUnion=false) {
+    const response = await fetch(SETTINGS_API, {method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,subscription:subscription.toJSON(),notify_x:notifyX,notify_x_union:notifyXUnion,notify_site:notifySite,notify_expiry:false})});
     let data={}; try {data=await response.json();}catch (_) {}
     if (!response.ok || (action !== 'get' && !data.saved)) throw new Error(data.error || ('HTTP_'+response.status));
+    if (action === 'save' && data.notify_x_union !== notifyXUnion) throw new Error('UNION_SETTINGS_NOT_CONFIRMED');
     return data;
   }
   async function postUnion(subscription, action, extras={}) {
@@ -77,6 +78,7 @@
     dialog.innerHTML=`<div class="um-notification-panel">
       <div class="um-notification-heading"><button type="button" class="um-close" aria-label="閉じる">× 閉じる</button><div class="um-notification-titles"><span class="um-notification-eyebrow">NOTIFICATIONS</span><h2>プッシュ通知設定</h2></div></div>
       <label class="um-row"><span>Xの新着指揮官通知</span><input id="umX" type="checkbox"></label>
+      <label class="um-row"><span>Xの新着ユニオン通知<small>指揮官と両方ONの場合は1通にまとめて通知</small></span><input id="umXUnion" type="checkbox"></label>
       <label class="um-row"><span>サイト登録の新着指揮官通知<small>毎日21:00に通知</small></span><input id="umSite" type="checkbox"></label>
       <label class="um-row"><span>14日間の掲載期限通知<small>期限48時間前に通知</small></span><input id="umExpiry" type="checkbox"></label>
       <div class="um-pass-wrap" hidden><label for="umPass">登録時のPASS（初回連携のみ）</label><input id="umPass" type="password" autocomplete="off" maxlength="8" placeholder="8文字のPASSを入力"><small>初回のみPASS認証で、この端末を登録します。認証後は、この端末からPASS入力なしで登録情報を管理できます。期限通知をOFFにすると、PASS不要の管理機能も解除されます。</small></div>
@@ -90,8 +92,8 @@
             <p>サイトを開いていなくても、スマートフォンやPCで新着募集や掲載期限のお知らせを受け取れる機能です。Discord BOTの導入は不要です。</p>
           </div>
           <div class="um-guide-section">
-            <h3>新着指揮官通知</h3>
-            <p>Xやサイトに掲載された、ユニオンを探している指揮官の新着募集をお知らせします。サイトへの登録不要で、どなたでも無料でご利用いただけます。</p>
+            <h3>新着募集通知</h3>
+            <p>Xやサイトの新着指揮官募集と、Xの新着ユニオン募集をお知らせします。Xの両方の通知をONにすると、同じ取得分を1通にまとめます。サイトへの登録不要で、どなたでも無料でご利用いただけます。</p>
           </div>
           <div class="um-guide-section">
             <h3>掲載期限通知</h3>
@@ -136,7 +138,7 @@
     const passStatus=dialog.querySelector('.um-pass-status');
     const setPassStatus=authorized=>{passStatus.textContent=authorized?'✓ PASS連携済み（PASS入力不要）':'';passStatus.style.display=authorized?'block':'none';};
     let restoreSequence=0;
-    const xToggle=dialog.querySelector('#umX'),siteToggle=dialog.querySelector('#umSite'),expiryToggle=dialog.querySelector('#umExpiry');
+    const xToggle=dialog.querySelector('#umX'),xUnionToggle=dialog.querySelector('#umXUnion'),siteToggle=dialog.querySelector('#umSite'),expiryToggle=dialog.querySelector('#umExpiry');
     const expiryWrap=dialog.querySelector('.um-pass-wrap'),passInput=dialog.querySelector('#umPass');
     const bells=document.querySelectorAll('.um-notification-bell');
     let wasExpiryOn=false;
@@ -165,7 +167,7 @@
           // If a browser silently removes this PushSubscription, do not keep
           // treating a stale PASS session from this device as authorized.
           localStorage.removeItem(TOKEN_KEY);
-          xToggle.checked=false;siteToggle.checked=false;expiryToggle.checked=false;wasExpiryOn=false;serverExpiryOn=false;
+          xToggle.checked=false;xUnionToggle.checked=false;siteToggle.checked=false;expiryToggle.checked=false;wasExpiryOn=false;serverExpiryOn=false;
           syncPass();setBell(false);showNotificationState(false);status.textContent='';return;
         }
         if('Notification' in window && Notification.permission!=='granted'){
@@ -177,7 +179,7 @@
             await postSettings(subscription,'disable',false,false);
             localStorage.removeItem(TOKEN_KEY);
           } catch(error) { console.warn('[UM push] revocation sync pending:',error?.message||error); }
-          xToggle.checked=false;siteToggle.checked=false;expiryToggle.checked=false;wasExpiryOn=false;serverExpiryOn=false;
+          xToggle.checked=false;xUnionToggle.checked=false;siteToggle.checked=false;expiryToggle.checked=false;wasExpiryOn=false;serverExpiryOn=false;
           syncPass();setBell(false);showNotificationState(false);status.textContent='';return;
         }
         const saved=await postSettings(subscription,'get',false,false);
@@ -190,6 +192,7 @@
         // subscription can be active even if the X/site settings say OFF.
         const newsEnabled=saved.enabled===true;
         const xOn=newsEnabled&&saved.notify_x===true;
+        const xUnionOn=newsEnabled&&saved.notify_x_union===true;
         const siteOn=newsEnabled&&saved.notify_site===true;
         const registeredExpiry=saved.enabled===true&&saved.notify_expiry===true;
         let passAuthorized=false;
@@ -209,10 +212,10 @@
         }
         if(sequence!==restoreSequence)return;
         serverExpiryOn=registeredExpiry;
-        xToggle.checked=xOn;siteToggle.checked=siteOn;
+        xToggle.checked=xOn;xUnionToggle.checked=xUnionOn;siteToggle.checked=siteOn;
         expiryToggle.checked=registeredExpiry;wasExpiryOn=passAuthorized;
         syncPass();setPassStatus(passAuthorized);
-        const on=xOn||siteOn||registeredExpiry;
+        const on=xOn||xUnionOn||siteOn||registeredExpiry;
         setBell(Notification.permission==='granted'&&on);
         showNotificationState(on);
         status.textContent=registeredExpiry&&!passAuthorized
@@ -229,7 +232,7 @@
     dialog.addEventListener('click',event=>{if(event.target===dialog)close();});
     save.addEventListener('click',async()=>{
       if(save.disabled)return;
-      const notifyX=xToggle.checked,notifySite=siteToggle.checked,notifyExpiry=expiryToggle.checked;
+      const notifyX=xToggle.checked,notifyXUnion=xUnionToggle.checked,notifySite=siteToggle.checked,notifyExpiry=expiryToggle.checked;
       if(!isSecureContext||!('serviceWorker' in navigator)||!('PushManager' in window)||!('Notification' in window)){status.textContent='お使いの環境では通知を設定できません。ブラウザの通知対応状況をご確認ください。';return;}
       const ios=/iPad|iPhone|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
       if(ios&&!(window.matchMedia?.('(display-mode: standalone)').matches||navigator.standalone===true)){status.textContent='通知を利用するには、UNION MATCHをホーム画面に追加してください。共有メニューから「ホーム画面に追加」を選び、追加したアイコンから通知を設定してください。';return;}
@@ -238,7 +241,7 @@
       try{
         const reg=await navigator.serviceWorker.register(new URL('um-sw.js',base).href,{scope:base.pathname});
         const current=await reg.pushManager.getSubscription();
-        if(!notifyX&&!notifySite&&!notifyExpiry){
+        if(!notifyX&&!notifyXUnion&&!notifySite&&!notifyExpiry){
           if(!current){localStorage.removeItem(TOKEN_KEY);setBell(false);status.textContent='この端末に登録済みの通知はありません。';return;}
           // Always revoke any leftover PASS session, even if the local UI has
           // not yet restored the previous expiry toggle.
@@ -251,8 +254,8 @@
         if(Notification.permission!=='granted'){const permission=await Notification.requestPermission();if(permission!=='granted')throw new Error('通知が許可されませんでした。設定は保存していません。');}
         const subscription=current||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:decodeVapid(PUBLIC_VAPID_KEY)});
         if(serverExpiryOn&&!notifyExpiry){await postUnion(subscription,'revoke');localStorage.removeItem(TOKEN_KEY);wasExpiryOn=false;serverExpiryOn=false;}
-        // Existing settings API handles X/site; it intentionally does not authorize expiry.
-        await postSettings(subscription,'save',notifyX,notifySite);
+        // Existing settings API handles X commander/union and site; it intentionally does not authorize expiry.
+        await postSettings(subscription,'save',notifyX,notifySite,notifyXUnion);
         if(notifyExpiry){
           const token=wasExpiryOn?localStorage.getItem(TOKEN_KEY):freshToken();
           if(!token)throw new Error('認証情報がありません。期限通知をOFFにして、PASSから再設定してください。');
