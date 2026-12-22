@@ -34,7 +34,7 @@ assert.ok(access.length>1000);
 let buttons=["today","yesterday","7d","30d","all"].map(period=>({dataset:{period},setAttribute(k,v){this[k]=v;},addEventListener(k,fn){this[k]=fn;}}));
 const elements=new Map();
 const element=key=>{if(!elements.has(key))elements.set(key,{innerHTML:"",textContent:""});return elements.get(key)};
-const fixture={periods:{"7d":{total:{pv:21,unique:8},top:{pv:12,unique:7},bot:{pv:9,unique:5},market:{pv:0,unique:0}},yesterday:{total:{pv:4,unique:3},market:{pv:null,unique:null}}},daily:[{date:"2026-12-22",pv:3,unique:2}],coverage_start:"2026-12-22"};
+const fixture={periods:{today:{total:{pv:9,unique:6}},yesterday:{total:{pv:4,unique:3},market:{pv:null,unique:null}},"7d":{total:{pv:21,unique:8},top:{pv:12,unique:7},bot:{pv:9,unique:5},market:{pv:0,unique:0}},"30d":{total:{pv:123,unique:98}},all:{total:{pv:10031,unique:1602}}},daily:[{date:"2026-12-22",pv:3,unique:2}],coverage_start:"2026-12-22"};
 let calls=0;
 const ctx=vm.createContext({
   $:element, document:{querySelectorAll:()=>buttons},
@@ -50,9 +50,19 @@ const ctx=vm.createContext({
   assert.match(rows,/access-total-row.*?総合<\/th><td>21<\/td><td>8<\/td>/);
   assert.match(rows,/マーケット<\/th><td>0<\/td><td>0<\/td>/);
   assert.match(element("#accessDailyRows").innerHTML,/12\/22/);
+  const wide=element("#accessWideRows").innerHTML;
+  const totals=wide.match(/<tr class="access-total-row">([\s\S]*?)<\/tr>/)[1];
+  assert.deepEqual([...totals.matchAll(/<td[^>]*>([^<]+)<\/td>/g)].map(m=>m[1]),["9","6","4","3","21","8","123","98","10,031","1,602"]);
+  for(const row of wide.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g))assert.equal((row[1].match(/<td[ >]/g)||[]).length,10);
+  assert.match(wide,/マーケット<\/th><td class="period-start">—<\/td><td>—<\/td>/);
+  const css=fs.readFileSync(path.join(root,"admin/admin-shell.css"),"utf8");
+  assert.match(css,/\.access-overview[^}]*container-type:inline-size/);
+  assert.match(css,/@container\s*\(min-width:1000px\)\s*\{\s*\.access-compact-view\s*\{ display:none; \}\s*\.access-wide-view\s*\{ display:block; \}/);
+
   buttons.find(b=>b.dataset.period==="yesterday").click();
   assert.match(element("#accessPageRows").innerHTML,/マーケット<\/th><td>—<\/td><td>—<\/td>/);
   assert.equal(buttons.find(b=>b.dataset.period==="yesterday")["aria-pressed"],"true");
+  assert.equal(element("#accessWideRows").innerHTML,wide,"wide table does not depend on selected period");
   assert.equal(calls,1,"period changes must not cause additional RPCs");
   for(const id of ["openAccessStatsBtn","openUnionRegistryBtn","openPassReissueBtn","openRecruitmentImageBtn","openXCandidateAdminBtn","openXScheduleBtn","openCreatorAdminBtn","openSystemCheckBtn","menuLogoutBtn"]){
     assert.equal((admin.match(new RegExp('id="'+id+'"','g'))||[]).length,1,id);
@@ -62,5 +72,5 @@ const ctx=vm.createContext({
   assert.doesNotMatch(admin,/id="(?:menuSection|autoLeaveSection|switchToPassReissue|switchToRecruitmentDisplay|accessTodayPv)"/);
   assert.doesNotMatch(admin,/loadBotAccessStats\(|loadBotGuildOverview\(|id="botGuildOverview"/);
   assert.match(admin,/openRecruitmentImageBtn"\)\?\.addEventListener\("click", showRecruitmentImageAdmin\)/);
-  console.log("ADMIN_ACCESS_SELF_TEST_OK: tracker allowlist, dedup, period switching, unavailable counts, nav IDs, merged union/BOT");
+  console.log("ADMIN_ACCESS_SELF_TEST_OK: tracker allowlist, dedup, compact/wide periods, unavailable counts, nav IDs, merged union/BOT");
 })().catch(e=>{console.error(e);process.exitCode=1;});

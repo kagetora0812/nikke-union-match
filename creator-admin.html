@@ -2242,7 +2242,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
 #xFlashAlertCard.x-ai-alert-error #xFlashState{color:#ef7485}
 #xFlashAlertCard.hidden{display:none!important}
 </style>
-<link rel="stylesheet" href="./admin/admin-shell.css?v=20261222-2">
+<link rel="stylesheet" href="./admin/admin-shell.css?v=20261222-3">
 </head>
 
 
@@ -2655,12 +2655,30 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       </div>
 
       <div class="panel access-overview">
+        <div class="access-compact-view">
         <div class="access-period" role="group" aria-label="集計期間"><button type="button" data-period="today" aria-pressed="false">今日</button><button type="button" data-period="yesterday" aria-pressed="false">昨日</button><button type="button" data-period="7d" aria-pressed="true">7日間</button><button type="button" data-period="30d" aria-pressed="false">30日間</button><button type="button" data-period="all" aria-pressed="false">累計</button></div>
         <table class="access-page-table">
           <thead><tr><th scope="col">ページ</th><th scope="col">PV</th><th scope="col">ユニーク</th></tr></thead>
           <tbody id="accessPageRows"><tr><td colspan="3">読み込み中…</td></tr></tbody>
         </table>
+        </div>
+        <div class="access-wide-view">
+          <table class="access-wide-table" aria-label="ページ別アクセス・全期間">
+            <colgroup><col class="access-page-name-col"></colgroup>
+            <colgroup span="2"></colgroup>
+            <colgroup span="2"></colgroup>
+            <colgroup span="2"></colgroup>
+            <colgroup span="2"></colgroup>
+            <colgroup span="2"></colgroup>
+            <thead>
+              <tr><th scope="col" rowspan="2" class="access-page-name">ページ</th><th scope="colgroup" colspan="2">今日</th><th scope="colgroup" colspan="2">昨日</th><th scope="colgroup" colspan="2">7日間</th><th scope="colgroup" colspan="2">30日間</th><th scope="colgroup" colspan="2">累計</th></tr>
+              <tr><th scope="col" class="period-start">PV</th><th scope="col">ユニーク</th><th scope="col" class="period-start">PV</th><th scope="col">ユニーク</th><th scope="col" class="period-start">PV</th><th scope="col">ユニーク</th><th scope="col" class="period-start">PV</th><th scope="col">ユニーク</th><th scope="col" class="period-start">PV</th><th scope="col">ユニーク</th></tr>
+            </thead>
+            <tbody id="accessWideRows"><tr><td colspan="11">読み込み中…</td></tr></tbody>
+          </table>
+        </div>
         <p id="accessCoverageNote" class="access-coverage-note">集計開始前の閲覧は遡及できません。</p>
+        <div class="access-secondary">
         <div class="access-device-panel">
           <div class="access-device-head"><div class="panel-title" style="margin:0">端末別アクセス割合</div>
           <label class="access-device-month-label">月別
@@ -2677,6 +2695,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
           <div id="accessDeviceNote" class="access-device-note">計測開始前の月はデータなし</div>
         </div>
         <div class="access-register-block"><div class="panel-title">BOT・PUSH 登録状況</div><div class="access-register-grid"><div><span>BOT導入</span><strong id="accessBotRegistered">—</strong></div><div><span>BOT PASS連携</span><strong id="accessBotLinked">—</strong></div><div><span>PUSH登録端末</span><strong id="accessPushRegistered">—</strong></div><div><span>PUSH PASS連携</span><strong id="accessPushLinked">—</strong></div></div></div>
+        </div>
         <div class="panel-title access-daily-heading">直近7日・総合</div>
 
         <div style="overflow-x:auto;">
@@ -8303,6 +8322,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       ["market","マーケット"],["chronicle","クロニクル"],["creators","応援クリエイター"],
       ["bot","DISCORD BOT"],["guide","ガイド"]
     ];
+    const accessPeriods = ["today","yesterday","7d","30d","all"];
     let selectedAccessPeriod = "7d";
     let accessPageSnapshot = null;
     let accessLoadSequence = 0;
@@ -8316,6 +8336,17 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       }).join("");
       document.querySelectorAll(".access-period [data-period]").forEach(btn=>btn.setAttribute("aria-pressed",String(btn.dataset.period===selectedAccessPeriod)));
     }
+    function renderAccessWide() {
+      const rows = $("#accessWideRows");
+      if (!rows) return;
+      rows.innerHTML=accessPages.map(([key,label])=>{
+        const numbers=accessPeriods.map(period=>{
+          const item=accessPageSnapshot?.periods?.[period]?.[key];
+          return '<td class="period-start">'+accessDisplayNumber(item?.pv)+'</td><td>'+accessDisplayNumber(item?.unique)+'</td>';
+        }).join("");
+        return '<tr'+(key==="total"?' class="access-total-row"':'')+'><th scope="row">'+label+'</th>'+numbers+'</tr>';
+      }).join("");
+    }
     document.querySelectorAll(".access-period [data-period]").forEach(btn=>btn.addEventListener("click",()=>{
       selectedAccessPeriod=btn.dataset.period;
       renderAccessPeriod();
@@ -8325,6 +8356,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       const seq=++accessLoadSequence;
       accessPageSnapshot=null;
       renderAccessPeriod();
+      renderAccessWide();
       $("#accessDailyRows").innerHTML='<tr><td colspan="3">読み込み中…</td></tr>';
       const token=getToken();
       if(!token){showLogin();return;}
@@ -8335,6 +8367,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
         if(!data?.periods || !Array.isArray(data.daily))throw Error("ACCESS_SCHEMA_INVALID");
         accessPageSnapshot=data;
         renderAccessPeriod();
+        renderAccessWide();
         $("#accessCoverageNote").textContent="追加ページは "+String(data.coverage_start||"2026-12-22")+" 以降の計測。以前の総合は一部未計測。";
         $("#accessDailyRows").innerHTML=data.daily.map(item=>{
           const date=String(item.date||"");

@@ -26,7 +26,7 @@ body { background:var(--bg) !important; color:var(--text); font:14px/1.55 "Noto 
 .admin-nav-toggle,.admin-nav-backdrop { display:none; }
 main.container { width:min(1100px,calc(100% - 40px)); padding:27px 0 48px; }
 body.admin-authenticated main.container { margin:0 0 0 var(--rail); width:calc(100% - var(--rail)); padding:28px clamp(20px,3vw,42px) 64px; max-width:none; }
-main.container > section { min-width:0; max-width:1440px; margin-left:auto; margin-right:auto; }
+main.container > section { min-width:0; max-width:1100px; margin-left:auto; margin-right:auto; }
 .admin-head { margin:0 0 20px; gap:14px; align-items:center; }
 .admin-head h2 { font-size:clamp(21px,2.2vw,28px); font-weight:750; line-height:1.35; letter-spacing:-.035em; }
 .admin-head-actions { gap:8px; }
@@ -65,13 +65,14 @@ label { color:#b7bbc3; font-size:12px; font-weight:600; }
 .creator-gallery-art-help,.creator-extra-link-detected,.creator-gallery-guide-note { color:var(--muted)!important; }
 .creator-card,.union-registry-card { padding:15px!important; }
 .union-registry-card .union-registry-name,.creator-name { color:var(--text); }
-.access-overview { padding:20px; }
+#accessStatsSection { max-width:1280px; }
+.access-overview { padding:20px; container-type:inline-size; }
 .access-period { display:flex; gap:4px; width:fit-content; max-width:100%; border-radius:8px; padding:4px; border:1px solid #303238; background:#111215; }
 .access-period button { appearance:none; border:1px solid transparent; border-radius:5px; padding:7px 15px; min-height:36px; background:transparent; color:var(--muted); white-space:nowrap; font-size:12px; font-weight:600; cursor:pointer; }
 .access-period button[aria-pressed="true"] { background:#303239; color:#f9fafb; border-color:#42454d; }
 .access-period button:hover:not([aria-pressed="true"]) { background:#212329; color:#eef0f3; }
-.access-page-table,.access-daily-table { width:100%; border-collapse:collapse; font-size:13px; margin-top:14px; table-layout:fixed; }
-.access-page-table th,.access-page-table td,.access-daily-table th,.access-daily-table td { padding:12px 13px; text-align:right; border-bottom:1px solid var(--line); }
+.access-page-table,.access-daily-table,.access-wide-table { width:100%; border-collapse:collapse; font-size:13px; margin-top:14px; table-layout:fixed; }
+.access-page-table th,.access-page-table td,.access-daily-table th,.access-daily-table td { padding:11px 13px; text-align:right; border-bottom:1px solid var(--line); }
 .access-page-table th:first-child,.access-daily-table th:first-child,.access-daily-table td:first-child { text-align:left; width:52%; overflow-wrap:anywhere; }
 .access-page-table thead th,.access-daily-table thead th { color:var(--muted); font-size:11px; font-weight:600; }
 .access-page-table tbody th { font-weight:500; color:#e0e2e6; }
@@ -150,7 +151,42 @@ label { color:#b7bbc3; font-size:12px; font-weight:600; }
 .union-bot-flag.problem { color:#e7a0a7; border-color:#67424a; }
 .union-bot-unlinked { font-size:12px; }
 .union-registry-panel .bot-exit-details { border:0!important; padding:0!important; background:transparent!important; }
+#unionRegistrySection { container-type:inline-size; }
+@container(max-width:790px) {
+  .union-registry-card { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .union-bot-details { border-left:0; border-top:1px solid var(--line); padding:10px 0 0; }
+}
 @media(max-width:850px) {
   .union-registry-card { grid-template-columns:minmax(0,1fr); gap:10px; }
   .union-bot-details { border-left:0; border-top:1px solid var(--line); padding:10px 0 0; }
+}
+
+/* Automatically compare all five periods when the actual panel fits them.
+   Compact view remains the accessible default (also for older browsers). */
+.access-wide-view { display:none; }
+.access-wide-table { margin-top:0; }
+.access-wide-table .access-page-name-col { width:18%; }
+.access-wide-table th,.access-wide-table td {
+  padding:10px 8px; border-bottom:1px solid var(--line); text-align:right;
+  font-variant-numeric:tabular-nums; white-space:nowrap;
+}
+.access-wide-table thead th { color:var(--muted); font-size:11px; font-weight:600; }
+.access-wide-table thead tr:first-child th { text-align:center; padding-top:8px; padding-bottom:8px; border-bottom:0; font-size:12px; color:var(--text); }
+.access-wide-table thead tr:first-child th.access-page-name { text-align:left; vertical-align:middle; border-bottom:1px solid var(--line); color:var(--muted); }
+.access-wide-table thead tr:first-child th:not(.access-page-name) { border-left:1px solid var(--line); }
+.access-wide-table th.period-start,.access-wide-table td.period-start { border-left:1px solid var(--line); }
+.access-wide-table tbody th { text-align:left; font-weight:500; color:#e0e2e6; white-space:normal; }
+.access-wide-table tbody td { color:#e3e5e8; font-weight:600; }
+.access-wide-table .access-total-row th,.access-wide-table .access-total-row td { font-size:13px; }
+.access-wide-table tbody tr:last-child th,.access-wide-table tbody tr:last-child td { border-bottom:0; }
+@container (min-width:1000px) {
+  .access-compact-view { display:none; }
+  .access-wide-view { display:block; }
+  .access-secondary { margin-top:22px; padding:18px 0; display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:22px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .access-secondary .access-device-panel { margin:0; padding:0!important; border:0!important; min-width:0; }
+  .access-secondary .access-register-block { border:none; border-left:1px solid var(--line); padding:0 0 0 22px; min-width:0; }
+  .access-secondary .access-register-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .access-secondary .access-register-grid strong { font-size:20px; }
+  .access-secondary .access-device-legend { justify-content:flex-start; gap:8px 15px; }
+  .access-daily-table { max-width:760px; }
 }
