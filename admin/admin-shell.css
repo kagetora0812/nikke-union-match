@@ -34,7 +34,7 @@ h1 { font-size:26px; }
 h2 { font-size:22px; }
 .panel-title { font-size:15px; font-weight:700; margin-bottom:14px; }
 .lead { color:var(--muted); font-size:12px; line-height:1.6; margin:0 0 14px; }
-.panel,.system-check-group,.bot-guild-overview,.x-phase-chart-card,.api-budget-card,.access-device-panel,.x-schedule-stat,.recruitment-image-preview-box,.recruitment-editor-controls,.icon-crop-editor,.template-box,.union-registry-card,.ending-union-card,.creator-card,.x-candidate-card,.bot-exit-details,.bot-guild-row {
+.panel,.system-check-group,.x-phase-chart-card,.api-budget-card,.access-device-panel,.x-schedule-stat,.recruitment-image-preview-box,.recruitment-editor-controls,.icon-crop-editor,.template-box,.union-registry-card,.ending-union-card,.creator-card,.x-candidate-card,.bot-exit-details {
   background:var(--panel)!important; border-color:var(--line)!important; border-radius:9px; box-shadow:none!important;
 }
 .panel { padding:20px; margin-top:14px; }
@@ -65,14 +65,6 @@ label { color:#b7bbc3; font-size:12px; font-weight:600; }
 .creator-gallery-art-help,.creator-extra-link-detected,.creator-gallery-guide-note { color:var(--muted)!important; }
 .creator-card,.union-registry-card { padding:15px!important; }
 .union-registry-card .union-registry-name,.creator-name { color:var(--text); }
-.bot-guild-overview { margin-top:18px!important; }
-.bot-guild-row { min-height:46px; }
-.bot-guild-flag { border-color:#40434a!important; background:transparent!important; }
-.bot-guild-flag.on { color:#e1e4e9; }
-.bot-guild-flag.off { color:#9298a3; }
-.bot-guild-flag.unknown { color:#e2ba82; }
-.bot-guild-flag.problem { color:#e7a0a7; border-color:#67424a!important; }
-.bot-guild-note { color:var(--muted)!important; }
 .access-overview { padding:20px; }
 .access-period { display:flex; gap:4px; width:fit-content; max-width:100%; border-radius:8px; padding:4px; border:1px solid #303238; background:#111215; }
 .access-period button { appearance:none; border:1px solid transparent; border-radius:5px; padding:7px 15px; min-height:36px; background:transparent; color:var(--muted); white-space:nowrap; font-size:12px; font-weight:600; cursor:pointer; }
@@ -130,3 +122,35 @@ label { color:#b7bbc3; font-size:12px; font-weight:600; }
   .x-candidate-text { font-size:12px; }
 }
 @media(prefers-reduced-motion:reduce) { .admin-sidebar { transition:none!important; } }
+
+/* One registration card with its own BOT connection, no duplicate BOT list. */
+.union-registry-panel > label { display:block; max-width:280px; }
+.union-registry-panel > label select { width:100%; margin-top:5px; }
+.union-registry-card {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);
+  align-items:center; gap:16px; min-height:0; border:1px solid var(--line);
+}
+.union-registry-main { min-width:0; }
+.union-registry-heading { display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; }
+.union-registry-name { font-size:16px; font-weight:750; overflow-wrap:anywhere; }
+.union-registry-rank { color:var(--muted); font-size:12px; }
+.union-registry-badge { border:1px solid #45484e; color:#d9dce0; border-radius:4px; padding:2px 6px; font-size:10px; font-weight:600; white-space:nowrap; }
+.union-registry-badge.listing-only { color:var(--muted); }
+.union-registry-meta { display:grid; gap:3px; color:var(--muted); font-size:11px; margin-top:8px; }
+.union-registry-countdown { color:var(--text); font-size:11px; font-variant-numeric:tabular-nums; white-space:nowrap; margin-left:5px; }
+.union-registry-url { font-size:11px; color:#c0c4cb; overflow-wrap:anywhere; margin-top:5px; }
+.union-bot-details { min-width:0; display:grid; gap:10px; border-left:1px solid var(--line); padding-left:16px; }
+.union-bot-entry { display:grid; justify-items:start; gap:6px; min-width:0; }
+.union-bot-entry + .union-bot-entry { padding-top:10px; border-top:1px solid var(--line); }
+.union-bot-guild { color:var(--muted); font-size:11px; overflow-wrap:anywhere; }
+.union-bot-flags { display:flex; flex-wrap:wrap; gap:5px; }
+.union-bot-flag { font-size:11px; font-weight:650; line-height:1.4; padding:4px 7px; border:1px solid #40434a; border-radius:5px; color:#e1e4e9; overflow-wrap:anywhere; max-width:100%; }
+.union-bot-flag.off,.union-bot-unlinked { color:#9298a3; }
+.union-bot-flag.unknown,.union-bot-unlinked.unknown { color:#e2ba82; }
+.union-bot-flag.problem { color:#e7a0a7; border-color:#67424a; }
+.union-bot-unlinked { font-size:12px; }
+.union-registry-panel .bot-exit-details { border:0!important; padding:0!important; background:transparent!important; }
+@media(max-width:850px) {
+  .union-registry-card { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .union-bot-details { border-left:0; border-top:1px solid var(--line); padding:10px 0 0; }
+}

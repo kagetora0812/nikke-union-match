@@ -461,138 +461,6 @@
       margin-top: 14px;
     }
 
-    .union-registry-card {
-      min-height: 132px;
-      padding: 16px;
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(240px, 300px) auto;
-      grid-template-areas: "main status badge";
-      align-items: center;
-      gap: 18px;
-      border: 1px solid var(--line);
-      background: rgba(20,22,25, .90);
-    }
-
-    .union-registry-main {
-      grid-area: main;
-      min-width: 0;
-    }
-
-    .union-registry-name {
-      font-size: 19px;
-      font-weight: 900;
-      word-break: break-word;
-    }
-
-    .union-registry-rank {
-      margin-top: 6px;
-      color: #c8cacd;
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    .union-registry-status-panel {
-      grid-area: status;
-      display: grid;
-      grid-template-columns: repeat(3, minmax(64px, 1fr));
-      gap: 8px;
-      min-width: 240px;
-      padding: 10px 12px;
-      border-left: 1px solid rgba(255, 255, 255, .08);
-      border-right: 1px solid rgba(255, 255, 255, .08);
-      background: rgba(11,13,16, .34);
-    }
-
-    .union-registry-status-item {
-      min-width: 0;
-      text-align: center;
-    }
-
-    .union-registry-status-label {
-      color: var(--muted);
-      font-size: 9px;
-      font-weight: 900;
-      letter-spacing: .04em;
-      white-space: nowrap;
-    }
-
-    .union-registry-status-mark {
-      min-height: 24px;
-      margin-top: 5px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #596473;
-      font-size: 18px;
-      font-weight: 900;
-      line-height: 1;
-    }
-
-    .union-registry-status-mark.is-on {
-      color: var(--green);
-      text-shadow: 0 0 12px rgba(143, 240, 189, .16);
-    }
-
-    .union-registry-status-mark.is-unknown {
-      color: #ffc36d;
-      font-size: 14px;
-    }
-
-    .union-registry-badge {
-      grid-area: badge;
-      align-self: start;
-      flex: 0 0 auto;
-      padding: 5px 9px;
-      border: 1px solid rgba(143, 240, 189, .38);
-      color: var(--green);
-      background: rgba(143, 240, 189, .07);
-      font-size: 10px;
-      font-weight: 900;
-      white-space: nowrap;
-    }
-
-    .union-registry-badge.listing-only {
-      border-color: rgba(255, 177, 92, .45);
-      color: #ffc36d;
-      background: rgba(255, 177, 92, .07);
-    }
-
-    .union-registry-meta {
-      margin-top: 10px;
-      color: var(--muted);
-      font-size: 11px;
-      line-height: 1.7;
-    }
-
-    .union-registry-url {
-      margin-top: 8px;
-      color: #e3e5e8;
-      font-size: 11px;
-      word-break: break-all;
-    }
-
-    @media screen and (max-width: 760px) {
-      .union-registry-card {
-        min-height: 0;
-        grid-template-columns: minmax(0, 1fr) auto;
-        grid-template-areas:
-          "main badge"
-          "status status";
-        align-items: start;
-        gap: 12px;
-      }
-
-      .union-registry-status-panel {
-        width: 100%;
-        min-width: 0;
-        padding: 10px 0 0;
-        border-left: 0;
-        border-right: 0;
-        border-top: 1px solid rgba(255, 255, 255, .08);
-        background: transparent;
-      }
-    }
-
     /* ========================================
        ログイン
     ======================================== */
@@ -2041,17 +1909,6 @@
     .union-registry-card,.ending-union-card,.creator-card,.x-candidate-card{padding:13px;min-height:0}
     .x-candidate-text{background:#181a1d;line-height:1.55}
     .empty{padding:18px}
-    .bot-guild-overview{margin:14px 0;padding:13px}
-    .bot-guild-top{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:9px}
-    .bot-guild-top strong{font-size:14px}.bot-guild-top span{font-size:11px;color:#bfc1c4}
-    .bot-guild-rows{display:grid;gap:6px}
-    .bot-guild-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px;background:#181a1d;border:1px solid #32383f;border-radius:6px;padding:10px 12px}
-    .bot-guild-info{display:flex;flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:5px 12px;min-width:0}.bot-guild-info strong{font-size:12px;white-space:nowrap}.bot-guild-info small{font-size:10px;color:#b1b3b6;white-space:nowrap}
-    .bot-guild-flags{display:flex;flex-wrap:wrap;gap:6px}
-    .bot-guild-flag{padding:4px 6px;border:1px solid #32383f;border-radius:5px;font-size:10px;font-weight:750}
-    .bot-guild-row.has-delivery-error{border-color:#8d444b}
-    .bot-guild-flag.on{border-color:#258B6C;color:#36D4A0}.bot-guild-flag.off{color:#b0b2b5}.bot-guild-flag.unknown{color:#FFD18B}.bot-guild-flag.problem{border-color:#e0525d;color:#ff8b92}
-    .bot-guild-note{font-size:10px;color:#aaacaf;margin:9px 0 0;line-height:1.5}
     .bot-exit-details{border:1px solid #32383f;border-radius:8px;background:#15171a;padding:0 12px 12px}
     .bot-exit-details>summary{padding:12px 0;cursor:pointer;font-size:13px;font-weight:800;color:#e1e3e6}
     .ai-monitor-panel{background:#15171a}
@@ -2068,7 +1925,6 @@
 
       .panel{padding:12px}
       .admin-head{gap:10px}.admin-head-actions .btn{flex:1}
-      .bot-guild-row{align-items:center;flex-direction:row;gap:6px 10px}.bot-guild-info{gap:4px 8px}.bot-guild-flags{margin-left:auto}
       .system-check-columns{grid-template-columns:1fr}
       .ai-model-row{grid-template-columns:minmax(0,1fr) auto;gap:6px}
       .ai-model-outcome{justify-content:flex-end;text-align:right;gap:5px}
@@ -2156,7 +2012,7 @@ h1 {font-size:clamp(27px,4vw,37px)} h2 {font-size:clamp(21px,3vw,28px)} h3 {font
 .admin-head-actions { gap:7px; }
 .lead {margin:7px 0 0;line-height:1.5;font-size:12px;color:#A5ABB5}
 .section {margin-top:16px}
-.panel,.system-check-group,.bot-guild-overview,.x-phase-chart-card,.api-budget-card,.access-device-panel,.x-schedule-stat,.recruitment-image-preview-box,.recruitment-editor-controls,.icon-crop-editor,.template-box,.union-registry-card,.ending-union-card,.creator-card,.x-candidate-card,.bot-exit-details,.bot-guild-row {
+.panel,.system-check-group,.x-phase-chart-card,.api-budget-card,.access-device-panel,.x-schedule-stat,.recruitment-image-preview-box,.recruitment-editor-controls,.icon-crop-editor,.template-box,.union-registry-card,.ending-union-card,.creator-card,.x-candidate-card,.bot-exit-details {
   background:#15171a !important; border-color:#33383e !important; box-shadow:none !important;
 }
 .panel { margin-top:10px; padding:15px; }
@@ -2217,15 +2073,6 @@ label {font-size:11px;color:#B2B8C0}
 .bot-exit-details .union-registry-summary {padding:8px 11px;margin-top:8px;font-size:11px;background:#16181b !important;border-color:#393b3e !important;color:#d1d3d6 !important;}
 .bot-exit-details,.system-check-breakdown {border:1px solid #33383e; border-radius:5px; background:#15171a !important;padding:10px 12px; margin-top:12px;}
 .bot-exit-details>summary,.system-check-breakdown>summary {font-size:13px;font-weight:800;color:#f2f4f7;cursor:pointer}
-.bot-guild-overview {margin-top:8px !important}
-.bot-guild-row {padding:9px 11px !important;min-height:40px;gap:7px 14px}
-.bot-guild-flags{margin-left:auto;justify-content:flex-end;flex-shrink:0}
-/* BOT管理の残り時間。PCは1行の右端、スマホだけ2段目の右端。 */
-.bot-guild-row.has-countdown{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;column-gap:12px;row-gap:6px;flex-wrap:nowrap}
-.bot-guild-row.has-countdown .bot-guild-info{grid-column:1;min-width:0}
-.bot-guild-row.has-countdown .bot-guild-flags{grid-column:2;max-width:100%;margin-left:0;justify-content:flex-end}
-.bot-guild-countdown{grid-column:3;font-size:11px;font-weight:800;color:#FFFFFF;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.bot-guild-note {font-size:10px !important;line-height:1.4}
 .system-check-summary {padding:11px 13px;margin-top:8px;background:#16181b !important;border:1px solid #393b3e !important;}
 .system-check-overall {font-size:15px}
 .system-check-columns {gap:9px;margin-top:9px}
@@ -2282,16 +2129,6 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
    flex:0 0 auto; width:auto; min-height:35px; padding:7px 11px; font-size:11px;
  }
  .lead {font-size:11px;line-height:1.55}
- .bot-guild-row{align-items:flex-start;gap:7px !important}
- .bot-guild-info{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:4px 8px}
- .bot-guild-info strong{font-size:12px;white-space:normal;overflow-wrap:anywhere}
- .bot-guild-info small{white-space:normal;overflow-wrap:anywhere;font-size:10px}
- .bot-guild-flags{width:100%;margin-left:0;justify-content:flex-start;gap:5px}
- .bot-guild-flag{font-size:10px;line-height:1.35}
- .bot-guild-row.has-countdown{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;gap:7px 6px !important}
- .bot-guild-row.has-countdown .bot-guild-info{grid-column:1/-1;grid-row:1;flex:initial}
- .bot-guild-row.has-countdown .bot-guild-flags{grid-column:1;grid-row:2;width:auto;min-width:0;margin-left:0;justify-content:flex-start;flex-wrap:wrap}
- .bot-guild-row.has-countdown .bot-guild-countdown{grid-column:2;grid-row:2;font-size:10px}
  /* On phones, each active auto-leave row is ALWAYS exactly two lines. */
  .bot-exit-details .ending-union-card.compact-exit-row {
    display:grid; grid-template-columns:minmax(0,1fr) auto;
@@ -2405,7 +2242,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
 #xFlashAlertCard.x-ai-alert-error #xFlashState{color:#ef7485}
 #xFlashAlertCard.hidden{display:none!important}
 </style>
-<link rel="stylesheet" href="./admin/admin-shell.css?v=20261222-1">
+<link rel="stylesheet" href="./admin/admin-shell.css?v=20261222-2">
 </head>
 
 
@@ -3301,16 +3138,19 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
 
       
 
-      <div class="panel"><div class="panel-title">ユニオン登録情報</div>
+      <div class="panel union-registry-panel">
 
         <label>
           表示区分
           <select id="unionRegistryView">
             <option value="open">募集中</option>
             <option value="listing_only">掲載のみ</option>
+            <option value="bot">BOT</option>
+            <option value="exit">退出</option>
           </select>
         </label>
 
+        <div id="unionRegistryMemberView">
         <div
           id="unionRegistrySummary"
           class="union-registry-summary"
@@ -3335,20 +3175,13 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
           class="message error hidden"
         ></div>
 
+        </div>
+        <div id="unionRegistryExitView" class="hidden">
+          <div id="autoLeaveSummary" class="union-registry-summary">読み込み前</div>
+          <div id="autoLeaveList" class="ending-union-list bot-exit-details"></div>
+          <div id="autoLeaveMessage" class="message error hidden"></div>
+        </div>
       </div>
-
-    
-      <div class="bot-guild-overview panel" id="botGuildOverview">
-        <div class="bot-guild-top"><strong>導入先のBOT連携</strong><span id="botGuildOverviewSummary">未取得</span></div>
-        <div id="botGuildOverviewRows" class="bot-guild-rows"><div class="empty">読み込み前</div></div>
-        <p class="bot-guild-note">登録済み・退出対象外。配信エラーは直近24時間。</p>
-      </div>
-      <details class="bot-exit-details" open><summary>自動退出カウント・退出履歴</summary>
-      <div id="autoLeaveSummary" class="union-registry-summary">読み込み前</div>
-      <div id="autoLeaveList" class="ending-union-list"></div>
-      <div id="autoLeaveMessage" class="message error hidden"></div>
-      
-      </details>
     </section>
 
 
@@ -3917,6 +3750,8 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
     let recruitGalleryPreparation = null;
     let unionRegistryItems = [];
     let unionRegistryBotStatusAvailable = false;
+    let unionRegistryBotSummary = "";
+    let unionRegistryLoaded = false;
     let passReissueTargets = [];
     let xCandidateItems = [];
     let lastSystemCheckResult = null;
@@ -5164,140 +4999,160 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
     }
 
 
-    function renderUnionRegistry() {
+    function buildUnionBotIndex(statusResult, deliveryResult, notificationResult, leaveResult) {
+      const available = !statusResult.error && Array.isArray(statusResult.data);
+      const deliveryAvailable = !deliveryResult.error && Array.isArray(deliveryResult.data);
+      const notificationAvailable = !notificationResult.error && Array.isArray(notificationResult.data);
+      const snapshotAvailable = !leaveResult.error && !!leaveResult.data?.snapshot
+        && Number.isFinite(Date.parse(leaveResult.data.updated_at));
+      const exitIds = new Set();
+      if (snapshotAvailable) {
+        for (const [id, entry] of Object.entries(leaveResult.data.snapshot)) {
+          if (/^\d{15,22}$/.test(id) && entry && AUTO_LEAVE_REASONS[entry.reason]) exitIds.add(id);
+        }
+      }
+      const byGuild = rows => {
+        const index = new Map();
+        for (const row of rows || []) {
+          const id = String(row.guild_id || "");
+          if (id && !index.has(id)) index.set(id, row);
+        }
+        return index;
+      };
+      const errors = byGuild(deliveryAvailable ? deliveryResult.data : []);
+      const notifications = byGuild(notificationAvailable ? notificationResult.data : []);
+      const byIdentity = new Map();
+      if (available) {
+        for (const row of statusResult.data) {
+          const identity = String(row.union_identity_id || "").trim();
+          const guild = String(row.guild_id || "").trim();
+          if (!identity || !guild) continue;
+          if (!byIdentity.has(identity)) byIdentity.set(identity, new Map());
+          const notification = notifications.get(guild);
+          byIdentity.get(identity).set(guild, {
+            ...row,
+            guild_id: guild,
+            commanderNotification: notificationAvailable && notification ? notification.commander_notification_enabled : null,
+            unionNotification: notificationAvailable && notification ? notification.union_notification_enabled : null,
+            delivery: errors.get(guild) || null,
+            deliveryAvailable,
+            exitTarget: snapshotAvailable ? exitIds.has(guild) : null
+          });
+        }
+      }
+      return { available, notificationAvailable, snapshotAvailable, byIdentity };
+    }
 
+    function getUnionBotRows(item) {
+      return Array.isArray(item._botStatuses) ? item._botStatuses : [];
+    }
+
+    function unionBotFlag(label, enabled) {
+      const state = enabled === true ? "on" : enabled === false ? "off" : "unknown";
+      const text = enabled === true ? "ON" : enabled === false ? "OFF" : "未確認";
+      return `<span class="union-bot-flag ${state}">${escapeHtml(label)} ${text}</span>`;
+    }
+
+    function renderUnionBotDetails(item) {
+      if (!unionRegistryBotStatusAvailable) {
+        return '<div class="union-bot-unlinked unknown">BOT情報 未取得</div>';
+      }
+      const rows = getUnionBotRows(item);
+      if (!rows.length) return '<div class="union-bot-unlinked">BOT未連携</div>';
+      return rows.map(row => {
+        const delivery = row.delivery;
+        const detail = delivery ? (/missing access/i.test(String(delivery.error_message || ""))
+          ? "Missing Access" : String(delivery.error_message || "配信失敗")) : "";
+        const lastAt = Date.parse(delivery?.last_error_at || "");
+        const title = Number.isFinite(lastAt)
+          ? "最終発生: " + new Date(lastAt).toLocaleString("ja-JP", {timeZone:"Asia/Tokyo"}) + " JST" : "";
+        return `<div class="union-bot-entry">
+          <div class="union-bot-guild">Guild ${escapeHtml(row.guild_id)}</div>
+          <div class="union-bot-flags">
+            ${unionBotFlag("PASS", row.pass_linked)}
+            ${unionBotFlag("X", row.x_recruitment_enabled)}
+            ${unionBotFlag("ログイン", row.morning_login_enabled)}
+            ${unionBotFlag("指揮官通知", row.commanderNotification)}
+            ${unionBotFlag("ユニオン通知", row.unionNotification)}
+          </div>
+          ${row.exitTarget === true ? '<span class="union-bot-flag problem">退出対象</span>' : ""}
+          ${delivery ? `<span class="union-bot-flag problem" title="${escapeHtml(title)}">管理通知エラー：${escapeHtml(detail)}</span>`
+            : !row.deliveryAvailable ? '<span class="union-bot-flag unknown">配信状況 未確認</span>' : ""}
+        </div>`;
+      }).join("");
+    }
+
+    function renderUnionRegistry() {
       const list = $("#unionRegistryList");
       const empty = $("#unionRegistryEmpty");
       const summary = $("#unionRegistrySummary");
       const view = $("#unionRegistryView")?.value || "open";
+      if (!list || !empty || !summary) return;
+      $("#unionRegistryMemberView")?.classList.toggle("hidden", view === "exit");
+      $("#unionRegistryExitView")?.classList.toggle("hidden", view !== "exit");
+      if (view === "exit" || !unionRegistryLoaded) return;
 
-      if (!list || !empty || !summary) {
-        return;
-      }
-
-      const openItems = unionRegistryItems.filter(
-        item => getUnionRegistryKind(item) === "open"
-      );
-
-      const listingOnlyItems = unionRegistryItems.filter(
-        item => getUnionRegistryKind(item) === "listing_only"
-      );
-
-      const displayItems =
-        view === "listing_only"
-          ? listingOnlyItems
-          : openItems;
-
-      summary.textContent =
-        `現在利用中 ${unionRegistryItems.length}件　｜　募集中 ${openItems.length}件　｜　掲載のみ ${listingOnlyItems.length}件`;
+      const openItems = unionRegistryItems.filter(item => getUnionRegistryKind(item) === "open");
+      const listingOnlyItems = unionRegistryItems.filter(item => getUnionRegistryKind(item) === "listing_only");
+      // BOT tab matches the existing registered / non-exit-target BOT overview.
+      // The other tabs still show every registered union, including BOT users.
+      const botItems = unionRegistryItems.filter(item =>
+        getUnionBotRows(item).some(row => row.exitTarget !== true));
+      const displayItems = view === "bot" ? botItems
+        : view === "listing_only" ? listingOnlyItems : openItems;
+      summary.textContent = `利用中 ${unionRegistryItems.length}件　｜　募集中 ${openItems.length}件　｜　掲載のみ ${listingOnlyItems.length}件　｜　BOT ${unionRegistryBotStatusAvailable ? botItems.length + "件" : "未確認"}${view === "bot" ? unionRegistryBotSummary : ""}`;
 
       list.innerHTML = "";
-
       if (!displayItems.length) {
-        empty.textContent =
-          view === "listing_only"
-            ? "現在、掲載のみのユニオン会員はいません。"
-            : "現在募集中のユニオン会員はいません。";
+        empty.textContent = view === "bot" && !unionRegistryBotStatusAvailable
+          ? "BOT連携情報を取得できませんでした。"
+          : view === "bot" ? "BOT導入ユニオンはありません。"
+          : view === "listing_only" ? "掲載のみのユニオンはありません。" : "募集中のユニオンはありません。";
         empty.classList.remove("hidden");
         return;
       }
-
       empty.classList.add("hidden");
-
-      const statusMark = active => {
-        if (!unionRegistryBotStatusAvailable) {
-          return '<span class="union-registry-status-mark is-unknown">?</span>';
-        }
-
-        return active
-          ? '<span class="union-registry-status-mark is-on">✓</span>'
-          : '<span class="union-registry-status-mark">—</span>';
-      };
-
       list.innerHTML = displayItems.map(item => {
-        const kind = getUnionRegistryKind(item);
-        const listingOnly = kind === "listing_only";
+        const listingOnly = getUnionRegistryKind(item) === "listing_only";
         const created = formatAdminDate(item.created_at);
         const memberExpiry = formatAdminDate(item.expires_at);
-        const recruitmentExpiry =
-          item._recruitment?.expires_at
-            ? formatAdminDate(item._recruitment.expires_at)
-            : "";
-        const url =
-          String(item._recruitment?.x_url || "").trim();
-
-        const botStatus = item._botStatus || null;
-
-        // BOT利用判定は「初回ユニオンPASS連携済み」だけで判定する。
-        // PASS成功時に紐づいたDiscordサーバーの設定を以後そのまま参照する。
-        const passLinked =
-          botStatus?.pass_linked === true;
-
-        const botEnabled =
-          passLinked;
-
-        const xEnabled =
-          passLinked
-          && botStatus?.x_recruitment_enabled === true;
-
-        const loginEnabled =
-          passLinked
-          && botStatus?.morning_login_enabled === true;
-
+        const expiryMs = Date.parse(item.expires_at || "");
+        const recruitmentExpiry = item._recruitment?.expires_at ? formatAdminDate(item._recruitment.expires_at) : "";
+        const url = String(item._recruitment?.x_url || "").trim();
         return `
           <article class="union-registry-card">
             <div class="union-registry-main">
-              <div class="union-registry-name">
-                ${escapeHtml(item.union_name || "--")}
-              </div>
-              <div class="union-registry-rank">
-                ${escapeHtml(item.union_rank || "--")}
+              <div class="union-registry-heading">
+                <strong class="union-registry-name">${escapeHtml(item.union_name || "--")}</strong>
+                <span class="union-registry-rank">${escapeHtml(item.union_rank || "--")}</span>
+                <span class="union-registry-badge${listingOnly ? " listing-only" : ""}">${listingOnly ? "掲載のみ" : "募集中"}</span>
               </div>
               <div class="union-registry-meta">
-                会員登録：${escapeHtml(created)}<br>
-                次回利用確認期限：${escapeHtml(memberExpiry)}
-                ${
-                  !listingOnly && recruitmentExpiry
-                    ? `<br>募集掲載期限：${escapeHtml(recruitmentExpiry)}`
-                    : ""
-                }
+                <span>会員登録：${escapeHtml(created)}</span>
+                <span>次回利用確認：${escapeHtml(memberExpiry)} ${Number.isFinite(expiryMs)
+                  ? `<strong class="union-registry-countdown" data-auto-countdown-target="${expiryMs}" data-auto-countdown-kind="registration">${escapeHtml(formatAdminCountdown(expiryMs,"registration"))}</strong>` : ""}</span>
+                ${!listingOnly && recruitmentExpiry ? `<span>募集掲載期限：${escapeHtml(recruitmentExpiry)}</span>` : ""}
               </div>
-              ${
-                !listingOnly && url
-                  ? `<div class="union-registry-url">募集記事：${escapeHtml(url)}</div>`
-                  : ""
-              }
+              ${!listingOnly && url ? `<div class="union-registry-url">募集記事：${escapeHtml(url)}</div>` : ""}
             </div>
-
-            <div class="union-registry-status-panel" aria-label="BOT利用状況">
-              <div class="union-registry-status-item">
-                <div class="union-registry-status-label">BOT</div>
-                ${statusMark(botEnabled)}
-              </div>
-              <div class="union-registry-status-item">
-                <div class="union-registry-status-label">X配信</div>
-                ${statusMark(xEnabled)}
-              </div>
-              <div class="union-registry-status-item">
-                <div class="union-registry-status-label">ログイン</div>
-                ${statusMark(loginEnabled)}
-              </div>
+            <div class="union-bot-details" aria-label="BOT連携状況">
+              ${renderUnionBotDetails(item)}
             </div>
-
-            <div class="union-registry-badge${listingOnly ? " listing-only" : ""}">
-              ${listingOnly ? "掲載のみ" : "募集中"}
-            </div>
-          </article>
-        `;
+          </article>`;
       }).join("");
-
     }
 
 
-    async function loadUnionRegistry() {
+    async function loadUnionRegistry(leavePromise) {
 
       const errorBox = $("#unionRegistryError");
       const summary = $("#unionRegistrySummary");
+      unionRegistryLoaded = false;
+      unionRegistryBotStatusAvailable = false;
+      unionRegistryBotSummary = "";
+      unionRegistryItems = [];
+      $("#unionRegistryList")?.replaceChildren();
+      $("#unionRegistryEmpty")?.classList.add("hidden");
 
       if (errorBox) {
         errorBox.classList.add("hidden");
@@ -5444,45 +5299,27 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
         }
       }
 
-      // BOT利用状況は管理トークン必須のRPC経由で取得する。
-      // 公開ANONキーからdiscord_guild_settingsを直接読まない。
-      unionRegistryBotStatusAvailable = false;
-
-      const botStatusResult =
-        await sb.rpc(
-          "creator_admin_union_bot_status",
-          {
-            p_token: token
-          }
-        );
-
-      const botStatusRows =
-        !botStatusResult.error
-        && Array.isArray(botStatusResult.data)
-          ? botStatusResult.data
-          : [];
-
-      if (botStatusResult.error) {
-        console.warn(
-          "ユニオンBOT利用状況取得エラー",
-          botStatusResult.error
-        );
-      } else {
-        unionRegistryBotStatusAvailable = true;
-      }
-
-      // 初回PASS成功時に保存された union_identity_id だけで照合する。
-      // Discordサーバー名・ユニオン名・募集IDは判定に使わない。
-      const botStatusByIdentity = new Map();
-
-      botStatusRows.forEach(row => {
-        const identity =
-          String(row.union_identity_id || "").trim();
-
-        if (identity) {
-          botStatusByIdentity.set(identity, row);
-        }
-      });
+      // All BOT fields share a single identity/guild reconciliation.
+      // Do not use guild names or union names as keys.
+      const read = name => Promise.resolve(sb.rpc(name, {p_token:token})).catch(error=>({data:null,error}));
+      const [botStatusResult, deliveryResult, notificationResult, leaveResult] = await Promise.all([
+        read("creator_admin_union_bot_status"),
+        read("creator_admin_bot_delivery_errors"),
+        read("creator_admin_bot_notification_usage"),
+        leavePromise
+      ]);
+      const botIndex = buildUnionBotIndex(botStatusResult, deliveryResult, notificationResult, leaveResult);
+      unionRegistryBotStatusAvailable = botIndex.available;
+      if (!botIndex.available) console.warn("ユニオンBOT利用状況取得エラー", botStatusResult.error);
+      const ids = new Set(memberships.map(item => String(item.union_identity_id || "")));
+      const activeGuilds = [...new Map([...botIndex.byIdentity.entries()]
+        .filter(([identity]) => ids.has(identity))
+        .flatMap(([, guilds]) => [...guilds.entries()])
+        .filter(([, row]) => row.exitTarget !== true)).values()];
+      unionRegistryBotSummary = botIndex.notificationAvailable && botIndex.available
+        ? `　｜　指揮官通知 ${activeGuilds.filter(row => row.commanderNotification === true).length}件　｜　ユニオン通知 ${activeGuilds.filter(row => row.unionNotification === true).length}件`
+        : "";
+      if (botIndex.available && !botIndex.snapshotAvailable) unionRegistryBotSummary += "　｜　退出状況 未確認";
 
       unionRegistryItems =
         memberships
@@ -5504,15 +5341,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
                 new Date(recruitment.expires_at).getTime() > Date.now()
               );
 
-            const botStatus =
-              (
-                item.union_identity_id
-                && botStatusByIdentity.get(
-                  String(item.union_identity_id)
-                )
-              )
-              ||
-              null;
+            const botStatuses = [...(botIndex.byIdentity.get(String(item.union_identity_id || "").trim())?.values() || [])];
 
             return {
               ...item,
@@ -5522,8 +5351,8 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
                   : "listing_only",
               _recruitment:
                 recruitment,
-              _botStatus:
-                botStatus
+              _botStatuses:
+                botStatuses
             };
 
           })
@@ -5534,6 +5363,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
               new Date(a.created_at).getTime()
           );
 
+      unionRegistryLoaded = true;
       renderUnionRegistry();
 
     }
@@ -6236,15 +6066,19 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
 
 
     async function refreshUnionBotAdmin() {
+      const token = getToken();
+      if (!token) { showLogin(); return; }
+      // Fetch the exit snapshot once for the selector and the BOT list.
+      const safe = promise => Promise.resolve(promise).catch(error => ({data:null,error}));
+      const leavePromise = safe(sb.rpc("creator_admin_auto_leave_countdown", {p_token:token}));
       await Promise.allSettled([
-        loadUnionRegistry(),
-        loadAutoLeaveAdmin().catch(error=>console.error("AUTO_LEAVE_LOAD",error)),
-        loadBotGuildOverview().catch(error=>{
-          console.error("BOT_OVERVIEW_LOAD",error);
-          const summary=$("#botGuildOverviewSummary"),rows=$("#botGuildOverviewRows");
-          if(summary)summary.textContent="取得失敗";
-          if(rows)rows.textContent="BOT連携情報の読み込みに失敗しました。";
-        })
+        loadUnionRegistry(leavePromise).catch(error=>{
+          console.error("UNION_REGISTRY_LOAD", error);
+          $("#unionRegistrySummary").textContent = "取得失敗";
+          $("#unionRegistryError").textContent = "ユニオン登録情報を読み込めませんでした。";
+          $("#unionRegistryError").classList.remove("hidden");
+        }),
+        loadAutoLeaveAdmin(leavePromise).catch(error=>console.error("AUTO_LEAVE_LOAD", error))
       ]);
     }
 
@@ -7711,9 +7545,10 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
         .remove("hidden");
 
       const view = $("#unionRegistryView");
-      if (view && !["open", "listing_only"].includes(view.value)) {
+      if (view && !["open", "listing_only", "bot", "exit"].includes(view.value)) {
         view.value = "open";
       }
+      renderUnionRegistry();
 
     }
 
@@ -7763,128 +7598,6 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
     }
 
 
-    async function loadBotGuildOverview() {
-      const summary = $("#botGuildOverviewSummary");
-      const root = $("#botGuildOverviewRows");
-      if (!summary || !root) return;
-      summary.textContent = "取得中";
-      root.replaceChildren();
-      const token = getToken();
-      if (!token) { summary.textContent = "未認証"; return; }
-      // Read-only reconciliation: registered unions, PASS/settings and the same
-      // snapshot used by the auto-leave countdown. No BOT state is mutated.
-      const [statusResult, membersResult, leaveResult, deliveryResult, notificationResult] = await Promise.all([
-        sb.rpc("creator_admin_union_bot_status", {p_token:token}),
-        sb.from("union_registrations")
-          .select("union_name,union_identity_id,expires_at")
-          .gt("expires_at",new Date().toISOString()),
-        sb.rpc("creator_admin_auto_leave_countdown", {p_token:token}),
-        sb.rpc("creator_admin_bot_delivery_errors", {p_token:token}),
-        sb.rpc("creator_admin_bot_notification_usage", {p_token:token})
-      ]);
-      if (statusResult.error || membersResult.error) {
-        summary.textContent = "取得失敗";
-        const note=document.createElement("div"); note.className="empty";
-        note.textContent="連携情報または登録情報の取得に失敗しました。照合結果は表示しません。";
-        root.append(note);
-        console.warn("BOT_OVERVIEW_FETCH",statusResult.error?.message || membersResult.error?.message);
-        return;
-      }
-      const byIdentity=new Map();
-      const expiryByIdentity=new Map();
-      for (const member of membersResult.data || []) {
-        const key=String(member.union_identity_id || "");
-        if(key && !byIdentity.has(key)) byIdentity.set(key,String(member.union_name || "名称取得不可"));
-        const expiry=Date.parse(member.expires_at || "");
-        if(key && Number.isFinite(expiry) && expiry>(expiryByIdentity.get(key)||0)) expiryByIdentity.set(key,expiry);
-      }
-      // One combined management-notification error per guild (X + digest).
-      const deliveryByGuild = new Map();
-      const deliveryDataAvailable = !deliveryResult.error && Array.isArray(deliveryResult.data);
-      if (deliveryDataAvailable) {
-        for (const err of deliveryResult.data) {
-          const gid=String(err.guild_id || "");
-          if (gid && !deliveryByGuild.has(gid)) deliveryByGuild.set(gid,err);
-        }
-      } else {
-        console.warn("BOT_DELIVERY_ERROR_FETCH",deliveryResult.error?.message || "unknown");
-      }
-      const rows=Array.isArray(statusResult.data) ? statusResult.data : [];
-      const notificationAvailable=!notificationResult.error && Array.isArray(notificationResult.data);
-      const notificationsByGuild=new Map();
-      if (notificationAvailable) {
-        for (const usage of notificationResult.data) {
-          if (usage.guild_id) notificationsByGuild.set(String(usage.guild_id),usage);
-        }
-      } else {
-        console.warn("BOT_NOTIFICATION_USAGE_FETCH",notificationResult.error?.message || "unknown");
-      }
-      const snapAvailable=!leaveResult.error && leaveResult.data?.snapshot && Number.isFinite(Date.parse(leaveResult.data.updated_at));
-      const snap=snapAvailable ? leaveResult.data.snapshot : {};
-      const snapNames=snapAvailable ? (leaveResult.data.guild_names || {}) : {};
-      // Show only confirmed site-registered, non-exit-target guilds here.
-      // Exit candidates are presented separately by loadAutoLeaveAdmin().
-      const exitIds=new Set();
-      if(snapAvailable) for(const [id,entry] of Object.entries(snap)) {
-        if(/^\d{15,22}$/.test(id) && entry && AUTO_LEAVE_REASONS[entry.reason]) exitIds.add(id);
-      }
-      const registered=rows.filter(row=>row.guild_id &&
-        byIdentity.has(String(row.union_identity_id||"")) &&
-        !exitIds.has(String(row.guild_id)));
-      const notificationSummary=notificationAvailable
-        ? ` ／ 指揮官通知 ${registered.filter(row=>notificationsByGuild.get(String(row.guild_id))?.commander_notification_enabled===true).length}件ON ／ ユニオン通知 ${registered.filter(row=>notificationsByGuild.get(String(row.guild_id))?.union_notification_enabled===true).length}件ON`
-        : " ／ 通知利用状況 未確認";
-      summary.textContent=`登録ユニオン ${registered.length}件${notificationSummary}${snapAvailable ? ` ／ 自動退出対象 ${exitIds.size}件（下の一覧）` : " ／ 自動退出情報未確認"}`;
-      if(!registered.length){
-        const empty=document.createElement("div");empty.className="empty";
-        empty.textContent="登録済みで退出対象外のBOT連携はありません";
-        root.append(empty);return;
-      }
-      const badge=(label,kind)=>{const el=document.createElement("span");el.className="bot-guild-flag "+kind;el.textContent=label;return el;};
-      const flag=(label,enabled)=>badge(label+" "+(enabled===true?"ON":enabled===false?"OFF":"未確認"),enabled===true?"on":enabled===false?"off":"unknown");
-      registered.sort((a,b)=>byIdentity.get(String(a.union_identity_id)).localeCompare(byIdentity.get(String(b.union_identity_id)),"ja"));
-      for(const data of registered){
-        const row=document.createElement("div");row.className="bot-guild-row has-countdown";
-        const info=document.createElement("div");info.className="bot-guild-info";
-        const name=document.createElement("strong");name.textContent=byIdentity.get(String(data.union_identity_id));
-        const id=document.createElement("small");id.textContent="Guild "+String(data.guild_id);
-        info.append(name,id);
-        const flags=document.createElement("div");flags.className="bot-guild-flags";
-        flags.append(flag("PASS",data.pass_linked),flag("X",data.x_recruitment_enabled),flag("ログイン",data.morning_login_enabled));
-        const notification=notificationsByGuild.get(String(data.guild_id));
-        flags.append(
-          flag("指揮官通知",notificationAvailable && notification ? notification.commander_notification_enabled : null),
-          flag("ユニオン通知",notificationAvailable && notification ? notification.union_notification_enabled : null)
-        );
-        const delivery=deliveryByGuild.get(String(data.guild_id));
-        if(delivery){
-          row.classList.add("has-delivery-error");
-          const label=/missing access/i.test(String(delivery.error_message||""))
-            ? "管理通知エラー：Missing Access"
-            : "管理通知エラー："+String(delivery.error_message||"配信失敗");
-          const indicator=badge(label,"problem");
-          const lastAt=Date.parse(delivery.last_error_at);
-          if(Number.isFinite(lastAt)) indicator.title="最終発生: "+new Date(lastAt).toLocaleString("ja-JP",{timeZone:"Asia/Tokyo"})+" JST";
-          flags.append(indicator);
-        }else if(!deliveryDataAvailable){
-          flags.append(badge("配信状況 未確認","unknown"));
-        }
-        const expiry=expiryByIdentity.get(String(data.union_identity_id||""));
-        const countdown=document.createElement("span");countdown.className="bot-guild-countdown";
-        if(Number.isFinite(expiry)) {
-          countdown.dataset.autoCountdownTarget=String(expiry);
-          countdown.dataset.autoCountdownKind="registration";
-          countdown.title="掲載期限："+new Date(expiry).toLocaleString("ja-JP",{timeZone:"Asia/Tokyo"})+" JST";
-          countdown.textContent=formatAdminCountdown(expiry,"registration");
-        } else {
-          countdown.textContent="掲載期限未確認";
-        }
-        row.append(info,flags,countdown);root.append(row);
-      }
-    }
-
-    
-
     const AUTO_LEAVE_GRACE_MS = 30 * 86400000;
     const AUTO_LEAVE_DEPARTURE_HISTORY_MS = 7 * 86400000;
     function formatAdminCountdown(targetMs, kind) {
@@ -7914,7 +7627,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       registration_expired: "サイト登録期限切れ"
     };
 
-    async function loadAutoLeaveAdmin() {
+    async function loadAutoLeaveAdmin(leavePromise) {
       const summary = $("#autoLeaveSummary");
       const list = $("#autoLeaveList");
       const message = $("#autoLeaveMessage");
@@ -7924,7 +7637,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       summary.textContent = "読み込み中...";
       const token = getToken();
       if (!token) { showLogin(); return; }
-      const { data, error } = await sb.rpc("creator_admin_auto_leave_countdown", {p_token:token});
+      const { data, error } = await leavePromise;
       if (error) {
         const detail = String(error.message || "");
         if (detail.includes("INVALID_ADMIN_TOKEN")) { clearToken(); showLogin(); return; }

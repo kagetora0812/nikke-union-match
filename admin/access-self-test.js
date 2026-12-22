@@ -58,9 +58,9 @@ const ctx=vm.createContext({
     assert.equal((admin.match(new RegExp('id="'+id+'"','g'))||[]).length,1,id);
   }
   const unionSection=admin.match(/<section\s+id="unionRegistrySection"[\s\S]*?<\/section>/)[0];
-  for(const id of ["unionRegistryList","botGuildOverview","autoLeaveList"])assert.ok(unionSection.includes('id="'+id+'"'));
+  for(const id of ["unionRegistryList","unionRegistryView","unionRegistryExitView","autoLeaveList"])assert.ok(unionSection.includes('id="'+id+'"'));
   assert.doesNotMatch(admin,/id="(?:menuSection|autoLeaveSection|switchToPassReissue|switchToRecruitmentDisplay|accessTodayPv)"/);
-  assert.doesNotMatch(admin,/loadBotAccessStats\(/);
+  assert.doesNotMatch(admin,/loadBotAccessStats\(|loadBotGuildOverview\(|id="botGuildOverview"/);
   assert.match(admin,/openRecruitmentImageBtn"\)\?\.addEventListener\("click", showRecruitmentImageAdmin\)/);
   console.log("ADMIN_ACCESS_SELF_TEST_OK: tracker allowlist, dedup, period switching, unavailable counts, nav IDs, merged union/BOT");
 })().catch(e=>{console.error(e);process.exitCode=1;});
