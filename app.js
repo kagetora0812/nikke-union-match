@@ -1295,7 +1295,7 @@ function buildXCollectedTextHtml(url, excerpt, author, slv) {
   }
   return `
     <div class="x-saved-text" style="padding:18px 16px;background:#101013;border:1px solid #333;border-radius:12px;overflow-wrap:anywhere;">
-      <div style="font-size:12px;color:#aaa;margin-bottom:12px;">X投稿の保存済みテキスト</div>
+      <div style="font-size:12px;color:#aaa;margin-bottom:12px;">X投稿の本文</div>
       ${author ? `<div style="font-size:13px;color:#ccc;margin-bottom:8px;">${escapeHtml(author.startsWith('@') ? author : '@' + author)}${slv ? ' ・ SLV ' + escapeHtml(slv) : ''}</div>` : (slv ? `<div style="font-size:13px;color:#ccc;margin-bottom:8px;">SLV ${escapeHtml(slv)}</div>` : '')}
       <div style="white-space:pre-wrap;line-height:1.7;font-size:14px;color:#eee;">${escapeHtml(excerpt || '投稿本文を取得できませんでした。Xで元の投稿を確認してください。')}</div>
       <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:16px;color:#eee;text-decoration:underline;">Xで元の投稿を開く ↗</a>
