@@ -111,5 +111,19 @@
     ],
     "idleSeconds": 6.3333,
     "idleDisplayScale": 1.1
+  },
+  {
+    "id": "liberalio",
+    "name": "リバーレリオ",
+    "idle": "liberalio/loop-hq.webm",
+    "idleIOS": "liberalio/loop-ios.mp4",
+    "idleIOSSize": 1440,
+    "idleBounds": [
+      0.1299,
+      0.0389,
+      0.8715,
+      0.9965
+    ],
+    "idleSeconds": 10.4
   }
 ]
