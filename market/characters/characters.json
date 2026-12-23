@@ -39,7 +39,8 @@
       0.8457,
       1
     ],
-    "idleSeconds": 2.1667
+    "idleSeconds": 2.1667,
+    "idleDisplayScale": 0.9
   },
   {
     "id": "mekami",
