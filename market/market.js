@@ -264,8 +264,12 @@ function fitCharacter(){
   const b=character.idleBounds||[0,0,1,1],t=character.idleTransform||{scale:1,x:0,y:0};
   const a=[.5+(b[0]-.5)*t.scale+t.x,1+(b[1]-1)*t.scale+t.y,.5+(b[2]-.5)*t.scale+t.x,1+(b[3]-1)*t.scale+t.y],top=a[1],bottom=a[3];
   const marginTop=Math.max(14,h*.035),marginBottom=Math.max(56,h*.085),usable=Math.max(1,h-marginTop-marginBottom);
-  const size=Math.min(usable/Math.max(.1,bottom-top),w*(w<600?2.0:1.1),w*.98/Math.max(.1,a[2]-a[0]));
-  characterBox.style.width=size+'px';characterBox.style.height=size+'px';characterBox.style.top=(marginTop+(usable-(bottom-top)*size)/2-top*size)+'px';
+  const baseSize=Math.min(usable/Math.max(.1,bottom-top),w*(w<600?2.0:1.1),w*.98/Math.max(.1,a[2]-a[0]));
+  const zoom=character.idleDisplayScale||1;
+  const size=zoom>1?Math.min(baseSize*zoom,Math.max(1,h-2)/Math.max(.1,bottom-top),Math.max(1,w-2)/Math.max(.1,a[2]-a[0])):baseSize;
+  let position=marginTop+(usable-(bottom-top)*size)/2-top*size;
+  if(zoom>1)position=Math.max(1-top*size,Math.min(h-1-bottom*size,position));
+  characterBox.style.width=size+'px';characterBox.style.height=size+'px';characterBox.style.top=position+'px';
   characterBox.style.left=(w/2-(a[0]+a[2]-1)*size/2)+'px';
 }
 // iOS does not reliably composite VP9 alpha. Reconstruct alpha from one hardware-decodable H.264 frame.
@@ -312,7 +316,7 @@ function safePlay(){if(!paused&&!document.hidden&&idle.src){idle.muted=true;idle
 document.addEventListener('pointerdown',()=>{if(idle.paused)safePlay()},{passive:true});
 async function loadCharacter(){
   try{
-    const r=await fetch('characters/characters.json?v=20261203-6',{cache:'no-cache'});if(!r.ok)throw Error('characters');const cs=await r.json();if(!Array.isArray(cs)||!cs.length)throw Error('characters empty');const key='um-market-last-character';let last=null;
+    const r=await fetch('characters/characters.json?v=20261223-rupee-scale-v1',{cache:'no-cache'});if(!r.ok)throw Error('characters');const cs=await r.json();if(!Array.isArray(cs)||!cs.length)throw Error('characters empty');const key='um-market-last-character';let last=null;
     try{last=localStorage.getItem(key)}catch{}
     if(!last){try{last=sessionStorage.getItem(key)}catch{}}
     const available=cs.length>1?cs.filter(c=>c.id!==last):cs;
