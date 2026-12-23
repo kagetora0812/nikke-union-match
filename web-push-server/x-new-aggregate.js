@@ -34,7 +34,7 @@ function planPayload(run, sub, counts) {
   const both = commander > 0 && union > 0;
   return {
     title: both ? 'UNION MATCH｜X新着募集' : union ? 'UNION MATCH｜X新着ユニオン' : 'UNION MATCH｜X新着指揮官',
-    body: both ? '指揮官募集 ' + commander + '件・ユニオン募集 ' + union + '件が新着です。'
+    body: both ? '指揮官募集 ' + commander + '件\nユニオン募集 ' + union + '件'
       : union ? '新しいユニオン募集が' + union + '件見つかりました。'
       : '新しい指揮官募集が' + commander + '件見つかりました。',
     type: 'x_new', tag: 'um-x-run-' + run.id,

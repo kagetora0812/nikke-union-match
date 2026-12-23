@@ -12,7 +12,7 @@ const union = { notify_x_union: true, notify_x_union_since: before };
 const payload = (r, s, a=activation) => planPayload(r, s, planRun(r,a));
 assert.equal(parseActivation(''), null);
 assert.throws(() => parseActivation('not-a-date'));
-assert.equal(payload(run,both).body, '指揮官募集 12件・ユニオン募集 4件が新着です。');
+assert.equal(payload(run,both).body, '指揮官募集 12件\nユニオン募集 4件');
 assert.equal(payload(run,commander).body, '新しい指揮官募集が12件見つかりました。');
 assert.equal(payload(run,union).body, '新しいユニオン募集が4件見つかりました。');
 assert.match(payload(run,union).url, /view=union#listPage$/);
