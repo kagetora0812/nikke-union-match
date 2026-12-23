@@ -68,5 +68,19 @@
       1
     ],
     "idleSeconds": 7.5417
+  },
+  {
+    "id": "avista",
+    "name": "アビスタ",
+    "idle": "avista/loop-hq.webm",
+    "idleIOS": "avista/loop-ios.mp4",
+    "idleIOSSize": 1280,
+    "idleBounds": [
+      0.0305,
+      0.0148,
+      0.9688,
+      0.9828
+    ],
+    "idleSeconds": 10
   }
 ]
