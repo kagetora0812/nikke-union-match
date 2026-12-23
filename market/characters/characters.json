@@ -101,8 +101,8 @@
   {
     "id": "rupee",
     "name": "ルピー",
-    "idle": "rupee/loop-hq.webm",
-    "idleIOS": "rupee/loop-ios.mp4",
+    "idle": "rupee/loop-hq-native.webm",
+    "idleIOS": "rupee/loop-ios-hq.mp4",
     "idleIOSSize": 1364,
     "idleBounds": [
       0.162,
@@ -116,14 +116,14 @@
   {
     "id": "liberalio",
     "name": "リバーレリオ",
-    "idle": "liberalio/loop-hq.webm",
-    "idleIOS": "liberalio/loop-ios-compat.mp4",
-    "idleIOSSize": 1280,
+    "idle": "liberalio/loop-hq-native.webm",
+    "idleIOS": "liberalio/loop-ios-hq.mp4",
+    "idleIOSSize": 1600,
     "idleBounds": [
-      0.1299,
-      0.0389,
-      0.8715,
-      0.9965
+      0.131,
+      0.0391,
+      0.8696,
+      0.9978
     ],
     "idleSeconds": 10.4,
     "idleDisplayScale": 1.1
