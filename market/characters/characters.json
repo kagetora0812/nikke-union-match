@@ -82,5 +82,33 @@
       0.9828
     ],
     "idleSeconds": 10
+  },
+  {
+    "id": "endless",
+    "name": "エンドレス",
+    "idle": "endless/loop-hq.webm",
+    "idleIOS": "endless/loop-ios.mp4",
+    "idleIOSSize": 1468,
+    "idleBounds": [
+      0.0967,
+      0.0143,
+      0.8924,
+      0.9993
+    ],
+    "idleSeconds": 4.8
+  },
+  {
+    "id": "rupee",
+    "name": "ルピー",
+    "idle": "rupee/loop-hq.webm",
+    "idleIOS": "rupee/loop-ios.mp4",
+    "idleIOSSize": 1364,
+    "idleBounds": [
+      0.162,
+      0.0051,
+      0.8424,
+      0.9963
+    ],
+    "idleSeconds": 6.3333
   }
 ]
