@@ -18,7 +18,7 @@ const list={querySelectorAll:()=>elements.filter(e=>!e.card.removed),querySelect
 const ctx=vm.createContext({
  Date:class extends Date{static now(){return now}},
  Intl,Number,String,Math,console,URL,
- document:{getElementById:()=>list},
+ document:{getElementById:()=>list},$:(sel)=>list,
  clearTimeout:id=>timers.delete(id),
  setTimeout:(f,ms)=>{timers.set(++timerId,{f,ms});return timerId},
  showEmpty:message=>{emptyMessage=message},
@@ -49,10 +49,10 @@ assert.match(commanderHtml,/PRIVATE_TEST_BODY/);
 assert.doesNotMatch(unionHtml,/PRIVATE_TEST_BODY|data-text-excerpt|data-slv|data-author-handle/);
 assert.match(unionHtml,/Xで元の投稿を開く/);
 assert.match(commanderHtml,/NEW/);
-const target={isConnected:true,dataset:{xListingKind:'union',recruitmentUrl:union.source_url,textExcerpt:'PRIVATE_TEST_BODY'},classList:{contains:c=>c==='x-collected-embed'}};
+const failedUnion={removed:false,remove(){this.removed=true}};
+const target={isConnected:true,dataset:{xListingKind:'union',recruitmentUrl:union.source_url,textExcerpt:'PRIVATE_TEST_BODY'},classList:{contains:c=>c==='x-collected-embed'},closest:()=>failedUnion};
 ctx.showXEmbedFallback(target);
-assert.doesNotMatch(target.innerHTML,/PRIVATE_TEST_BODY/);
-assert.match(target.innerHTML,/https:\/\/x.com\/example\/status\/987654321/);
+assert.equal(failedUnion.removed,true);
 const add=(expiry)=>{
  const card={dataset:{listedAt:originalItem.listed_at},removed:false,newBadge:true,querySelector(){return this.newBadge?{remove:()=>{this.newBadge=false}}:null},remove(){this.removed=true}};
  const e={card,dataset:{xListedExpires:String(expiry)},textContent:'',closest:()=>card,classList:{toggle:(name,value)=>{assert.equal(name,'deadline-near');e.warning=value}}};
@@ -79,12 +79,15 @@ now+=500;[...timers.values()][0].f();
 assert.equal(commander.card.removed,true);assert.equal(unionElem.card.removed,false);assert.equal(manual.removed,false);
 now=base+72*3600000;ctx.updateXListedCountdowns();assert.equal(unionElem.card.removed,true);assert.equal(manual.removed,false);
 manual.removed=true;const last=add(now+500);ctx.updateXListedCountdowns();now+=500;ctx.updateXListedCountdowns();assert.equal(last.card.removed,true);assert.match(emptyMessage,/指揮官/);
+const recheck=add(now+3600000);recheck.dataset.xListedVisibleUntil=String(now+100);ctx.updateXListedCountdowns();now+=100;ctx.updateXListedCountdowns();assert.equal(recheck.card.removed,true);
 assert.equal(ctx.getXListedRemaining(NaN),null);
 assert.equal(ctx.buildXCollectedCard(originalItem,'commander'),'');
 assert.equal(ctx.buildXCollectedCard(union,'union'),'');
 assert.equal((source.match(/loadPublicXListedCandidates\(\)/g)||[]).length,2);
 assert.equal((source.match(/buildXCollectedCard\(item, "commander"\)/g)||[]).length,1);
-assert.equal((source.match(/buildXCollectedCard\(item, "union"\)/g)||[]).length,0);
+assert.equal((source.match(/buildXCollectedCard\(item, "union"\)/g)||[]).length,1);
+assert.match(source,/x_union_public_list/);
+assert.match(source,/display_until/);
 // Both manual card templates and the registration preview show status first.
 assert.equal((source.match(/<div class="card-head-status">\s*\$\{newBadge\}\s*<div\s+class="countdown \$\{remaining\.className\}"/g)||[]).length,2);
 assert.match(source, /<div class="card-head-status"><span class="new-badge">NEW<\/span><div class="countdown">残り14日<\/div>/);
@@ -109,4 +112,4 @@ assert.equal(ctx.getRemainingTime(manualCountdown.dataset.expires).text,'⚠ 残
 assert.equal(ctx.getXListedRemaining(now+7*3600000).text,'⚠ 残り 7時間 0分');
 assert.equal(ctx.getXListedRemaining(now),null);
 assert.equal(ctx.getRemainingTime(new Date(now).toISOString()).expired,true);
-console.log('X_LISTED_CARD_OFFLINE_TEST_OK: NEW first, manual 24h warning, X 6h warning, no legacy badge, test display only, exact X expiry, fallback isolation, no union live connection');
+console.log('X_LISTED_CARD_OFFLINE_TEST_OK: NEW first, manual 24h warning, X 6h warning, no legacy badge, union public RPC, expiry and verification freshness, failed union embed hidden');

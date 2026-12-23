@@ -2321,6 +2321,10 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
         </div>
 
         <div class="admin-head-actions">
+          <select id="xCandidateKind" aria-label="取得記事の種類">
+            <option value="commander">指揮官</option>
+            <option value="union">ユニオン</option>
+          </select>
           <button
             id="reloadXCandidateAdminBtn"
             class="btn blue"
@@ -3721,6 +3725,8 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
     let unionRegistryLoaded = false;
     let passReissueTargets = [];
     let xCandidateItems = [];
+    let xUnionCandidateItems = [];
+    let xCandidateRequest = 0;
     let lastSystemCheckResult = null;
 
     // アイコン画像状態
@@ -6077,10 +6083,13 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
         loadXCandidates
       );
 
+    $("#xCandidateKind")?.addEventListener("change",loadXCandidates);
     $("#xCandidateList")
       ?.addEventListener(
         "click",
         async event => {
+          const unionButton=event.target.closest("[data-x-union-action]");
+          if(unionButton) { await actXUnionCandidate(unionButton.dataset.postId,unionButton.dataset.xUnionAction,unionButton); return; }
           const button = event.target.closest(".x-candidate-delete-btn, .x-candidate-normal-delete-btn");
           if (!button) return;
           const candidateId = button.dataset.candidateId;
@@ -6752,7 +6761,68 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
     }
 
 
+    function renderXUnionCandidates() {
+      const list=$("#xCandidateList"),empty=$("#xCandidateEmpty"),summary=$("#xCandidateSummary");
+      if(!list || !empty || !summary) return;
+      const pending=xUnionCandidateItems.filter(row=>row.state==="pending").length;
+      const published=xUnionCandidateItems.filter(row=>row.state==="published").length;
+      summary.textContent="確認待ち："+pending+"件 ／ 公開中："+published+"件";
+      empty.classList.toggle("hidden",xUnionCandidateItems.length>0);
+      const states={pending:"確認待ち",published:"公開中",recheck_due:"元投稿再確認待ち",expired:"期限終了",hidden:"非掲載",blocked:"掲載拒否・非表示",replaced:"新しい投稿に差し替え済み"};
+      list.innerHTML=xUnionCandidateItems.map(item=>{
+        const url=safeUrl(item.source_url);
+        const action=item.state==="pending"?"approve":(["published","recheck_due"].includes(item.state)?"recheck":"");
+        const button=(kind,label,style="")=>'<button type="button" class="btn '+style+'" data-x-union-action="'+kind+'" data-post-id="'+escapeHtml(item.post_id)+'">'+label+'</button>';
+        return '<article class="x-candidate-card"><div class="x-candidate-head"><div><div class="x-candidate-name">'+escapeHtml(item.union_name)+'</div><div class="x-candidate-meta">'+escapeHtml(states[item.state]||"非掲載")+(item.union_id?" / ユニオンID "+escapeHtml(item.union_id):"")+(item.duplicate_identity?" / 同一ユニオン候補あり":"")+'</div></div><div class="x-candidate-date">投稿日 '+escapeHtml(formatAdminDate(item.posted_at))+(item.expires_at?"<br>掲載期限 "+escapeHtml(formatAdminDate(item.expires_at)):"")+'</div></div><div class="x-candidate-actions">'+(url?'<a class="btn blue" target="_blank" rel="noopener noreferrer" href="'+escapeHtml(url)+'">X記事を確認 ↗</a>':"")+(action?button(action,action==="approve"?"確認して掲載":"元投稿再確認","blue"):"")+(action?button("hide","掲載しない・取り下げ","danger")+button("exclude","ユニオン掲載拒否","danger"):"")+'</div></article>';
+      }).join("");
+    }
+
+    async function loadXUnionCandidates(token,request) {
+      try {
+        const {data,error}=await sb.rpc("creator_admin_x_union_list",{p_token:token});
+        if(request!==xCandidateRequest) return;
+        if(error) throw error;
+        xUnionCandidateItems=Array.isArray(data)?data:[];
+        renderXUnionCandidates();
+      } catch(error) {
+        if(request!==xCandidateRequest) return;
+        if(String(error?.message||"").includes("INVALID_ADMIN_TOKEN")) { clearToken(); showLogin(); return; }
+        xUnionCandidateItems=[];renderXUnionCandidates();
+        showMessage($("#xCandidateMessage"),"ユニオン取得記事を読み込めませんでした。","error");
+      }
+    }
+
+    async function actXUnionCandidate(id,action,button) {
+      const item=xUnionCandidateItems.find(row=>row.post_id===id);
+      if(!item || !["approve","recheck","hide","exclude"].includes(action)) return;
+      const token=getToken(); if(!token) {showLogin();return;}
+      let handle=null;
+      if(action==="approve" || action==="recheck") {
+        const pasted=window.prompt("X記事を開き、現在も公開中・募集中で、ユニオン名とIDが一致し、本文と画像が矛盾しないことを確認してください。重複候補があれば最新の投稿だけを選んでください。確認できた元投稿のURLを貼り付けてください。");
+        if(!pasted) return;
+        try {
+          const u=new URL(pasted.trim());
+          const m=u.pathname.match(/^\/([A-Za-z0-9_]{1,15})\/status\/([0-9]{1,32})\/?$/);
+          if(u.protocol!=="https:" || !["x.com","www.x.com","twitter.com","www.twitter.com"].includes(u.hostname) || u.port || u.username || u.password || !m || m[2]!==id) throw Error();
+          handle=m[1];
+        } catch {showMessage($("#xCandidateMessage"),"確認した同一X投稿のURLを入力してください。","error");return;}
+        if(!window.confirm(action==="approve"?"元投稿の公開状態・募集内容と掲載拒否の有無を確認しましたか？ この操作でサイトに掲載されます。":"元投稿が引き続き公開中・募集中で、内容に変更がないことを確認しましたか？"))return;
+      } else if(!window.confirm(action==="exclude"?item.union_name+" を掲載拒否に登録し、現在の掲載を取り下げますか？":item.union_name+" のこのX記事を非掲載にしますか？")) return;
+      button.disabled=true;
+      try {
+        const {data,error}=await sb.rpc("creator_admin_x_union_action",{p_token:token,p_post_id:id,p_action:action,p_handle:handle});
+        if(error || !data?.ok) throw error||Error("ACTION_FAILED");
+        await loadXCandidates();
+      } catch(error) {
+        const reason=String(error?.message||"");
+        if(reason.includes("INVALID_ADMIN_TOKEN")) { clearToken();showLogin();return; }
+        const labels={MANUAL_REGISTRATION_EXISTS:"サイト登録済みのユニオンです。",UNION_SOURCE_BLOCKED:"掲載拒否または非表示の対象です。",UNION_IDENTITY_CONFLICT:"同一ユニオンの識別情報に矛盾があります。",SOURCE_REVIEW_EXPIRED:"投稿または確認の有効期限が切れています。"};
+        showMessage($("#xCandidateMessage"),Object.entries(labels).find(([key])=>reason.includes(key))?.[1]||"操作に失敗しました。掲載状態を再確認してください。","error");
+      } finally {button.disabled=false;}
+    }
+
     async function loadXCandidates() {
+      const request=++xCandidateRequest;
       clearMessage($("#xCandidateMessage"));
 
       const summary = $("#xCandidateSummary");
@@ -6766,6 +6836,9 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
         return;
       }
 
+      $("#xCandidateList").innerHTML="";
+      $("#xCandidateEmpty").classList.add("hidden");
+      if($("#xCandidateKind")?.value==="union") return loadXUnionCandidates(token,request);
       const { data, error } =
         await sb.rpc(
           "creator_admin_x_candidate_list",
@@ -6775,6 +6848,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
           }
         );
 
+      if(request!==xCandidateRequest) return;
       if (error) {
         const errorText = String(error.message || error.details || "");
 

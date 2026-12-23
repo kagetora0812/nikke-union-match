@@ -1322,6 +1322,13 @@ function showXEmbedFallback(target) {
   if (!target || !target.isConnected) return;
   target.dataset.loaded = "failed";
   if (target.classList.contains("x-collected-embed")) {
+    if(target.dataset.xListingKind === "union") {
+      const card=target.closest(".x-collected-card");
+      if(card) card.remove();
+      const list=$("#recruitmentList");
+      if(list && !list.querySelector(":scope > article.card")) showEmpty("現在募集中のユニオンはいません。");
+      return;
+    }
     target.dataset.nextRetryAt = String(Date.now() + X_EMBED_RECOVERY_INTERVAL_MS);
     target.innerHTML = getXCollectedTextHtml(target);
     return;
@@ -2333,14 +2340,15 @@ function updateXListedCountdowns() {
   for (const element of list.querySelectorAll("[data-x-listed-expires]")) {
     const expiresAt = Number(element.dataset.xListedExpires);
     const remaining = getXListedRemaining(expiresAt, now);
-    if (!remaining) {
+    const displayUntil=Number(element.dataset.xListedVisibleUntil || expiresAt);
+    if (!remaining || !Number.isFinite(displayUntil) || now>=displayUntil) {
       const card = element.closest(".x-collected-card");
       if (card) { card.remove(); removed = true; }
       continue;
     }
     if (element.textContent !== remaining.text) element.textContent = remaining.text;
     element.classList.toggle("deadline-near", remaining.warning);
-    nextExpiry = Math.min(nextExpiry, expiresAt);
+    nextExpiry = Math.min(nextExpiry, expiresAt, displayUntil);
     const card = element.closest(".x-collected-card");
     const newBadge = card?.querySelector(".new-badge");
     if (newBadge && !isNewRecruitment(card.dataset.listedAt)) newBadge.remove();
@@ -2397,8 +2405,22 @@ async function loadPublicXListedCandidates() {
 }
 
 
-// 表示テンプレートのみ共通化。ユニオンは別の公開判定を経たデータのみ利用し、
-// 現時点ではユニオンの取得・一覧への接続は行わない。
+// ADMINで元投稿を確認したユニオンだけを取得。本文・画像は保存コピーしない。
+async function loadPublicXUnionCandidates() {
+  if (!sb) return [];
+  try {
+    const {data,error}=await sb.rpc("x_union_public_list",{p_limit:X_LISTED_MAX_ITEMS});
+    if(error) { console.warn("Xユニオン公開一覧取得エラー"); return []; }
+    const now=Date.now();
+    return (Array.isArray(data)?data:[]).filter(item=>{
+      const period=getXListedPeriod(item,"union",now);
+      const until=Date.parse(item.display_until);
+      return period && Number.isFinite(until) && until>now && until<=period.expiresAt;
+    }).sort((a,b)=>Date.parse(b.listed_at)-Date.parse(a.listed_at));
+  } catch { return []; }
+}
+
+// 共通カード。ユニオンは公式埋め込みのみ。
 function buildXCollectedCard(item, kind = "commander") {
   const period = getXListedPeriod(item, kind);
   if (!period) return "";
@@ -2422,7 +2444,7 @@ function buildXCollectedCard(item, kind = "commander") {
       <div class="card-head card-head-minimal">
         <div class="card-head-status">
           ${newBadge}
-          <div class="countdown x-listed-countdown${remaining.warning ? " deadline-near" : ""}" data-x-listed-expires="${expiresAt}">${remaining.text}</div>
+          <div class="countdown x-listed-countdown${remaining.warning ? " deadline-near" : ""}" data-x-listed-expires="${expiresAt}" ${kind==="union" && item.display_until ? `data-x-listed-visible-until="${Date.parse(item.display_until)}"` : ""}>${remaining.text}</div>
         </div>
         <span class="x-listed-badge">● X LISTED</span>
       </div>
@@ -2563,7 +2585,8 @@ async function loadRecruitments() {
 
     commanderResult,
     unionResult,
-    xCollectedCandidates
+    xCollectedCandidates,
+    xCollectedUnions
 
   ] =
 
@@ -2571,7 +2594,8 @@ async function loadRecruitments() {
 
       commanderQuery,
       unionQuery,
-      loadPublicXListedCandidates()
+      loadPublicXListedCandidates(),
+      loadPublicXUnionCandidates()
 
     ]);
 
@@ -2632,7 +2656,7 @@ async function loadRecruitments() {
     unionRankFilter: $("#unionRankFilter")?.value || "",
     commanders: currentSearchType === "commander" ? commanders : [],
     unions: currentSearchType === "union" ? unions : [],
-    xCollected: currentSearchType === "commander" ? xCollectedCandidates : []
+    xCollected: currentSearchType === "commander" ? xCollectedCandidates : xCollectedUnions
   });
   const keepExistingEmbeds =
     recruitmentListSignature === nextListSignature &&
@@ -2670,7 +2694,7 @@ async function loadRecruitments() {
 
     $("#unionCountTop")
       .textContent =
-      unions.length;
+      unions.length + xCollectedUnions.length;
 
   }
 
@@ -2692,7 +2716,7 @@ async function loadRecruitments() {
 
     $("#unionCount")
       .textContent =
-      unions.length;
+      unions.length + xCollectedUnions.length;
 
   }
 
@@ -2991,10 +3015,9 @@ ${newBadge}
     );
 
 
-    if (
-      filtered.length ===
-      0
-    ) {
+    // Xの募集画像からランクを確定していないため「すべて」のみ。
+    const filteredUnionX = selectedRank ? [] : xCollectedUnions;
+    if (filtered.length === 0 && filteredUnionX.length === 0) {
 
       showEmpty(
         "現在募集中のユニオンはいません。"
@@ -3128,6 +3151,9 @@ ${newBadge}
         )
         .join("");
 
+    // 手動登録カードが第1グループ、X掲載は第2グループ。
+    if(filteredUnionX.length) list.insertAdjacentHTML("beforeend",
+      filteredUnionX.map(item => buildXCollectedCard(item, "union")).join(""));
   }
 
 
