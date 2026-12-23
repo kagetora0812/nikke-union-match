@@ -105,7 +105,10 @@ html.page-pinch-zoomed .period-panel{touch-action:auto}
 
 /* Recruitment peak and posting-time metrics only. Preserve other card layouts. */
 .metrics.timing-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.detail-wrap .card .metrics.timing-metrics .metric strong{white-space:nowrap}
+.metrics.timing-metrics .metric{align-content:start}
+.detail-wrap .card .metrics.timing-metrics .metric strong{white-space:nowrap;min-width:0}
+.timing-metrics .timing-tie-values{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 8px}
+.timing-metrics .timing-tie-value{white-space:nowrap}
 .timing-metrics .weekday-glyph{font-size:.75em}
 .timing-metrics .timing-range-separator{font-size:.5em;color:var(--muted);font-weight:400;letter-spacing:0}
 @media(max-width:600px){.metrics.timing-metrics{gap:8px}}

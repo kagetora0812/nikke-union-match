@@ -171,7 +171,9 @@ function timingMetric(label,values,format,unit){
  if(!Array.isArray(values)||!values.length||!values.every(n=>Number.isSafeInteger(n)&&n>=0))return [label,'—',''];
  const count=Math.max(...values);if(!count)return [label,'—',''];
  const indices=values.map((n,i)=>n===count?i:-1).filter(i=>i>=0);
- return [label,format(indices[0]),unit,`${fmt(count)}件${indices.length>1?`（同率${indices.length}）`:''}`];
+ if(indices.length===1)return [label,format(indices[0]),unit,`${fmt(count)}件`];
+ const valuesHtml=indices.map(i=>`<span class="timing-tie-value">${format(i)}<small>${unit}</small></span>`).join('');
+ return [label,`<span class="timing-tie-values">${valuesHtml}</span>`,'',`各${fmt(count)}件`];
 }
 function timingMetrics(d){
  const days=['月','火','水','木','金','土','日'];
