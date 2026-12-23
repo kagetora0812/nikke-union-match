@@ -116,8 +116,8 @@
     "id": "liberalio",
     "name": "リバーレリオ",
     "idle": "liberalio/loop-hq.webm",
-    "idleIOS": "liberalio/loop-ios.mp4",
-    "idleIOSSize": 1440,
+    "idleIOS": "liberalio/loop-ios-compat.mp4",
+    "idleIOSSize": 1280,
     "idleBounds": [
       0.1299,
       0.0389,
