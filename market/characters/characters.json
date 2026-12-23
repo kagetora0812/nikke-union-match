@@ -124,6 +124,7 @@
       0.8715,
       0.9965
     ],
-    "idleSeconds": 10.4
+    "idleSeconds": 10.4,
+    "idleDisplayScale": 1.1
   }
 ]
