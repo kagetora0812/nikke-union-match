@@ -21,6 +21,7 @@ const ctx=vm.createContext({
  document:{getElementById:()=>list},$:(sel)=>list,
  clearTimeout:id=>timers.delete(id),
  setTimeout:(f,ms)=>{timers.set(++timerId,{f,ms});return timerId},
+ renderUnionCounts:()=>{},
  showEmpty:message=>{emptyMessage=message},
  currentSearchType:'commander'
 });

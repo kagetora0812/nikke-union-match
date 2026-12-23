@@ -2119,73 +2119,54 @@ async function loadGraduatedCommanderCount() {
 
 
 // ========================================
-// TOP表示用：現在利用中ユニオン数
-// TOTAL UNIONS = 現在の会員台帳だけを数える。
-// 過去の募集履歴・終了済み募集は集計しない。
+// TOP表示用：現在のサイト登録数 + 公開中のXユニオン募集数。
+// 既存の一覧レスポンスを共有し、追加通信・重複判定を行わない。
 // ========================================
+let activeRegisteredUnionCount = null;
+let activeManualRecruitingUnionCount = 0;
+let publicXUnionVisibleUntil = [];
+
+function renderUnionCounts(now = Date.now()) {
+  const publicXCount = publicXUnionVisibleUntil.filter(until => until > now).length;
+  const recruiting = activeManualRecruitingUnionCount + publicXCount;
+  // 登録数RPCが失敗した場合、最後の正常値または手動募集中数を使う。
+  // 募集総数（Xを含む）をベースにするとXが二重加算されるため使わない。
+  const total = (activeRegisteredUnionCount ?? activeManualRecruitingUnionCount) + publicXCount;
+  for (const [selector, value] of [
+    ["#unionCountTop", recruiting],
+    ["#unionCount", recruiting],
+    ["#totalUnionCountTop", total]
+  ]) {
+    const counter = $(selector);
+    if (counter && counter.textContent !== String(value)) counter.textContent = String(value);
+  }
+  return total;
+}
+
+function setUnionCountData(unions, xCollectedUnions) {
+  activeManualRecruitingUnionCount = unions.length;
+  publicXUnionVisibleUntil = xCollectedUnions.map(item => Date.parse(item.display_until));
+  renderUnionCounts();
+}
 
 async function loadTotalRegisteredUnionCount() {
-
-  const counter =
-    $("#totalUnionCountTop");
-
-  if (!counter) {
-    return 0;
-  }
-
+  const counter = $("#totalUnionCountTop");
+  if (!counter) return 0;
   if (!sb) {
     counter.textContent = "0";
     return 0;
   }
 
-  const {
-    data,
-    error
-  } =
-    await sb.rpc(
-      "get_active_union_member_count"
-    );
-
+  const {data, error} = await sb.rpc("get_active_union_member_count");
   if (error) {
-
-    console.error(
-      "現在利用中ユニオン数取得エラー",
-      error
-    );
-
-    const fallback =
-      Number(
-        $("#unionCountTop")
-          ?.textContent
-        ||
-        $("#unionCount")
-          ?.textContent
-        ||
-        0
-      );
-
-    counter.textContent =
-      String(fallback);
-
-    return fallback;
+    console.error("現在利用中ユニオン数取得エラー", error);
+  } else {
+    const total = Number(Array.isArray(data) ? data[0] : data);
+    if (Number.isFinite(total) && total >= 0) activeRegisteredUnionCount = total;
   }
 
-  const total =
-    Number(
-      Array.isArray(data)
-        ? data[0]
-        : data
-    );
-
-  const safeTotal =
-    Number.isFinite(total)
-      ? total
-      : 0;
-
-  counter.textContent =
-    String(safeTotal);
-
-  return safeTotal;
+  renderUnionCounts();
+  return activeRegisteredUnionCount ?? activeManualRecruitingUnionCount;
 }
 
 
@@ -2333,6 +2314,7 @@ function updateXListedCountdowns() {
   clearTimeout(xListedExpiryTimer);
   xListedExpiryTimer = null;
   const now = Date.now();
+  renderUnionCounts(now);
   let nextExpiry = Infinity;
   let removed = false;
   const list = document.getElementById("recruitmentList");
@@ -2666,7 +2648,7 @@ async function loadRecruitments() {
 
   // X収集候補はBOT側の48時間ライフサイクルに加え、
   // 公開RPCと画面側でも48時間以内だけに限定する。
-  // TOPのCOMMANDERSだけ、サイト登録中 + X掲載中を合算する。
+  // TOPのCOMMANDERSとUNIONSはサイト登録中 + X掲載中を合算する。
   // X掲載中の指揮官はMATCHEDには加算しない。
   const topCommanderCount =
     commanders.length +
@@ -2688,15 +2670,7 @@ async function loadRecruitments() {
   }
 
 
-  if (
-    $("#unionCountTop")
-  ) {
-
-    $("#unionCountTop")
-      .textContent =
-      unions.length + xCollectedUnions.length;
-
-  }
+  setUnionCountData(unions, xCollectedUnions);
 
 
   if (
@@ -2710,15 +2684,7 @@ async function loadRecruitments() {
   }
 
 
-  if (
-    $("#unionCount")
-  ) {
 
-    $("#unionCount")
-      .textContent =
-      unions.length + xCollectedUnions.length;
-
-  }
 
 
   // ======================================
