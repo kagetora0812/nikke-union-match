@@ -15,6 +15,9 @@ assert.match(summary,/>500～599<\/th>/);assert.doesNotMatch(summary,/>399以下
 assert.match(summary,/>ダイヤ<\/th>/);assert.doesNotMatch(summary,/ダイヤ<br>以上/);
 assert(summary.indexOf('summary-rank-column')<summary.indexOf('summary-words'),'Top terms must follow rank grid in right column');
 assert.match(summary,/Xで最も使われる募集表現・ハッシュタグ/);assert.doesNotMatch(summary,/Xで最も使われる募集ハッシュタグ/);
+assert.match(summary,/class="preference-head rank-title"><b>SLV別 希望ユニオンランク<\/b>/);
+assert.match(summary,/class="preference-head"><b>Xで最も使われる募集表現・ハッシュタグ<\/b>/);
+assert.doesNotMatch(summary,/X募集投稿の内訳|集計対象の募集投稿|曜日・時間帯はX投稿時刻/);
 assert.match(summary,/探しています/);assert.match(summary,/拾って/);assert.doesNotMatch(summary,/>移籍</);assert.doesNotMatch(summary,/>#ユニオン募集</);assert.doesNotMatch(summary,/傭兵希望/);
 assert.match(vm.runInContext('recruitmentWordDetails(d)',context),/>移籍</);
 assert.match(vm.runInContext('slvRankSummary({...d,slvRank:null})',context),/集計データなし/);
