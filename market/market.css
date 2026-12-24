@@ -104,7 +104,7 @@ html.page-pinch-zoomed .period-panel{touch-action:auto}
 @media(min-width:901px) and (pointer:fine){html:not(.tablet-device) .profile-row{font-size:15px}html:not(.tablet-device) .profile-row b{font-size:clamp(26px,4.6cqw,40px)}}
 
 /* Recruitment peak and posting-time metrics only. Preserve other card layouts. */
-.metrics.timing-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.metrics.timing-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .metrics.timing-metrics .metric{align-content:start}
 .detail-wrap .card .metrics.timing-metrics .metric strong{white-space:nowrap;min-width:0}
 .timing-metrics .timing-tie-values{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 8px}
@@ -122,6 +122,28 @@ html.page-pinch-zoomed .period-panel{touch-action:auto}
 .chart.timing-chart .val{font-size:17px;font-weight:600}
 /* Extra section: text-only word and hashtag counts, no additional chart. */
 .recruitment-word-grid{align-items:start}
+/* Card 01 only: compact market summary; retain shared text scales and card width. */
+.market-summary-card .data{grid-template-columns:12% minmax(0,1fr) auto}
+.market-summary-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:18px;align-items:start}
+.summary-overview,.summary-rank-column{min-width:0}
+.summary-rank-column{border-left:1px solid var(--line);padding-left:18px}
+.summary-words{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.summary-words .preference-group{gap:3px;border-bottom:0;padding:0}
+.summary-words .preference-head{color:var(--muted)}
+.summary-words .preference-head b{font-weight:400}
+.summary-words .preference-values{gap:3px}
+.summary-ranks{gap:8px}
+.rank-title{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.rank-heatmap{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:3px;font-size:12px;text-align:center;font-variant-numeric:tabular-nums;line-height:1.3}
+.rank-heatmap th{font-weight:400;color:var(--muted);overflow-wrap:anywhere}
+.rank-heatmap th:first-child{width:26%;text-align:left}
+.rank-heatmap td{padding:7px 1px;border-radius:4px;font-weight:600;color:var(--ink)}
+.rank-heatmap .rank-heat-0{background:var(--line);color:var(--muted);font-weight:400}
+.rank-heatmap .rank-heat-1{background:color-mix(in srgb,var(--bar) 35%,white)}
+.rank-heatmap .rank-heat-2{background:var(--bar)}
+.rank-heatmap .rank-heat-3{background:var(--active);color:white}
+@media(min-width:901px) and (pointer:fine){html:not(.tablet-device) .rank-heatmap{font-size:14px}}
+@container(max-width:620px){.market-summary-grid{grid-template-columns:minmax(0,1fr);gap:12px}.summary-rank-column{border-left:0;border-top:1px solid var(--line);padding:12px 0 0}.market-summary-card .data{grid-template-columns:14% minmax(0,1fr) auto}.rank-heatmap td{padding:5px 1px}}
 .posting-hour-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
 @media(min-width:901px) and (pointer:fine){html:not(.tablet-device) :is(.posting-hour-grid,.chart.timing-chart:not(.timing-hour-chart)){max-width:733.94px}}
 /* Stacked hour SVGs have half the reference viewBox width, so halve their text units. */
