@@ -208,14 +208,20 @@ function recruitmentWordSummary(d){
  return '<div class="summary-words">'+recruitmentWordGroup('Xで最も使われる募集表現・ハッシュタグ',recruitmentWordRows(stats.expressions,stats.known,true)+recruitmentWordRows(stats.hashtags,stats.known,true))+'</div>';
 }
 function slvRankSummary(d){
- const bands=['399以下','400～499','500～599','600～699','700～799','800以上'],stats=d.slvRank;
+ const legacyBands=['399以下','400～499','500～599','600～699','700～799','800以上'],bands=Array.from({length:13},(_,i)=>`${i*100||1}～${i*100+99}`),stats=d.slvRank;
  const title='SLV別 希望ユニオンランク';
- const valid=stats?.version===1&&Number.isSafeInteger(stats.known)&&stats.known>=0&&stats.known<=d.known&&Array.isArray(stats.rows)&&stats.rows.length===bands.length&&stats.rows.every((r,i)=>Array.isArray(r)&&r[0]===bands[i]&&Number.isSafeInteger(r[1])&&r[1]>=0&&Array.isArray(r[2])&&r[2].length===4&&r[2].every(n=>Number.isSafeInteger(n)&&n>=0&&n<=r[1])&&r[2].reduce((s,n)=>s+n,0)>=r[1]&&r[2][0]+r[2][1]<=r[1])&&stats.rows.reduce((s,r)=>s+r[1],0)===stats.known;
+ const legacy=stats?.version===1,labels=legacy?legacyBands:bands;let previous=-1;
+ const valid=[1,2].includes(stats?.version)&&Number.isSafeInteger(stats.known)&&stats.known>=0&&stats.known<=d.known&&Array.isArray(stats.rows)&&(legacy?stats.rows.length===labels.length:stats.rows.length<=labels.length)&&stats.rows.every((r,i)=>{
+  if(!Array.isArray(r)||r.length!==3)return false;
+  const pos=labels.indexOf(r[0]);if(pos<=previous||(legacy?pos!==i:r[1]<=0))return false;previous=pos;
+  return Number.isSafeInteger(r[1])&&r[1]>=0&&Array.isArray(r[2])&&r[2].length===4&&r[2].every(n=>Number.isSafeInteger(n)&&n>=0&&n<=r[1])&&r[2].reduce((s,n)=>s+n,0)>=r[1]&&r[2][0]+r[2][1]<=r[1];
+ })&&stats.rows.reduce((s,r)=>s+r[1],0)===stats.known;
  if(!valid)return section(title,empty);
- const max=Math.max(1,...stats.rows.flatMap(r=>r[2]));
- const body=stats.rows.map(([label,,counts])=>'<tr><th scope="row">'+label+'</th>'+counts.map(n=>'<td class="rank-heat-'+(n?Math.ceil(n/max*3):0)+'">'+(n?fmt(n):'—')+'</td>').join('')+'</tr>').join('');
- const partial=monthlyTotal(d)&&snapshot?.months.some(m=>m.known>0&&!m.slvRank);
+ const activeRows=stats.rows.filter(r=>r[1]>0),max=Math.max(1,...activeRows.flatMap(r=>r[2]));
+ const body=activeRows.map(([label,,counts])=>'<tr><th scope="row">'+label+'</th>'+counts.map(n=>'<td class="rank-heat-'+(n?Math.ceil(n/max*3):0)+'">'+(n?fmt(n):'—')+'</td>').join('')+'</tr>').join('');
+ const partial=monthlyTotal(d)&&snapshot?.months.some(m=>m.known>0&&(!m.slvRank||(!legacy&&m.slvRank.version===1&&m.slvRank.rows?.some(([label,n])=>n>0&&!bands.includes(label)))));
  const countLabel=fmt(stats.known)+(monthlyTotal(d)?'名（延べ）':'名')+(stats.known<30?'・参考値':'')+(partial?'・集計可能な月のみ':'');
+ if(!activeRows.length)return '<section class="section summary-ranks"><div class="rank-title"><h2>'+title+'</h2><span class="hint">'+countLabel+'</span></div>'+empty+'</section>';
  return '<section class="section summary-ranks"><div class="rank-title"><h2>'+title+'</h2><span class="hint">'+countLabel+'</span></div><table class="rank-heatmap" aria-label="シンクロレベル帯別の希望ランク人数（複数該当あり）"><thead><tr><th scope="col">SLV</th><th scope="col" title="チャレンジャー">CH</th><th scope="col" title="ダイヤ以上希望（チャレンジャー明示を除く）">ダイヤ</th><th scope="col">プラチナ</th><th scope="col">金以下</th></tr></thead><tbody>'+body+'</tbody></table></section>';
 }
 function detail(d){if(!d)return empty;const n=d.n,known=d.known,combined=monthlyTotal(d);

@@ -11,6 +11,7 @@ const bands=['399以下','400～499','500～599','600～699','700～799','800以
 context.d={n:5,known:3,saved:6,previous:1,avg:568.4,wordStats:{version:1,known:6,expressions:[['探しています',4],['拾って',4],['移籍',1]],hashtags:[['#NIKKEユニオン募集',5],['#ユニオン募集',2]]},slvRank:{version:1,known:2,rows:bands.map((b,i)=>[b,i===2?2:0,i===2?[0,0,2,0]:[0,0,0,0]])}};
 const summary=vm.runInContext('detail(d)',context);
 assert.match(summary,/SLV別 希望ユニオンランク/);assert.match(summary,/2名・参考値/);assert.match(summary,/rank-heat-3">2/);
+assert.match(summary,/>500～599<\/th>/);assert.doesNotMatch(summary,/>399以下<\/th>|>800以上<\/th>|>400～499<\/th>/);
 assert.match(summary,/>ダイヤ<\/th>/);assert.doesNotMatch(summary,/ダイヤ<br>以上/);
 assert(summary.indexOf('summary-rank-column')<summary.indexOf('summary-words'),'Top terms must follow rank grid in right column');
 assert.match(summary,/Xで最も使われる募集表現・ハッシュタグ/);assert.doesNotMatch(summary,/Xで最も使われる募集ハッシュタグ/);
@@ -18,5 +19,13 @@ assert.match(summary,/探しています/);assert.match(summary,/拾って/);ass
 assert.match(vm.runInContext('recruitmentWordDetails(d)',context),/>移籍</);
 assert.match(vm.runInContext('slvRankSummary({...d,slvRank:null})',context),/集計データなし/);
 assert.match(vm.runInContext('slvRankSummary({...d,slvRank:{...d.slvRank,known:99}})',context),/集計データなし/);
+context.sparse={version:2,known:2,rows:[['900～999',1,[0,0,1,0]],['1000～1099',1,[0,1,0,0]]]};
+const high=vm.runInContext('slvRankSummary({...d,slvRank:sparse})',context);
+assert.match(high,/>900～999<\/th>/);assert.match(high,/>1000～1099<\/th>/);assert.doesNotMatch(high,/>800～899<\/th>/);
+const none=vm.runInContext('slvRankSummary({...d,slvRank:{version:2,known:0,rows:[]}})',context);
+assert.match(none,/集計データなし/);assert.doesNotMatch(none,/<table/);
+assert.match(vm.runInContext('slvRankSummary({...d,slvRank:{...sparse,rows:sparse.rows.slice().reverse()}})',context),/集計データなし/);
+assert.match(vm.runInContext('slvRankSummary({...d,slvRank:{...sparse,rows:[sparse.rows[0],sparse.rows[0]]}})',context),/集計データなし/);
+assert.match(vm.runInContext("mode='TOTAL';snapshot={months:[{known:1,slvRank:{version:1,known:1,rows:[['800以上',1,[0,0,1,0]]]}}]};slvRankSummary({...d,slvRank:sparse,aggregationMode:'monthly_sum'})",context),/集計可能な月のみ/);
 assert.match(vm.runInContext("mode='TOTAL';snapshot={months:[{known:4},d]};slvRankSummary({...d,aggregationMode:'monthly_sum'})",context),/集計可能な月のみ/);
 console.log('MARKET_SUMMARY_TEST_OK');
