@@ -160,7 +160,20 @@ const names=['レイド準備期間','ハード攻略・終了期間','報酬配
 const guide=['公式Xでの開催発表から、レイド初日（ノーマル攻略日）まで','レイド2日目（ハード攻略）から、報酬配布前日まで','報酬配布日（月曜日）から7日間','報酬配布週の翌日から、次回レイドの開催発表まで'];
 const empty='<p class="empty">集計データなし</p>';
 const monthLabel=id=>id.replace(/^(\d{4})-(\d{2})$/,(_,y,m)=>`${y}年${Number(m)}月`);
-function periodLabel(){if(!mode)return '—';if(mode==='TOTAL')return `TOTAL${monthlyTotal(data())?'（月別合算）':''} / ${rangeMonthLabel(...fullPeriod())}`;const m=snapshot?.months.find(d=>d.id===mode);return monthLabel(mode)+(m?` ／ 第${m.raid}回ユニオンレイド`:'')}
+const isSpecial=m=>m?.kind==='special';
+const containsSpecial=()=>snapshot?.months.some(isSpecial);
+const periodMonth=m=>monthLabel(m.id.slice(0,7));
+const raidLabel=m=>isSpecial(m)?m.title+'（特別開催）':m?.raid?`第${m.raid}回ユニオンレイド`:'';
+const safeText=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const usesSpecialComparison=d=>isSpecial(d)||(mode==='TOTAL'?containsSpecial():isSpecial(snapshot?.months[snapshot.months.findIndex(m=>m.id===d?.id)-1]));
+function periodLabel(){if(!mode)return '—';if(mode==='TOTAL')return `TOTAL${monthlyTotal(data())?(containsSpecial()?'（期間別合算）':'（月別合算）'):''} / ${rangeMonthLabel(...fullPeriod())}`;const m=snapshot?.months.find(d=>d.id===mode);return m?`${periodMonth(m)} ／ ${safeText(raidLabel(m))}`:monthLabel(mode)}
+function timeline(d){
+ const special=isSpecial(d),mixed=mode==='TOTAL'&&containsSpecial();
+ const labels=special?[['開催準備'],['開催中'],['移籍可能'],['開催後']]:mixed?[['準備'],['開催・攻略'],['指定期間'],['終了後']]:[['レイド準備'],['ハード攻略'],['報酬配布'],['レイド後']];
+ const n=special?['開催準備期間','特別レイド開催中','移籍可能期間（指定）','開催終了後']:mixed?['準備期間','開催・攻略期間','報酬配布／移籍指定期間','開催終了後']:names;
+ const g=special?['集計開始から、特別レイド開始まで','開催中のうち、指定された移籍可能期間を除く','公式仕様で確認できた移籍可能期間のみ','特別レイド終了から、次回集計期間の開始まで（指定された移籍可能期間を除く）']:mixed?['各開催の準備期間','通常レイドの攻略・終了期間と特別レイドの開催中','通常レイドの報酬配布期間と特別開催の指定された移籍可能期間','各開催の終了後']:guide;
+ return chart(labels,d.counts,d.dates||[])+`<section class="guide"><dl>${n.map((name,i)=>{const date=d.dates?.[i];const label=typeof date==='string'&&/^(?:\d{1,2}\/\d{1,2})(?:～\d{1,2}\/\d{1,2})?$/.test(date)?date:date==='未集計'?'未集計':'';return `<div class="guide-row"><dt>${name}${label?`<span class="guide-period">（${label}）</span>`:''}</dt><dd>${g[i]}</dd></div>`}).join('')}</dl>${special?'<p class="hint">日付は収集実績の最初と最後の日です。未集計は移籍不可を意味しません。</p>':mixed?'<p class="hint">通常開催と特別開催を対応する区分で合算しています。</p>':''}</section>`;
+}
 function peakMetric(d){
  const p=d.peak;
  if(!p||!/^\d{4}-\d{2}-\d{2}$/.test(p.date)||!Number.isSafeInteger(p.count)||p.count<1)return ['応募投稿のピーク','—',''];
@@ -197,10 +210,10 @@ function recruitmentWordDetails(d){
  return '<section class="section recruitment-words"><div class="preference-grid recruitment-word-grid">'+list('よく使われる募集表現',stats.expressions)+list('募集関連ハッシュタグ',stats.hashtags)+'</div><p class="hint">本文確認 '+fmt(stats.known)+'／'+fmt(d.saved)+'件（複数該当あり）</p></section>';
 }
 function detail(d){if(!d)return empty;const n=d.n,known=d.known,combined=monthlyTotal(d);
-switch(index){case 0:{const repeated=Number.isSafeInteger(d.saved)&&Number.isSafeInteger(n)&&n>=0&&d.saved>=n?d.saved-n:null;return section('X募集投稿の内訳',metrics([['複数回目の応募投稿数（初回を除く）',fmt(repeated),repeated==null?'':'件'],['前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名']])+timingMetrics(d)+metrics([[d.avgApprox?'平均シンクロLV（概算）':'平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],['前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">集計対象の募集投稿${fmt(d.saved)}件をもとに集計しています。${combined?' 月別集計の合算（延べ人数）です。':''}${d.timing?' 曜日・時間帯はX投稿時刻（日本時間、判明'+fmt(d.timing.hours.reduce((a,b)=>a+b,0))+'件）。':''}</p>`;}
-case 1:return chart([['レイド準備'],['ハード攻略'],['報酬配布'],['レイド後']],d.counts,d.dates||[])+`<section class="guide"><dl>${names.map((n,i)=>{const date=d.dates?.[i];const label=typeof date==='string'&&/^(?:\d{1,2}\/\d{1,2})(?:～\d{1,2}\/\d{1,2})?$/.test(date)?date:date==='未集計'?'未集計':'';return `<div class="guide-row"><dt>${n}${label?`<span class="guide-period">（${label}）</span>`:''}</dt><dd>${guide[i]}</dd></div>`}).join('')}</dl></section>`;
+switch(index){case 0:{const repeated=Number.isSafeInteger(d.saved)&&Number.isSafeInteger(n)&&n>=0&&d.saved>=n?d.saved-n:null;return section('X募集投稿の内訳',metrics([['複数回目の応募投稿数（初回を除く）',fmt(repeated),repeated==null?'':'件'],[usesSpecialComparison(d)?'前回も募集していた指揮官':'前月も募集していた指揮官',fmt(d.previous),d.previous==null?'':'名']])+timingMetrics(d)+metrics([[d.avgApprox?'平均シンクロLV（概算）':'平均シンクロLV',fmt(d.avg),''],['傭兵希望',fmt(d.mercenaryN),''],[usesSpecialComparison(d)?'前回比':'前月比',fmt(d.changePercent),d.changePercent==null?'':'%']]))+`<p class="hint">集計対象の募集投稿${fmt(d.saved)}件をもとに集計しています。${combined?(containsSpecial()?' 期間別集計の合算（延べ人数）です。':' 月別集計の合算（延べ人数）です。'):''}${d.timing?' 曜日・時間帯はX投稿時刻（日本時間、判明'+fmt(d.timing.hours.reduce((a,b)=>a+b,0))+'件）。':''}</p>`;}
+case 1:return timeline(d);
 case 2:return postingTimeCharts(d);
-case 3:return '<section class="section">'+slvChart(d)+metrics([['最低LV',fmt(d.min)],['中央値',fmt(d.median)],['最高LV',fmt(d.max)],['SLV確認人数',fmt(known),'名',`集計対象：${fmt(n)}名`]])+(combined&&d.median==null?'<p class="hint">TOTALの中央値は月別統計から算出できないため未表示です。</p>':'')+'</section>';
+case 3:return '<section class="section">'+slvChart(d)+metrics([['最低LV',fmt(d.min)],['中央値',fmt(d.median)],['最高LV',fmt(d.max)],['SLV確認人数',fmt(known),'名',`集計対象：${fmt(n)}名`]])+(combined&&d.median==null?`<p class="hint">TOTALの中央値は${containsSpecial()?'期間別':'月別'}統計から算出できないため未表示です。</p>`:'')+'</section>';
 case 4:return commanderProfile(d);
 case 5:return '<section class="section">'+conditionBreakdown(d)+'</section>';
 case 6:{
@@ -216,34 +229,36 @@ function periodDates(m){
   if(!m)return {start:'',end:'',partial:false};
   const spans=(m.dates||[]).map(v=>String(v).match(/(\d{1,2}\/\d{1,2})\s*[～〜~–-]\s*(\d{1,2}\/\d{1,2})/)).filter(Boolean);
   const asOf=String(snapshot?.asOf||'').match(/^\d{4}-(\d{2})-(\d{2})/);
-  return {start:m.periodStart||spans[0]?.[1]||'',end:m.partial?(asOf?`${Number(asOf[1])}/${Number(asOf[2])}`:''):(m.periodEnd||spans.at(-1)?.[2]||''),partial:!!m.partial};
+  const startIso=isSpecial(m)&&m.periodStartIso?new Date(Date.parse(m.periodStartIso)+9*3600000).toISOString().slice(0,10):'';
+  const specialStart=startIso?`${Number(startIso.slice(5,7))}/${Number(startIso.slice(8,10))}`:'';
+  return {start:m.periodStart||specialStart||spans[0]?.[1]||'',end:m.partial?(asOf?`${Number(asOf[1])}/${Number(asOf[2])}`:''):(m.periodEnd||spans.at(-1)?.[2]||''),partial:!!m.partial};
 }
 function dateLabel(a,b=a){
   const start=periodDates(a),end=periodDates(b);
   return start.start&&end.end?`${start.start} ～ ${end.end}${end.partial?'（集計中）':''}`:'期間データなし';
 }
-function fullPeriod(){const ms=[...(snapshot?.months||[])].sort((a,b)=>a.id.localeCompare(b.id));return [ms[0],ms.at(-1)]}
-function rangeMonthLabel(a,b){return !a||!b?'—':a.id===b.id?monthLabel(a.id):`${monthLabel(a.id)} ～ ${a.id.slice(0,4)===b.id.slice(0,4)?Number(b.id.slice(5))+'月':monthLabel(b.id)}`}
+function fullPeriod(){const ms=snapshot?.months||[];return [ms[0],ms.at(-1)]}
+function rangeMonthLabel(a,b){return !a||!b?'—':a.id.slice(0,7)===b.id.slice(0,7)?periodMonth(a):`${periodMonth(a)} ～ ${a.id.slice(0,4)===b.id.slice(0,4)?Number(b.id.slice(5,7))+'月':periodMonth(b)}`}
 function refresh(){
   cardData();layout();render();
   const m=snapshot?.months.find(d=>d.id===mode),[a,b]=fullPeriod(),total=mode==='TOTAL';
   $('periods').querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.period===mode)));
-  $('periodTitle').textContent=total?(monthlyTotal(data())?'TOTAL（延べ）':'TOTAL'):m?monthLabel(m.id):'—';
-  $('periodRaid').textContent=total?rangeMonthLabel(a,b):m?.raid?`第${m.raid}回ユニオンレイド`:'';
+  $('periodTitle').textContent=total?(monthlyTotal(data())?'TOTAL（延べ）':'TOTAL'):m?periodMonth(m):'—';
+  $('periodRaid').textContent=total?rangeMonthLabel(a,b):raidLabel(m);
   $('periodDates').textContent=total?dateLabel(a,b):m?dateLabel(m):'';
   $('periodToggle').setAttribute('aria-label',`集計期間を選択：${$('periodTitle').textContent} ${$('periodRaid').textContent} ${$('periodDates').textContent}`);
   const totalOption=$('periods').querySelector('[data-period="TOTAL"]');
   if(totalOption){totalOption.querySelector('.option-sub').textContent=rangeMonthLabel(a,b);totalOption.querySelector('.option-dates').textContent=dateLabel(a,b)}
 }
 function setupPeriods(){
-  const ms=[...snapshot.months].sort((a,b)=>b.id.localeCompare(a.id));
+  const ms=[...snapshot.months].reverse();
   const latest=ms[0].id;
   if(mode!=='TOTAL'&&!ms.some(m=>m.id===mode))mode=latest;
   $('periods').replaceChildren(...[{id:'TOTAL'},...ms].map(m=>{
     const b=document.createElement('button');b.type='button';b.className='period-option';b.dataset.period=m.id;
     const title=document.createElement('span'),sub=document.createElement('small'),dates=document.createElement('small');
-    title.textContent=m.id==='TOTAL'?(Object.values(snapshot.ranges||{}).some(d=>d.aggregationMode==='monthly_sum')?'TOTAL（延べ）':'TOTAL'):monthLabel(m.id);sub.className='option-sub';dates.className='option-dates';
-    sub.textContent=m.raid?`第${m.raid}回ユニオンレイド`:'';dates.textContent=m.id==='TOTAL'?'':dateLabel(m);b.append(title,sub,dates);
+    title.textContent=m.id==='TOTAL'?(Object.values(snapshot.ranges||{}).some(d=>d.aggregationMode==='monthly_sum')?'TOTAL（延べ）':'TOTAL'):periodMonth(m);sub.className='option-sub';dates.className='option-dates';
+    sub.textContent=raidLabel(m);dates.textContent=m.id==='TOTAL'?'':dateLabel(m);b.append(title,sub,dates);
     b.onclick=()=>{mode=m.id;refresh();togglePeriod(false)};return b;
   }));
   refresh();
@@ -252,7 +267,7 @@ function togglePeriod(open){$('periodPanel').hidden=!open;$('periodToggle').setA
 $('periodToggle').onclick=()=>togglePeriod($('periodPanel').hidden);
 $('periodClose').onclick=()=>togglePeriod(false);
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('.period-menu'))togglePeriod(false)});
-async function loadData(){if(rotating)return;try{const r=await fetch('/nikke-union-market-data/data.json',{cache:'no-cache'});if(!r.ok)throw Error('data');const next=await r.json();if(next.version!==1||!Array.isArray(next.months)||!next.months.length)throw Error('schema');const changed=JSON.stringify(next)!==JSON.stringify(snapshot);snapshot=next;if(changed)setupPeriods();$('snapshot').textContent=`集計 ${snapshot.asOf} 時点`;$('status').textContent='' }catch(e){$('status').textContent=snapshot?'集計更新に失敗（前回値を表示）':'集計データを読み込めません'}}
+async function loadData(){if(rotating)return;try{const r=await fetch('/nikke-union-market-data/data.json',{cache:'no-cache'});if(!r.ok)throw Error('data');const next=await r.json();if(next.version!==1||!Array.isArray(next.months)||!next.months.length||next.months.some(m=>isSpecial(m)&&(!/^\d{4}-\d{2}-special-[a-z0-9-]+$/.test(m.id)||typeof m.title!=='string'||!Number.isFinite(Date.parse(m.periodStartIso)))))throw Error('schema');const changed=JSON.stringify(next)!==JSON.stringify(snapshot);snapshot=next;if(changed)setupPeriods();$('snapshot').textContent=`集計 ${snapshot.asOf} 時点`;$('status').textContent='' }catch(e){$('status').textContent=snapshot?'集計更新に失敗（前回値を表示）':'集計データを読み込めません'}}
 let character=null,paused=reduce,rotating=false;const idle=$('idle');
 const characterBox=document.querySelector('.character'),characterCanvas=$('characterCanvas');
 const appleMobile=/iPad|iPhone|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
