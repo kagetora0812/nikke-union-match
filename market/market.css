@@ -127,14 +127,12 @@ html.page-pinch-zoomed .period-panel{touch-action:auto}
 .detail-wrap .card.market-summary-card{gap:12px}
 .market-summary-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:18px;align-items:start}
 .summary-overview,.summary-rank-column{min-width:0}
-.summary-overview .metrics.timing-metrics{gap:8px 12px}
-.summary-overview .metric{gap:2px}
 .summary-rank-column{border-left:1px solid var(--line);padding-left:18px}
-.summary-words{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.summary-words{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
 .summary-words .preference-group{border-bottom:0;padding:0}
 .summary-ranks{gap:5px}
 .rank-title{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
-.rank-heatmap{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:2px;font-size:12px;text-align:center;font-variant-numeric:tabular-nums;line-height:1.25}
+.rank-heatmap{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:2px 3px;font-size:12px;text-align:center;font-variant-numeric:tabular-nums;line-height:inherit}
 .rank-heatmap th{font-weight:400;color:var(--muted);overflow-wrap:anywhere}
 .rank-heatmap th:first-child{width:26%;text-align:left}
 .rank-heatmap td{padding:2px 1px;border-radius:4px;font-weight:600;color:var(--ink)}
