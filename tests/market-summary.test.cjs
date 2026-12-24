@@ -11,6 +11,8 @@ const bands=['399以下','400～499','500～599','600～699','700～799','800以
 context.d={n:5,known:3,saved:6,previous:1,avg:568.4,wordStats:{version:1,known:6,expressions:[['探しています',4],['拾って',4],['移籍',1]],hashtags:[['#NIKKEユニオン募集',5],['#ユニオン募集',2]]},slvRank:{version:1,known:2,rows:bands.map((b,i)=>[b,i===2?2:0,i===2?[0,0,2,0]:[0,0,0,0]])}};
 const summary=vm.runInContext('detail(d)',context);
 assert.match(summary,/SLV別 希望ユニオンランク/);assert.match(summary,/2名・参考値/);assert.match(summary,/rank-heat-3">2/);
+assert.match(summary,/>ダイヤ<\/th>/);assert.doesNotMatch(summary,/ダイヤ<br>以上/);
+assert(summary.indexOf('summary-rank-column')<summary.indexOf('summary-words'),'Top terms must follow rank grid in right column');
 assert.match(summary,/探しています/);assert.match(summary,/拾って/);assert.doesNotMatch(summary,/>移籍</);assert.doesNotMatch(summary,/>#ユニオン募集</);assert.doesNotMatch(summary,/傭兵希望/);
 assert.match(vm.runInContext('recruitmentWordDetails(d)',context),/>移籍</);
 assert.match(vm.runInContext('slvRankSummary({...d,slvRank:null})',context),/集計データなし/);
