@@ -190,19 +190,22 @@ function recruitmentWordStats(d){
  const stats=d.wordStats;
  return stats?.version===1&&Number.isSafeInteger(stats.known)&&stats.known>=0&&stats.known<=d.saved?stats:null;
 }
-function recruitmentWordList(title,values,known,topOnly=false){
+function recruitmentWordRows(values,known,topOnly=false){
  const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const ranked=Array.isArray(values)?values.filter(r=>Array.isArray(r)&&typeof r[0]==='string'&&Number.isSafeInteger(r[1])&&r[1]>0&&r[1]<=known).sort((a,b)=>b[1]-a[1]):[];
  const rows=topOnly?ranked.filter(r=>r[1]===ranked[0]?.[1]):ranked;
- return '<div class="preference-group"><div class="preference-head"><b>'+title+'</b></div>'+(rows.length?'<div class="preference-values">'+rows.map(([label,count])=>'<div class="preference-value"><span>'+escape(label)+'</span><b>'+fmt(count)+'件</b></div>').join('')+'</div>':empty)+'</div>';
+ return rows.map(([label,count])=>'<div class="preference-value"><span>'+escape(label)+'</span><b>'+fmt(count)+'件</b></div>').join('');
+}
+function recruitmentWordGroup(title,rows){
+ return '<div class="preference-group"><div class="preference-head"><b>'+title+'</b></div>'+(rows?'<div class="preference-values">'+rows+'</div>':empty)+'</div>';
 }
 function recruitmentWordDetails(d){
  const stats=recruitmentWordStats(d);if(!stats)return section('募集表現・ハッシュタグ',empty);
- return '<section class="section recruitment-words"><div class="preference-grid recruitment-word-grid">'+recruitmentWordList('よく使われる募集表現',stats.expressions,stats.known)+recruitmentWordList('募集関連ハッシュタグ',stats.hashtags,stats.known)+'</div><p class="hint">本文確認 '+fmt(stats.known)+'／'+fmt(d.saved)+'件（複数該当あり）</p></section>';
+ return '<section class="section recruitment-words"><div class="preference-grid recruitment-word-grid">'+recruitmentWordGroup('よく使われる募集表現',recruitmentWordRows(stats.expressions,stats.known))+recruitmentWordGroup('募集関連ハッシュタグ',recruitmentWordRows(stats.hashtags,stats.known))+'</div><p class="hint">本文確認 '+fmt(stats.known)+'／'+fmt(d.saved)+'件（複数該当あり）</p></section>';
 }
 function recruitmentWordSummary(d){
  const stats=recruitmentWordStats(d);if(!stats)return '';
- return '<div class="summary-words">'+recruitmentWordList('Xで最も使われる募集表現',stats.expressions,stats.known,true)+recruitmentWordList('Xで最も使われる募集ハッシュタグ',stats.hashtags,stats.known,true)+'</div>';
+ return '<div class="summary-words">'+recruitmentWordGroup('Xで最も使われる募集表現・ハッシュタグ',recruitmentWordRows(stats.expressions,stats.known,true)+recruitmentWordRows(stats.hashtags,stats.known,true))+'</div>';
 }
 function slvRankSummary(d){
  const bands=['399以下','400～499','500～599','600～699','700～799','800以上'],stats=d.slvRank;
