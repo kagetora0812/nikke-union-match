@@ -23,7 +23,7 @@ function clear(id){callbacks.delete(id);}
 const tick=async()=>{for(let i=0;i<8;i++){await Promise.resolve();for(const [id,t] of [...callbacks])if(t.ms===0){callbacks.delete(id);t.fn();}}};
 function classes(initial=[]){const set=new Set(initial);return {contains:x=>set.has(x),add:x=>set.add(x),remove:x=>set.delete(x),toggle(x,force){const value=force??!set.has(x);value?set.add(x):set.delete(x);return value;}};}
 class El{
- constructor(tag="div",cls=[]){this.tag=tag;this.classList=classes(cls);this.dataset={};this.children=[];this.parent=null;this.hidden=false;this.style={};this.textContent="";this._html="";this.detachCount=0;}
+ constructor(tag="div",cls=[]){this.tag=tag;this.classList=classes(cls);this.dataset={};this.children=[];this.parent=null;this.hidden=false;this.style={setProperty(k,v){this[k]=v;},removeProperty(k){delete this[k];}};this.textContent="";this._html="";this.detachCount=0;}
  get childNodes(){return this.children;}
  get isConnected(){return this===root||this.parent?.isConnected||false;}
  get innerHTML(){return this._html;}
@@ -37,8 +37,9 @@ class El{
    if(sel.startsWith("."))return this.classList.contains(sel.slice(1));
    return this.tag===sel;}
  closest(sel){for(let t=this;t;t=t.parent)if(t.matches(sel))return t;return null;}
- getBoundingClientRect(){const pane=this.closest("[data-recruitment-pane]");if(pane?.hidden)return {top:0,bottom:0,height:0};
-   const article=this.closest("article.card");const i=article?.parent?.children.indexOf(article)||0,top=i*320-scroll;return {top,bottom:top+300,height:this.tag==="iframe"?230:300};}
+ getBoundingClientRect(){const pane=this.closest("[data-recruitment-pane]");const article=this.closest("article.card");
+   if(pane?.hidden||(article?.dataset.xEmbedSuppressed==="true"&&!article.classList.contains("x-embed-recovering")))return {top:0,bottom:0,height:0,width:0};
+   const i=article?.parent?.children.indexOf(article)||0,top=i*320-scroll;return {top,bottom:top+300,height:this.tag==="iframe"?230:300,width:340};}
  querySelectorAll(sel){
    if(sel===":scope > article.card")return this.children.filter(c=>c.matches("article.card"));
    const all=[];function collect(e){for(const c of e.children){all.push(c);collect(c);}}collect(this);
@@ -111,9 +112,12 @@ const fireDelay=async ms=>{for(const [id,t] of [...callbacks])if(t.ms===ms){call
  assert.equal(failing.dataset.loaded,"failed");
  assert.equal(union.children.length,8);
  assert.match(failing.innerHTML,/Xで元の投稿を開く/);
- assert.match(failing.innerHTML,/class="x-embed-retry"/);
- assert.equal(failedCard.classList.contains("x-embed-unavailable"),true);
+ assert.equal(failedCard.dataset.xEmbedSuppressed,"true");
+ assert.equal(failedCard.getBoundingClientRect().height,0);
  assert.equal(failedCard.isConnected,true);
+ assert.equal(fn("getVisibleRecruitmentCards")(union).length,7);
+ assert.equal(failedCard.inert,true);
+ assert.doesNotMatch(failing.innerHTML,/x-embed-retry/);
  assert.equal(fn("queueFailedXEmbedRetry")(failing),false); // same 30min automatic cooldown
 
  await load("commander");
@@ -152,9 +156,16 @@ const fireDelay=async ms=>{for(const [id,t] of [...callbacks])if(t.ms===ms){call
    for(const id of [...pending.keys()].filter(id=>id.startsWith("200")))await finish(id);
  }
  assert.equal(calls.filter(id=>id==="2002").length,3);
+ assert.equal(failedCard.classList.contains("x-embed-recovering"),true);
+ assert.equal(failedCard.dataset.xEmbedSuppressed,"true");
+ assert.equal(failedCard.inert,true);
+ assert.equal(fn("getVisibleRecruitmentCards")(union).length,6);
  await finish("2002");
  assert.equal(failing.dataset.loaded,"true");
- assert.equal(failedCard.classList.contains("x-embed-unavailable"),false);
+ assert.equal(failedCard.dataset.xEmbedSuppressed,undefined);
+ assert.equal(failedCard.classList.contains("x-embed-recovering"),false);
+ assert.equal(failedCard.inert,false);
+ assert.equal(fn("getVisibleRecruitmentCards")(union).length,7);
  assert.equal(failing.querySelector("iframe").parent.detachCount,0);
  assert.equal(union.children.length,7);
  assert.equal(calls.filter(id=>id==="2000").length,1);
@@ -174,6 +185,13 @@ const fireDelay=async ms=>{for(const [id,t] of [...callbacks])if(t.ms===ms){call
  await stale;await tick();
  assert.equal(commander.hidden,false);assert.equal(union.hidden,true);
  assert.equal(commander.children.length,12);assert.equal(first.querySelector("iframe"),frame);
+ // Commander fallback remains visible and keeps the saved text, unlike union suppression.
+ const failedCommander=embed(commander,"10011");
+ fn("showXEmbedFallback")(failedCommander);
+ assert.equal(failedCommander.dataset.loaded,"failed");
+ assert.equal(failedCommander.closest("article.card").dataset.xEmbedSuppressed,undefined);
+ assert.match(failedCommander.innerHTML,/X投稿の本文/);
+ assert.equal(fn("getVisibleRecruitmentCards")(commander).length,12);
  // Registration/management preview embeds outside the list still start directly.
  const preview=new El("div",["x-embed"]);preview.dataset.postId="999";root.appendChild(preview);
  fn("renderXEmbeds")();await tick();await finish("999");
@@ -186,5 +204,5 @@ const fireDelay=async ms=>{for(const [id,t] of [...callbacks])if(t.ms===ms){call
  assert.equal(fallback.style.display,"contents");
  assert.equal(root.children.find(n=>n!==fallback).hidden,true);
  assert.equal(root.children.find(n=>n!==fallback).style.display,"none");
- console.log("X_EMBED_PANES_TEST_OK: 4 parallel, visible priority, complete background, two cached DOMs, hidden completion, hidden expiry, independent filters, stale response, preview, failed union retained, forced recovery, no iframe detachment");
+ console.log("X_EMBED_PANES_TEST_OK: 4 parallel, visible priority, complete background, two cached DOMs, hidden completion, hidden expiry, independent filters, stale response, preview, failed union suppressed, forced recovery, commander fallback, no iframe detachment");
 })().catch(error=>{console.error(error);process.exitCode=1;});

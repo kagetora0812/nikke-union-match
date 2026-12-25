@@ -1305,7 +1305,10 @@ function pumpRecruitmentEmbeds() {
   const shell = getMobileScrollShell();
   const viewport = shell ? shell.getBoundingClientRect() : {top:0, bottom:window.innerHeight};
   const priority = target => {
-    const rect = (target.closest("article.card") || target).getBoundingClientRect();
+    const card=target.closest("article.card");
+    // 失敗済みユニオンの裏側での再試行は、閲覧中の未読投稿の後に回す。
+    if(card?.dataset.xEmbedSuppressed==="true") return Number.MAX_SAFE_INTEGER;
+    const rect = (card || target).getBoundingClientRect();
     return Math.max(0, rect.top - viewport.bottom, viewport.top - rect.bottom);
   };
   const pending = targets.filter(target => target.isConnected &&
@@ -1329,11 +1332,6 @@ function queueFailedXEmbedRetry(target, force=false) {
   if (!force && now < Number(target.dataset.nextRetryAt || 0)) return false;
   target.dataset.nextRetryAt = String(now + X_EMBED_RECOVERY_INTERVAL_MS);
   target._xEmbedRecoveryRequested = true;
-  const button = target.querySelector(".x-embed-retry");
-  if (button) {
-    button.disabled = true;
-    button.textContent = "再読み込み中…";
-  }
   return true;
 }
 
@@ -1345,14 +1343,6 @@ function retryFailedXCollectedEmbeds({force=false}={}) {
   if(force) renderXEmbeds();
   else requestRecruitmentEmbedPump();
 }
-
-// 公式埋め込みが一時的に失敗したカードだけ、閲覧者がその場で再試行できる。
-document.addEventListener("click",event=>{
-  const button=event.target.closest?.(".x-embed-retry");
-  if(!button)return;
-  const target=button.closest(".x-collected-embed");
-  if(queueFailedXEmbedRetry(target,true)) renderXEmbeds();
-});
 
 // DOMの簡単な状態確認だけを1分ごとに実施。埋め込み通信は失敗カードのみ30分に1回。
 setInterval(retryFailedXCollectedEmbeds, 60 * 1000);
@@ -1379,8 +1369,8 @@ function buildXCollectedTextHtml(url, excerpt, author, slv) {
     </div>`;
 }
 
-function buildXListedSourceLink(url, failed=false) {
-  return `<div class="x-listed-source-link">${failed?'<div class="x-embed-unavailable-message">X投稿を表示できませんでした。</div>':""}<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">Xで元の投稿を開く ↗</a>${failed?'<button type="button" class="x-embed-retry">再読み込み</button>':""}</div>`;
+function buildXListedSourceLink(url) {
+  return `<div class="x-listed-source-link"><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">Xで元の投稿を開く ↗</a></div>`;
 }
 
 function getXCollectedTextHtml(target) {
@@ -1402,14 +1392,24 @@ function showXEmbedFallback(target) {
   target._xEmbedRecoveryRequested = false;
   requestRecruitmentEmbedPump();
   if (target.classList.contains("x-collected-embed")) {
-    // 埋め込み失敗は元投稿の削除を証明しない。掲載期限/公開RPCの判定だけが掲載を終了する。
-    // ユニオンは元の投稿リンク以外の内容をコピーせず、対象カードのみ再試行できる状態で保持。
+    // ユニオンだけ公式埋め込み失敗時は表示取り下げ。DOMと掲載データは保持し、
+    // 期限内に公式埋め込みが復帰した場合は同じカードを再表示する。
     target.dataset.nextRetryAt = String(Date.now() + X_EMBED_RECOVERY_INTERVAL_MS);
     if(target.dataset.xListingKind === "union") {
       const card=target.closest(".x-collected-card");
-      card?.classList.remove("x-embed-pending");
-      card?.classList.add("x-embed-unavailable");
-      target.innerHTML=buildXListedSourceLink(target.dataset.recruitmentUrl || "",true);
+      if(card){
+        const width=card.getBoundingClientRect().width;
+        if(Number.isFinite(width)&&width>0)card.style.setProperty("--x-embed-recovery-width",width+"px");
+        card.dataset.xEmbedSuppressed="true";
+        // 新旧HTMLのキャッシュが混在しても取り下げ状態を維持する。
+        card.style.display="none";
+        card.classList.remove("x-embed-pending");
+        card.classList.remove("x-embed-recovering");
+        card.inert=true;
+        card.setAttribute("aria-hidden","true");
+      }
+      target.innerHTML=buildXListedSourceLink(target.dataset.recruitmentUrl || "");
+      syncRecruitmentPaneEmpty(card?.closest("[data-recruitment-pane]"));
       return;
     }
     target.innerHTML = getXCollectedTextHtml(target);
@@ -1437,6 +1437,9 @@ function renderXCollectedEmbed(target, attempt = 0, recovery = false) {
     return;
   }
   target.dataset.loaded = "loading";
+  const card=target.closest(".x-collected-card");
+  // 非表示のまま幅・高さの計測ができる絶対配置に切り替え、通常の一覧には出さない。
+  if(card?.dataset.xEmbedSuppressed==="true")card.classList.add("x-embed-recovering");
   const token = (target._xEmbedToken || 0) + 1;
   target._xEmbedToken = token;
   const current = () => target.isConnected && target._xEmbedToken === token;
@@ -1494,9 +1497,16 @@ function renderXCollectedEmbed(target, attempt = 0, recovery = false) {
         for (const child of [...target.childNodes]) if (child !== stage) child.remove();
         stage.style.cssText = "position:static;opacity:1;pointer-events:auto;z-index:auto;width:100%;";
         stage.removeAttribute("aria-hidden");
-        const card=target.closest(".x-collected-card");
         card?.classList.remove("x-embed-pending");
-        card?.classList.remove("x-embed-unavailable");
+        if(card?.dataset.xEmbedSuppressed==="true"){
+          delete card.dataset.xEmbedSuppressed;
+          card.classList.remove("x-embed-recovering");
+          card.style.removeProperty("--x-embed-recovery-width");
+          card.style.removeProperty("display");
+          card.inert=false;
+          card.removeAttribute("aria-hidden");
+          syncRecruitmentPaneEmpty(card.closest("[data-recruitment-pane]"));
+        }
         target.dataset.loaded = "true";
         requestRecruitmentEmbedPump();
         return;
@@ -2577,10 +2587,15 @@ function getRecruitmentPane(type=currentSearchType) {
   return select(wanted);
 }
 
+function getVisibleRecruitmentCards(pane) {
+  return [...(pane?.querySelectorAll(":scope > article.card") || [])]
+    .filter(card=>card.dataset.xEmbedSuppressed!=="true");
+}
+
 function syncRecruitmentPaneEmpty(pane) {
   if (!pane || pane.hidden) return;
   const type = pane.dataset.recruitmentPane;
-  if (recruitmentListSignatures[type] !== null && !pane.querySelector(":scope > article.card")) {
+  if (recruitmentListSignatures[type] !== null && !getVisibleRecruitmentCards(pane).length) {
     showEmpty(type === "union" ? "現在募集中のユニオンはいません。" : "現在募集中の指揮官はいません。");
   } else {
     $("#emptyState")?.classList.add("hidden");
@@ -8446,7 +8461,8 @@ void initializeDiscordManageV1();
 
   function paint() {
     frame = 0;
-    const cards = [...(getRecruitmentPane()?.querySelectorAll(selector) || [])];
+    const cards = [...(getRecruitmentPane()?.querySelectorAll(selector) || [])]
+      .filter(card=>card.dataset.xEmbedSuppressed!=="true");
     if (!touchScreen.matches || !list.getClientRects().length || !cards.length) {
       cards.forEach(card => card.classList.remove("is-scroll-highlight"));
       return;
@@ -8521,6 +8537,7 @@ void initializeDiscordManageV1();
   const observer = new MutationObserver(schedule);
   list.querySelectorAll(":scope > [data-recruitment-pane]").forEach(pane =>
     observer.observe(pane, {childList:true,attributes:true,attributeFilter:["hidden"]}));
+  new MutationObserver(schedule).observe(list,{subtree:true,attributes:true,attributeFilter:["data-x-embed-suppressed"]});
   touchScreen.addEventListener?.("change", bindScroll);
   window.addEventListener("resize", bindScroll, { passive: true });
   bindScroll();
@@ -8532,13 +8549,14 @@ void initializeDiscordManageV1();
   const list = document.getElementById("recruitmentList");
   if (!list || !getRecruitmentPane()) return;
   const updateCount = () => {
-    const count = getRecruitmentPane()?.querySelectorAll(":scope > article.card").length || 0;
+    const count = getVisibleRecruitmentCards(getRecruitmentPane()).length;
     document.querySelectorAll("#listPage .recruitment-filter-count-value")
       .forEach(node => { node.textContent = String(count); });
   };
   const observer = new MutationObserver(updateCount);
   list.querySelectorAll(":scope > [data-recruitment-pane]").forEach(pane =>
     observer.observe(pane, {childList:true,attributes:true,attributeFilter:["hidden"]}));
+  new MutationObserver(updateCount).observe(list,{subtree:true,attributes:true,attributeFilter:["data-x-embed-suppressed"]});
   updateCount();
 })();
 
