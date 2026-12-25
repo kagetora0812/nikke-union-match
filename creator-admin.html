@@ -2423,11 +2423,11 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       <div id="apiBudgetMessage" class="message hidden"></div>
       <div class="panel-title" style="margin-top:25px">開催回・対象フェーズ別のX検索実績</div>
       <div id="xLearningPhaseCharts" class="x-phase-chart-grid"><div class="x-phase-chart-card">読み込み中...</div></div>
-      <div class="x-schedule-note">※ 水色＝指揮官募集の掲載数（参考）、グレー＝X収集候補。</div>
+      <div class="x-schedule-note">※ ユニオン候補は一次抽出数、掲載は差し替えを含む実績。— は未記録、* は記録済み分のみの集計です。</div>
       <div class="panel-title" style="margin-top:25px">直近48時間の実績</div>
-      <div class="x-schedule-table-wrap"><table class="x-schedule-table"><thead><tr><th>日付（JST）</th><th>検索候補</th><th>通知募集</th><th>Discord通知先</th></tr></thead><tbody id="xDeliveryRecentBody"><tr><td colspan="4">読み込み中...</td></tr></tbody></table></div>
+      <div class="x-schedule-table-wrap"><table class="x-schedule-table"><thead><tr><th>日付（JST）</th><th>X取得総数</th><th>ユニオン候補</th><th>ユニオン掲載</th><th>指揮官通知募集</th><th>Discord通知先</th></tr></thead><tbody id="xDeliveryRecentBody"><tr><td colspan="6">読み込み中...</td></tr></tbody></table></div>
       <div class="panel-title" style="margin-top:25px">X取得履歴（過去72時間）</div>
-      <div class="x-schedule-table-wrap"><table class="x-schedule-table"><thead><tr><th>日時（JST）</th><th>実行方法</th><th>状態</th><th>取得候補</th><th>保存</th><th>Discord通知</th></tr></thead><tbody id="xSearchHistoryBody"><tr><td colspan="6">読み込み中...</td></tr></tbody></table></div>
+      <div class="x-schedule-table-wrap"><table class="x-schedule-table"><thead><tr><th>日時（JST）</th><th>実行方法</th><th>状態</th><th>X取得総数</th><th>ユニオン候補</th><th>指揮官保存</th><th>ユニオン掲載</th><th>Discord通知</th></tr></thead><tbody id="xSearchHistoryBody"><tr><td colspan="8">読み込み中...</td></tr></tbody></table></div>
       <div class="panel-title" style="margin-top:25px">今後の検索予定</div>
       <div class="x-schedule-table-wrap"><table class="x-schedule-table"><thead><tr><th>日時（JST）</th><th>X検索フェーズ</th><th>状態</th></tr></thead><tbody id="xScheduleTableBody"><tr><td colspan="3">読み込み中...</td></tr></tbody></table></div>
       <div
@@ -7111,13 +7111,17 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       </tr>`).join("") || '<tr><td colspan="3">今後の検索予定はありません。</td></tr>';
     }
 
+    function unionMetric(value, {unit="",partial=false,pending=false}={}) {
+      if(value===null||value===undefined||!Number.isFinite(Number(value)))return pending?"処理中":"—";
+      return formatAccessNumber(value)+unit+(partial||pending?"*":"");
+    }
     async function loadXDeliveryRecent() {
       const body = $("#xDeliveryRecentBody");
       const token = getToken();
       if (!body || !token) return;
       const { data, error } = await sb.rpc("creator_admin_x_delivery_recent", { p_token: token });
       if (error) {
-        body.innerHTML = '<tr><td colspan="4">送信実績を取得できません。集計用SQLの適用状況を確認してください。</td></tr>';
+        body.innerHTML = '<tr><td colspan="6">送信実績を取得できません。集計用SQLの適用状況を確認してください。</td></tr>';
         console.warn("X送信実績取得エラー", error);
         return;
       }
@@ -7125,9 +7129,11 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       body.innerHTML = rows.map(r => `<tr>
         <td class="x-schedule-date">${escapeHtml(String(r.jst_date || "--"))}</td>
         <td>${formatAccessNumber(r.candidate_count)}件</td>
+        <td>${escapeHtml(unionMetric(r.union_candidate_count,{unit:"件",partial:Number(r.union_unknown_count)>0}))}</td>
+        <td>${escapeHtml(unionMetric(r.union_listed_count,{unit:"件",partial:Number(r.union_unknown_count)>0,pending:Number(r.union_publication_pending_count)>0}))}</td>
         <td>${formatAccessNumber(r.notified_posts)}件</td>
         <td><strong>${formatAccessNumber(r.notified_guilds)}ユニオン</strong></td>
-      </tr>`).join("") || '<tr><td colspan="4">直近48時間の検索・配信実績はありません。</td></tr>';
+      </tr>`).join("") || '<tr><td colspan="6">直近48時間の検索・配信実績はありません。</td></tr>';
     }
 
     async function loadXFlashState() {
@@ -7298,16 +7304,20 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       const colors={raid_prep:"#3cbab5",raid_hard_end:"#bb86cf",reward_movement:"#e6be72",post_raid:"#8d9aa8"};
       const phases=["raid_prep","raid_hard_end","reward_movement","post_raid"];
       host.innerHTML = `<div class="x-phase-chart-card x-raid-preview">
-        <div class="x-phase-chart-head"><strong>指揮官募集の取得分析</strong><span>開催回・対象フェーズ別</span></div>
+        <div class="x-phase-chart-head"><strong>X募集の取得分析</strong><span>開催回・対象フェーズ別</span></div>
         <div class="x-chart-toolbar"><div class="x-raid-preview-controls"><label>対象レイド<select id="xRaidPreviewSelector">${raids.map(r=>`<option value="${r.no}">${r.name}</option>`).join("")}</select></label></div>
         <div id="xRaidPreviewRange" class="x-phase-chart-meta"></div>
-        <div class="x-phase-chart-legend"><span><i style="background:#8997A5"></i>X収集候補</span><span><i style="background:#4D86AE"></i>指揮官募集の掲載数（参考）</span></div></div>
+        <div class="x-phase-chart-legend"><span><i style="background:#8997A5"></i>X取得総数（共通）</span><span><i style="background:#4D86AE"></i>指揮官募集の掲載数（参考）</span></div></div>
         <div id="xRaidPreviewGraph" class="x-phase-chart-viewport"></div>
         <div id="xRaidPreviewTotals" class="x-phase-chart-meta"></div>
+        <div class="x-phase-chart-head" style="margin-top:22px"><strong>ユニオン募集の取得分析</strong></div>
+        <div class="x-phase-chart-legend"><span><i style="background:#8997A5"></i>ユニオン候補</span><span><i style="background:#4D86AE"></i>ユニオン掲載</span></div>
+        <div id="xUnionRaidPreviewGraph" class="x-phase-chart-viewport"></div>
+        <div id="xUnionRaidPreviewTotals" class="x-phase-chart-meta"></div>
         <div class="x-phase-chart-meta">※ 掲載数は過去の保存数を含む参考値です。フェーズ期間はBOTの検索スケジュール規則による予定です。</div>
       </div>`;
       const selector=$("#xRaidPreviewSelector");
-      if (!raids.length) { $("#xRaidPreviewGraph").textContent="公式レイド情報がありません。"; return; }
+      if (!raids.length) { $("#xRaidPreviewGraph").textContent="公式レイド情報がありません。"; $("#xUnionRaidPreviewGraph").textContent="ユニオン取得の記録がありません。"; return; }
       selector.value=String(raids[raids.length-1].no);
       const render=()=>{
         const raid=raids.find(r=>String(r.no)===selector.value);
@@ -7333,6 +7343,36 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
         $("#xRaidPreviewGraph").innerHTML=svg+"</svg>";
         const sum=k=>items.reduce((n,r)=>n+(Number(r[k])||0),0);
         $("#xRaidPreviewTotals").textContent=`取得${sum("search_count")}回 ／ X収集候補${sum("candidate_count")}件 ／ 掲載数（参考）${sum("new_listing_count")}件`;
+        // Union metrics have their own scale: old unmeasured phases are not 0.
+        const value=(r,k)=>r[k]===null||r[k]===undefined||!Number.isFinite(Number(r[k]))?null:Math.max(0,Number(r[k]));
+        const keys=["union_candidate_count","union_listed_count"];
+        const known=items.flatMap(r=>keys.map(k=>value(r,k))).filter(v=>v!==null);
+        if(!known.length){
+          $("#xUnionRaidPreviewGraph").textContent="ユニオン取得の記録がありません。";
+          $("#xUnionRaidPreviewTotals").textContent="";
+          return;
+        }
+        const unionTop=Math.max(4,Math.ceil(Math.max(...known)/4)*4);
+        let unionSvg=`<svg class="x-phase-chart-svg" style="min-width:${W}px" viewBox="0 0 ${W} ${H}" role="img" aria-label="対象フェーズ別ユニオン取得候補と掲載数">`;
+        for(let i=0;i<5;i++){const y=base-i*plot/4;unionSvg+=`<line x1="${left}" y1="${y}" x2="${W-right}" y2="${y}" stroke="#D7DFE6"/><text x="${left-6}" y="${y+4}" text-anchor="end" fill="#5A6877" font-size="11">${Math.round(unionTop*i/4)}</text>`;}
+        items.forEach((r,i)=>{
+          const cx=left+(W-left-right)*(i+.5)/items.length;
+          keys.forEach((k,j)=>{
+            const v=value(r,k),offset=j?4:-24,x=cx+offset,color=j?"#4D86AE":"#8997A5";
+            const pending=j&&Number(r.union_publication_pending_count)>0;
+            const partial=Number(r.union_unknown_count)>0||pending;
+            if(v===null){unionSvg+=`<text x="${x+10.5}" y="${base-6}" text-anchor="middle" font-size="12" fill="#5A6877">${pending?"…":"—"}</text>`;return;}
+            const h=v/unionTop*plot,y=base-h;
+            unionSvg+=`<rect x="${x}" y="${y}" width="21" height="${h}" rx="2" fill="${color}"><title>${labels[r.key]} ${j?"ユニオン掲載":"ユニオン候補"} ${v}件</title></rect><text x="${x+10.5}" y="${Math.max(14,y-6)}" text-anchor="middle" font-size="12" font-weight="700" fill="#283746">${v}${partial?"*":""}</text>`;
+          });
+          unionSvg+=`<text x="${cx}" y="208" text-anchor="middle" font-size="12" font-weight="700" fill="#354D61">${labels[r.key]}</text><text x="${cx}" y="227" text-anchor="middle" font-size="11" fill="#5A6877">${phaseDateRange(r)}</text>`;
+        });
+        $("#xUnionRaidPreviewGraph").innerHTML=unionSvg+"</svg>";
+        const total=k=>items.some(r=>value(r,k)!==null)?sum(k):null;
+        const partial=items.some(r=>Number(r.union_unknown_count)>0);
+        const pending=items.some(r=>Number(r.union_publication_pending_count)>0);
+        $("#xUnionRaidPreviewTotals").textContent=`ユニオン候補 ${unionMetric(total("union_candidate_count"),{unit:"件",partial})} ／ 掲載 ${unionMetric(total("union_listed_count"),{unit:"件",partial,pending})}`;
+
       };
       selector.addEventListener("change",render);
       render();
@@ -7341,24 +7381,24 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
     async function loadXSearchHistory() {
       const body = $("#xSearchHistoryBody");
       if (!body) return;
-      body.innerHTML = '<tr><td colspan="6">読み込み中...</td></tr>';
+      body.innerHTML = '<tr><td colspan="8">読み込み中...</td></tr>';
       const token = getToken();
       if (!token) return;
       const { data, error } = await sb.rpc("creator_admin_x_schedule_history", { p_token: token });
       if (error) {
         console.warn("X取得履歴の取得エラー", error);
-        body.innerHTML = '<tr><td colspan="6">取得履歴を読み込めませんでした。</td></tr>';
+        body.innerHTML = '<tr><td colspan="8">取得履歴を読み込めませんでした。</td></tr>';
         return;
       }
       if (!Array.isArray(data) || data.length === 0) {
-        body.innerHTML = '<tr><td colspan="6">過去72時間の取得履歴はありません。</td></tr>';
+        body.innerHTML = '<tr><td colspan="8">過去72時間の取得履歴はありません。</td></tr>';
         return;
       }
       body.innerHTML = data.map(r => {
         const source = r.status === "manual" ? "Discord手動取得" : "自動取得";
         const status = r.status === "failed" ? "失敗" : "実行済み";
         const count = v => Number.isFinite(Number(v)) ? String(Number(v)) : "—";
-        return `<tr><td>${escapeHtml(formatXScheduleDate(r.executed_at) + " JST")}</td><td>${escapeHtml(source)}</td><td>${escapeHtml(status)}</td><td>${escapeHtml(count(r.candidate_count))}</td><td>${escapeHtml(count(r.stored_count))}</td><td>${escapeHtml(count(r.discord_delivery_count))}</td></tr>`;
+        return `<tr><td>${escapeHtml(formatXScheduleDate(r.executed_at) + " JST")}</td><td>${escapeHtml(source)}</td><td>${escapeHtml(status)}</td><td>${escapeHtml(count(r.candidate_count))}</td><td>${escapeHtml(unionMetric(r.union_candidate_count))}</td><td>${escapeHtml(count(r.stored_count))}</td><td>${escapeHtml(unionMetric(r.union_listed_count,{pending:r.union_publication_pending===true}))}</td><td>${escapeHtml(count(r.discord_delivery_count))}</td></tr>`;
       }).join("");
     }
 

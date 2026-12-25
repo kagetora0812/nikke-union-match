@@ -1,0 +1,43 @@
+"use strict";
+const assert=require("node:assert/strict");
+const fs=require("node:fs"),vm=require("node:vm"),path=require("node:path");
+const html=fs.readFileSync(path.join(__dirname,"..","creator-admin.html"),"utf8");
+const section=(a,b)=>html.slice(html.indexOf(a),html.indexOf(b,html.indexOf(a)));
+const scripts=[...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)].filter(x=>!x[1].includes("src=")&&!x[1].includes("type=\"application/"));
+for(const script of scripts)new vm.Script(script[2]);
+const nodes=new Map();
+const $=key=>{if(!nodes.has(key))nodes.set(key,{textContent:"",innerHTML:"",value:"",addEventListener(){}});return nodes.get(key);};
+const phases=["raid_prep","raid_hard_end","reward_movement","post_raid"];
+const data=phases.map((phase,i)=>({raid_no:47,raid_month_number:12,raid_start_at:"2026-12-04T00:00:00Z",raid_end_at:"2026-12-10T00:00:00Z",phase,
+ phase_start_at:"2026-12-04T00:00:00Z",phase_end_at:"2026-12-10T00:00:00Z",search_count:i===3?2:4,candidate_count:i===3?55:100,new_listing_count:i===3?10:12,
+ union_candidate_count:i===3?18:null,union_listed_count:i===3?14:null,union_unknown_count:i===3?1:4,union_publication_pending_count:0}));
+const replies={
+ creator_admin_x_delivery_recent:{days:[{jst_date:"2026-12-25",candidate_count:43,union_candidate_count:18,union_listed_count:14,notified_posts:9,notified_guilds:5}]},
+ creator_admin_x_schedule_history:[
+  {executed_at:"2026-12-25T14:00:06Z",status:"success",candidate_count:43,union_candidate_count:18,stored_count:9,union_listed_count:14,discord_delivery_count:45},
+  {executed_at:"2026-12-23T14:00:06Z",status:"success",candidate_count:12,union_candidate_count:null,stored_count:1,union_listed_count:null,discord_delivery_count:5}
+ ],
+ creator_admin_x_raid_phases:data
+};
+const sandbox={$,console,formatAccessNumber:n=>Number(n).toLocaleString("ja-JP"),escapeHtml:s=>String(s),formatXScheduleDate:s=>s,getToken:()=>"test-token",sb:{rpc:async(name,args)=>{assert.equal(args.p_token,"test-token");return {data:replies[name],error:null};}}};
+const source=[section("    function unionMetric(","    async function loadXFlashState()"),section("    async function loadXLearningPhaseMetrics()","    async function loadXSearchHistory()"),section("    async function loadXSearchHistory()","    async function loadXSchedule()")].join("\n");
+vm.createContext(sandbox);vm.runInContext(source,sandbox);
+(async()=>{
+ assert.equal(sandbox.unionMetric(null),"—");assert.equal(sandbox.unionMetric(0,{unit:"件"}),"0件");
+ assert.equal(sandbox.unionMetric(null,{pending:true}),"処理中");
+ await sandbox.loadXDeliveryRecent();
+ assert.match($("#xDeliveryRecentBody").innerHTML,/<td>43件<\/td>\s*<td>18件<\/td>\s*<td>14件<\/td>\s*<td>9件<\/td>/);
+ await sandbox.loadXSearchHistory();
+ assert.match($("#xSearchHistoryBody").innerHTML,/<td>43<\/td><td>18<\/td><td>9<\/td><td>14<\/td><td>45<\/td>/);
+ assert.match($("#xSearchHistoryBody").innerHTML,/<td>12<\/td><td>—<\/td><td>1<\/td><td>—<\/td>/);
+ await sandbox.loadXLearningPhaseMetrics();
+ assert.match($("#xUnionRaidPreviewGraph").innerHTML,/18\*<\/text>/);
+ assert.match($("#xUnionRaidPreviewGraph").innerHTML,/14\*<\/text>/);
+ assert.match($("#xUnionRaidPreviewGraph").innerHTML,/—<\/text>/);
+ assert.match($("#xUnionRaidPreviewTotals").textContent,/18件\*.*14件\*/);
+ assert.match($("#xRaidPreviewGraph").innerHTML,/<svg/);
+ replies.creator_admin_x_schedule_history=[];
+ await sandbox.loadXSearchHistory();
+ assert.match($("#xSearchHistoryBody").innerHTML,/colspan="8"/);
+ console.log("X_UNION_ADMIN_METRICS_TEST_OK: real count fields, 43/18/14, unknown vs zero, phase and history, no new search");
+})().catch(e=>{console.error(e);process.exitCode=1;});
