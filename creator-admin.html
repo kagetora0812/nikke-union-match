@@ -7303,76 +7303,54 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       const labels={raid_prep:"レイド準備期間",raid_hard_end:"レイドハード終了",reward_movement:"報酬配布・移籍可能",post_raid:"レイド後"};
       const colors={raid_prep:"#3cbab5",raid_hard_end:"#bb86cf",reward_movement:"#e6be72",post_raid:"#8d9aa8"};
       const phases=["raid_prep","raid_hard_end","reward_movement","post_raid"];
+      const series=[
+        {key:"candidate_count",label:"X取得総数（共通）",color:"#8997A5"},
+        {key:"new_listing_count",label:"指揮官掲載（参考）",color:"#4D86AE"},
+        {key:"union_listed_count",label:"ユニオン掲載",color:"#244E75",union:true,publication:true}
+      ];
       host.innerHTML = `<div class="x-phase-chart-card x-raid-preview">
         <div class="x-phase-chart-head"><strong>X募集の取得分析</strong><span>開催回・対象フェーズ別</span></div>
         <div class="x-chart-toolbar"><div class="x-raid-preview-controls"><label>対象レイド<select id="xRaidPreviewSelector">${raids.map(r=>`<option value="${r.no}">${r.name}</option>`).join("")}</select></label></div>
         <div id="xRaidPreviewRange" class="x-phase-chart-meta"></div>
-        <div class="x-phase-chart-legend"><span><i style="background:#8997A5"></i>X取得総数（共通）</span><span><i style="background:#4D86AE"></i>指揮官募集の掲載数（参考）</span></div></div>
+        <div class="x-phase-chart-legend" style="flex-wrap:wrap">${series.map(s=>`<span><i style="background:${s.color}"></i>${s.label}</span>`).join("")}</div></div>
         <div id="xRaidPreviewGraph" class="x-phase-chart-viewport"></div>
         <div id="xRaidPreviewTotals" class="x-phase-chart-meta"></div>
-        <div class="x-phase-chart-head" style="margin-top:22px"><strong>ユニオン募集の取得分析</strong></div>
-        <div class="x-phase-chart-legend"><span><i style="background:#8997A5"></i>ユニオン候補</span><span><i style="background:#4D86AE"></i>ユニオン掲載</span></div>
-        <div id="xUnionRaidPreviewGraph" class="x-phase-chart-viewport"></div>
-        <div id="xUnionRaidPreviewTotals" class="x-phase-chart-meta"></div>
-        <div class="x-phase-chart-meta">※ 掲載数は過去の保存数を含む参考値です。フェーズ期間はBOTの検索スケジュール規則による予定です。</div>
+        <div class="x-phase-chart-meta">※ ユニオン候補はX取得総数の内数。指揮官掲載数は過去の保存数を含む参考値です。</div>
       </div>`;
       const selector=$("#xRaidPreviewSelector");
-      if (!raids.length) { $("#xRaidPreviewGraph").textContent="公式レイド情報がありません。"; $("#xUnionRaidPreviewGraph").textContent="ユニオン取得の記録がありません。"; return; }
+      if (!raids.length) { $("#xRaidPreviewGraph").textContent="公式レイド情報がありません。"; return; }
       selector.value=String(raids[raids.length-1].no);
       const render=()=>{
         const raid=raids.find(r=>String(r.no)===selector.value);
         const rows=data.filter(r=>Number(r.raid_no)===raid.no && phases.includes(r.phase));
         const items=phases.map(p=>({key:p,...(rows.find(r=>r.phase===p)||{})}));
         $("#xRaidPreviewRange").textContent=raid.start?`開催期間：${shortDay(jstDay(raid.start).day)}〜${shortDay(jstDay(raid.end).day)}（JST）`:'開催期間：未確定';
-        if (!items.length) { $("#xRaidPreviewGraph").textContent="記録された検索実績はありません。"; $("#xRaidPreviewTotals").textContent=""; return; }
-        const candidates=r=>Math.max(0,Number(r.candidate_count)||0),listed=r=>Math.max(0,Number(r.new_listing_count)||0);
-        const max=Math.max(1,...items.map(candidates),...items.map(listed));
-        const top=Math.ceil(max/4)*4,W=Math.max(780,items.length*182),H=258,left=49,right=20,base=183,plot=150;
-        const phaseColors={raid_prep:"#354D61",raid_hard_end:"#354D61",reward_movement:"#354D61",post_raid:"#354D61"};
-        let svg=`<svg class="x-phase-chart-svg" style="min-width:${W}px" viewBox="0 0 ${W} ${H}" role="img" aria-label="対象フェーズ別X収集候補と掲載数">`;
+        if (!rows.length) { $("#xRaidPreviewGraph").textContent="記録された検索実績はありません。"; $("#xRaidPreviewTotals").textContent=""; return; }
+        // Shared search count already contains union candidates: grouped bars,
+        // never stacked. All three use the same quantitative scale.
+        const value=(r,s)=>s.union&&(r[s.key]===null||r[s.key]===undefined||!Number.isFinite(Number(r[s.key])))?null:Math.max(0,Number(r[s.key])||0);
+        const max=Math.max(1,...items.flatMap(r=>series.map(s=>value(r,s)??0)));
+        const top=Math.max(4,Math.ceil(max/4)*4),W=Math.max(780,items.length*182),H=258,left=49,right=20,base=183,plot=150,barWidth=21,step=28;
+        let svg=`<svg class="x-phase-chart-svg" style="min-width:${W}px" viewBox="0 0 ${W} ${H}" role="img" aria-label="対象フェーズ別X取得総数、指揮官掲載とユニオン掲載数">`;
         for(let i=0;i<5;i++){const y=base-i*plot/4;svg+=`<line x1="${left}" y1="${y}" x2="${W-right}" y2="${y}" stroke="#D7DFE6"/><text x="${left-6}" y="${y+4}" text-anchor="end" fill="#5A6877" font-size="11">${Math.round(top*i/4)}</text>`;}
         items.forEach((r,i)=>{
           const cx=left+(W-left-right)*(i+.5)/items.length;
-          [[candidates(r),"#8997A5",-24],[listed(r),"#4D86AE",4]].forEach(([v,c,offset])=>{
-            const height=v/top*plot,x=cx+offset,y=base-height;
-            svg+=`<rect x="${x}" y="${y}" width="21" height="${height}" rx="2" fill="${c}"><title>${labels[r.key]} ${v}件</title></rect><text x="${x+10.5}" y="${Math.max(14,y-6)}" text-anchor="middle" font-size="12" font-weight="700" fill="#283746">${v}</text>`;
+          series.forEach((s,j)=>{
+            const v=value(r,s),x=cx+(j-(series.length-1)/2)*step-barWidth/2;
+            const pending=s.publication&&Number(r.union_publication_pending_count)>0;
+            const partial=s.union&&(Number(r.union_unknown_count)>0||pending);
+            if(v===null){svg+=`<text x="${x+barWidth/2}" y="${base-6}" text-anchor="middle" font-size="11" fill="#5A6877">${pending?"…":"—"}</text>`;return;}
+            const h=v/top*plot,y=base-h;
+            svg+=`<rect x="${x}" y="${y}" width="${barWidth}" height="${h}" rx="2" fill="${s.color}"${s.stroke&&h>0?` stroke="${s.stroke}" stroke-width=".7"`:""}><title>${labels[r.key]} ${s.label} ${v}件</title></rect><text x="${x+barWidth/2}" y="${Math.max(13,y-6)}" text-anchor="middle" font-size="11" font-weight="700" fill="#283746">${v}${partial?"*":""}</text>`;
           });
-          const period=phaseDateRange(r);
-          svg+=`<text x="${cx}" y="208" text-anchor="middle" font-size="12" font-weight="700" fill="${phaseColors[r.key]||'#283746'}">${labels[r.key]}</text><text x="${cx}" y="227" text-anchor="middle" font-size="11" fill="#5A6877">${period}</text>`;
+          svg+=`<text x="${cx}" y="208" text-anchor="middle" font-size="12" font-weight="700" fill="#354D61">${labels[r.key]}</text><text x="${cx}" y="227" text-anchor="middle" font-size="11" fill="#5A6877">${phaseDateRange(r)}</text>`;
         });
         $("#xRaidPreviewGraph").innerHTML=svg+"</svg>";
         const sum=k=>items.reduce((n,r)=>n+(Number(r[k])||0),0);
-        $("#xRaidPreviewTotals").textContent=`取得${sum("search_count")}回 ／ X収集候補${sum("candidate_count")}件 ／ 掲載数（参考）${sum("new_listing_count")}件`;
-        // Union metrics have their own scale: old unmeasured phases are not 0.
-        const value=(r,k)=>r[k]===null||r[k]===undefined||!Number.isFinite(Number(r[k]))?null:Math.max(0,Number(r[k]));
-        const keys=["union_candidate_count","union_listed_count"];
-        const known=items.flatMap(r=>keys.map(k=>value(r,k))).filter(v=>v!==null);
-        if(!known.length){
-          $("#xUnionRaidPreviewGraph").textContent="ユニオン取得の記録がありません。";
-          $("#xUnionRaidPreviewTotals").textContent="";
-          return;
-        }
-        const unionTop=Math.max(4,Math.ceil(Math.max(...known)/4)*4);
-        let unionSvg=`<svg class="x-phase-chart-svg" style="min-width:${W}px" viewBox="0 0 ${W} ${H}" role="img" aria-label="対象フェーズ別ユニオン取得候補と掲載数">`;
-        for(let i=0;i<5;i++){const y=base-i*plot/4;unionSvg+=`<line x1="${left}" y1="${y}" x2="${W-right}" y2="${y}" stroke="#D7DFE6"/><text x="${left-6}" y="${y+4}" text-anchor="end" fill="#5A6877" font-size="11">${Math.round(unionTop*i/4)}</text>`;}
-        items.forEach((r,i)=>{
-          const cx=left+(W-left-right)*(i+.5)/items.length;
-          keys.forEach((k,j)=>{
-            const v=value(r,k),offset=j?4:-24,x=cx+offset,color=j?"#4D86AE":"#8997A5";
-            const pending=j&&Number(r.union_publication_pending_count)>0;
-            const partial=Number(r.union_unknown_count)>0||pending;
-            if(v===null){unionSvg+=`<text x="${x+10.5}" y="${base-6}" text-anchor="middle" font-size="12" fill="#5A6877">${pending?"…":"—"}</text>`;return;}
-            const h=v/unionTop*plot,y=base-h;
-            unionSvg+=`<rect x="${x}" y="${y}" width="21" height="${h}" rx="2" fill="${color}"><title>${labels[r.key]} ${j?"ユニオン掲載":"ユニオン候補"} ${v}件</title></rect><text x="${x+10.5}" y="${Math.max(14,y-6)}" text-anchor="middle" font-size="12" font-weight="700" fill="#283746">${v}${partial?"*":""}</text>`;
-          });
-          unionSvg+=`<text x="${cx}" y="208" text-anchor="middle" font-size="12" font-weight="700" fill="#354D61">${labels[r.key]}</text><text x="${cx}" y="227" text-anchor="middle" font-size="11" fill="#5A6877">${phaseDateRange(r)}</text>`;
-        });
-        $("#xUnionRaidPreviewGraph").innerHTML=unionSvg+"</svg>";
-        const total=k=>items.some(r=>value(r,k)!==null)?sum(k):null;
+        const total=s=>items.some(r=>value(r,s)!==null)?sum(s.key):null;
         const partial=items.some(r=>Number(r.union_unknown_count)>0);
         const pending=items.some(r=>Number(r.union_publication_pending_count)>0);
-        $("#xUnionRaidPreviewTotals").textContent=`ユニオン候補 ${unionMetric(total("union_candidate_count"),{unit:"件",partial})} ／ 掲載 ${unionMetric(total("union_listed_count"),{unit:"件",partial,pending})}`;
-
+        $("#xRaidPreviewTotals").textContent=`取得${sum("search_count")}回 ／ X取得総数${sum("candidate_count")}件 ／ 指揮官掲載（参考）${sum("new_listing_count")}件 ／ ユニオン掲載 ${unionMetric(total(series[2]),{unit:"件",partial,pending})}`;
       };
       selector.addEventListener("change",render);
       render();
