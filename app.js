@@ -1265,17 +1265,74 @@ function getXPostId(value) {
 // 公開X収集カードだけ、埋め込み失敗後30分ごとに復帰を試す。
 // 開いているブラウザ内だけで動き、X API / Gemini は呼ばない。
 const X_EMBED_RECOVERY_INTERVAL_MS = 30 * 60 * 1000;
+// 募集一覧は表示中のペインだけ、最大4件ずつ公式埋め込みを開始する。
+// 切り替えても読み込み済みiframeをDOMから取り外さない。
+const X_EMBED_LIST_CONCURRENCY = 4;
+let xEmbedPumpTimer = null;
+let xEmbedSdkTimer = null;
+
+function isRecruitmentEmbedActive(target) {
+  const pane = target.closest("[data-recruitment-pane]");
+  return !pane || (!pane.hidden && !document.hidden &&
+    document.getElementById("listPage")?.classList.contains("active"));
+}
+
+// iframeの高さは非表示中に0になる。失敗判定・再試行は表示に戻ってから行う。
+function runOrDeferXEmbed(target, callback) {
+  if (!target.isConnected) return;
+  if (isRecruitmentEmbedActive(target)) callback();
+  else target._xEmbedResume = callback;
+}
+
+function requestRecruitmentEmbedPump() {
+  if (xEmbedPumpTimer !== null) return;
+  xEmbedPumpTimer = setTimeout(() => {
+    xEmbedPumpTimer = null;
+    pumpRecruitmentEmbeds();
+  }, 0);
+}
+
+function pumpRecruitmentEmbeds() {
+  const pane = getRecruitmentPane();
+  if (!pane || !isRecruitmentEmbedActive(pane) || !window.twttr?.widgets?.createTweet) return;
+  const targets = [...pane.querySelectorAll(".x-embed")];
+  for (const target of targets) {
+    if (!target.isConnected || !target._xEmbedResume) continue;
+    const resume = target._xEmbedResume;
+    target._xEmbedResume = null;
+    resume();
+  }
+  const shell = getMobileScrollShell();
+  const viewport = shell ? shell.getBoundingClientRect() : {top:0, bottom:window.innerHeight};
+  const priority = target => {
+    const rect = (target.closest("article.card") || target).getBoundingClientRect();
+    return Math.max(0, rect.top - viewport.bottom, viewport.top - rect.bottom);
+  };
+  const pending = targets.filter(target => target.isConnected &&
+    (!target.dataset.loaded || target._xEmbedRecoveryRequested))
+    .map((target, index) => ({target, index, distance:priority(target)}))
+    .sort((a,b) => a.distance-b.distance || a.index-b.index);
+  let slots = X_EMBED_LIST_CONCURRENCY - targets.filter(t => t.isConnected && t.dataset.loaded === "loading").length;
+  for (const {target} of pending) {
+    if (slots <= 0) break;
+    const recovery = Boolean(target._xEmbedRecoveryRequested);
+    target._xEmbedRecoveryRequested = false;
+    renderSingleXEmbed(target, 0, recovery);
+    if (target.dataset.loaded === "loading") slots--;
+  }
+}
 
 function retryFailedXCollectedEmbeds() {
   if (document.hidden || !document.getElementById("listPage")?.classList.contains("active")) return;
   if (!window.twttr?.widgets?.createTweet) return;
   const now = Date.now();
   document.querySelectorAll('.x-collected-embed[data-loaded="failed"]').forEach(target => {
-    if (!target.isConnected || now < Number(target.dataset.nextRetryAt || 0)) return;
+    if (!target.isConnected || !isRecruitmentEmbedActive(target) || now < Number(target.dataset.nextRetryAt || 0)) return;
     // 通常の失敗→テキスト化からのみ復帰を試す。再試行開始時に期限を先送りする。
     target.dataset.nextRetryAt = String(now + X_EMBED_RECOVERY_INTERVAL_MS);
-    renderSingleXEmbed(target, 0, true);
+    target._xEmbedRecoveryRequested = true;
   });
+  requestRecruitmentEmbedPump();
 }
 
 // DOMの簡単な状態確認だけを1分ごとに実施。埋め込み通信は失敗カードのみ30分に1回。
@@ -1283,6 +1340,7 @@ setInterval(retryFailedXCollectedEmbeds, 60 * 1000);
 document.addEventListener("visibilitychange", () => {
   if (!document.hidden) {
     updateXListedCountdowns();
+    if (document.getElementById("listPage")?.classList.contains("active")) renderXEmbeds();
     retryFailedXCollectedEmbeds();
   }
 });
@@ -1321,12 +1379,14 @@ function getXCollectedTextHtml(target) {
 function showXEmbedFallback(target) {
   if (!target || !target.isConnected) return;
   target.dataset.loaded = "failed";
+  target._xEmbedResume = null;
+  requestRecruitmentEmbedPump();
   if (target.classList.contains("x-collected-embed")) {
     if(target.dataset.xListingKind === "union") {
+      const pane=target.closest("[data-recruitment-pane]");
       const card=target.closest(".x-collected-card");
       if(card) card.remove();
-      const list=$("#recruitmentList");
-      if(list && !list.querySelector(":scope > article.card")) showEmpty("現在募集中のユニオンはいません。");
+      if(pane && !pane.hidden) syncRecruitmentPaneEmpty(pane);
       return;
     }
     target.dataset.nextRetryAt = String(Date.now() + X_EMBED_RECOVERY_INTERVAL_MS);
@@ -1376,7 +1436,7 @@ function renderXCollectedEmbed(target, attempt = 0, recovery = false) {
     if (!recovery) target.innerHTML = getXCollectedTextHtml(target);
     if (attempt === 0) {
       // 最初の失敗時は現在の表示を維持したまま一度だけ再試行。
-      setTimeout(() => { if (current()) renderXCollectedEmbed(target, 1, true); }, 3000);
+      setTimeout(() => { if (current()) runOrDeferXEmbed(target, () => { if (current()) renderXCollectedEmbed(target, 1, true); }); }, 3000);
     } else {
       showXEmbedFallback(target);
     }
@@ -1399,6 +1459,10 @@ function renderXCollectedEmbed(target, attempt = 0, recovery = false) {
     // まだ小さい場合のみ最大2.5秒待ち、Not found疑いなら現在の表示を維持する。
     const verifyEmbed = (elapsed = 0) => {
       if (!current() || settled) return;
+      if (!isRecruitmentEmbedActive(target)) {
+        target._xEmbedResume = () => verifyEmbed(elapsed);
+        return;
+      }
       const iframe = stage.querySelector("iframe");
       const height = iframe?.getBoundingClientRect().height || 0;
       if (iframe && height >= 170) {
@@ -1407,6 +1471,7 @@ function renderXCollectedEmbed(target, attempt = 0, recovery = false) {
         stage.style.cssText = "position:static;opacity:1;pointer-events:auto;z-index:auto;width:100%;";
         stage.removeAttribute("aria-hidden");
         target.dataset.loaded = "true";
+        requestRecruitmentEmbedPump();
         return;
       }
       if (elapsed >= 2500) { fail(); return; }
@@ -1438,7 +1503,11 @@ function renderSingleXEmbed(target, attempt = 0, recovery = false) {
   const current = () => target.isConnected && target._xEmbedToken === token;
   const fail = () => {
     if (!current()) return;
-    if (attempt === 0) setTimeout(() => { if (current()) renderSingleXEmbed(target, 1); }, 3000);
+    if (attempt === 0) setTimeout(() => {
+      if (current() && target.dataset.loaded === "loading") runOrDeferXEmbed(target, () => {
+        if (current() && target.dataset.loaded === "loading") renderSingleXEmbed(target, 1);
+      });
+    }, 3000);
     else showXEmbedFallback(target);
   };
   let finished = false;
@@ -1450,23 +1519,34 @@ function renderSingleXEmbed(target, attempt = 0, recovery = false) {
       if (!current()) return;
       if (!tweetElement) { fail(); return; }
       target.dataset.loaded = "true";
+      target._xEmbedResume = null;
+      requestRecruitmentEmbedPump();
     }).catch(error => { finished = true; clearTimeout(timeoutId); console.warn("X投稿埋め込み失敗", error); fail(); });
   } catch (error) { clearTimeout(timeoutId); console.warn("X投稿埋め込み失敗", error); fail(); }
 }
 
-// X LISTEDだけ: 画面付近を優先し、残りもスクロール不要で順次読み込む。
-// Xへの大量同時アクセスを避けるため、開始タイミングを650msずつずらす。
-// X LISTEDは全件を同時に読み込み開始する。逐次開始の650ms待機は使わない。
+// 画面に近い投稿を優先。残りも4件並列で完了ごとに次へ進める。
+// 登録・管理のプレビューは従来どおり即時表示する。
 function renderXEmbeds(retry = 0) {
   if (!window.twttr?.widgets?.createTweet) {
     if (retry < 10) {
-      setTimeout(() => renderXEmbeds(retry + 1), 500);
+      if (xEmbedSdkTimer === null) xEmbedSdkTimer = setTimeout(() => {
+        xEmbedSdkTimer = null;
+        renderXEmbeds(retry + 1);
+      }, 500);
     } else {
-      document.querySelectorAll('.x-embed:not([data-loaded])').forEach(showXEmbedFallback);
+      document.querySelectorAll('.x-embed:not([data-loaded])').forEach(target => {
+        if (isRecruitmentEmbedActive(target)) showXEmbedFallback(target);
+      });
     }
     return;
   }
-  document.querySelectorAll('.x-embed').forEach(renderSingleXEmbed);
+  clearTimeout(xEmbedSdkTimer);
+  xEmbedSdkTimer = null;
+  document.querySelectorAll('.x-embed').forEach(target => {
+    if (!target.closest("[data-recruitment-pane]")) renderSingleXEmbed(target);
+  });
+  pumpRecruitmentEmbeds();
 }
 
 
@@ -2335,8 +2415,9 @@ function updateXListedCountdowns() {
     const newBadge = card?.querySelector(".new-badge");
     if (newBadge && !isNewRecruitment(card.dataset.listedAt)) newBadge.remove();
   }
-  if (removed && !list.querySelector(":scope > article.card")) {
-    showEmpty(currentSearchType === "union" ? "現在募集中のユニオンはいません。" : "現在募集中の指揮官はいません。");
+  if (removed) {
+    syncRecruitmentPaneEmpty(getRecruitmentPane());
+    requestRecruitmentEmbedPump();
   }
   if (Number.isFinite(nextExpiry)) {
     xListedExpiryTimer = setTimeout(updateXListedCountdowns, Math.min(2147483647, Math.max(1, nextExpiry - now)));
@@ -2444,9 +2525,53 @@ function buildXCollectedCard(item, kind = "commander") {
 }
 
 
-// データが同じならDOMとX公式iframeを保持する。
-let recruitmentListSignature = null;
+// 指揮官・ユニオンのペインを同じDOMに保持し、非表示切替だけにする。
+// 同じ種類の最新データ・絞り込みが変わったときだけ、そのペインを再描画する。
+const recruitmentListSignatures = {commander:null,union:null};
 let recruitmentListRequestId = 0;
+
+function getRecruitmentPane(type=currentSearchType) {
+  const wanted = type === "union" ? "union" : "commander";
+  const select = kind => document.querySelector('#recruitmentList > [data-recruitment-pane="' + kind + '"]');
+  const existing = select(wanted);
+  if (existing) return existing;
+  // キャッシュされた旧HTMLと新しいapp.jsが一時的に組み合わさっても動作する。
+  const root = document.getElementById("recruitmentList");
+  if (!root) return null;
+  for (const kind of ["commander","union"]) {
+    if (select(kind)) continue;
+    const pane = document.createElement("div");
+    pane.dataset.recruitmentPane = kind;
+    pane.hidden = kind !== currentSearchType;
+    pane.style.display = pane.hidden ? "none" : "contents";
+    root.appendChild(pane);
+  }
+  return select(wanted);
+}
+
+function syncRecruitmentPaneEmpty(pane) {
+  if (!pane || pane.hidden) return;
+  const type = pane.dataset.recruitmentPane;
+  if (recruitmentListSignatures[type] !== null && !pane.querySelector(":scope > article.card")) {
+    showEmpty(type === "union" ? "現在募集中のユニオンはいません。" : "現在募集中の指揮官はいません。");
+  } else {
+    $("#emptyState")?.classList.add("hidden");
+  }
+}
+
+function activateRecruitmentPane(type) {
+  const pane = getRecruitmentPane(type);
+  if (!pane) return null;
+  for (const other of document.querySelectorAll("#recruitmentList > [data-recruitment-pane]")) {
+    if (other !== pane) {
+      other.hidden = true;
+      other.style.display = "none";
+    }
+  }
+  pane.hidden = false;
+  pane.style.display = "contents";
+  return pane;
+}
 
 // ========================================
 // 募集一覧
@@ -2454,9 +2579,10 @@ let recruitmentListRequestId = 0;
 
 async function loadRecruitments() {
   const requestId = ++recruitmentListRequestId;
+  const searchType = currentSearchType;
 
   const list =
-    $("#recruitmentList");
+    activateRecruitmentPane(searchType);
 
   const empty =
     $("#emptyState");
@@ -2487,11 +2613,11 @@ async function loadRecruitments() {
   }
 
 
-  // 前回のX iframeを残したまま最新の募集情報を確認する。
-  // 一覧をここで空にすると毎回埋め込みを読み直してしまう。
-  empty.classList.add(
-    "hidden"
-  );
+  // 前回のペインを即時表示し、最新データは裏で確認する。
+  // 非表示中に期限を迎えた掲載もここで除去する。
+  updateCountdowns();
+  syncRecruitmentPaneEmpty(list);
+  if (list.children.length) renderXEmbeds();
 
 
   // カウンターは一覧表示を待たせずバックグラウンド更新
@@ -2633,15 +2759,13 @@ async function loadRecruitments() {
   if (requestId !== recruitmentListRequestId) return;
 
   const nextListSignature = JSON.stringify({
-    type: currentSearchType,
-    slvFilter: $("#slvFilter")?.value || "",
-    unionRankFilter: $("#unionRankFilter")?.value || "",
-    commanders: currentSearchType === "commander" ? commanders : [],
-    unions: currentSearchType === "union" ? unions : [],
-    xCollected: currentSearchType === "commander" ? xCollectedCandidates : xCollectedUnions
+    type: searchType,
+    filter: searchType === "commander" ? ($("#slvFilter")?.value || "") : ($("#unionRankFilter")?.value || ""),
+    registered: searchType === "commander" ? commanders : unions,
+    xCollected: searchType === "commander" ? xCollectedCandidates : xCollectedUnions
   });
   const keepExistingEmbeds =
-    recruitmentListSignature === nextListSignature &&
+    recruitmentListSignatures[searchType] === nextListSignature &&
     list.children.length > 0;
 
 
@@ -2728,11 +2852,12 @@ async function loadRecruitments() {
   // カウンターは上で更新済み。新着/削除/48時間切れは署名が変わり再描画される。
   if (keepExistingEmbeds) {
     updateCountdowns();
+    renderXEmbeds();
     return;
   }
 
   list.replaceChildren();
-  recruitmentListSignature = nextListSignature;
+  recruitmentListSignatures[searchType] = nextListSignature;
 
   // ======================================
   // 指揮官一覧
@@ -3124,7 +3249,7 @@ ${newBadge}
 
 
   updateCountdowns();
-
+  syncRecruitmentPaneEmpty(list);
 
   renderXEmbeds();
 
@@ -8280,7 +8405,7 @@ void initializeDiscordManageV1();
 /* Recruitment cards: single scroll-focus controller for commander, union and X. */
 (() => {
   const list = document.getElementById("recruitmentList");
-  if (!list) return;
+  if (!list || !getRecruitmentPane()) return;
 
   const selector = "article.card.commander-card, article.card.union-card, article.card.x-collected-card";
   const touchScreen = window.matchMedia("(hover: none), (pointer: coarse)");
@@ -8289,7 +8414,7 @@ void initializeDiscordManageV1();
 
   function paint() {
     frame = 0;
-    const cards = [...list.querySelectorAll(selector)];
+    const cards = [...(getRecruitmentPane()?.querySelectorAll(selector) || [])];
     if (!touchScreen.matches || !list.getClientRects().length || !cards.length) {
       cards.forEach(card => card.classList.remove("is-scroll-highlight"));
       return;
@@ -8361,7 +8486,9 @@ void initializeDiscordManageV1();
     schedule();
   }
 
-  new MutationObserver(schedule).observe(list, { childList: true });
+  const observer = new MutationObserver(schedule);
+  list.querySelectorAll(":scope > [data-recruitment-pane]").forEach(pane =>
+    observer.observe(pane, {childList:true,attributes:true,attributeFilter:["hidden"]}));
   touchScreen.addEventListener?.("change", bindScroll);
   window.addEventListener("resize", bindScroll, { passive: true });
   bindScroll();
@@ -8371,13 +8498,15 @@ void initializeDiscordManageV1();
 /* RECRUITMENTS: show the actual number of currently rendered cards. */
 (() => {
   const list = document.getElementById("recruitmentList");
-  if (!list) return;
+  if (!list || !getRecruitmentPane()) return;
   const updateCount = () => {
-    const count = list.querySelectorAll(":scope > article.card").length;
+    const count = getRecruitmentPane()?.querySelectorAll(":scope > article.card").length || 0;
     document.querySelectorAll("#listPage .recruitment-filter-count-value")
       .forEach(node => { node.textContent = String(count); });
   };
-  new MutationObserver(updateCount).observe(list, { childList: true });
+  const observer = new MutationObserver(updateCount);
+  list.querySelectorAll(":scope > [data-recruitment-pane]").forEach(pane =>
+    observer.observe(pane, {childList:true,attributes:true,attributeFilter:["hidden"]}));
   updateCount();
 })();
 

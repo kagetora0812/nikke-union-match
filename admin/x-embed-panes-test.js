@@ -1,0 +1,160 @@
+"use strict";
+// Offline regression test: runs the actual list/embedding functions with a small DOM/SDK double.
+// No X API, network, Supabase, or browser package needed.
+const assert=require("node:assert/strict"), fs=require("node:fs"), path=require("node:path"), vm=require("node:vm");
+const app=fs.readFileSync(path.join(__dirname,"..","app.js"),"utf8");
+const html=fs.readFileSync(path.join(__dirname,"..","index.html"),"utf8");
+new vm.Script(app);
+assert.equal((html.match(/rel="preconnect" href="https:\/\/platform\.twitter\.com"/g)||[]).length,1);
+assert.match(html,/\[data-recruitment-pane\] \{ display: contents; \}/);
+assert.match(html,/\[data-recruitment-pane\]\[hidden\] \{ display: none !important; \}/);
+assert.match(html,/<div data-recruitment-pane="commander"><\/div>\s*<div data-recruitment-pane="union" hidden><\/div>/);
+const slice=(a,b)=>app.slice(app.indexOf(a),app.indexOf(b,app.indexOf(a)+a.length));
+const code=[
+ slice("function getXPostId(value)","// ========================================\n// ページ切替"),
+ slice("let countdownTimer =","// ========================================\n// 卒業ちしかんカウンター"),
+ slice("let activeRegisteredUnionCount =","async function loadTotalRegisteredUnionCount()"),
+ slice("function getXListedPeriod(","// ========================================\n// フィルター"),
+].join("\n");
+let scroll=0,serial=0;
+const callbacks=new Map();
+function later(fn,ms=0){const id=++serial;callbacks.set(id,{fn,ms});return id;}
+function clear(id){callbacks.delete(id);}
+const tick=async()=>{for(let i=0;i<8;i++){await Promise.resolve();for(const [id,t] of [...callbacks])if(t.ms===0){callbacks.delete(id);t.fn();}}};
+function classes(initial=[]){const set=new Set(initial);return {contains:x=>set.has(x),add:x=>set.add(x),remove:x=>set.delete(x),toggle(x,force){const value=force??!set.has(x);value?set.add(x):set.delete(x);return value;}};}
+class El{
+ constructor(tag="div",cls=[]){this.tag=tag;this.classList=classes(cls);this.dataset={};this.children=[];this.parent=null;this.hidden=false;this.style={};this.textContent="";this._html="";}
+ get isConnected(){return this===root||this.parent?.isConnected||false;}
+ get innerHTML(){return this._html;}
+ set innerHTML(value){this._html=value;this.replaceChildren();if(this.dataset.recruitmentPane)this.insertAdjacentHTML("beforeend",value);}
+ appendChild(e){if(e.parent)e.remove();e.parent=this;this.children.push(e);return e;}
+ replaceChildren(...nodes){for(const c of this.children)c.parent=null;this.children=[];nodes.forEach(c=>this.appendChild(c));}
+ remove(){if(this.parent){const parent=this.parent;parent.children=parent.children.filter(c=>c!==this);this.parent=null;}}
+ setAttribute(){} removeAttribute(){}
+ matches(sel){if(sel==="[data-recruitment-pane]")return !!this.dataset.recruitmentPane;
+   if(sel==="article.card")return this.tag==="article"&&this.classList.contains("card");
+   if(sel.startsWith("."))return this.classList.contains(sel.slice(1));
+   return this.tag===sel;}
+ closest(sel){for(let t=this;t;t=t.parent)if(t.matches(sel))return t;return null;}
+ getBoundingClientRect(){const pane=this.closest("[data-recruitment-pane]");if(pane?.hidden)return {top:0,bottom:0,height:0};
+   const article=this.closest("article.card");const i=article?.parent?.children.indexOf(article)||0,top=i*320-scroll;return {top,bottom:top+300,height:this.tag==="iframe"?230:300};}
+ querySelectorAll(sel){
+   if(sel===":scope > article.card")return this.children.filter(c=>c.matches("article.card"));
+   const all=[];function collect(e){for(const c of e.children){all.push(c);collect(c);}}collect(this);
+   if(sel==="[data-x-listed-expires]")return all.filter(e=>"xListedExpires" in e.dataset);
+   if(sel==="[data-expires]")return all.filter(e=>"expires" in e.dataset);
+   if(sel===".x-embed:not([data-loaded])")return all.filter(e=>e.matches(".x-embed")&&!e.dataset.loaded);
+   if(sel==='.x-collected-embed[data-loaded="failed"]')return all.filter(e=>e.matches(".x-collected-embed")&&e.dataset.loaded==="failed");
+   return all.filter(e=>e.matches(sel));
+ }
+ querySelector(sel){if(sel===".x-saved-text, .x-embed-error, .x-listed-source-link")return this._html?{}:null;return this.querySelectorAll(sel)[0]||null;}
+ insertAdjacentHTML(_position,markup){
+   // The real rendering functions construct the HTML. Decode only the
+   // stable attributes consumed by the lifecycle/queue in this DOM double.
+   for(const record of markup.matchAll(/<article\b[\s\S]*?<\/article>/g)){
+     const m=record[0],card=new El("article",["card",m.includes("x-collected-card")?"x-collected-card":"commander-card"]);
+     const attr=(name)=>m.match(new RegExp(name+'="([^"]*)"'))?.[1];
+     if(attr("data-listed-at"))card.dataset.listedAt=attr("data-listed-at");
+     if(attr("data-x-listed-expires")){const expiry=new El();expiry.dataset.xListedExpires=attr("data-x-listed-expires");if(attr("data-x-listed-visible-until"))expiry.dataset.xListedVisibleUntil=attr("data-x-listed-visible-until");card.appendChild(expiry);}
+     if(attr("data-post-id")){const embed=new El("div",["x-embed","x-collected-embed"]);embed.dataset={postId:attr("data-post-id"),xListingKind:attr("data-x-listing-kind"),recruitmentUrl:attr("data-recruitment-url"),textExcerpt:"test"};card.appendChild(embed);}
+     this.appendChild(card);
+   }
+ }
+}
+const root=new El(),commander=new El(),union=new El(),empty=new El("div",["hidden"]),p=new El("p"),page=new El("div",["active"]);
+commander.dataset.recruitmentPane="commander";union.dataset.recruitmentPane="union";union.hidden=true;root.appendChild(commander);root.appendChild(union);empty.appendChild(p);
+const nodes={"#recruitmentList":root,"#emptyState":empty,"#slvFilter":{value:""},"#unionRankFilter":{value:""}};
+const doc={
+ hidden:false,createElement:t=>new El(t),addEventListener(){},getElementById:id=>id==="listPage"?page:nodes["#"+id]||null,
+ querySelector(s){if(s.includes('data-recruitment-pane="commander"'))return root.children.find(x=>x.dataset.recruitmentPane==="commander")||null;if(s.includes('data-recruitment-pane="union"'))return root.children.find(x=>x.dataset.recruitmentPane==="union")||null;return nodes[s]||null;},
+ querySelectorAll(s){if(s==="#recruitmentList > [data-recruitment-pane]")return root.children.filter(x=>x.dataset.recruitmentPane);return root.querySelectorAll(s);}
+};
+const now=Date.now(),listed=new Date(now-60000).toISOString(),end=new Date(now+172800000-60000).toISOString();
+const row=(id)=>({source_url:"https://x.com/i/web/status/"+id,listed_at:listed,expires_at:end,display_until:end,slv:700,text_excerpt:"text"});
+const rows={commander:Array.from({length:12},(_,i)=>row("100"+i)),union:Array.from({length:8},(_,i)=>row("200"+i))};
+const calls=[],pending=new Map();
+const sb={from(){return {select(){return this},eq(){return this},gt(){return this},order(){return Promise.resolve({data:[],error:null})}}},rpc(name){return Promise.resolve({data:rows[name==="commander_rpc"?"commander":"union"],error:null});}};
+const sdk={widgets:{createTweet(id,stage){calls.push(id);const iframe=new El("iframe");stage.appendChild(iframe);return new Promise(resolve=>pending.set(id,()=>resolve(iframe)));}}};
+const ctx=vm.createContext({document:doc,window:{innerHeight:800,twttr:sdk},console,URL,Date,Promise,Number,
+ setTimeout:later,clearTimeout:clear,setInterval:()=>0,clearInterval(){},
+ $:s=>nodes[s]||null,sb,currentSearchType:"commander",X_LISTED_HOURS:48,X_LISTED_MAX_ITEMS:100,X_LISTED_PUBLIC_RPC:"commander_rpc",
+ forceExpiryWarning:false,escapeHtml:s=>String(s??""),isXRecruitmentUrl:()=>true,isNewRecruitment:()=>true,
+ getMobileScrollShell:()=>null,loadGraduatedCommanderCount:async()=>0,loadTotalRegisteredUnionCount:async()=>0});
+vm.runInContext(code,ctx);
+const fn=name=>vm.runInContext(name,ctx);
+const load=async type=>{ctx.currentSearchType=type;await fn("loadRecruitments")();await tick();};
+const embed=(pane,id)=>pane.querySelectorAll(".x-embed").find(t=>t.dataset.postId===id);
+const finish=async id=>{assert.ok(pending.has(id),id);const resolve=pending.get(id);pending.delete(id);resolve();await tick();};
+(async()=>{
+ await load("commander");
+ assert.deepEqual(calls,["1000","1001","1002","1003"]);
+ assert.equal(commander.children.length,12);
+ await finish("1000");
+ const first=embed(commander,"1000"),frame=first.querySelector("iframe");
+ assert.equal(first.dataset.loaded,"true");assert.ok(frame);
+ await load("union");
+ assert.equal(commander.hidden,true);assert.equal(union.hidden,false);
+ assert.equal(union.children.length,8);
+ assert.equal(calls.filter(id=>id.startsWith("200")).length,4);
+ await finish("1001");
+ assert.equal(embed(commander,"1001").dataset.loaded,"loading");
+ assert.equal(typeof embed(commander,"1001")._xEmbedResume,"function");
+ await finish("2000");
+ const uframe=embed(union,"2000").querySelector("iframe");
+ await load("commander");
+ assert.equal(embed(commander,"1000"),first);
+ assert.equal(first.querySelector("iframe"),frame);
+ assert.equal(calls.filter(id=>id==="1000").length,1);
+ assert.equal(embed(commander,"1001").dataset.loaded,"true");
+ // Background continues, but a scrolled-to card takes the next available slot.
+ scroll=11*320;
+ const before=calls.length;
+ await finish([...pending.keys()].find(id=>id.startsWith("100")));
+ assert.equal(calls.length,before+1);
+ assert.equal(calls.at(-1),"10011");
+ for(let i=0;i<20;i++){
+   const ids=[...pending.keys()].filter(id=>id.startsWith("100"));
+   if(!ids.length)break;
+   assert.ok(ids.length<=4);
+   for(const id of ids)await finish(id);
+ }
+ assert.equal(commander.querySelectorAll(".x-embed").filter(e=>e.dataset.loaded==="true").length,12);
+ const expiry=embed(union,"2001").closest("article.card").querySelector("[data-x-listed-expires]");
+ expiry.dataset.xListedVisibleUntil=String(now-1);
+ fn("updateXListedCountdowns")();
+ assert.equal(union.children.length,7);assert.equal(commander.children.length,12);
+ assert.equal(empty.classList.contains("hidden"),true);
+ await load("union");
+ assert.equal(embed(union,"2000").querySelector("iframe"),uframe);
+ assert.equal(calls.filter(id=>id==="2000").length,1);
+ assert.equal(union.children.length,7);
+ nodes["#unionRankFilter"].value="ゴールド";await load("union");
+ assert.equal(union.children.length,0);assert.equal(empty.classList.contains("hidden"),false);
+ await load("commander");
+ assert.equal(commander.children.length,12);assert.equal(first.querySelector("iframe"),frame);
+ assert.equal(empty.classList.contains("hidden"),true);
+ // A late RPC response from the other tab cannot overwrite the active view.
+ const baseRpc=sb.rpc, waiters=[];
+ sb.rpc=name=>new Promise(resolve=>waiters.push({name,resolve}));
+ ctx.currentSearchType="union";
+ const stale=fn("loadRecruitments")();
+ sb.rpc=baseRpc;
+ await load("commander");
+ for(const {name,resolve} of waiters)resolve({data:rows[name==="commander_rpc"?"commander":"union"],error:null});
+ await stale;await tick();
+ assert.equal(commander.hidden,false);assert.equal(union.hidden,true);
+ assert.equal(commander.children.length,12);assert.equal(first.querySelector("iframe"),frame);
+ // Registration/management preview embeds outside the list still start directly.
+ const preview=new El("div",["x-embed"]);preview.dataset.postId="999";root.appendChild(preview);
+ fn("renderXEmbeds")();await tick();await finish("999");
+ assert.equal(preview.dataset.loaded,"true");preview.remove();
+ // Cached old HTML: app creates both panes even without the new markup/CSS.
+ root.replaceChildren();
+ const fallback=fn("activateRecruitmentPane")("union");
+ assert.equal(root.children.length,2);
+ assert.equal(fallback.dataset.recruitmentPane,"union");
+ assert.equal(fallback.style.display,"contents");
+ assert.equal(root.children.find(n=>n!==fallback).hidden,true);
+ assert.equal(root.children.find(n=>n!==fallback).style.display,"none");
+ console.log("X_EMBED_PANES_TEST_OK: 4 parallel, visible priority, complete background, two cached DOMs, hidden completion, hidden expiry, independent filters, stale response, preview");
+})().catch(error=>{console.error(error);process.exitCode=1;});

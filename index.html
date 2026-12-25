@@ -4,6 +4,8 @@
 <head>
 
   <meta charset="UTF-8">
+  <link rel="preconnect" href="https://platform.twitter.com">
+  <link rel="dns-prefetch" href="//platform.twitter.com">
   <link rel="icon" type="image/png" sizes="48x48"
       href="./push-notifications/icons/um-icon-48.png">
 
@@ -41,6 +43,9 @@
   <link rel="stylesheet" href="./shared/navigation.css?v=20261218-logo-size-v1">
 
   <style>
+    #recruitmentList > [data-recruitment-pane] { display: contents; }
+    #recruitmentList > [data-recruitment-pane][hidden] { display: none !important; }
+
     /* Header phrase: remove gap between 「を」 and 「つなぐ。」 */
     
 
@@ -2679,6 +2684,8 @@
         id="recruitmentList"
         class="cards"
       >
+        <div data-recruitment-pane="commander"></div>
+        <div data-recruitment-pane="union" hidden></div>
       </div>
 
 
@@ -3076,7 +3083,7 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20261224-union-total-v1"></script>
+  <script src="./app.js?v=20261226-x-embed-panes-v1"></script>
 
   <script id="preview-image-check-adapter-v5114">
     (() => {
