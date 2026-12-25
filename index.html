@@ -45,6 +45,10 @@
   <style>
     #recruitmentList > [data-recruitment-pane] { display: contents; }
     #recruitmentList > [data-recruitment-pane][hidden] { display: none !important; }
+    #recruitmentList .x-collected-card:is(.x-embed-pending,.x-embed-unavailable) { align-self: start; }
+    #recruitmentList .x-embed-unavailable-message { margin-bottom: 8px; color: #5a6877; }
+    #recruitmentList .x-embed-retry { display: block; margin: 10px auto 0; padding: 3px 8px; background: transparent; border: 1px solid #bac6d0; border-radius: 4px; color: #435b70; font: inherit; cursor: pointer; }
+    #recruitmentList .x-embed-retry:disabled { opacity: .6; cursor: default; }
 
     /* Header phrase: remove gap between 「を」 and 「つなぐ。」 */
     
@@ -3083,7 +3087,7 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20261226-x-embed-panes-v1"></script>
+  <script src="./app.js?v=20261226-x-embed-recovery-v2"></script>
 
   <script id="preview-image-check-adapter-v5114">
     (() => {

@@ -23,13 +23,14 @@ function clear(id){callbacks.delete(id);}
 const tick=async()=>{for(let i=0;i<8;i++){await Promise.resolve();for(const [id,t] of [...callbacks])if(t.ms===0){callbacks.delete(id);t.fn();}}};
 function classes(initial=[]){const set=new Set(initial);return {contains:x=>set.has(x),add:x=>set.add(x),remove:x=>set.delete(x),toggle(x,force){const value=force??!set.has(x);value?set.add(x):set.delete(x);return value;}};}
 class El{
- constructor(tag="div",cls=[]){this.tag=tag;this.classList=classes(cls);this.dataset={};this.children=[];this.parent=null;this.hidden=false;this.style={};this.textContent="";this._html="";}
+ constructor(tag="div",cls=[]){this.tag=tag;this.classList=classes(cls);this.dataset={};this.children=[];this.parent=null;this.hidden=false;this.style={};this.textContent="";this._html="";this.detachCount=0;}
+ get childNodes(){return this.children;}
  get isConnected(){return this===root||this.parent?.isConnected||false;}
  get innerHTML(){return this._html;}
  set innerHTML(value){this._html=value;this.replaceChildren();if(this.dataset.recruitmentPane)this.insertAdjacentHTML("beforeend",value);}
  appendChild(e){if(e.parent)e.remove();e.parent=this;this.children.push(e);return e;}
- replaceChildren(...nodes){for(const c of this.children)c.parent=null;this.children=[];nodes.forEach(c=>this.appendChild(c));}
- remove(){if(this.parent){const parent=this.parent;parent.children=parent.children.filter(c=>c!==this);this.parent=null;}}
+ replaceChildren(...nodes){for(const c of this.children){c.parent=null;c.detachCount++;}this.children=[];nodes.forEach(c=>this.appendChild(c));}
+ remove(){if(this.parent){const parent=this.parent;parent.children=parent.children.filter(c=>c!==this);this.parent=null;this.detachCount++;}}
  setAttribute(){} removeAttribute(){}
  matches(sel){if(sel==="[data-recruitment-pane]")return !!this.dataset.recruitmentPane;
    if(sel==="article.card")return this.tag==="article"&&this.classList.contains("card");
@@ -52,7 +53,7 @@ class El{
    // The real rendering functions construct the HTML. Decode only the
    // stable attributes consumed by the lifecycle/queue in this DOM double.
    for(const record of markup.matchAll(/<article\b[\s\S]*?<\/article>/g)){
-     const m=record[0],card=new El("article",["card",m.includes("x-collected-card")?"x-collected-card":"commander-card"]);
+     const m=record[0],card=new El("article",["card",m.includes("x-collected-card")?"x-collected-card":"commander-card",...(m.includes("x-embed-pending")?["x-embed-pending"]:[])]);
      const attr=(name)=>m.match(new RegExp(name+'="([^"]*)"'))?.[1];
      if(attr("data-listed-at"))card.dataset.listedAt=attr("data-listed-at");
      if(attr("data-x-listed-expires")){const expiry=new El();expiry.dataset.xListedExpires=attr("data-x-listed-expires");if(attr("data-x-listed-visible-until"))expiry.dataset.xListedVisibleUntil=attr("data-x-listed-visible-until");card.appendChild(expiry);}
@@ -74,7 +75,7 @@ const row=(id)=>({source_url:"https://x.com/i/web/status/"+id,listed_at:listed,e
 const rows={commander:Array.from({length:12},(_,i)=>row("100"+i)),union:Array.from({length:8},(_,i)=>row("200"+i))};
 const calls=[],pending=new Map();
 const sb={from(){return {select(){return this},eq(){return this},gt(){return this},order(){return Promise.resolve({data:[],error:null})}}},rpc(name){return Promise.resolve({data:rows[name==="commander_rpc"?"commander":"union"],error:null});}};
-const sdk={widgets:{createTweet(id,stage){calls.push(id);const iframe=new El("iframe");stage.appendChild(iframe);return new Promise(resolve=>pending.set(id,()=>resolve(iframe)));}}};
+const sdk={widgets:{createTweet(id,stage){calls.push(id);const iframe=new El("iframe");stage.appendChild(iframe);return new Promise(resolve=>pending.set(id,(ok=true)=>resolve(ok?iframe:null)));}}};
 const ctx=vm.createContext({document:doc,window:{innerHeight:800,twttr:sdk},console,URL,Date,Promise,Number,
  setTimeout:later,clearTimeout:clear,setInterval:()=>0,clearInterval(){},
  $:s=>nodes[s]||null,sb,currentSearchType:"commander",X_LISTED_HOURS:48,X_LISTED_MAX_ITEMS:100,X_LISTED_PUBLIC_RPC:"commander_rpc",
@@ -84,14 +85,15 @@ vm.runInContext(code,ctx);
 const fn=name=>vm.runInContext(name,ctx);
 const load=async type=>{ctx.currentSearchType=type;await fn("loadRecruitments")();await tick();};
 const embed=(pane,id)=>pane.querySelectorAll(".x-embed").find(t=>t.dataset.postId===id);
-const finish=async id=>{assert.ok(pending.has(id),id);const resolve=pending.get(id);pending.delete(id);resolve();await tick();};
+const finish=async (id,ok=true)=>{assert.ok(pending.has(id),id);const resolve=pending.get(id);pending.delete(id);resolve(ok);await tick();};
+const fireDelay=async ms=>{for(const [id,t] of [...callbacks])if(t.ms===ms){callbacks.delete(id);t.fn();}await tick();};
 (async()=>{
  await load("commander");
  assert.deepEqual(calls,["1000","1001","1002","1003"]);
  assert.equal(commander.children.length,12);
  await finish("1000");
  const first=embed(commander,"1000"),frame=first.querySelector("iframe");
- assert.equal(first.dataset.loaded,"true");assert.ok(frame);
+ assert.equal(first.dataset.loaded,"true");assert.ok(frame);assert.equal(frame.parent.detachCount,0);
  await load("union");
  assert.equal(commander.hidden,true);assert.equal(union.hidden,false);
  assert.equal(union.children.length,8);
@@ -101,6 +103,19 @@ const finish=async id=>{assert.ok(pending.has(id),id);const resolve=pending.get(
  assert.equal(typeof embed(commander,"1001")._xEmbedResume,"function");
  await finish("2000");
  const uframe=embed(union,"2000").querySelector("iframe");
+ assert.equal(uframe.parent.detachCount,0);
+ const failing=embed(union,"2002"), failedCard=failing.closest("article.card");
+ await finish("2002",false);
+ await fireDelay(3000);
+ await finish("2002",false);
+ assert.equal(failing.dataset.loaded,"failed");
+ assert.equal(union.children.length,8);
+ assert.match(failing.innerHTML,/Xで元の投稿を開く/);
+ assert.match(failing.innerHTML,/class="x-embed-retry"/);
+ assert.equal(failedCard.classList.contains("x-embed-unavailable"),true);
+ assert.equal(failedCard.isConnected,true);
+ assert.equal(fn("queueFailedXEmbedRetry")(failing),false); // same 30min automatic cooldown
+
  await load("commander");
  assert.equal(embed(commander,"1000"),first);
  assert.equal(first.querySelector("iframe"),frame);
@@ -128,6 +143,21 @@ const finish=async id=>{assert.ok(pending.has(id),id);const resolve=pending.get(
  assert.equal(embed(union,"2000").querySelector("iframe"),uframe);
  assert.equal(calls.filter(id=>id==="2000").length,1);
  assert.equal(union.children.length,7);
+ assert.equal(embed(union,"2002"),failing);
+ // A manual retry bypasses cooldown but cannot enqueue the same post twice.
+ assert.equal(fn("queueFailedXEmbedRetry")(failing,true),true);
+ assert.equal(fn("queueFailedXEmbedRetry")(failing,true),false);
+ fn("renderXEmbeds")();await tick();
+ for(let i=0;i<12&&!pending.has("2002");i++){
+   for(const id of [...pending.keys()].filter(id=>id.startsWith("200")))await finish(id);
+ }
+ assert.equal(calls.filter(id=>id==="2002").length,3);
+ await finish("2002");
+ assert.equal(failing.dataset.loaded,"true");
+ assert.equal(failedCard.classList.contains("x-embed-unavailable"),false);
+ assert.equal(failing.querySelector("iframe").parent.detachCount,0);
+ assert.equal(union.children.length,7);
+ assert.equal(calls.filter(id=>id==="2000").length,1);
  nodes["#unionRankFilter"].value="ゴールド";await load("union");
  assert.equal(union.children.length,0);assert.equal(empty.classList.contains("hidden"),false);
  await load("commander");
@@ -156,5 +186,5 @@ const finish=async id=>{assert.ok(pending.has(id),id);const resolve=pending.get(
  assert.equal(fallback.style.display,"contents");
  assert.equal(root.children.find(n=>n!==fallback).hidden,true);
  assert.equal(root.children.find(n=>n!==fallback).style.display,"none");
- console.log("X_EMBED_PANES_TEST_OK: 4 parallel, visible priority, complete background, two cached DOMs, hidden completion, hidden expiry, independent filters, stale response, preview");
+ console.log("X_EMBED_PANES_TEST_OK: 4 parallel, visible priority, complete background, two cached DOMs, hidden completion, hidden expiry, independent filters, stale response, preview, failed union retained, forced recovery, no iframe detachment");
 })().catch(error=>{console.error(error);process.exitCode=1;});
