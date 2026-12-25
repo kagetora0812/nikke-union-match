@@ -1265,6 +1265,7 @@ function getXPostId(value) {
 // 公開X収集カードだけ、埋め込み失敗後30分ごとに復帰を試す。
 // 開いているブラウザ内だけで動き、X API / Gemini は呼ばない。
 const X_EMBED_RECOVERY_INTERVAL_MS = 30 * 60 * 1000;
+const X_EMBED_INITIAL_RETRY_MS = 3000;
 // 募集一覧は表示中のペインだけ、最大4件ずつ公式埋め込みを開始する。
 // 切り替えても読み込み済みiframeをDOMから取り外さない。
 const X_EMBED_LIST_CONCURRENCY = 4;
@@ -1332,6 +1333,7 @@ function queueFailedXEmbedRetry(target, force=false) {
   if (!force && now < Number(target.dataset.nextRetryAt || 0)) return false;
   target.dataset.nextRetryAt = String(now + X_EMBED_RECOVERY_INTERVAL_MS);
   target._xEmbedRecoveryRequested = true;
+  target._xEmbedSdkUnavailable = false;
   return true;
 }
 
@@ -1339,7 +1341,7 @@ function retryFailedXCollectedEmbeds({force=false}={}) {
   if (document.hidden || !document.getElementById("listPage")?.classList.contains("active")) return;
   if (!force && !window.twttr?.widgets?.createTweet) return;
   document.querySelectorAll('.x-collected-embed[data-loaded="failed"]').forEach(target =>
-    queueFailedXEmbedRetry(target,force));
+    queueFailedXEmbedRetry(target,force || Boolean(target._xEmbedSdkUnavailable)));
   if(force) renderXEmbeds();
   else requestRecruitmentEmbedPump();
 }
@@ -1369,8 +1371,8 @@ function buildXCollectedTextHtml(url, excerpt, author, slv) {
     </div>`;
 }
 
-function buildXListedSourceLink(url) {
-  return `<div class="x-listed-source-link"><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">Xで元の投稿を開く ↗</a></div>`;
+function buildXListedSourceLink(url, pending=false) {
+  return `<div class="x-listed-source-link">${pending?'<div class="x-embed-loading-status">X投稿を読み込み中…</div>':""}<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">Xで元の投稿を開く ↗</a></div>`;
 }
 
 function getXCollectedTextHtml(target) {
@@ -1457,10 +1459,22 @@ function renderXCollectedEmbed(target, attempt = 0, recovery = false) {
     if (settled || !current()) return;
     settled = true;
     stage.remove();
-    // 失敗時も指揮官の保存本文またはユニオンの元投稿リンクを維持する。
+    if (target.dataset.xListingKind === "union") {
+      // 1回目の失敗で空カードを取り下げ、並列枠もすぐ解放する。
+      // その後の1回だけの確認は通常の未読投稿の後に、非表示で行う。
+      showXEmbedFallback(target);
+      if (attempt === 0 && !recovery) {
+        setTimeout(() => {
+          if (!current() || target.dataset.loaded !== "failed") return;
+          target._xEmbedRecoveryRequested = true;
+          requestRecruitmentEmbedPump();
+        }, X_EMBED_INITIAL_RETRY_MS);
+      }
+      return;
+    }
+    // 指揮官は従来どおり保存本文を維持して1回だけ再試行。
     if (!recovery) target.innerHTML = getXCollectedTextHtml(target);
     if (attempt === 0) {
-      // 最初の失敗時は現在の表示を維持したまま一度だけ再試行。
       setTimeout(() => { if (current()) runOrDeferXEmbed(target, () => { if (current()) renderXCollectedEmbed(target, 1, true); }); }, 3000);
     } else {
       showXEmbedFallback(target);
@@ -1573,19 +1587,27 @@ function renderXEmbeds(retry = 0) {
       }, 500);
     } else {
       document.querySelectorAll('.x-embed').forEach(target => {
-        if (isRecruitmentEmbedActive(target) && (!target.dataset.loaded || target._xEmbedRecoveryRequested))
+        if (isRecruitmentEmbedActive(target) && (!target.dataset.loaded || target._xEmbedRecoveryRequested)) {
+          // SDK自体の遅延は投稿固有エラーではない。SDK起動時に優先して復帰する。
+          if (target.classList.contains("x-collected-embed")) target._xEmbedSdkUnavailable = true;
           showXEmbedFallback(target);
+        }
       });
     }
     return;
   }
   clearTimeout(xEmbedSdkTimer);
   xEmbedSdkTimer = null;
+  document.querySelectorAll('.x-collected-embed[data-loaded="failed"]').forEach(target => {
+    if(target._xEmbedSdkUnavailable && isRecruitmentEmbedActive(target)) queueFailedXEmbedRetry(target,true);
+  });
   document.querySelectorAll('.x-embed').forEach(target => {
     if (!target.closest("[data-recruitment-pane]")) renderSingleXEmbed(target);
   });
   pumpRecruitmentEmbeds();
 }
+// 遅れて読み込まれた公式SDKは、30分の投稿別クールダウンを待たず復帰させる。
+document.querySelector('script[src="https://platform.twitter.com/widgets.js"]')?.addEventListener("load", () => renderXEmbeds());
 
 
 // ========================================
@@ -2538,7 +2560,7 @@ function buildXCollectedCard(item, kind = "commander") {
     : "";
   const initialContent = kind === "commander"
     ? buildXCollectedTextHtml(url, item.text_excerpt || "", item.author_handle || "", item.slv || "")
-    : buildXListedSourceLink(url);
+    : buildXListedSourceLink(url,true);
 
   return `
     <article class="card x-collected-card${kind==="union"?" x-embed-pending":""}" data-listed-at="${escapeHtml(item.listed_at)}">

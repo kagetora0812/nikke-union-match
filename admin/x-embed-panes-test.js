@@ -106,9 +106,26 @@ const fireDelay=async ms=>{for(const [id,t] of [...callbacks])if(t.ms===ms){call
  const uframe=embed(union,"2000").querySelector("iframe");
  assert.equal(uframe.parent.detachCount,0);
  const failing=embed(union,"2002"), failedCard=failing.closest("article.card");
+ const beforeFailure=calls.length;
+ await finish("2002",false);
+ // First failure hides immediately and frees a slot before its background retry.
+ assert.equal(failing.dataset.loaded,"failed");
+ assert.equal(failedCard.dataset.xEmbedSuppressed,"true");
+ assert.equal(calls.length,beforeFailure+1);
+ assert.notEqual(calls.at(-1),"2002");
+ assert.equal(pending.has("2002"),false);
+ await fireDelay(3000);
+ // Pending posts have priority over the invisible confirmation attempt.
+ assert.equal(pending.has("2002"),false);
+ for(let i=0;i<12&&!pending.has("2002");i++){
+   for(const id of [...pending.keys()].filter(id=>id.startsWith("200")))await finish(id);
+ }
+ assert.equal(pending.has("2002"),true);
+ assert.equal(failedCard.classList.contains("x-embed-recovering"),true);
+ assert.equal(failedCard.inert,true);
  await finish("2002",false);
  await fireDelay(3000);
- await finish("2002",false);
+ assert.equal(pending.has("2002"),false); // No immediate retry loop after two failures.
  assert.equal(failing.dataset.loaded,"failed");
  assert.equal(union.children.length,8);
  assert.match(failing.innerHTML,/Xで元の投稿を開く/);
@@ -204,5 +221,33 @@ const fireDelay=async ms=>{for(const [id,t] of [...callbacks])if(t.ms===ms){call
  assert.equal(fallback.style.display,"contents");
  assert.equal(root.children.find(n=>n!==fallback).hidden,true);
  assert.equal(root.children.find(n=>n!==fallback).style.display,"none");
- console.log("X_EMBED_PANES_TEST_OK: 4 parallel, visible priority, complete background, two cached DOMs, hidden completion, hidden expiry, independent filters, stale response, preview, failed union suppressed, forced recovery, commander fallback, no iframe detachment");
+ // An unavailable SDK is not a permanent post failure: recover immediately once it becomes ready.
+ ctx.currentSearchType="union";
+ const sdkLateCard=new El("article",["card","x-collected-card","x-embed-pending"]);
+ const sdkLate=new El("div",["x-embed","x-collected-embed"]);
+ sdkLate.dataset={postId:"3000",xListingKind:"union",recruitmentUrl:"https://x.com/i/web/status/3000"};
+ sdkLateCard.appendChild(sdkLate);fallback.appendChild(sdkLateCard);
+ ctx.window.twttr=undefined;
+ fn("renderXEmbeds")(10);await tick();
+ assert.equal(sdkLate.dataset.loaded,"failed");assert.equal(sdkLate._xEmbedSdkUnavailable,true);
+ assert.equal(sdkLateCard.dataset.xEmbedSuppressed,"true");
+ ctx.window.twttr=sdk;
+ fn("renderXEmbeds")();await tick();
+ assert.equal(sdkLate.dataset.loaded,"loading");assert.equal(sdkLate._xEmbedSdkUnavailable,false);
+ await finish("3000");assert.equal(sdkLate.dataset.loaded,"true");assert.equal(sdkLateCard.dataset.xEmbedSuppressed,undefined);
+ // An unresolved X response has a bounded first attempt. A late response must not unhide it.
+ const slowCard=new El("article",["card","x-collected-card","x-embed-pending"]);
+ const slow=new El("div",["x-embed","x-collected-embed"]);
+ slow.dataset={postId:"3001",xListingKind:"union",recruitmentUrl:"https://x.com/i/web/status/3001"};
+ slowCard.appendChild(slow);fallback.appendChild(slowCard);
+ fn("renderXEmbeds")();await tick();assert.equal(slow.dataset.loaded,"loading");
+ await fireDelay(12000);assert.equal(slow.dataset.loaded,"failed");assert.equal(slowCard.dataset.xEmbedSuppressed,"true");
+ await finish("3001");assert.equal(slow.dataset.loaded,"failed");assert.equal(slowCard.dataset.xEmbedSuppressed,"true");
+ // Switching tabs during retry delay preserves the queued retry, but does not start hidden traffic.
+ ctx.currentSearchType="commander";fn("activateRecruitmentPane")("commander");
+ await fireDelay(3000);assert.equal(pending.has("3001"),false);assert.equal(slow._xEmbedRecoveryRequested,true);
+ ctx.currentSearchType="union";fn("activateRecruitmentPane")("union");fn("renderXEmbeds")();await tick();
+ assert.equal(pending.has("3001"),true);assert.equal(slowCard.dataset.xEmbedSuppressed,"true");
+ await finish("3001");assert.equal(slow.dataset.loaded,"true");assert.equal(slowCard.dataset.xEmbedSuppressed,undefined);
+ console.log("X_EMBED_PANES_TEST_OK: 4 parallel, visible priority, complete background, two cached DOMs, hidden completion, hidden expiry, independent filters, stale response, preview, first failure suppressed and slot freed, background retry, no retry loop, late SDK recovery, timeout/late response, hidden retry, commander fallback, no iframe detachment");
 })().catch(error=>{console.error(error);process.exitCode=1;});

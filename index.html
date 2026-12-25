@@ -45,7 +45,10 @@
   <style>
     #recruitmentList > [data-recruitment-pane] { display: contents; }
     #recruitmentList > [data-recruitment-pane][hidden] { display: none !important; }
-    #recruitmentList .x-collected-card.x-embed-pending { align-self: start; }
+    #recruitmentList .x-collected-card.x-embed-pending { align-self: start; min-height: 0 !important; height: auto !important; }
+    #recruitmentList .x-collected-card.x-embed-pending .x-post-area,
+    #recruitmentList .x-collected-card.x-embed-pending .x-embed { min-height: 0 !important; height: auto !important; }
+    #recruitmentList .x-embed-loading-status { font-size: 12px; opacity: .65; margin-bottom: 6px; }
     #recruitmentList .x-collected-card[data-x-embed-suppressed] { display: none !important; }
     #recruitmentList .x-collected-card[data-x-embed-suppressed].x-embed-recovering {
       display: block !important; position: absolute !important; top: 0 !important; left: 0 !important;
@@ -3090,7 +3093,7 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20261226-x-union-embed-suppress-v3"></script>
+  <script src="./app.js?v=20261226-x-union-embed-retry-v4"></script>
 
   <script id="preview-image-check-adapter-v5114">
     (() => {
