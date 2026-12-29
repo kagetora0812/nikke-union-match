@@ -167,12 +167,23 @@ const raidLabel=m=>isSpecial(m)?m.title+'（特別開催）':m?.raid?`第${m.rai
 const safeText=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const usesSpecialComparison=d=>isSpecial(d)||(mode==='TOTAL'?containsSpecial():isSpecial(snapshot?.months[snapshot.months.findIndex(m=>m.id===d?.id)-1]));
 function periodLabel(){if(!mode)return '—';if(mode==='TOTAL')return `TOTAL${monthlyTotal(data())?(containsSpecial()?'（期間別合算）':'（月別合算）'):''} / ${rangeMonthLabel(...fullPeriod())}`;const m=snapshot?.months.find(d=>d.id===mode);return m?`${periodMonth(m)} ／ ${safeText(raidLabel(m))}`:monthLabel(mode)}
+function specialTimeline(d){
+ const fmtDay=iso=>{const t=Date.parse(iso);if(!Number.isFinite(t))return '';const day=new Date(t+9*3600000);return `${day.getUTCMonth()+1}/${day.getUTCDate()}`;};
+ const span=(a,b)=>{const x=fmtDay(a),y=fmtDay(b);return x&&y?(x===y?x:x+'～'+y):'未集計';};
+ const known=[d.counts?.[0],d.counts?.[1]].filter(Number.isFinite);
+ const rows=[{label:d.title+'期間',count:known.length?known.reduce((a,b)=>a+b,0):null,date:span(d.periodStartIso,d.eventEndAt),desc:'特別開催期間の募集投稿を集計'}];
+ if(d.movementWindows?.length||d.counts?.[2]!=null)rows.push({label:'移籍可能期間',count:d.counts?.[2]??null,date:d.movementWindows?.length?span(d.movementWindows[0].startAt,d.movementWindows.at(-1).endAt):d.dates?.[2]||'未集計',desc:'公式仕様で確認できた指定期間'});
+ if(d.counts?.[3]!=null)rows.push({label:'開催終了後',count:d.counts[3],date:d.dates?.[3]||'未集計',desc:'開催終了から次回集計期間の開始まで'});
+ const labels=rows.map(r=>[safeText(r.label)]),counts=rows.map(r=>r.count),dates=rows.map(r=>safeText(r.date));
+ return chart(labels,counts,dates)+`<section class="guide"><dl>${rows.map(r=>`<div class="guide-row"><dt>${safeText(r.label)}<span class="guide-period">（${safeText(r.date)}）</span></dt><dd>${safeText(r.desc)}</dd></div>`).join('')}</dl></section>`;
+}
 function timeline(d){
- const special=isSpecial(d),mixed=mode==='TOTAL'&&containsSpecial();
- const labels=special?[['開催準備'],['開催中'],['移籍可能'],['開催後']]:mixed?[['準備'],['開催・攻略'],['指定期間'],['終了後']]:[['レイド準備'],['ハード攻略'],['報酬配布'],['レイド後']];
- const n=special?['開催準備期間','特別レイド開催中','移籍可能期間（指定）','開催終了後']:mixed?['準備期間','開催・攻略期間','報酬配布／移籍指定期間','開催終了後']:names;
- const g=special?['集計開始から、特別レイド開始まで','開催中のうち、指定された移籍可能期間を除く','公式仕様で確認できた移籍可能期間のみ','特別レイド終了から、次回集計期間の開始まで（指定された移籍可能期間を除く）']:mixed?['各開催の準備期間','通常レイドの攻略・終了期間と特別レイドの開催中','通常レイドの報酬配布期間と特別開催の指定された移籍可能期間','各開催の終了後']:guide;
- return chart(labels,d.counts,d.dates||[])+`<section class="guide"><dl>${n.map((name,i)=>{const date=d.dates?.[i];const label=typeof date==='string'&&/^(?:\d{1,2}\/\d{1,2})(?:～\d{1,2}\/\d{1,2})?$/.test(date)?date:date==='未集計'?'未集計':'';return `<div class="guide-row"><dt>${name}${label?`<span class="guide-period">（${label}）</span>`:''}</dt><dd>${g[i]}</dd></div>`}).join('')}</dl>${special?'<p class="hint">日付は収集実績の最初と最後の日です。未集計は移籍不可を意味しません。</p>':mixed?'<p class="hint">通常開催と特別開催を対応する区分で合算しています。</p>':''}</section>`;
+ if(isSpecial(d))return specialTimeline(d);
+ const mixed=mode==='TOTAL'&&containsSpecial();
+ const labels=mixed?[['準備'],['開催・攻略'],['指定期間'],['終了後']]:[['レイド準備'],['ハード攻略'],['報酬配布'],['レイド後']];
+ const n=mixed?['準備期間','開催・攻略期間','報酬配布／移籍指定期間','開催終了後']:names;
+ const g=mixed?['各開催の準備期間','通常レイドの攻略・終了期間と特別レイドの開催中','通常レイドの報酬配布期間と特別開催の指定された移籍可能期間','各開催の終了後']:guide;
+ return chart(labels,d.counts,d.dates||[])+`<section class="guide"><dl>${n.map((name,i)=>{const date=d.dates?.[i];const label=typeof date==='string'&&/^(?:\d{1,2}\/\d{1,2})(?:～\d{1,2}\/\d{1,2})?$/.test(date)?date:date==='未集計'?'未集計':'';return `<div class="guide-row"><dt>${name}${label?`<span class="guide-period">（${label}）</span>`:''}</dt><dd>${g[i]}</dd></div>`}).join('')}</dl>${mixed?'<p class="hint">通常開催と特別開催を対応する区分で合算しています。</p>':''}</section>`;
 }
 function peakMetric(d){
  const p=d.peak;

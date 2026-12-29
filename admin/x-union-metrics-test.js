@@ -20,9 +20,13 @@ const replies={
  creator_admin_x_raid_phases:data
 };
 const sandbox={$,console,formatAccessNumber:n=>Number(n).toLocaleString("ja-JP"),escapeHtml:s=>String(s),formatXScheduleDate:s=>s,getToken:()=>"test-token",sb:{rpc:async(name,args)=>{assert.equal(args.p_token,"test-token");return {data:replies[name],error:null};}}};
-const source=[section("    function unionMetric(","    async function loadXFlashState()"),section("    async function loadXLearningPhaseMetrics()","    async function loadXSearchHistory()"),section("    async function loadXSearchHistory()","    async function loadXSchedule()")].join("\n");
+const source=[section("    function xSpecialTitleAt(","    function unionMetric("),section("    function unionMetric(","    async function loadXFlashState()"),section("    async function loadXLearningPhaseMetrics()","    async function loadXSearchHistory()"),section("    async function loadXSearchHistory()","    async function loadXSchedule()")].join("\n");
 vm.createContext(sandbox);vm.runInContext(source,sandbox);
 (async()=>{
+ assert.equal(sandbox.formatXPhase("raid_hard_end","レイドラッシュ"),"レイドラッシュ期間");
+ assert.equal(sandbox.formatXPhase("raid_hard_end"),"レイドハード終了");
+ const schedule=sandbox.normalizeXScheduleRows({special_periods:[{title:"レイドラッシュ",periodStartIso:"2026-12-30T15:00:00Z",eventEndAt:"2027-01-27T20:00:00Z"}],rows:[{planned_at:"2026-12-31T14:00:00Z",phase:"raid_hard_end"},{planned_at:"2026-12-30T14:00:00Z",phase:"post_raid"}]});
+ assert.equal(schedule[0].specialTitle,"レイドラッシュ");assert.equal(schedule[1].specialTitle,"");
  assert.equal(sandbox.unionMetric(null),"—");assert.equal(sandbox.unionMetric(0,{unit:"件"}),"0件");
  assert.equal(sandbox.unionMetric(null,{pending:true}),"処理中");
  await sandbox.loadXDeliveryRecent();
@@ -43,6 +47,13 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
  assert.match($("#xLearningPhaseCharts").innerHTML,/ユニオン掲載/);
  assert.doesNotMatch($("#xLearningPhaseCharts").innerHTML,/うちユニオン候補/);
  assert.doesNotMatch($("#xLearningPhaseCharts").innerHTML,/xUnionRaidPreviewGraph/);
+ replies.creator_admin_x_raid_phases=[...data,{period_kind:"special",period_id:"2027-01-special-raid-rush",period_title:"レイドラッシュ",raid_month_number:1,raid_no:null,raid_start_at:"2026-12-30T15:00:00Z",raid_end_at:"2027-01-27T20:00:00Z",phase:"raid_rush",phase_start_at:"2026-12-30T15:00:00Z",phase_end_at:"2027-01-27T20:00:00Z",search_count:1,candidate_count:21,new_listing_count:5,union_listed_count:4}];
+ await sandbox.loadXLearningPhaseMetrics();
+ assert.match($("#xLearningPhaseCharts").innerHTML,/レイドラッシュ｜1月度/);
+ assert.match($("#xRaidPreviewGraph").innerHTML,/レイドラッシュ期間/);
+ assert.doesNotMatch($("#xRaidPreviewGraph").innerHTML,/レイド準備期間|レイドハード終了|報酬配布/);
+ assert.equal(($("#xRaidPreviewGraph").innerHTML.match(/<rect/g)||[]).length,3);
+ assert.match($("#xRaidPreviewTotals").textContent,/X取得総数21件/);
  replies.creator_admin_x_schedule_history=[];
  await sandbox.loadXSearchHistory();
  assert.match($("#xSearchHistoryBody").innerHTML,/colspan="8"/);

@@ -6971,6 +6971,12 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
     }
 
 
+    function xSpecialTitleAt(at, specials) {
+      const t=Date.parse(at);
+      if(!Number.isFinite(t)||!Array.isArray(specials))return "";
+      const period=specials.find(s=>Date.parse(s.periodStartIso)<=t && t<Date.parse(s.eventEndAt));
+      return period?.title||"";
+    }
     function normalizeXScheduleRows(data) {
       const rawRows = Array.isArray(data?.rows)
         ? data.rows
@@ -7029,6 +7035,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
           plannedAt,
           executedAt,
           phase: String(row?.phase || data?.phase || "--"),
+          specialTitle: row?.special_period_title || xSpecialTitleAt(plannedAt||executedAt,data?.special_periods),
           cadenceHours:
             row?.cadence_hours
             ?? row?.cadenceHours
@@ -7053,7 +7060,12 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
     }
 
 
-    function formatXPhase(value) {
+    function formatXPhase(value, specialTitle="") {
+      if(specialTitle){
+        if(value==="reward_movement")return "移籍可能期間";
+        if(value==="post_raid")return specialTitle+"終了後";
+        return specialTitle+"期間";
+      }
       const labels = {
         raid_prep: "レイド準備期間", raid_hard_end: "レイドハード終了",
         reward_movement: "報酬配布・移籍可能", post_raid: "レイド後",
@@ -7083,7 +7095,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       }
 
       if (phase) {
-        phase.textContent = formatXPhase(data?.phase || rows.find(row => row.phase && row.phase !== "--")?.phase || "--");
+        phase.textContent = formatXPhase(data?.phase || rows.find(row => row.phase && row.phase !== "--")?.phase || "--", data?.special_period_title || xSpecialTitleAt(data?.updated_at,data?.special_periods));
       }
 
       if (budget) {
@@ -7100,7 +7112,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
         .sort((a,b) => new Date(a.plannedAt) - new Date(b.plannedAt)).slice(0, 8);
       body.innerHTML = future.map(r => `<tr>
         <td class="x-schedule-time">${escapeHtml(formatXScheduleDate(r.plannedAt) + " JST")}</td>
-        <td class="x-schedule-phase">${escapeHtml(formatXPhase(r.phase))}</td>
+        <td class="x-schedule-phase">${escapeHtml(formatXPhase(r.phase,r.specialTitle))}</td>
         <td>${r.status === "next" ? '<span class="x-schedule-status wait">次回予定</span>' : '<span class="x-schedule-status">予定</span>'}</td>
       </tr>`).join("") || '<tr><td colspan="3">今後の検索予定はありません。</td></tr>';
     }
@@ -7257,10 +7269,11 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
         host.innerHTML = '<div class="x-phase-chart-card">開催回別の集計を読み込めません。Supabaseの集計関数 creator_admin_x_raid_phases を設定してください。</div>';
         return;
       }
+      const keyFor=r=>String(r.period_id||r.raid_no);
       const raids = [...new Map(data.map(r=>{
-        const no=Number(r.raid_no), month=Number(r.raid_month_number);
-        return [no,{no,name:`第${no}回｜${month}月度`,start:r.raid_start_at,end:r.raid_end_at}];
-      })).values()].sort((a,b)=>a.no-b.no);
+        const special=r.period_kind==="special",no=Number(r.raid_no),month=Number(r.raid_month_number),key=keyFor(r);
+        return [key,{key,no,special,title:r.period_title||"",name:special?`${r.period_title}｜${month}月度`:`第${no}回｜${month}月度`,start:r.raid_start_at,end:r.raid_end_at}];
+      })).values()].sort((a,b)=>Date.parse(a.start)-Date.parse(b.start)||a.no-b.no);
       // グラフのフェーズ期間はJSTの日付のみ表示し、隣接フェーズ間で同日を重ねない。
       const jstDay=(iso)=>{
         if(!iso) return null;
@@ -7294,7 +7307,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
         if(last===null) return `${shortDay(first)}〜次回発表まで`;
         return first===last ? shortDay(first) : `${shortDay(first)}〜${shortDay(last)}`;
       };
-      const labels={raid_prep:"レイド準備期間",raid_hard_end:"レイドハード終了",reward_movement:"報酬配布・移籍可能",post_raid:"レイド後"};
+      const labels={raid_prep:"レイド準備期間",raid_hard_end:"レイドハード終了",reward_movement:"報酬配布・移籍可能",post_raid:"レイド後",raid_rush:"レイドラッシュ期間"};
       const colors={raid_prep:"#3cbab5",raid_hard_end:"#bb86cf",reward_movement:"#e6be72",post_raid:"#8d9aa8"};
       const phases=["raid_prep","raid_hard_end","reward_movement","post_raid"];
       const series=[
@@ -7304,7 +7317,7 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       ];
       host.innerHTML = `<div class="x-phase-chart-card x-raid-preview">
         <div class="x-phase-chart-head"><strong>X募集の取得分析</strong><span>開催回・対象フェーズ別</span></div>
-        <div class="x-chart-toolbar"><div class="x-raid-preview-controls"><label>対象レイド<select id="xRaidPreviewSelector">${raids.map(r=>`<option value="${r.no}">${r.name}</option>`).join("")}</select></label></div>
+        <div class="x-chart-toolbar"><div class="x-raid-preview-controls"><label>対象レイド<select id="xRaidPreviewSelector">${raids.map(r=>`<option value="${escapeHtml(r.key)}">${escapeHtml(r.name)}</option>`).join("")}</select></label></div>
         <div id="xRaidPreviewRange" class="x-phase-chart-meta"></div>
         <div class="x-phase-chart-legend" style="flex-wrap:wrap">${series.map(s=>`<span><i style="background:${s.color}"></i>${s.label}</span>`).join("")}</div></div>
         <div id="xRaidPreviewGraph" class="x-phase-chart-viewport"></div>
@@ -7313,11 +7326,13 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
       </div>`;
       const selector=$("#xRaidPreviewSelector");
       if (!raids.length) { $("#xRaidPreviewGraph").textContent="公式レイド情報がありません。"; return; }
-      selector.value=String(raids[raids.length-1].no);
+      selector.value=raids[raids.length-1].key;
       const render=()=>{
-        const raid=raids.find(r=>String(r.no)===selector.value);
-        const rows=data.filter(r=>Number(r.raid_no)===raid.no && phases.includes(r.phase));
-        const items=phases.map(p=>({key:p,...(rows.find(r=>r.phase===p)||{})}));
+        const raid=raids.find(r=>r.key===selector.value);
+        const rows=data.filter(r=>keyFor(r)===raid.key && (raid.special?["raid_rush","reward_movement","post_raid"].includes(r.phase):phases.includes(r.phase)));
+        const activePhases=raid.special?["raid_rush","reward_movement","post_raid"].filter(p=>rows.some(r=>r.phase===p)):phases;
+        const items=activePhases.map(p=>({key:p,...(rows.find(r=>r.phase===p)||{})}));
+        const labelFor=p=>raid.special?(p==="raid_rush"?raid.title+"期間":p==="reward_movement"?"移籍可能期間":"開催終了後"):labels[p];
         $("#xRaidPreviewRange").textContent=raid.start?`開催期間：${shortDay(jstDay(raid.start).day)}〜${shortDay(jstDay(raid.end).day)}（JST）`:'開催期間：未確定';
         if (!rows.length) { $("#xRaidPreviewGraph").textContent="記録された検索実績はありません。"; $("#xRaidPreviewTotals").textContent=""; return; }
         // Shared search count already contains union candidates: grouped bars,
@@ -7335,9 +7350,9 @@ main.container>section, main.container>section:not(.hidden), #xScheduleSection,#
             const partial=s.union&&(Number(r.union_unknown_count)>0||pending);
             if(v===null){svg+=`<text x="${x+barWidth/2}" y="${base-6}" text-anchor="middle" font-size="11" fill="#5A6877">${pending?"…":"—"}</text>`;return;}
             const h=v/top*plot,y=base-h;
-            svg+=`<rect x="${x}" y="${y}" width="${barWidth}" height="${h}" rx="2" fill="${s.color}"${s.stroke&&h>0?` stroke="${s.stroke}" stroke-width=".7"`:""}><title>${labels[r.key]} ${s.label} ${v}件</title></rect><text x="${x+barWidth/2}" y="${Math.max(13,y-6)}" text-anchor="middle" font-size="11" font-weight="700" fill="#283746">${v}${partial?"*":""}</text>`;
+            svg+=`<rect x="${x}" y="${y}" width="${barWidth}" height="${h}" rx="2" fill="${s.color}"${s.stroke&&h>0?` stroke="${s.stroke}" stroke-width=".7"`:""}><title>${escapeHtml(labelFor(r.key))} ${s.label} ${v}件</title></rect><text x="${x+barWidth/2}" y="${Math.max(13,y-6)}" text-anchor="middle" font-size="11" font-weight="700" fill="#283746">${v}${partial?"*":""}</text>`;
           });
-          svg+=`<text x="${cx}" y="208" text-anchor="middle" font-size="12" font-weight="700" fill="#354D61">${labels[r.key]}</text><text x="${cx}" y="227" text-anchor="middle" font-size="11" fill="#5A6877">${phaseDateRange(r)}</text>`;
+          svg+=`<text x="${cx}" y="208" text-anchor="middle" font-size="12" font-weight="700" fill="#354D61">${escapeHtml(labelFor(r.key))}</text><text x="${cx}" y="227" text-anchor="middle" font-size="11" fill="#5A6877">${phaseDateRange(r)}</text>`;
         });
         $("#xRaidPreviewGraph").innerHTML=svg+"</svg>";
         const sum=k=>items.reduce((n,r)=>n+(Number(r[k])||0),0);
